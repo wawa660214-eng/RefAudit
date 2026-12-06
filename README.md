@@ -40,7 +40,7 @@ exist: `LIKELY_FABRICATED` requires that at least two indexes actually answered.
 Python 3.9 or later.
 
 ```bash
-git clone <repository-url> refaudit && cd refaudit
+git clone https://github.com/wawa660214-eng/RefAudit.git refaudit && cd refaudit
 pip install -r requirements.txt        # only `requests` is needed for reference checking
 python tests/test_verifier.py          # offline self-test: 128 checks, no network needed
 python tests/test_run_audit.py         # offline self-test of the manuscript audit: 25 checks
@@ -126,7 +126,10 @@ the archived release:
 
 Fang W-T. RefAudit: Multi-source detection and correction of fabricated references in
 AI-assisted manuscripts. SoftwareX (under review).
-Archived release: Zenodo, https://doi.org/[Zenodo DOI to be added].
+Software: Fang W-T. RefAudit v3.0.3 [software]. Zenodo; 2026.
+https://doi.org/10.5281/zenodo.24907158
+
+Source code: https://github.com/wawa660214-eng/RefAudit
 
 ## License
 
