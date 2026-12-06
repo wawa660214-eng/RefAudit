@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use RefAudit, please cite it as below."
+title: "RefAudit"
+type: software
+version: "3.0.3"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/wawa660214-eng/RefAudit"
+doi: "10.5281/zenodo.24907158"
+authors:
+  - family-names: "Fang"
+    given-names: "Wei-Ta"
+    orcid: "https://orcid.org/0000-0002-4460-0652"
+    affiliation: "Graduate Institute of Sustainability Management and Environmental Education, National Taiwan Normal University"
