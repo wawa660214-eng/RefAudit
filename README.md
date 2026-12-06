@@ -41,7 +41,7 @@ exist: `LIKELY_FABRICATED` requires that at least two indexes actually answered.
 Python 3.9 or later.
 
 ```bash
-git clone <repository-url> refaudit && cd refaudit
+git clone https://github.com/wawa660214-eng/RefAudit.git refaudit && cd refaudit
 pip install -r requirements.txt        # only `requests` is needed for reference checking
 python tests/test_verifier.py          # offline self-test: 128 checks, no network needed
 python tests/test_run_audit.py         # offline self-test of the manuscript audit: 25 checks
