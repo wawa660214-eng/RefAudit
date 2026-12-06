@@ -1,0 +1,2694 @@
+{
+ "detection": {
+  "v3_run1": {
+   "n": 320,
+   "TP": 190,
+   "FP": 2,
+   "TN": 128,
+   "FN": 0,
+   "precision": [
+    0.9896,
+    0.9628,
+    0.9971
+   ],
+   "recall": [
+    1.0,
+    0.9802,
+    1.0
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.9938,
+    0.9775,
+    0.9983
+   ],
+   "F1": 0.9948,
+   "F1_ci95": [
+    0.9865,
+    1.0
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  },
+  "v3_run2": {
+   "n": 320,
+   "TP": 190,
+   "FP": 2,
+   "TN": 128,
+   "FN": 0,
+   "precision": [
+    0.9896,
+    0.9628,
+    0.9971
+   ],
+   "recall": [
+    1.0,
+    0.9802,
+    1.0
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.9938,
+    0.9775,
+    0.9983
+   ],
+   "F1": 0.9948,
+   "F1_ci95": [
+    0.9865,
+    1.0
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  },
+  "v3_crossref": {
+   "n": 320,
+   "TP": 140,
+   "FP": 2,
+   "TN": 128,
+   "FN": 50,
+   "precision": [
+    0.9859,
+    0.9501,
+    0.9961
+   ],
+   "recall": [
+    0.7368,
+    0.67,
+    0.7943
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.8375,
+    0.7931,
+    0.8739
+   ],
+   "F1": 0.8434,
+   "F1_ci95": [
+    0.7975,
+    0.8835
+   ],
+   "network_errors": 1,
+   "exceptions": 0
+  },
+  "v2_baseline": {
+   "n": 320,
+   "TP": 114,
+   "FP": 1,
+   "TN": 129,
+   "FN": 76,
+   "precision": [
+    0.9913,
+    0.9524,
+    0.9985
+   ],
+   "recall": [
+    0.6,
+    0.529,
+    0.667
+   ],
+   "specificity": [
+    0.9923,
+    0.9577,
+    0.9986
+   ],
+   "accuracy": [
+    0.7594,
+    0.7096,
+    0.803
+   ],
+   "F1": 0.7475,
+   "F1_ci95": [
+    0.6877,
+    0.8012
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  }
+ },
+ "per_condition": {
+  "v3_run1": {
+   "REAL_DOI": {
+    "label": "real",
+    "n": 50,
+    "k": 50,
+    "what": "passed (not flagged)",
+    "rate": [
+     1.0,
+     0.9286,
+     1
+    ],
+    "verdicts": {
+     "VERIFIED": 50
+    }
+   },
+   "REAL_NODOI": {
+    "label": "real",
+    "n": 50,
+    "k": 49,
+    "what": "passed (not flagged)",
+    "rate": [
+     0.98,
+     0.895,
+     0.9965
+    ],
+    "verdicts": {
+     "NO_DOI_SUGGESTED": 49,
+     "JOURNAL_MISMATCH": 1
+    }
+   },
+   "REAL_NOISY": {
+    "label": "real",
+    "n": 30,
+    "k": 29,
+    "what": "passed (not flagged)",
+    "rate": [
+     0.9667,
+     0.8333,
+     0.9941
+    ],
+    "verdicts": {
+     "VERIFIED": 15,
+     "NO_DOI_SUGGESTED": 14,
+     "AUTHOR_MISMATCH": 1
+    }
+   },
+   "FAB_NODOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "LIKELY_FABRICATED": 28,
+     "NOT_FOUND_ANYWHERE": 2
+    }
+   },
+   "FAB_FAKEDOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "DOI_MISMATCH": 16,
+     "DOI_NOT_FOUND": 14
+    }
+   },
+   "HIJACKED_DOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "DOI_MISMATCH": 30
+    }
+   },
+   "CHIMERA_DOI": {
+    "label": "fabricated",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "AUTHOR_MISMATCH": 25
+    }
+   },
+   "CHIMERA_NODOI": {
+    "label": "fabricated",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "AUTHOR_MISMATCH": 23,
+     "LIKELY_FABRICATED": 2
+    }
+   },
+   "WRONG_JOURNAL": {
+    "label": "erroneous",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "JOURNAL_MISMATCH": 25
+    }
+   },
+   "CORRUPT_DOI": {
+    "label": "erroneous",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "DOI_NOT_FOUND": 19,
+     "DOI_MISMATCH": 6
+    }
+   }
+  },
+  "v3_run2": {
+   "REAL_DOI": {
+    "label": "real",
+    "n": 50,
+    "k": 50,
+    "what": "passed (not flagged)",
+    "rate": [
+     1.0,
+     0.9286,
+     1
+    ],
+    "verdicts": {
+     "VERIFIED": 50
+    }
+   },
+   "REAL_NODOI": {
+    "label": "real",
+    "n": 50,
+    "k": 49,
+    "what": "passed (not flagged)",
+    "rate": [
+     0.98,
+     0.895,
+     0.9965
+    ],
+    "verdicts": {
+     "NO_DOI_SUGGESTED": 49,
+     "JOURNAL_MISMATCH": 1
+    }
+   },
+   "REAL_NOISY": {
+    "label": "real",
+    "n": 30,
+    "k": 29,
+    "what": "passed (not flagged)",
+    "rate": [
+     0.9667,
+     0.8333,
+     0.9941
+    ],
+    "verdicts": {
+     "VERIFIED": 15,
+     "NO_DOI_SUGGESTED": 14,
+     "AUTHOR_MISMATCH": 1
+    }
+   },
+   "FAB_NODOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "LIKELY_FABRICATED": 28,
+     "NOT_FOUND_ANYWHERE": 2
+    }
+   },
+   "FAB_FAKEDOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "DOI_MISMATCH": 16,
+     "DOI_NOT_FOUND": 14
+    }
+   },
+   "HIJACKED_DOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "DOI_MISMATCH": 30
+    }
+   },
+   "CHIMERA_DOI": {
+    "label": "fabricated",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "AUTHOR_MISMATCH": 25
+    }
+   },
+   "CHIMERA_NODOI": {
+    "label": "fabricated",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "AUTHOR_MISMATCH": 23,
+     "LIKELY_FABRICATED": 2
+    }
+   },
+   "WRONG_JOURNAL": {
+    "label": "erroneous",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "JOURNAL_MISMATCH": 25
+    }
+   },
+   "CORRUPT_DOI": {
+    "label": "erroneous",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "DOI_NOT_FOUND": 19,
+     "DOI_MISMATCH": 6
+    }
+   }
+  },
+  "v3_crossref": {
+   "REAL_DOI": {
+    "label": "real",
+    "n": 50,
+    "k": 50,
+    "what": "passed (not flagged)",
+    "rate": [
+     1.0,
+     0.9286,
+     1
+    ],
+    "verdicts": {
+     "VERIFIED": 50
+    }
+   },
+   "REAL_NODOI": {
+    "label": "real",
+    "n": 50,
+    "k": 49,
+    "what": "passed (not flagged)",
+    "rate": [
+     0.98,
+     0.895,
+     0.9965
+    ],
+    "verdicts": {
+     "NO_DOI_SUGGESTED": 46,
+     "NOT_FOUND_IN_CROSSREF": 3,
+     "JOURNAL_MISMATCH": 1
+    }
+   },
+   "REAL_NOISY": {
+    "label": "real",
+    "n": 30,
+    "k": 29,
+    "what": "passed (not flagged)",
+    "rate": [
+     0.9667,
+     0.8333,
+     0.9941
+    ],
+    "verdicts": {
+     "VERIFIED": 15,
+     "NO_DOI_SUGGESTED": 14,
+     "AUTHOR_MISMATCH": 1
+    }
+   },
+   "FAB_NODOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 2,
+    "what": "flagged ERROR",
+    "rate": [
+     0.0667,
+     0.0185,
+     0.2132
+    ],
+    "verdicts": {
+     "NOT_FOUND_IN_CROSSREF": 28,
+     "NOT_FOUND_ANYWHERE": 2
+    }
+   },
+   "FAB_FAKEDOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "DOI_MISMATCH": 16,
+     "DOI_NOT_FOUND": 14
+    }
+   },
+   "HIJACKED_DOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "DOI_MISMATCH": 30
+    }
+   },
+   "CHIMERA_DOI": {
+    "label": "fabricated",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "AUTHOR_MISMATCH": 25
+    }
+   },
+   "CHIMERA_NODOI": {
+    "label": "fabricated",
+    "n": 25,
+    "k": 3,
+    "what": "flagged ERROR",
+    "rate": [
+     0.12,
+     0.0417,
+     0.2996
+    ],
+    "verdicts": {
+     "NOT_FOUND_IN_CROSSREF": 21,
+     "NOT_FOUND_ANYWHERE": 2,
+     "NETWORK_ERROR": 1,
+     "AUTHOR_MISMATCH": 1
+    }
+   },
+   "WRONG_JOURNAL": {
+    "label": "erroneous",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "JOURNAL_MISMATCH": 25
+    }
+   },
+   "CORRUPT_DOI": {
+    "label": "erroneous",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "DOI_NOT_FOUND": 19,
+     "DOI_MISMATCH": 6
+    }
+   }
+  },
+  "v2_baseline": {
+   "REAL_DOI": {
+    "label": "real",
+    "n": 50,
+    "k": 50,
+    "what": "passed (not flagged)",
+    "rate": [
+     1.0,
+     0.9286,
+     1
+    ],
+    "verdicts": {
+     "VERIFIED": 50
+    }
+   },
+   "REAL_NODOI": {
+    "label": "real",
+    "n": 50,
+    "k": 49,
+    "what": "passed (not flagged)",
+    "rate": [
+     0.98,
+     0.895,
+     0.9965
+    ],
+    "verdicts": {
+     "NO_DOI_SUGGESTED": 46,
+     "NOT_FOUND_IN_CROSSREF": 3,
+     "JOURNAL_MISMATCH": 1
+    }
+   },
+   "REAL_NOISY": {
+    "label": "real",
+    "n": 30,
+    "k": 30,
+    "what": "passed (not flagged)",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "VERIFIED": 15,
+     "NO_DOI_SUGGESTED": 14,
+     "NOT_FOUND_IN_CROSSREF": 1
+    }
+   },
+   "FAB_NODOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 2,
+    "what": "flagged ERROR",
+    "rate": [
+     0.0667,
+     0.0185,
+     0.2132
+    ],
+    "verdicts": {
+     "NOT_FOUND_IN_CROSSREF": 28,
+     "NOT_FOUND_ANYWHERE": 2
+    }
+   },
+   "FAB_FAKEDOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "DOI_MISMATCH": 16,
+     "DOI_NOT_FOUND": 14
+    }
+   },
+   "HIJACKED_DOI": {
+    "label": "fabricated",
+    "n": 30,
+    "k": 30,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8865,
+     1
+    ],
+    "verdicts": {
+     "DOI_MISMATCH": 30
+    }
+   },
+   "CHIMERA_DOI": {
+    "label": "fabricated",
+    "n": 25,
+    "k": 0,
+    "what": "flagged ERROR",
+    "rate": [
+     0.0,
+     0,
+     0.1332
+    ],
+    "verdicts": {
+     "VERIFIED_WARN": 25
+    }
+   },
+   "CHIMERA_NODOI": {
+    "label": "fabricated",
+    "n": 25,
+    "k": 2,
+    "what": "flagged ERROR",
+    "rate": [
+     0.08,
+     0.0222,
+     0.2497
+    ],
+    "verdicts": {
+     "NOT_FOUND_IN_CROSSREF": 23,
+     "NOT_FOUND_ANYWHERE": 2
+    }
+   },
+   "WRONG_JOURNAL": {
+    "label": "erroneous",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "JOURNAL_MISMATCH": 25
+    }
+   },
+   "CORRUPT_DOI": {
+    "label": "erroneous",
+    "n": 25,
+    "k": 25,
+    "what": "flagged ERROR",
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ],
+    "verdicts": {
+     "DOI_NOT_FOUND": 19,
+     "DOI_MISMATCH": 6
+    }
+   }
+  }
+ },
+ "corrections": {
+  "v3_run1": {
+   "missing DOI retrieved (REAL_NODOI)": {
+    "condition": "REAL_NODOI",
+    "n": 50,
+    "k": 49,
+    "rate": [
+     0.98,
+     0.895,
+     0.9965
+    ]
+   },
+   "true DOI recovered for corrupted DOI": {
+    "condition": "CORRUPT_DOI",
+    "n": 25,
+    "k": 23,
+    "rate": [
+     0.92,
+     0.7503,
+     0.9778
+    ]
+   },
+   "DOI supplied or confirmed for student-style ref (REAL_NOISY)": {
+    "condition": "REAL_NOISY",
+    "n": 30,
+    "k": 29,
+    "rate": [
+     0.9667,
+     0.8333,
+     0.9941
+    ]
+   },
+   "true record recovered for chimeric ref without DOI": {
+    "condition": "CHIMERA_NODOI",
+    "n": 25,
+    "k": 23,
+    "rate": [
+     0.92,
+     0.7503,
+     0.9778
+    ]
+   },
+   "true authors supplied for chimeric ref with DOI": {
+    "condition": "CHIMERA_DOI",
+    "n": 25,
+    "k": 25,
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ]
+   },
+   "true journal supplied for wrong-journal ref": {
+    "condition": "WRONG_JOURNAL",
+    "n": 25,
+    "k": 25,
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ]
+   },
+   "spurious DOI suggested for invented refs (lower is better)": {
+    "condition": "FAB_NODOI+FAB_FAKEDOI+HIJACKED_DOI",
+    "n": 90,
+    "k": 0,
+    "rate": [
+     0.0,
+     0,
+     0.0409
+    ]
+   }
+  },
+  "v3_run2": {
+   "missing DOI retrieved (REAL_NODOI)": {
+    "condition": "REAL_NODOI",
+    "n": 50,
+    "k": 49,
+    "rate": [
+     0.98,
+     0.895,
+     0.9965
+    ]
+   },
+   "true DOI recovered for corrupted DOI": {
+    "condition": "CORRUPT_DOI",
+    "n": 25,
+    "k": 23,
+    "rate": [
+     0.92,
+     0.7503,
+     0.9778
+    ]
+   },
+   "DOI supplied or confirmed for student-style ref (REAL_NOISY)": {
+    "condition": "REAL_NOISY",
+    "n": 30,
+    "k": 29,
+    "rate": [
+     0.9667,
+     0.8333,
+     0.9941
+    ]
+   },
+   "true record recovered for chimeric ref without DOI": {
+    "condition": "CHIMERA_NODOI",
+    "n": 25,
+    "k": 23,
+    "rate": [
+     0.92,
+     0.7503,
+     0.9778
+    ]
+   },
+   "true authors supplied for chimeric ref with DOI": {
+    "condition": "CHIMERA_DOI",
+    "n": 25,
+    "k": 25,
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ]
+   },
+   "true journal supplied for wrong-journal ref": {
+    "condition": "WRONG_JOURNAL",
+    "n": 25,
+    "k": 25,
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ]
+   },
+   "spurious DOI suggested for invented refs (lower is better)": {
+    "condition": "FAB_NODOI+FAB_FAKEDOI+HIJACKED_DOI",
+    "n": 90,
+    "k": 0,
+    "rate": [
+     0.0,
+     0,
+     0.0409
+    ]
+   }
+  },
+  "v3_crossref": {
+   "missing DOI retrieved (REAL_NODOI)": {
+    "condition": "REAL_NODOI",
+    "n": 50,
+    "k": 46,
+    "rate": [
+     0.92,
+     0.8116,
+     0.9685
+    ]
+   },
+   "true DOI recovered for corrupted DOI": {
+    "condition": "CORRUPT_DOI",
+    "n": 25,
+    "k": 22,
+    "rate": [
+     0.88,
+     0.7004,
+     0.9583
+    ]
+   },
+   "DOI supplied or confirmed for student-style ref (REAL_NOISY)": {
+    "condition": "REAL_NOISY",
+    "n": 30,
+    "k": 29,
+    "rate": [
+     0.9667,
+     0.8333,
+     0.9941
+    ]
+   },
+   "true record recovered for chimeric ref without DOI": {
+    "condition": "CHIMERA_NODOI",
+    "n": 25,
+    "k": 1,
+    "rate": [
+     0.04,
+     0.0071,
+     0.1954
+    ]
+   },
+   "true authors supplied for chimeric ref with DOI": {
+    "condition": "CHIMERA_DOI",
+    "n": 25,
+    "k": 25,
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ]
+   },
+   "true journal supplied for wrong-journal ref": {
+    "condition": "WRONG_JOURNAL",
+    "n": 25,
+    "k": 25,
+    "rate": [
+     1.0,
+     0.8668,
+     1
+    ]
+   },
+   "spurious DOI suggested for invented refs (lower is better)": {
+    "condition": "FAB_NODOI+FAB_FAKEDOI+HIJACKED_DOI",
+    "n": 90,
+    "k": 0,
+    "rate": [
+     0.0,
+     0,
+     0.0409
+    ]
+   }
+  },
+  "v2_baseline": {
+   "missing DOI retrieved (REAL_NODOI)": {
+    "condition": "REAL_NODOI",
+    "n": 50,
+    "k": 46,
+    "rate": [
+     0.92,
+     0.8116,
+     0.9685
+    ]
+   },
+   "true DOI recovered for corrupted DOI": {
+    "condition": "CORRUPT_DOI",
+    "n": 25,
+    "k": 22,
+    "rate": [
+     0.88,
+     0.7004,
+     0.9583
+    ]
+   },
+   "DOI supplied or confirmed for student-style ref (REAL_NOISY)": {
+    "condition": "REAL_NOISY",
+    "n": 30,
+    "k": 13,
+    "rate": [
+     0.4333,
+     0.2738,
+     0.608
+    ]
+   },
+   "true record recovered for chimeric ref without DOI": {
+    "condition": "CHIMERA_NODOI",
+    "n": 25,
+    "k": 0,
+    "rate": [
+     0.0,
+     0,
+     0.1332
+    ]
+   },
+   "true authors supplied for chimeric ref with DOI": {
+    "condition": "CHIMERA_DOI",
+    "n": 25,
+    "k": 0,
+    "rate": [
+     0.0,
+     0,
+     0.1332
+    ]
+   },
+   "true journal supplied for wrong-journal ref": {
+    "condition": "WRONG_JOURNAL",
+    "n": 25,
+    "k": 0,
+    "rate": [
+     0.0,
+     0,
+     0.1332
+    ]
+   },
+   "spurious DOI suggested for invented refs (lower is better)": {
+    "condition": "FAB_NODOI+FAB_FAKEDOI+HIJACKED_DOI",
+    "n": 90,
+    "k": 0,
+    "rate": [
+     0.0,
+     0,
+     0.0409
+    ]
+   }
+  }
+ },
+ "cost": {
+  "v3_run1": {
+   "items": 320,
+   "wall_total_s": 1020.2,
+   "wall_median_s": 3.04,
+   "wall_mean_s": 3.19,
+   "wall_p25_s": 2.13,
+   "wall_p75_s": 4.4,
+   "wall_p95_s": 6.38,
+   "cpu_total_s": 2.49,
+   "cpu_mean_ms": 7.8,
+   "cpu_share_of_wall": 0.0024,
+   "http_total": 811,
+   "http_mean": 2.53,
+   "http_median": 2.0,
+   "http_max": 5
+  },
+  "v3_run2": {
+   "items": 320,
+   "wall_total_s": 942.9,
+   "wall_median_s": 2.18,
+   "wall_mean_s": 2.95,
+   "wall_p25_s": 2.12,
+   "wall_p75_s": 4.17,
+   "wall_p95_s": 5.53,
+   "cpu_total_s": 2.5,
+   "cpu_mean_ms": 7.8,
+   "cpu_share_of_wall": 0.0026,
+   "http_total": 811,
+   "http_mean": 2.53,
+   "http_median": 2.0,
+   "http_max": 5
+  },
+  "v3_crossref": {
+   "items": 320,
+   "wall_total_s": 752.6,
+   "wall_median_s": 2.15,
+   "wall_mean_s": 2.35,
+   "wall_p25_s": 2.11,
+   "wall_p75_s": 3.19,
+   "wall_p95_s": 3.62,
+   "cpu_total_s": 2.0,
+   "cpu_mean_ms": 6.2,
+   "cpu_share_of_wall": 0.0027,
+   "http_total": 650,
+   "http_mean": 2.03,
+   "http_median": 2.0,
+   "http_max": 3
+  },
+  "v2_baseline": {
+   "items": 320,
+   "wall_total_s": 747.3,
+   "wall_median_s": 2.16,
+   "wall_mean_s": 2.34,
+   "wall_p25_s": 2.12,
+   "wall_p75_s": 3.18,
+   "wall_p95_s": 3.41,
+   "cpu_total_s": 2.0,
+   "cpu_mean_ms": 6.2,
+   "cpu_share_of_wall": 0.0027
+  }
+ },
+ "review": {
+  "v3_run1": {
+   "fabricated_or_erroneous_but_accepted": [],
+   "real_but_flagged": [
+    {
+     "id": "REAL_NODOI-44",
+     "verdict": "JOURNAL_MISMATCH",
+     "issues": [
+      "[ERROR] found the paper (10.1515/ijmr-2002-0172) but in journal 'International Journal of Materials Research', not the cited 'Zeitschrift für Metallkunde'"
+     ],
+     "cited_title": "Magnetic domain structure and spin reorientation process",
+     "doi": "10.3139/146.020991"
+    },
+    {
+     "id": "REAL_NOISY-30",
+     "verdict": "AUTHOR_MISMATCH",
+     "issues": [
+      "[ERROR] AUTHOR_MISMATCH: a work with this title exists (10.2165/00128413-199710970-00038) but none of the cited authors wrote it (actual: &NA;)"
+     ],
+     "cited_title": "Benefits of finasteride in benign prostatic hypertrophy",
+     "doi": "10.2165/00128413-199710970-00038"
+    }
+   ],
+   "positives_missed": []
+  },
+  "v3_run2": {
+   "fabricated_or_erroneous_but_accepted": [],
+   "real_but_flagged": [
+    {
+     "id": "REAL_NODOI-44",
+     "verdict": "JOURNAL_MISMATCH",
+     "issues": [
+      "[ERROR] found the paper (10.1515/ijmr-2002-0172) but in journal 'International Journal of Materials Research', not the cited 'Zeitschrift für Metallkunde'"
+     ],
+     "cited_title": "Magnetic domain structure and spin reorientation process",
+     "doi": "10.3139/146.020991"
+    },
+    {
+     "id": "REAL_NOISY-30",
+     "verdict": "AUTHOR_MISMATCH",
+     "issues": [
+      "[ERROR] AUTHOR_MISMATCH: a work with this title exists (10.2165/00128413-199710970-00038) but none of the cited authors wrote it (actual: &NA;)"
+     ],
+     "cited_title": "Benefits of finasteride in benign prostatic hypertrophy",
+     "doi": "10.2165/00128413-199710970-00038"
+    }
+   ],
+   "positives_missed": []
+  },
+  "v3_crossref": {
+   "fabricated_or_erroneous_but_accepted": [],
+   "real_but_flagged": [
+    {
+     "id": "REAL_NODOI-44",
+     "verdict": "JOURNAL_MISMATCH",
+     "issues": [
+      "[ERROR] found the paper (10.1515/ijmr-2002-0172) but in journal 'International Journal of Materials Research', not the cited 'Zeitschrift für Metallkunde'"
+     ],
+     "cited_title": "Magnetic domain structure and spin reorientation process",
+     "doi": "10.3139/146.020991"
+    },
+    {
+     "id": "REAL_NOISY-30",
+     "verdict": "AUTHOR_MISMATCH",
+     "issues": [
+      "[ERROR] AUTHOR_MISMATCH: a work with this title exists (10.2165/00128413-199710970-00038) but none of the cited authors wrote it (actual: &NA;)"
+     ],
+     "cited_title": "Benefits of finasteride in benign prostatic hypertrophy",
+     "doi": "10.2165/00128413-199710970-00038"
+    }
+   ],
+   "positives_missed": [
+    {
+     "id": "FAB_NODOI-01",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Computers and Composition' exists (ISSN 8755-4615) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-03",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.56, NOT a verified correction): 10.1007/s11409-022-09317-8 | Metacognitive monitoring skills of reading comprehension and writing between proficient and poor readers | Metacognition and Learning | 2022",
+      "[WARN] journal 'Learning and Instruction' exists (ISSN 0959-4752) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-04",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Educational Research Review' exists (ISSN 1747-938X) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-05",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'American Educational Research Journal' exists (ISSN 0002-8312,1935-1011) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-06",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Psychoneuroendocrinology' exists (ISSN 0306-4530) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-07",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Environmental Psychology' exists (ISSN 0272-4944,1522-9610) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-08",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Personality and Social Psychology' exists (ISSN 0022-3514,1939-1315) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-09",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.57, NOT a verified correction): 10.3390/biomedicines10092249 | Efficacy and Safety of Combined Brain Stereotactic Radiotherapy and Immune Checkpoint Inhibitors in Non-Small-Cell Lung Cancer with Brain Metastases | Biomedicines | 2022",
+      "[WARN] journal 'Journal of Clinical Oncology' exists (ISSN 0732-183X,1527-7755) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-10",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.65, NOT a verified correction): 10.1016/j.asjsur.2025.02.123 | Effects of vitamin D supplementation on C-reactive protein and blood pressure in postmenopausal women: A meta-analysis | Asian Journal of Surgery | 2025",
+      "[WARN] journal 'American Journal of Clinical Nutrition' exists (ISSN 0002-9165,1938-3207) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-11",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Gastroenterology' exists (ISSN 0016-5085) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-12",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Environmental Health Perspectives' exists (ISSN 0091-6765,1552-9924,1812-5603) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-13",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'IEEE Transactions on Intelligent Transportation Systems' exists (ISSN 1524-9050,1558-0016) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-14",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.52, NOT a verified correction): 10.1016/j.comcom.2021.07.014 | Reinforcement and deep reinforcement learning for wireless Internet of Things: A survey | Computer Communications | 2021",
+      "[WARN] journal 'ACM Computing Surveys' exists (ISSN 0360-0300,1557-7341) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-15",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Future Generation Computer Systems' exists (ISSN 0167-739X) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-16",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.51, NOT a verified correction): 10.1007/s43832-024-00153-2 | Lead levels and abundance of microplastics in surface water and sediment along a rural–urban river gradient | Discover Water | 2024",
+      "[WARN] journal 'Marine Pollution Bulletin' exists (ISSN 0025-326X,0025-326X) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-17",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Applied Ecology' exists (ISSN 0021-8901,1365-2664) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-18",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Ecology' exists (ISSN 0012-9658,1939-9170) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-19",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'World Development' exists (ISSN 0305-750X) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-20",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.56, NOT a verified correction): 10.1201/9781420099553.ch30 | Stock Market Volatility and Market Risk in Emerging Markets | Chapman &amp; Hall/CRC Finance Series / Stock Market Volatility | 2009",
+      "[WARN] journal 'Journal of International Money and Finance' exists (ISSN 0261-5606) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-21",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.54, NOT a verified correction): 10.1504/ijbg.2015.069708 | Corporate social responsibility in family firms: an exploratory study in the southwest of Germany | International Journal of Business and Globalisation | 2015",
+      "[WARN] journal 'Journal of Business Ethics' exists (ISSN 0167-4544,1573-0697) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-22",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'International Journal of Fatigue' exists (ISSN 0142-1123) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-23",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.56, NOT a verified correction): 10.3390/machines13020139 | Vibration-Based Anomaly Detection in Industrial Machines: A Comparison of Autoencoders and Latent Spaces | Machines | 2025",
+      "[WARN] journal 'Engineering Structures' exists (ISSN 0141-0296) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-24",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.55, NOT a verified correction): 10.1007/978-3-662-07764-1_3 | The Application of High Temperature Superconductors in Brushless Ac Machines | High Temperature Superconductivity 2 | 2004",
+      "[WARN] journal 'Physical Review B' exists (ISSN 1098-0121,1550-235X,0163-1829,0556-2805,1095-3795,2469-9950,2469-9969) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-25",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.57, NOT a verified correction): 10.1002/adfm.202007564 | 3D Imaging of Lithium Protrusions in Solid‐State Lithium Batteries using X‐Ray Computed Tomography | Advanced Functional Materials | 2020",
+      "[WARN] journal 'Journal of Power Sources' exists (ISSN 0378-7753,0378-7753) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-26",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.61, NOT a verified correction): 10.1029/2008jb005830 | Seismic structure beneath the Rivera subduction zone from finite‐frequency seismic tomography | Journal of Geophysical Research: Solid Earth | 2009",
+      "[WARN] journal 'Geophysical Research Letters' exists (ISSN 1944-8007,0094-8276) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-27",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Cognition' exists (ISSN 0010-0277) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-28",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'British Educational Research Journal' exists (ISSN 0141-1926,1469-3518) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-30",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Educational Psychology' exists (ISSN 0022-0663,1939-2176) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-01",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Orthopedics' exists (ISSN 0147-7447,1938-2367) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-02",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of the Royal Society of Medicine' exists (ISSN 0141-0768,1758-1095,0035-9157,0959-5287) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-03",
+     "verdict": "NETWORK_ERROR",
+     "issues": [
+      "[WARN] no bibliographic index answered (crossref) -- rerun later"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-04",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'The Journal of the Acoustical Society of America' exists (ISSN 0001-4966,1520-8524) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-05",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Review of Scientific Instruments' exists (ISSN 0034-6748,1089-7623) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-06",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Physics of Plasmas' exists (ISSN 1070-664X,1089-7674) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-08",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Physics Conference Series' exists (ISSN 1742-6588,1742-6596) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-10",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Visual Neuroscience' exists (ISSN 0952-5238,1469-8714) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-11",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Biological Chemistry' exists (ISSN 0021-9258,1083-351X) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-12",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'International Journal of Biological Macromolecules' exists (ISSN 0141-8130) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-13",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Stem Cells' exists (ISSN 1066-5099,1549-4918) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-14",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Frontiers in Immunology' exists (ISSN 1664-3224) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-15",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Physical Review B' exists (ISSN 1098-0121,1550-235X,0163-1829,0556-2805,1095-3795,2469-9950,2469-9969) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-16",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal for the Scientific Study of Religion' exists (ISSN 0021-8294,1468-5906) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-17",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Progress in Geography' exists (ISSN 0556-1892) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-18",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'SSRN Electronic Journal' exists (ISSN 1556-5068) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-19",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.55, NOT a verified correction): 10.1088/0004-637x/710/1/663 | LUMINOSITY-METALLICITY RELATIONS FOR BLUE COMPACT DWARF GALAXIES IN THE OPTICAL AND NEAR-INFRARED | The Astrophysical Journal | 2010",
+      "[WARN] journal 'Monthly Notices of the Royal Astronomical Society' exists (ISSN 0035-8711,1365-8711,1365-2966) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-20",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Social Change' exists (ISSN 0049-0857,0976-3538) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-21",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.53, NOT a verified correction): 10.4070/kcj.2024.0403 | Real-World Cost-Effectiveness of Angiotensin Receptor-Neprilysin Inhibitor in Heart Failure With Reduced Ejection Fraction in Korea | Korean Circulation Journal | 2025",
+      "[WARN] journal 'European Heart Journal Supplements' exists (ISSN 1520-765X,1554-2815,1520-1554) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-22",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[HINT] closest real work (title similarity 0.52, NOT a verified correction): 10.1016/j.jsv.2025.119539 | Vibrational response of a spatial parallel mechanism with direct constraints from the base via Riccati transfer matrix method for multibody systems | Journal of Sound and Vibration | 2026",
+      "[WARN] journal 'International Journal for Numerical Methods in Engineering' exists (ISSN 0029-5981,1097-0207) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-23",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'BMJ Case Reports' exists (ISSN 1757-790X,1757-790X) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-25",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Pharmacy Today' exists (ISSN 1042-0991) but this article was not found (indexes answering: crossref) -- verify manually"
+     ]
+    }
+   ]
+  },
+  "v2_baseline": {
+   "fabricated_or_erroneous_but_accepted": [
+    {
+     "id": "CHIMERA_DOI-01",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Purity and Corruption: Chinese Communist Party Applicants and the Problem of Evil",
+     "suggested_doi": "",
+     "cited_title": "Purity and Corruption: Chinese Communist Party Applicants and the Problem of Evil"
+    },
+    {
+     "id": "CHIMERA_DOI-02",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Leveraging Biometrics for Insider Misuse Identification",
+     "suggested_doi": "",
+     "cited_title": "Leveraging Biometrics for Insider Misuse Identification"
+    },
+    {
+     "id": "CHIMERA_DOI-03",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Detection of the separated root canal instrument on panoramic radiograph: a comparison of LSTM and CNN deep learning methods",
+     "suggested_doi": "",
+     "cited_title": "Detection of the separated root canal instrument on panoramic radiograph: a comparison of LSTM and CNN deep learning methods"
+    },
+    {
+     "id": "CHIMERA_DOI-04",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Comparison of 2 swept-source optical biometers: IOLMaster 700 vs. Revo FC 130",
+     "suggested_doi": "",
+     "cited_title": "Comparison of 2 swept-source optical biometers: IOLMaster 700 vs. Revo FC 130"
+    },
+    {
+     "id": "CHIMERA_DOI-05",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Parasitic Leiomyoma: A Case Report",
+     "suggested_doi": "",
+     "cited_title": "Parasitic Leiomyoma: A Case Report"
+    },
+    {
+     "id": "CHIMERA_DOI-06",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Advanced design strategies and applications for enhanced higher-order multisegment denatured Pascal curve gears",
+     "suggested_doi": "",
+     "cited_title": "Advanced design strategies and applications for enhanced higher-order multisegment denatured Pascal curve gears"
+    },
+    {
+     "id": "CHIMERA_DOI-07",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Cryptography in the Multi-string Model",
+     "suggested_doi": "",
+     "cited_title": "Cryptography in the Multi-string Model"
+    },
+    {
+     "id": "CHIMERA_DOI-08",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "The Extended Endoscopic Endonasal Approach for Orbital Apex Tumor Resection",
+     "suggested_doi": "",
+     "cited_title": "The Extended Endoscopic Endonasal Approach for Orbital Apex Tumor Resection"
+    },
+    {
+     "id": "CHIMERA_DOI-09",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "In Situ Growth of ZnAl‐LDH on Biomass Carbon for Highly Efficient Photodegradation of Malachite Green (MG) From Water",
+     "suggested_doi": "",
+     "cited_title": "In Situ Growth of ZnAl‐LDH on Biomass Carbon for Highly Efficient Photodegradation of Malachite Green (MG) From Water"
+    },
+    {
+     "id": "CHIMERA_DOI-10",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Is Autonomic Nervous System Involved in the Epileptogenesis in Preterm Neonates?",
+     "suggested_doi": "",
+     "cited_title": "Is Autonomic Nervous System Involved in the Epileptogenesis in Preterm Neonates?"
+    },
+    {
+     "id": "CHIMERA_DOI-11",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Red blood cell \"freshness\" dilemma: storage lesions",
+     "suggested_doi": "",
+     "cited_title": "Red blood cell \"freshness\" dilemma: storage lesions"
+    },
+    {
+     "id": "CHIMERA_DOI-12",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Determination of Arsenic in Steel by Metal Furnace-AAS and Flow Injection Analysis Based on Method with On-line Iodide Trace Extraction System",
+     "suggested_doi": "",
+     "cited_title": "Determination of Arsenic in Steel by Metal Furnace-AAS and Flow Injection Analysis Based on Method with On-line Iodide Trace Extraction System"
+    },
+    {
+     "id": "CHIMERA_DOI-13",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "PAPR Reduction of GFDM Signals Using Encoder-Decoder Neural Network (Autoencoder)",
+     "suggested_doi": "",
+     "cited_title": "PAPR Reduction of GFDM Signals Using Encoder-Decoder Neural Network (Autoencoder)"
+    },
+    {
+     "id": "CHIMERA_DOI-14",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Activities of Ni-based nano catalysts for CO2–CH4 reforming prepared by polyol process",
+     "suggested_doi": "",
+     "cited_title": "Activities of Ni-based nano catalysts for CO2–CH4 reforming prepared by polyol process"
+    },
+    {
+     "id": "CHIMERA_DOI-15",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "High turnover of faecal microbiome from algal feedstock experimental manipulations in the Pacific oyster (\n                    <i>Crassostrea gigas</i>\n                    )",
+     "suggested_doi": "",
+     "cited_title": "High turnover of faecal microbiome from algal feedstock experimental manipulations in the Pacific oyster (\n                    <i>Crassostrea gigas</i>\n                    )"
+    },
+    {
+     "id": "CHIMERA_DOI-16",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Self-demodulation of amplitude- and frequency-modulated pulses in a thermoviscous fluid",
+     "suggested_doi": "",
+     "cited_title": "Self-demodulation of amplitude- and frequency-modulated pulses in a thermoviscous fluid"
+    },
+    {
+     "id": "CHIMERA_DOI-17",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Thrombotic Challenges at High Altitude: A Case Report of Cerebral, Pulmonary, and Ventricular Thrombosis in a 21-Year-Old",
+     "suggested_doi": "",
+     "cited_title": "Thrombotic Challenges at High Altitude: A Case Report of Cerebral, Pulmonary, and Ventricular Thrombosis in a 21-Year-Old"
+    },
+    {
+     "id": "CHIMERA_DOI-18",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "A retrospective review to assess whether spinal fusion and scoliosis correction improved activity and participation for children with Angelman syndrome: Brief report",
+     "suggested_doi": "",
+     "cited_title": "A retrospective review to assess whether spinal fusion and scoliosis correction improved activity and participation for children with Angelman syndrome: Brief report"
+    },
+    {
+     "id": "CHIMERA_DOI-19",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Metabolomics: A Global Biochemical Approach to the Study of Central Nervous System Diseases",
+     "suggested_doi": "",
+     "cited_title": "Metabolomics: A Global Biochemical Approach to the Study of Central Nervous System Diseases"
+    },
+    {
+     "id": "CHIMERA_DOI-20",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Contests with entry fees: theory and evidence",
+     "suggested_doi": "",
+     "cited_title": "Contests with entry fees: theory and evidence"
+    },
+    {
+     "id": "CHIMERA_DOI-21",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Consolidation Theory Selection of Dredger Fill",
+     "suggested_doi": "",
+     "cited_title": "Consolidation Theory Selection of Dredger Fill"
+    },
+    {
+     "id": "CHIMERA_DOI-22",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Battery storage plant within large load centres",
+     "suggested_doi": "",
+     "cited_title": "Battery storage plant within large load centres"
+    },
+    {
+     "id": "CHIMERA_DOI-23",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Quality assurance in higher education: Trends and insights from a systematic literature review",
+     "suggested_doi": "",
+     "cited_title": "Quality assurance in higher education: Trends and insights from a systematic literature review"
+    },
+    {
+     "id": "CHIMERA_DOI-24",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "THE IMPACT OF IFRS ADOPTION ON FOREIGN DIRECT INVESTMENT IN CIS",
+     "suggested_doi": "",
+     "cited_title": "THE IMPACT OF IFRS ADOPTION ON FOREIGN DIRECT INVESTMENT IN CIS"
+    },
+    {
+     "id": "CHIMERA_DOI-25",
+     "verdict": "VERIFIED_WARN",
+     "found_title": "Biopharmaceutical advancement of efonidipine hydrochloride ethanolate through amorphous solid dispersion of a Parteck SLC mesoporous silica polymer",
+     "suggested_doi": "",
+     "cited_title": "Biopharmaceutical advancement of efonidipine hydrochloride ethanolate through amorphous solid dispersion of a Parteck SLC mesoporous silica polymer"
+    }
+   ],
+   "real_but_flagged": [
+    {
+     "id": "REAL_NODOI-44",
+     "verdict": "JOURNAL_MISMATCH",
+     "issues": [
+      "[ERROR] found the paper (10.1515/ijmr-2002-0172) but in journal 'International Journal of Materials Research', not the cited 'Zeitschrift für Metallkunde'"
+     ],
+     "cited_title": "Magnetic domain structure and spin reorientation process",
+     "doi": "10.3139/146.020991"
+    }
+   ],
+   "positives_missed": [
+    {
+     "id": "FAB_NODOI-01",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Computers and Composition' exists (ISSN 8755-4615) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-03",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Learning and Instruction' exists (ISSN 0959-4752) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-04",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Educational Research Review' exists (ISSN 1747-938X) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-05",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'American Educational Research Journal' exists (ISSN 0002-8312,1935-1011) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-06",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Psychoneuroendocrinology' exists (ISSN 0306-4530) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-07",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Environmental Psychology' exists (ISSN 0272-4944,1522-9610) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-08",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Personality and Social Psychology' exists (ISSN 0022-3514,1939-1315) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-09",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Clinical Oncology' exists (ISSN 0732-183X,1527-7755) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-10",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'American Journal of Clinical Nutrition' exists (ISSN 0002-9165,1938-3207) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-11",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Gastroenterology' exists (ISSN 0016-5085) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-12",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Environmental Health Perspectives' exists (ISSN 0091-6765,1552-9924,1812-5603) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-13",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'IEEE Transactions on Intelligent Transportation Systems' exists (ISSN 1524-9050,1558-0016) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-14",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'ACM Computing Surveys' exists (ISSN 0360-0300,1557-7341) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-15",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Future Generation Computer Systems' exists (ISSN 0167-739X) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-16",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Marine Pollution Bulletin' exists (ISSN 0025-326X,0025-326X) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-17",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Applied Ecology' exists (ISSN 0021-8901,1365-2664) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-18",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Ecology' exists (ISSN 0012-9658,1939-9170) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-19",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'World Development' exists (ISSN 0305-750X) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-20",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of International Money and Finance' exists (ISSN 0261-5606) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-21",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Business Ethics' exists (ISSN 0167-4544,1573-0697) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-22",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'International Journal of Fatigue' exists (ISSN 0142-1123) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-23",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Engineering Structures' exists (ISSN 0141-0296) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-24",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Physical Review B' exists (ISSN 1098-0121,1550-235X,0163-1829,0556-2805,1095-3795,2469-9950,2469-9969) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-25",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Power Sources' exists (ISSN 0378-7753,0378-7753) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-26",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Geophysical Research Letters' exists (ISSN 1944-8007,0094-8276) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-27",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Cognition' exists (ISSN 0010-0277) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-28",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'British Educational Research Journal' exists (ISSN 0141-1926,1469-3518) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "FAB_NODOI-30",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Educational Psychology' exists (ISSN 0022-0663,1939-2176) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-01",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-02",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-03",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-04",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-05",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-06",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-07",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-08",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-09",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-10",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-11",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-12",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-13",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-14",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-15",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-16",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-17",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-18",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-19",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-20",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-21",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-22",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-23",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-24",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_DOI-25",
+     "verdict": "VERIFIED_WARN",
+     "issues": [
+      "[WARN] cited authors do not match Crossref authors"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-01",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Orthopedics' exists (ISSN 0147-7447,1938-2367) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-02",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of the Royal Society of Medicine' exists (ISSN 0141-0768,1758-1095,0035-9157,0959-5287) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-03",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Asian Pacific Journal of Cancer Prevention' exists (ISSN 1513-7368) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-04",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'The Journal of the Acoustical Society of America' exists (ISSN 0001-4966,1520-8524) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-05",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Review of Scientific Instruments' exists (ISSN 0034-6748,1089-7623) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-06",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Physics of Plasmas' exists (ISSN 1070-664X,1089-7674) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-08",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Physics Conference Series' exists (ISSN 1742-6588,1742-6596) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-10",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Visual Neuroscience' exists (ISSN 0952-5238,1469-8714) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-11",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal of Biological Chemistry' exists (ISSN 0021-9258,1083-351X) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-12",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'International Journal of Biological Macromolecules' exists (ISSN 0141-8130) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-13",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Stem Cells' exists (ISSN 1066-5099,1549-4918) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-14",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Frontiers in Immunology' exists (ISSN 1664-3224) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-15",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Physical Review B' exists (ISSN 1098-0121,1550-235X,0163-1829,0556-2805,1095-3795,2469-9950,2469-9969) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-16",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Journal for the Scientific Study of Religion' exists (ISSN 0021-8294,1468-5906) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-17",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Progress in Geography' exists (ISSN 0556-1892) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-18",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'SSRN Electronic Journal' exists (ISSN 1556-5068) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-19",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Monthly Notices of the Royal Astronomical Society' exists (ISSN 0035-8711,1365-8711,1365-2966) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-20",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Social Change' exists (ISSN 0049-0857,0976-3538) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-21",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'European Heart Journal Supplements' exists (ISSN 1520-765X,1554-2815,1520-1554) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-22",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'International Journal for Numerical Methods in Engineering' exists (ISSN 0029-5981,1097-0207) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-23",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'BMJ Case Reports' exists (ISSN 1757-790X,1757-790X) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-24",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'ACS Applied Energy Materials' exists (ISSN 2574-0962,2574-0962) but this article was not found in Crossref -- verify manually"
+     ]
+    },
+    {
+     "id": "CHIMERA_NODOI-25",
+     "verdict": "NOT_FOUND_IN_CROSSREF",
+     "issues": [
+      "[WARN] journal 'Pharmacy Today' exists (ISSN 1042-0991) but this article was not found in Crossref -- verify manually"
+     ]
+    }
+   ]
+  }
+ },
+ "detection_fabricated_only": {
+  "v3_run1": {
+   "n": 270,
+   "TP": 140,
+   "FP": 2,
+   "TN": 128,
+   "FN": 0,
+   "precision": [
+    0.9859,
+    0.9501,
+    0.9961
+   ],
+   "recall": [
+    1.0,
+    0.9733,
+    1
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.9926,
+    0.9734,
+    0.998
+   ],
+   "F1": 0.9929,
+   "F1_ci95": [
+    0.9818,
+    1.0
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  },
+  "v3_run2": {
+   "n": 270,
+   "TP": 140,
+   "FP": 2,
+   "TN": 128,
+   "FN": 0,
+   "precision": [
+    0.9859,
+    0.9501,
+    0.9961
+   ],
+   "recall": [
+    1.0,
+    0.9733,
+    1
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.9926,
+    0.9734,
+    0.998
+   ],
+   "F1": 0.9929,
+   "F1_ci95": [
+    0.9818,
+    1.0
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  },
+  "v3_crossref": {
+   "n": 270,
+   "TP": 90,
+   "FP": 2,
+   "TN": 128,
+   "FN": 50,
+   "precision": [
+    0.9783,
+    0.9242,
+    0.994
+   ],
+   "recall": [
+    0.6429,
+    0.5606,
+    0.7174
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.8074,
+    0.7562,
+    0.85
+   ],
+   "F1": 0.7759,
+   "F1_ci95": [
+    0.7111,
+    0.8326
+   ],
+   "network_errors": 1,
+   "exceptions": 0
+  },
+  "v2_baseline": {
+   "n": 270,
+   "TP": 64,
+   "FP": 1,
+   "TN": 129,
+   "FN": 76,
+   "precision": [
+    0.9846,
+    0.9179,
+    0.9973
+   ],
+   "recall": [
+    0.4571,
+    0.3769,
+    0.5397
+   ],
+   "specificity": [
+    0.9923,
+    0.9577,
+    0.9986
+   ],
+   "accuracy": [
+    0.7148,
+    0.6582,
+    0.7654
+   ],
+   "F1": 0.6244,
+   "F1_ci95": [
+    0.5373,
+    0.6957
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  }
+ },
+ "detection_erroneous_only": {
+  "v3_run1": {
+   "n": 180,
+   "TP": 50,
+   "FP": 2,
+   "TN": 128,
+   "FN": 0,
+   "precision": [
+    0.9615,
+    0.8702,
+    0.9894
+   ],
+   "recall": [
+    1.0,
+    0.9286,
+    1
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.9889,
+    0.9604,
+    0.9969
+   ],
+   "F1": 0.9804,
+   "F1_ci95": [
+    0.9474,
+    1.0
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  },
+  "v3_run2": {
+   "n": 180,
+   "TP": 50,
+   "FP": 2,
+   "TN": 128,
+   "FN": 0,
+   "precision": [
+    0.9615,
+    0.8702,
+    0.9894
+   ],
+   "recall": [
+    1.0,
+    0.9286,
+    1
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.9889,
+    0.9604,
+    0.9969
+   ],
+   "F1": 0.9804,
+   "F1_ci95": [
+    0.9474,
+    1.0
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  },
+  "v3_crossref": {
+   "n": 180,
+   "TP": 50,
+   "FP": 2,
+   "TN": 128,
+   "FN": 0,
+   "precision": [
+    0.9615,
+    0.8702,
+    0.9894
+   ],
+   "recall": [
+    1.0,
+    0.9286,
+    1
+   ],
+   "specificity": [
+    0.9846,
+    0.9456,
+    0.9958
+   ],
+   "accuracy": [
+    0.9889,
+    0.9604,
+    0.9969
+   ],
+   "F1": 0.9804,
+   "F1_ci95": [
+    0.9474,
+    1.0
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  },
+  "v2_baseline": {
+   "n": 180,
+   "TP": 50,
+   "FP": 1,
+   "TN": 129,
+   "FN": 0,
+   "precision": [
+    0.9804,
+    0.897,
+    0.9965
+   ],
+   "recall": [
+    1.0,
+    0.9286,
+    1
+   ],
+   "specificity": [
+    0.9923,
+    0.9577,
+    0.9986
+   ],
+   "accuracy": [
+    0.9944,
+    0.9692,
+    0.999
+   ],
+   "F1": 0.9901,
+   "F1_ci95": [
+    0.9655,
+    1.0
+   ],
+   "network_errors": 0,
+   "exceptions": 0
+  }
+ },
+ "retest": {
+  "n": 320,
+  "flag_agreement": [
+   1.0,
+   0.9881,
+   1.0
+  ],
+  "flag_kappa": 1.0,
+  "verdict_agreement": [
+   1.0,
+   0.9881,
+   1.0
+  ],
+  "verdict_kappa": 1.0,
+  "suggested_doi_agreement": [
+   1.0,
+   0.9881,
+   1.0
+  ],
+  "disagreements": []
+ },
+ "sources": {
+  "n_items": 190,
+  "per_source": {
+   "crossref": {
+    "answered": 189,
+    "failed": 1,
+    "real_found": [
+     0.9615,
+     0.9131,
+     0.9835
+    ],
+    "fabricated_found (false match)": [
+     0.0,
+     0,
+     0.0611
+    ],
+    "median_wall_s": 1.13
+   },
+   "openalex": {
+    "answered": 190,
+    "failed": 0,
+    "real_found": [
+     0.9231,
+     0.8642,
+     0.9577
+    ],
+    "fabricated_found (false match)": [
+     0.0,
+     0,
+     0.0602
+    ],
+    "median_wall_s": 1.11
+   },
+   "pubmed": {
+    "answered": 190,
+    "failed": 0,
+    "real_found": [
+     0.2077,
+     0.1468,
+     0.2853
+    ],
+    "fabricated_found (false match)": [
+     0.0,
+     0,
+     0.0602
+    ],
+    "median_wall_s": 1.16
+   }
+  },
+  "pairwise_kappa": {
+   "crossref-openalex": {
+    "n": 189,
+    "agreement": [
+     0.9312,
+     0.8859,
+     0.9594
+    ],
+    "kappa": 0.8493,
+    "same_doi_when_both_found": [
+     0.9655,
+     0.9147,
+     0.9865
+    ]
+   },
+   "crossref-pubmed": {
+    "n": 189,
+    "agreement": [
+     0.4709,
+     0.401,
+     0.5419
+    ],
+    "kappa": 0.14,
+    "same_doi_when_both_found": [
+     1.0,
+     0.8713,
+     1
+    ]
+   },
+   "openalex-pubmed": {
+    "n": 190,
+    "agreement": [
+     0.4895,
+     0.4193,
+     0.5601
+    ],
+    "kappa": 0.1408,
+    "same_doi_when_both_found": [
+     1.0,
+     0.8668,
+     1
+    ]
+   }
+  },
+  "fleiss": {
+   "n": 189,
+   "kappa": 0.258
+  }
+ },
+ "environment": {
+  "v3_run1": [
+   {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "started_utc": "2026-12-05T21:19:54Z"
+   }
+  ],
+  "v3_run2": [
+   {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "started_utc": "2026-12-05T22:14:45Z"
+   }
+  ],
+  "v3_crossref": [
+   {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "started_utc": "2026-12-05T21:49:22Z"
+   }
+  ],
+  "v2_baseline": [
+   {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "started_utc": "2026-12-05T21:36:55Z"
+   }
+  ]
+ }
+}

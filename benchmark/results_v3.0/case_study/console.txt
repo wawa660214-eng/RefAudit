@@ -1,0 +1,39 @@
+NOTE: no --mailto given; using Crossref anonymous pool (slower, may throttle).
+verify_references v3.0 -- 11 reference(s) from ../examples/case_study_refs.txt  [ONLINE mode]
+[ ok ] ref 1    VERIFIED             
+[FAIL] ref 2    AUTHOR_MISMATCH      [ERROR] AUTHOR_MISMATCH: a work with this title exists (10.3102/003465430298487) but none of the cited authors
+[FAIL] ref 3    NOT_FOUND_ANYWHERE   [ERROR] article not found AND journal 'Assessment & Evaluation in Higher Education' is not in the Crossref reg
+[WARN] ref 4    VERIFIED_WARN        [WARN] DUPLICATE: DOI 10.3102/003465430298487 also used by ref(s) 8
+[ ok ] ref 5    VERIFIED             
+[FAIL] ref 6    LIKELY_FABRICATED    [ERROR] LIKELY_FABRICATED: journal 'Educational Research Review' exists (ISSN 1747-938X) but no article with t
+[FAIL] ref 7    DOI_NOT_FOUND        [ERROR] DOI_NOT_FOUND: DOI does not exist in the DOI system at all (fake DOI)
+[FAIL] ref 8    DOI_MISMATCH         [ERROR] DOI_MISMATCH: DOI resolves to a DIFFERENT paper: 'The Power of Feedback'
+[WARN] ref 9    NO_DOI_SUGGESTED     [FIX] no DOI cited; crossref match found -> back-fill DOI 10.1207/s15516709cog1202_4
+[FAIL] ref 10   JOURNAL_MISMATCH     [ERROR] JOURNAL_MISMATCH: cited 'Educational Researcher' but DOI is in 'Scientific Reports'; registry knows 'E
+[ ok ] ref 11   VERIFIED             
+
+===== SUMMARY =====
+  AUTHOR_MISMATCH        1
+  DOI_MISMATCH           1
+  DOI_NOT_FOUND          1
+  JOURNAL_MISMATCH       1
+  LIKELY_FABRICATED      1
+  NOT_FOUND_ANYWHERE     1
+  NO_DOI_SUGGESTED       1
+  VERIFIED               3
+  VERIFIED_WARN          1
+
+-- references needing fixes (ERROR level) --
+  ref 2    AUTHOR_MISMATCH    [ERROR] AUTHOR_MISMATCH: a work with this title exists (10.3102/003465430298487) but none of the cited authors wrote it (actual: Hattie, J., Timperley
+           -> suggested DOI: 10.3102/003465430298487
+  ref 3    NOT_FOUND_ANYWHERE [ERROR] article not found AND journal 'Assessment & Evaluation in Higher Education' is not in the Crossref registry -- possibly fabricated reference/j
+  ref 6    LIKELY_FABRICATED  [ERROR] LIKELY_FABRICATED: journal 'Educational Research Review' exists (ISSN 1747-938X) but no article with this title is indexed in crossref/openale
+  ref 7    DOI_NOT_FOUND      [ERROR] DOI_NOT_FOUND: DOI does not exist in the DOI system at all (fake DOI)
+  ref 8    DOI_MISMATCH       [ERROR] DOI_MISMATCH: DOI resolves to a DIFFERENT paper: 'The Power of Feedback'
+  ref 10   JOURNAL_MISMATCH   [ERROR] JOURNAL_MISMATCH: cited 'Educational Researcher' but DOI is in 'Scientific Reports'; registry knows 'Educational Researcher' (ISSN 0013-189X,1
+
+CSV report written: results/case_study/report.csv
+JSON report written: results/case_study/report.json
+Corrected refs written: results/case_study/refs_corrected.json (3 DOI(s) back-filled; entries marked _fix_note need human review)
+Corrected APA 7 list written: results/case_study/references_corrected.md (7 confirmed entries, 4 needing removal/replacement or manual check)
+HTTP requests: 32 (cache hits: 2)
