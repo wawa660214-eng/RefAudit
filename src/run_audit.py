@@ -246,7 +246,7 @@ def parse_authors(au):
         fams = [p[0].strip() for p in pairs]
         return fams, "; ".join("%s, %s" % (p[0].strip(), p[1].strip()) for p in pairs)
     # Vancouver "Smith JA, Lee K" / Harvard "Smith, J. and Lee, K."
-    van = re.findall(r"(" + NAME + r")\s+([A-Z]{1,3})(?:,|$)", au)
+    van = re.findall(r"(" + NAME + r")\s+([A-Z]{1,3})(?:,|\.?$)", au)
     if van:
         return [v[0] for v in van], "; ".join("%s, %s" % v for v in van)
     au = au.rstrip(".").strip()
@@ -288,6 +288,53 @@ def split_title_journal(pr):
 
 
 
+_VAN_ART = re.compile(r"^(?P<au>[^.]+)\.\s+(?P<mid>.+?)\.?\s*(?P<yr>" + YEARPAT + r")[^;]{0,12};\s*"
+                      r"(?P<vol>\d+)(?:\s*Suppl\.?\s*\w*)?\s*(?:\((?P<iss>[^)]+)\))?\s*:\s*(?P<pg>[\w\-–]+)")
+_VAN_BOOK = re.compile(r"^(?P<au>[^.]+)\.\s+(?P<title>.+?)\.\s+(?:(?:\d+\w\w|[Rr]ev\w*)\s+ed\.?\s+)?"
+                       r"(?P<city>[A-Z][^.:;\d]{2,40}):\s*(?P<pub>[^;:]{2,80});\s*(?P<yr>" + YEARPAT + r")\b")
+
+
+def parse_vancouver(s):
+    """'Authors. Title. Journal. Year;vol(iss):pages.' or 'Authors. Title. City: Publisher; year.'"""
+    v = _VAN_ART.match(s)
+    if v:
+        mid = v.group("mid")
+        for b in re.finditer(r"[.?!]\s+(?=[A-Z])", mid):
+            jour = mid[b.end():].strip()
+            if re.search(r"[a-z]{5,}[.?!]\s", jour):
+                continue                  # a sentence ends inside: the title continues
+            return {"au": v.group("au"), "title": mid[:b.end()].strip().rstrip("."), "journal": jour.rstrip("."),
+                    "year": v.group("yr")[:4], "volume": v.group("vol"), "issue": v.group("iss") or "",
+                    "pages": v.group("pg"), "type": "journal"}
+        return None
+    v = _VAN_BOOK.match(s)
+    if v:
+        c = re.match(r"^(?P<t>.+?)\.\s+In:\s", v.group("title") + ". ")
+        return {"au": v.group("au"), "title": c.group("t") if c else v.group("title"),
+                "publisher": v.group("pub").strip(), "year": v.group("yr")[:4],
+                "type": "chapter" if c else "book"}
+    return None
+
+
+# "Surname, A.B., Surname, C.: Title. Journal 12(3), 45-67 (2015)"  (Springer, LNCS)
+_SPR = re.compile(r"^(?P<au>[^:]{3,300}?\.):\s+(?P<rest>.+?)\s*\((?P<yr>" + YEARPAT + r")\)\s*[.;]?\s*$")
+
+
+def parse_springer(s):
+    m = _SPR.match(s)
+    if not m or not re.search(r",\s*[A-Z]\.", m.group("au")):
+        return None
+    out = {"au": m.group("au"), "year": m.group("yr")[:4], "type": "other"}
+    p = split_title_journal(m.group("rest"))
+    if p:
+        out.update(title=p.group("title").rstrip("."), journal=p.group("jour").rstrip("."), volume=p.group("vol"),
+                   issue=p.group("iss") or "", pages=p.group("pg") or "", type="journal")
+    else:
+        t = re.match(r"^(.+?[.?!])\s", m.group("rest") + " ")
+        out["title"] = (t.group(1) if t else m.group("rest")).rstrip(".")
+    return out
+
+
 def parse_entry(raw_it, position):
     """raw_it: entry text with italic markers.  Returns a refs-schema dict."""
     s = raw_it.strip()
@@ -307,21 +354,21 @@ def parse_entry(raw_it, position):
     body = re.sub(r"\s*(?:https?://(?:dx\.)?doi\.org/|doi:\s*)\S+\s*$", "", s, flags=re.I)
     body = re.sub(r"\s*https?://\S+\s*$", "", body)
 
+    v = parse_springer(clean_it(body))
+    if v:
+        fams, au = parse_authors(v.pop("au"))
+        rec.update(authors=au, families=fams, n_authors=len(fams), parse="springer", **v)
+        return rec
     m = re.match(r"^(?P<au>.+?)\s*\((?P<yr>" + YEARPAT + r"|n\.d\.|in press)(?:,[^)]*)?\)\.?\s*(?P<rest>.*)$", body)
     style = "apa"
     if not m:
         m = re.match(r"^(?P<au>.+?)[.,]\s+(?P<yr>" + YEARPAT + r")[.,]\s+(?P<rest>.*)$", body)
         style = "harvard"
-    if not m:   # Vancouver: authors. Title. Journal. Year;vol(iss):pages.
-        v = re.match(r"^(?P<au>[^.]+)\.\s+(?P<title>.+?)\.\s+(?P<jour>[^.]+(?:\.[^.;\d]+)*)\.\s+"
-                     r"(?P<yr>" + YEARPAT + r")[^;]*;\s*(?P<vol>\d+)(?:\((?P<iss>[^)]+)\))?:\s*(?P<pg>[\w\-–]+)",
-                     clean_it(body))
+    if not m:
+        v = parse_vancouver(clean_it(body))
         if v:
-            fams, au = parse_authors(v.group("au"))
-            rec.update(authors=au, families=fams, n_authors=len(fams), year=v.group("yr")[:4],
-                       title=v.group("title"), journal=v.group("jour").strip(),
-                       volume=v.group("vol"), issue=v.group("iss") or "", pages=v.group("pg"),
-                       type="journal", parse="vancouver")
+            fams, au = parse_authors(v.pop("au"))
+            rec.update(authors=au, families=fams, n_authors=len(fams), parse="vancouver", **v)
             return rec
         rec["parse"] = "unparsed"
         return rec
@@ -330,7 +377,19 @@ def parse_entry(raw_it, position):
     yr = m.group("yr")
     rec.update(authors=au, families=fams, n_authors=len(fams), year=yr[:4] if yr[:4].isdigit() else "",
                year_label=yr, parse=style)
-    rest = m.group("rest").strip()
+    rest = m.group("rest").strip().lstrip(",;: ")
+    # Harvard with a quoted title:  “Title”, Journal, Vol. 12 No. 3, pp. 45-67.
+    q = re.match(r"^[“\"‘'](?P<title>.{8,}?)[,.]?[”\"’'][,.]?\s+(?P<more>.+)$", clean_it(rest))
+    if q:
+        w = re.match(r"^(?P<jour>[A-Z][^\d]*?),?\s+(?:Vol\.?\s*)?(?P<vol>\d+)[,\s]*(?:(?:No|Iss|Issue)\.?\s*"
+                     r"(?P<iss>[\d\-–/]+)|\((?P<iss2>[^)]+)\))?[,:\s]*(?:pp?\.?\s*)?(?P<pg>\w?\d[\w\-–]*)?",
+                     q.group("more"))
+        rec.update(title=q.group("title").strip(), type="other", publisher=q.group("more").strip(" ."))
+        if w and w.group("pg") and len(w.group("jour").split()) <= 12:
+            rec.update(journal=w.group("jour").strip(" ,"), volume=w.group("vol"),
+                       issue=w.group("iss") or w.group("iss2") or "", pages=w.group("pg"), type="journal",
+                       publisher="")
+        return rec
     # journal article with italics:  Title. *Journal*, *12*(3), 45–67.
     j = re.match(r"^(?P<title>.+?)[.?!]\s+" + I0 + r"(?P<jour>[^" + I1 + r"]+?),?\s*" + I1 +
                  r",?\s*(?:" + I0 + r")?\s*(?P<vol>[\w.\-]+)?\s*(?:" + I1 + r")?\s*(?:\((?P<iss>[^)]+)\))?"

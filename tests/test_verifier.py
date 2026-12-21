@@ -877,6 +877,98 @@ def test_v310_fixes():
     finally:
         vr._session, vr.CACHE, vr.SLEEP_S, vr.requests = old
 
+    # venue acronyms: printed in the container = match; spelled by its words = loose; else no match
+    cvpr = "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    nips = "Advances in Neural Information Processing Systems 36"
+    check("310 acronym printed", vr.journal_similarity("CVPR", cvpr) >= vr.JOURNAL_OK)
+    for acr, full in (("NeurIPS", nips), ("NIPS", nips), ("PNAS", "Proceedings of the National Academy of Sciences"),
+                      ("ICLR", "International Conference on Learning Representations")):
+        sim = vr.journal_similarity(acr, full)
+        check("310 acronym spelled " + acr, vr.JOURNAL_BAD <= sim < vr.JOURNAL_OK, str(sim))
+    check("310 wrong acronym", max(vr.journal_similarity("JAMA", "The Lancet"),
+                                   vr.journal_similarity("ICML", cvpr)) < vr.JOURNAL_BAD)
+
+    # preprint records, future years, unregistered DOI prefixes, DataCite authors
+    pre = {"title": ["Accelerating motion planning via optimal transport"], "container-title": [],
+           "issued": {"date-parts": [[2021]]}, "author": [{"family": "Le", "given": "An"}],
+           "DOI": "10.1101/2021.01.01.000001", "type": "posted-content"}
+    data = {"data": {"attributes": {"titles": [{"title": pre["title"][0]}], "publisher": "arXiv",
+                                    "creators": [{"name": "Le, An", "familyName": "Le"}], "publicationYear": 2021}}}
+
+    def net(url, timeout=None, retries=3):
+        if "handles" in url:
+            return (200, {"responseCode": 1}) if "10.48550" in url else (400, {"responseCode": 301})
+        if "datacite" in url:
+            return 200, data
+        if "/works/10.1101" in url:
+            return 200, {"message": dict(pre)}
+        if "/works/10." in url:
+            return 404, None
+        if "/journals" in url:
+            return 200, {"message": {"items": []}}
+        if "crossref" in url:
+            return 200, {"message": {"items": [dict(pre)]}}
+        return 200, {"results": [], "esearchresult": {"idlist": []}}
+    t, au = pre["title"][0], "Le, An"
+    vr.http_get_json = net
+    try:
+        ref = _ref(title=t, authors=au, journal="NeurIPS", year=2023)
+        r = vr.check_reference(ref)
+        check("310 preprint record: venue unconfirmed", r["severity"] == "WARN"
+              and any("VENUE_UNCONFIRMED" in i for i in r["issues"]), r["verdict"])
+        check("310 preprint keeps cited venue", r["corrected"]["journal"] == "NeurIPS"
+              and r["corrected"]["year"] == 2023, str(r["corrected"]))
+        r = vr.check_reference(_ref(title=t, authors=au, journal="NeurIPS", year=2023, doi=pre["DOI"]))
+        check("310 preprint DOI: venue unconfirmed", r["verdict"] == "VERIFIED_WARN", r["verdict"])
+        r = vr.check_reference(_ref(title=t, authors=au, journal="bioRxiv", year=2093))
+        check("310 future year", r["verdict"] == "IMPLAUSIBLE_YEAR" and r["severity"] == "ERROR", r["verdict"])
+        r = vr.check_reference(_ref(title=t, authors=au, journal="NeurIPS", year=2023, doi="10.77771/kmd2gsa23f"))
+        check("310 unregistered prefix is not an outage", r["verdict"] == "DOI_NOT_FOUND", r["verdict"])
+        r = vr.check_reference(_ref(title=t, authors="Smith, J.; Jones, K.", journal="arXiv", year=2021,
+                                    doi="10.48550/arxiv.2101.00001"))
+        check("310 DataCite author check", r["verdict"] == "AUTHOR_MISMATCH", r["verdict"])
+        r = vr.check_reference(_ref(title=t, authors=au, journal="arXiv", year=2021, doi="10.48550/arxiv.2101.00001"))
+        check("310 DataCite match", r["verdict"] == "VERIFIED_DATACITE", r["verdict"])
+    finally:
+        vr.http_get_json = real
+
+    # PubMed: words it does not index never enter the query; a misprint triggers a shorter one
+    import sources as _s
+    seen = []
+
+    def pm(url, *a, **k):
+        seen.append(vr.html.unescape(url).replace("%20", " ").replace("%5B", "[").replace("%5D", "]"))
+        return 200, {"esearchresult": {"idlist": []}, "results": []}
+    vr.http_get_json = pm
+    try:
+        _s.pubmed_search("Heterochromatin islands and their dynamic reorganization with three features", "Imai")
+        check("310 pubmed stopwords", "their[ti]" not in seen[0] and "with[ti]" not in seen[0]
+              and "heterochromatin[ti]" in seen[0], seen[0])
+        check("310 pubmed second query", len(seen) == 2 and "imai[au]" in seen[1] and seen[1].count("[ti]") == 4,
+              str(seen[1:]))
+        seen.clear()
+        _s.openalex_search("Heterochromatin islands and their dynamic reorganization", "Imai")
+        check("310 openalex second query", len(seen) == 2 and "raw_author_name.search:imai" in seen[1], str(seen))
+    finally:
+        vr.http_get_json = real
+
+    # printed entries
+    import run_audit as ra
+    for name, text, want in (
+        ("vancouver subtitle", "Rodbell M. Metabolism of isolated fat cells. I. Effects of hormones on glucose "
+         "metabolism and lipolysis. J Biol Chem. 1964; 239: 375-80.", {"journal": "J Biol Chem", "volume": "239"}),
+        ("vancouver supplement", "Despres JP, Brun LD. The insulin resistance syndrome. Int J Obes. 1995; 19 Suppl 1: "
+         "S76-86.", {"journal": "Int J Obes", "pages": "S76-86", "n_authors": 2}),
+        ("vancouver book", "Halliwell B, Gutteridge JMC. Free Radicals in Biology and Medicine. 3rd ed. Oxford: "
+         "Oxford University Press; 1998.", {"title": "Free Radicals in Biology and Medicine", "type": "book"}),
+        ("springer", "Anosov, D.V.: Geodesic flows on closed manifolds. Proc. Steklov Math. Inst. 90 (1967)",
+         {"title": "Geodesic flows on closed manifolds", "year": "1967", "volume": "90"}),
+        ("harvard quoted", "Davis, E. (2008), \u201cColleges need clear paths\u201d, Journal of Higher Education, "
+         "Vol. 12 No. 3, pp. 45-67.", {"title": "Colleges need clear paths", "journal": "Journal of Higher Education",
+                                       "volume": "12", "issue": "3", "pages": "45-67"})):
+        got = ra.parse_entry(text, 1)
+        check("310 parse " + name, all(got.get(k) == v for k, v in want.items()), str({k: got.get(k) for k in want}))
+
     # missing python-docx -> one-line hint, exit 2; --help on the small utilities
     src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src")
     d = tempfile.mkdtemp()

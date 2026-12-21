@@ -169,6 +169,25 @@ def openalex_get_doi(doi):
     return "error", None
 
 
+# Words PubMed does not index (NLM stopword list).  Joined by AND with a [ti] tag they make
+# the whole query return nothing; until v3.0.3 that hid most works whose title contains
+# "with", "their", "from" and the like.
+PUBMED_STOPWORDS = set("""a about again all almost also although always among an and another any are as at be
+because been before being between both but by can could did do does done due during each either enough especially
+etc for found from further had has have having here how however i if in into is it its itself just kg km made
+mainly make may mg might ml mm most mostly must nearly neither no nor obtained of often on our overall perhaps
+pmid quite rather really regarding seem seen several should show showed shown shows significantly since so some
+such than that the their theirs them then there therefore these they this those through thus to upon use used
+using various very was we were what when which while with within without would""".split())
+
+
+def _key_words(norm_title, n=4):
+    """The n longest content words of a title, in title order ([] if fewer than three)."""
+    ws = [w for w in dict.fromkeys(norm_title.split()) if len(w) > 3 and w not in PUBMED_STOPWORDS]
+    top = set(sorted(ws, key=len, reverse=True)[:n])
+    return [w for w in ws if w in top] if len(ws) >= 3 else []
+
+
 def openalex_search(title, first_author=None, rows=5):
     """Title search through the `title.search` filter (a list request)."""
     vr = _vr()
@@ -181,6 +200,17 @@ def openalex_search(title, first_author=None, rows=5):
     if st != 200 or data is None:
         return "error", []
     items = [openalex_extract(w) for w in (data.get("results") or [])]
+    if not items and first_author:
+        # v3.1.0: the filter needs every word, so one misprint in the citation hides the work;
+        # ask again with four long title words and the first author
+        few = _key_words(t)
+        if few:
+            url = _oa_url("/works?per-page=%d&filter=title.search:%s,raw_author_name.search:%s&select=%s"
+                          % (rows, _q(" ".join(few)), _q(vr.norm_text(first_author)), _OA_SELECT))
+            st, data = _get(url)
+            if st != 200 or data is None:
+                return "error", []
+            items = [openalex_extract(w) for w in (data.get("results") or [])]
     return "ok", items
 
 
@@ -231,7 +261,7 @@ def pubmed_extract(rec):
 def pubmed_search(title, first_author=None, rows=5):
     vr = _vr()
     t = vr.norm_text(title)
-    words = [w for w in t.split() if len(w) > 2 and w not in vr.STOPWORDS][:14]
+    words = [w for w in t.split() if len(w) > 2 and w not in PUBMED_STOPWORDS and w not in vr.STOPWORDS][:14]
     if len(words) < 2:
         return "ok", []
     term = " AND ".join(w + "[ti]" for w in words)
@@ -239,6 +269,13 @@ def pubmed_search(title, first_author=None, rows=5):
     if st != 200 or data is None:
         return "error", []
     ids = ((data.get("esearchresult") or {}).get("idlist")) or []
+    few = _key_words(t)
+    if not ids and first_author and few:       # second, shorter query, as for OpenAlex (v3.1.0)
+        term = " AND ".join([w + "[ti]" for w in few] + [vr.norm_text(first_author) + "[au]"])
+        st, data = _get(_eu_url("/esearch.fcgi?db=pubmed&retmax=%d&term=%s" % (rows, _q(term))))
+        if st != 200 or data is None:
+            return "error", []
+        ids = ((data.get("esearchresult") or {}).get("idlist")) or []
     if not ids:
         return "ok", []
     st, data = _get(_eu_url("/esummary.fcgi?db=pubmed&id=" + ",".join(ids)))

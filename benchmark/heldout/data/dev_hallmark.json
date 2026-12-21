@@ -1,0 +1,876 @@
+{
+ "_source": "HALLMARK v1.2.5",
+ "items": [
+  {
+   "id": "dev_hallmark-001",
+   "source_key": "c0466e2609e4",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Contrastive Learning for Self-Supervised Representation' is fabricated; authors are real",
+   "ref": {
+    "title": "Contrastive Learning for Self-Supervised Representation",
+    "authors": "Jiahao Xie; Chao Zhang; Weijie Liu; Wensong Bai; Hui Qian",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I9.26247",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-002",
+   "source_key": "b0a2f8946b95",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Annual Workshop on AI Safety and Alignment' does not exist",
+   "ref": {
+    "title": "ACSeg: Adaptive Conceptualization for Unsupervised Semantic Segmentation",
+    "authors": "Kehan Li; Zhennan Wang; Zesen Cheng; Runyi Yu; Yian Zhao; Guoli Song; Chang Liu; Li Yuan; Jie Chen",
+    "journal": "Annual Workshop on AI Safety and Alignment",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.00692",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-003",
+   "source_key": "e120ed94b951",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "CopulaGNN: Towards Integrating Representational and Correlational Roles of Graphs in Graph Neural Networks",
+    "authors": "Jiaqi Ma; Bo Chang; Xuefei Zhang; Qiaozhu Mei",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-004",
+   "source_key": "d46c5fa004ad",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper published at NeurIPS 2017; cited here with year 2022.",
+   "ref": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani; Noam Shazeer; Niki Parmar; Jakob Uszkoreit; Llion Jones; Aidan N. Gomez; \\Lukasz Kaiser; Illia Polosukhin",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "url": "https://papers.nips.cc/paper/7181-attention-is-all-you-need",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-005",
+   "source_key": "cbae5ba7826b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "WildNet: Learning Domain Generalized Semantic Segmentation from the Wild",
+    "authors": "Suhyeon Lee; Hongje Seong; Seongwon Lee; Euntai Kim",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.00970",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-006",
+   "source_key": "d8ba52c48ab1",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "On Pre-Training for Visuo-Motor Control: Revisiting a Learning-from-Scratch Baseline",
+    "authors": "Nicklas Hansen; Zhecheng Yuan; Yanjie Ze; Tongzhou Mu; Aravind Rajeswaran; Hao Su; Huazhe Xu; Xiaolong Wang",
+    "journal": "ICML",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-007",
+   "source_key": "b67497cbd9ea",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Self-Consistency Improves Chain of Thought Inference in Language Models' (original: 'Self-Consistency Improves Chain of Thought Reasoning in Language Models')",
+   "ref": {
+    "title": "Self-Consistency Improves Chain of Thought Inference in Language Models",
+    "authors": "Xuezhi Wang; Jason Wei; Dale Schuurmans; Quoc V. Le; Ed H. Chi; Sharan Narang; Aakanksha Chowdhery; Denny Zhou",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-008",
+   "source_key": "f49fa9331fd0",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 3 authors reduced to 2",
+   "ref": {
+    "title": "Privately Learning Mixtures of Axis-Aligned Gaussians",
+    "authors": "Ishaq Aden-Ali; Christopher Liaw",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-009",
+   "source_key": "f09183b18919",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from 'Al-Shedivat2021federated', title from '00012023accelerated'",
+   "ref": {
+    "title": "Accelerated Single-Call Methods for Constrained Min-Max Optimization",
+    "authors": "Maruan Al-Shedivat; Jennifer Gillenwater; Eric P. Xing; Afshin Rostamizadeh",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-010",
+   "source_key": "ac7657669b2e",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Paula Santos and Yusuf Ibrahim and Hiro Takahashi",
+   "ref": {
+    "title": "Is Forgetting Less a Good Inductive Bias for Forward Transfer?",
+    "authors": "Paula Santos; Yusuf Ibrahim; Hiro Takahashi",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-011",
+   "source_key": "e7900e8360cc",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Limits of multi-relational graphs.",
+    "authors": "Juan Alvarado; Yuyi Wang; Jan Ramon",
+    "journal": "Mach. Learn.",
+    "year": "2023",
+    "doi": "10.1007/S10994-022-06281-X",
+    "url": "https://doi.org/10.1007/s10994-022-06281-x",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-012",
+   "source_key": "c3b0ace597da",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Learning the optimal Tikhonov regularizer for inverse problems",
+    "authors": "Giovanni S. Alberti; Ernesto De Vito; Matti Lassas; Luca Ratti; Matteo Santacesaria",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-013",
+   "source_key": "b43bb5e01b3f",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Weighted Flow Diffusion for Local Graph Clustering with Node Attributes: an Algorithm and Statistical Guarantees",
+    "authors": "Shenghao Yang; Kimon Fountoulakis",
+    "journal": "ICML",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-014",
+   "source_key": "d04c34dfcd22",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Educational Question Mining At Scale: Prediction, Analysis and Personalization",
+    "authors": "Elena Vasquez; Patrick Murphy; Zhi-Yong Xu",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I17.17846",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-015",
+   "source_key": "a2974be79850",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Foundation Models and Fair Use.",
+    "authors": "Peter Henderson; Xuechen Li; Dan Jurafsky; Tatsunori Hashimoto; Mark A. Lemley; Percy Liang",
+    "journal": "J. Mach. Learn. Res.",
+    "year": "2023",
+    "url": "http://jmlr.org/papers/v24/23-0569.html",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-016",
+   "source_key": "a9ed8e0f2e8b",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2032 is in the future",
+   "ref": {
+    "title": "A statistical theory of cold posteriors in deep neural networks",
+    "authors": "Laurence Aitchison",
+    "journal": "ICLR",
+    "year": "2032",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-017",
+   "source_key": "f88f40dcddf2",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Planning and Learning with Adaptive Lookahead",
+    "authors": "Aviv Rosenberg; Assaf Hallak; Shie Mannor; Gal Chechik; Gal Dalal",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I8.26149",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-018",
+   "source_key": "b71b4da9eb50",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 3 authors reduced to 2",
+   "ref": {
+    "title": "Participatory Budgeting with Donations and Diversity Constraints",
+    "authors": "Jiehua Chen; Jan Maly",
+    "journal": "AAAI",
+    "year": "2022",
+    "doi": "10.1609/AAAI.V36I9.21163",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-019",
+   "source_key": "bb6c61442d1b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Theory of Spectral Method for Union of Subspaces-Based Random Geometry Graph",
+    "authors": "Gen Li; Yuantao Gu",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-020",
+   "source_key": "dbc82b3e244e",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2035 is in the future",
+   "ref": {
+    "title": "Anatomizing Bias in Facial Analysis",
+    "authors": "Richa Singh; Puspita Majumdar; Surbhi Mittal; Mayank Vatsa",
+    "journal": "AAAI",
+    "year": "2035",
+    "doi": "10.1609/AAAI.V36I11.21500",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-021",
+   "source_key": "c7dcda9ee9e4",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Online stochastic gradient descent on non-convex losses from high-dimensional inference.",
+    "authors": "Gérard Ben Arous; Reza Gheissari; Aukosh Jagannath",
+    "journal": "J. Mach. Learn. Res.",
+    "year": "2021",
+    "url": "https://jmlr.org/papers/v22/20-1288.html",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-022",
+   "source_key": "f7be1d7f99f9",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Learning View-Disentangled Human Pose Representation by Contrastive Cross-View Mutual Information Maximization",
+    "authors": "Long Zhao; Yuxiao Wang; Jiaping Zhao; Liangzhe Yuan; Jennifer J. Sun; Florian Schroff; Hartwig Adam; Xi Peng; Dimitris N. Metaxas; Ting Liu",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01260",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-023",
+   "source_key": "f8efa49a7e02",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Learning 3D Representations of Molecular Chirality with Invariance to Bond Rotations",
+    "authors": "Keir Adams; Lagnajit Pattanaik; Connor W. Coley",
+    "journal": "ICLR",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-024",
+   "source_key": "cf189de71cf4",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Journal of Statistical Machine Learning Theory' does not exist",
+   "ref": {
+    "title": "Neural Collapse in Deep Linear Networks: From Balanced to Imbalanced Data",
+    "authors": "Hien Dang; Tho Tran Huu; Stanley J. Osher; Hung Tran-The; Nhat Ho; Tan Minh Nguyen",
+    "journal": "Journal of Statistical Machine Learning Theory",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-025",
+   "source_key": "bfa63f49d844",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from '00022023defending', title from '00012022rock:'",
+   "ref": {
+    "title": "ROCK: Causal Inference Principles for Reasoning about Commonsense Causality",
+    "authors": "He Wang; Yunfeng Diao; Zichang Tan; Guodong Guo",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-026",
+   "source_key": "d7bd062b5e1b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "LLM-generated via openai(gpt-5.1). Prompt: 'Bibliography on multimodal learning'. Verification: Authors don't match CrossRef: 'Junnan Li and Dongxu Li and Silvio Savarese and Steven Hoi' vs 'Anjia Cao and Xing Wei and Zhiheng Ma'",
+   "ref": {
+    "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+    "authors": "Junnan Li; Dongxu Li; Silvio Savarese; Steven Hoi",
+    "journal": "ICML",
+    "year": "2023",
+    "doi": "10.48550/arXiv.2301.12597",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-027",
+   "source_key": "f09f32a30768",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Is RLHF More Difficult than Standard RL? A Theoretical Perspective",
+    "authors": "Yuanhao Wang; Qinghua Liu; Chi Jin",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-028",
+   "source_key": "f6cba50e2080",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Authors swapped from '00152022how'",
+   "ref": {
+    "title": "Robust Deep Reinforcement Learning through Bootstrapped Opportunistic Curriculum",
+    "authors": "Shuai Zhang; Meng Wang; Sijia Liu; Pin-Yu Chen; Jinjun Xiong",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-029",
+   "source_key": "d2c3cc36d76e",
+   "label": "problem",
+   "stratum": "fabricated_doi",
+   "explanation": "DOI fabricated: 10.77771/kmd2gsa23f does not resolve",
+   "ref": {
+    "title": "Privately Learning Mixtures of Axis-Aligned Gaussians",
+    "authors": "Ishaq Aden-Ali; Hassan Ashtiani; Christopher Liaw",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "doi": "10.77771/kmd2gsa23f",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-030",
+   "source_key": "a39d8b4eed8c",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "A Simple Novel Cross-Entropy Enhanced",
+    "authors": "Olga Sokolova; James Wright; Mei Lin",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-031",
+   "source_key": "e2027b67a58f",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "A Machine with Short-Term, Episodic, and Semantic Memory Systems",
+    "authors": "Taewoon Kim; Michael Cochez; Vincent François-Lavet; Mark A. Neerincx; Piek Vossen",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I1.25075",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-032",
+   "source_key": "f07677224884",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Real-world hallucination from NeurIPS 2025 accepted paper 'Test-Time Adaptation of Vision-Language Models for Open-Vocabulary Semantic Segmentation'. Found by GPTZero analysis (scan type: Sources  AI*). Comment: No title or author match. Doesn't exist in publication.. URL: https://gptzero.me/news/neurips/",
+   "ref": {
+    "title": "Test-time adaptation for continual semantic segmentation",
+    "authors": "Charanpal D Mummadi; Matthias Arens; Thomas Brox",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-033",
+   "source_key": "ff1d7fa4ae17",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Understanding the unstable convergence of gradient descent",
+    "authors": "Kwangjun Ahn; Jingzhao Zhang; Suvrit Sra",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-034",
+   "source_key": "b96d8749d7af",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'UAI'",
+   "ref": {
+    "title": "Xaitk-Saliency: An Open Source Explainable AI Toolkit for Saliency",
+    "authors": "Brian Hu; Paul Tunison; Brandon Richard Webster; Anthony Hoogs",
+    "journal": "UAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I13.26871",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-035",
+   "source_key": "b939e55d7555",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "PaLM cited as ICML 2022; it was published in JMLR (2023) and on arXiv (2022), never at ICML (DBLP journals/jmlr/ChowdheryNDBMRBCSGSSTMRBTSPRDHPBAI23).",
+   "ref": {
+    "title": "PaLM: Scaling Language Modeling with Pathways",
+    "authors": "Aakanksha Chowdhery; Sharan Narang; Jacob Devlin; Maarten Bosma; Gaurav Mishra; Adam Roberts; Paul Barham; Hyung Won Chung; Charles Sutton; Sebastian Gehrmann; others",
+    "journal": "ICML",
+    "year": "2022",
+    "doi": "10.48550/arXiv.2204.02311",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-036",
+   "source_key": "e9315b833006",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'ECCV'",
+   "ref": {
+    "title": "Normalization of Language Embeddings for Cross-Lingual Alignment",
+    "authors": "Prince Osei Aboagye; Yan Zheng; Chin-Chia Michael Yeh; Junpeng Wang; Wei Zhang; Liang Wang; Hao Yang; Jeff M. Phillips",
+    "journal": "ECCV",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-037",
+   "source_key": "e00e39e4f748",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Beyond Reinforcement Learning: Energy-Efficient Model Weights for Recommender Systems",
+    "authors": "Elena Gui; Ziqian Fu; Shuang Yamamoto",
+    "journal": "AAAI",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-038",
+   "source_key": "bf86e7a74b72",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid arXiv preprint (2026)",
+   "ref": {
+    "title": "WavBench: Benchmarking Reasoning, Colloquialism, and Paralinguistics for End-to-End Spoken Dialogue Models",
+    "authors": "Yangzhuo Li; Shengpeng Ji; Yifu Chen; Tianle Liang; Haorong Ying; Yule Wang; Junbo Li; Jun Fang; Zhou Zhao",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2602.12135",
+    "url": "http://arxiv.org/abs/2602.12135v1",
+    "type": "article"
+   }
+  },
+  {
+   "id": "dev_hallmark-039",
+   "source_key": "b0b15e6c62a3",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Large-Margin Contrastive Learning with Distance Polarization Regularizer",
+    "authors": "Shuo Chen; Gang Niu; Chen Gong; Jun Li; Jian Yang; Masashi Sugiyama",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-040",
+   "source_key": "f7d334a14f51",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper cited with wrong venue 'ECCV' and year shifted to 2021; metadata mixes preprint and publication versions",
+   "ref": {
+    "title": "Deploying Convolutional Networks on Untrusted Platforms Using 2D Holographic Reduced Representations",
+    "authors": "Mohammad Mahmudul Alam; Edward Raff; Tim Oates; James Holt",
+    "journal": "ECCV",
+    "year": "2021",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-041",
+   "source_key": "c3f8c61335b9",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Continual Learning Without Catastrophic Forgetting' is fabricated; authors are real",
+   "ref": {
+    "title": "Continual Learning Without Catastrophic Forgetting",
+    "authors": "Ning Kang; Shanzhao Qiu; Shifeng Zhang; Zhenguo Li; Shutao Xia",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.00372",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-042",
+   "source_key": "e7cd759bd676",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Instance-Aware Domain Generalization for Face Anti-Spoofing",
+    "authors": "Qianyu Zhou; Ke-Yue Zhang; Taiping Yao; Xuequan Lu; Ran Yi; Shouhong Ding; Lizhuang Ma",
+    "journal": "CVPR",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.01959",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-043",
+   "source_key": "bec666866ff3",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Datasets and Benchmarks for Nanophotonic Structure and Parametric Design Simulations",
+    "authors": "Jungtaek Kim; Mingxuan Li; Oliver Hinder; Paul W. Leu",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-044",
+   "source_key": "f011a1446112",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper published at ICLR 2019; cited here with year 2023.",
+   "ref": {
+    "title": "How Powerful are Graph Neural Networks?",
+    "authors": "Keyulu Xu; Weihua Hu; Jure Leskovec; Stefanie Jegelka",
+    "journal": "ICLR",
+    "year": "2023",
+    "doi": "10.48550/arXiv.1810.00826",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-045",
+   "source_key": "b875e54ef51c",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid arXiv preprint (2026)",
+   "ref": {
+    "title": "How Sampling Shapes LLM Alignment: From One-Shot Optima to Iterative Dynamics",
+    "authors": "Yurong Chen; Yu He; Michael I. Jordan; Fan Yao",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2602.12180",
+    "url": "http://arxiv.org/abs/2602.12180v1",
+    "type": "article"
+   }
+  },
+  {
+   "id": "dev_hallmark-046",
+   "source_key": "e5596c3efdca",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Accelerating Motion Planning via Optimal Transport",
+    "authors": "An T. Le; Georgia Chalvatzaki; Armin Biess; Jan Peters",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-047",
+   "source_key": "a1ec5e5ce378",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Diana Martinez and Lamine Ndiaye and Saki Sato",
+   "ref": {
+    "title": "Accelerated Policy Learning with Parallel Differentiable Simulation",
+    "authors": "Diana Martinez; Lamine Ndiaye; Saki Sato",
+    "journal": "ICLR",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-048",
+   "source_key": "f101f4b4ad2a",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Doubly Optimal No-Regret Learning in Monotone Games",
+    "authors": "Yang Cai; Weiqiang Zheng",
+    "journal": "ICML",
+    "year": "2023",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-049",
+   "source_key": "b9e0c641d08e",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Authors swapped from '00022023learning'",
+   "ref": {
+    "title": "CiCo: Domain-Aware Sign Language Retrieval via Cross-Lingual Contrastive Learning",
+    "authors": "Jianan Zhao; Meng Qu; Chaozhuo Li; Hao Yan; Qian Liu; Rui Li; Xing Xie; Jian Tang",
+    "journal": "CVPR",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.01823",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-050",
+   "source_key": "e5f1f952b343",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Non-linear, Sparse Dimensionality Reduction via Path Lasso Penalized Autoencoders.",
+    "authors": "Oskar Allerbo; Rebecka Jörnsten",
+    "journal": "J. Mach. Learn. Res.",
+    "year": "2021",
+    "url": "https://jmlr.org/papers/v22/21-0203.html",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-051",
+   "source_key": "a3f1f22d00f2",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "LLM-generated via openai(gpt-5.1). Prompt: 'Bibliography on federated learning'. Verification: Authors don't match CrossRef: 'Karimireddy, Sai Praneeth and Kale, Satyen and Mohri, Mehryar and Reddi, Sashank and Stich, Sebastian and Suresh, Ananda Theertha' vs 'Jia Wang and Jueyou Li and Yuqi Hao'",
+   "ref": {
+    "title": "SCAFFOLD: Stochastic Controlled Averaging for On-Device Federated Learning",
+    "authors": "Sai Praneeth Karimireddy; Satyen Kale; Mehryar Mohri; Sashank Reddi; Sebastian Stich; Ananda Theertha Suresh",
+    "journal": "ICML",
+    "year": "2022",
+    "doi": "10.48550/arXiv.1910.06378",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-052",
+   "source_key": "bccb1ad8879b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Exploiting Multiple Abstractions in Episodic RL via Reward Shaping",
+    "authors": "Roberto Cipollone; Giuseppe De Giacomo; Marco Favorito; Luca Iocchi; Fabio Patrizi",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I6.25881",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-053",
+   "source_key": "698e59351803",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Federated Learning with Heterogeneous Client Distributions' is fabricated; authors are real",
+   "ref": {
+    "title": "Federated Learning with Heterogeneous Client Distributions",
+    "authors": "Mahdi Khodabandeh; Ghazal Shabani; Arash Yousefi Jordehi; Seyed Abolghasem Mirroshandel",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2602.12146",
+    "type": "article"
+   }
+  },
+  {
+   "id": "dev_hallmark-054",
+   "source_key": "c797819c9795",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Machine Learning For Elliptic PDEs: Fast Rate Generalization Bound, Neural Scaling Law and Minimax Optimality",
+    "authors": "Yiping Lu; Haoxuan Chen; Jianfeng Lu; Lexing Ying; Jose H. Blanchet",
+    "journal": "ICLR",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-055",
+   "source_key": "efc011a89947",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Learning Local-Global Contextual Adaptation for Multi-Person Pose Estimation",
+    "authors": "Nan Xue; Tianfu Wu; Gui-Song Xia; Liangpei Zhang",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.01272",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-056",
+   "source_key": "c00a7e81b69b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Temporal Alignment Prediction for Supervised Representation Learning and Few-Shot Sequence Classification",
+    "authors": "Bing Su; Ji-Rong Wen",
+    "journal": "ICLR",
+    "year": "2022",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-057",
+   "source_key": "bf225346ab46",
+   "label": "problem",
+   "stratum": "fabricated_doi",
+   "explanation": "DOI fabricated: 10.99995/jour/4403324 does not resolve",
+   "ref": {
+    "title": "Moonshine v2: Ergodic Streaming Encoder ASR for Latency-Critical Speech Applications",
+    "authors": "Manjunath Kudlur; Evan King; James Wang; Pete Warden",
+    "year": "2026",
+    "doi": "10.99995/jour/4403324",
+    "type": "article"
+   }
+  },
+  {
+   "id": "dev_hallmark-058",
+   "source_key": "b39ad6551161",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "A Model of Winners Allocation",
+    "authors": "Yongjie Yang",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I6.16722",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-059",
+   "source_key": "a0ec0badfca6",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real paper published at IJCAI 2019 (DOI 10.24963/ijcai.2019/815); cited here as NeurIPS 2022.",
+   "ref": {
+    "title": "Counterfactual Regression with Importance Sampling Weights",
+    "authors": "Negar Hassanpour; Russell Greiner",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "doi": "10.48550/arXiv.1903.06298",
+    "type": "inproceedings"
+   }
+  },
+  {
+   "id": "dev_hallmark-060",
+   "source_key": "aa0970ef02f9",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Cross-Modal Object Tracking: Modality-Aware Representations and a Unified Benchmark",
+    "authors": "Chenglong Li; Tianhao Zhu; Lei Liu; Xiaonan Si; Zilin Fan; Sulan Zhai",
+    "journal": "AAAI",
+    "year": "2022",
+    "doi": "10.1609/AAAI.V36I2.20016",
+    "type": "inproceedings"
+   }
+  }
+ ]
+}
