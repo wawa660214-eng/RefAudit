@@ -247,6 +247,10 @@ def parse_authors(au):
         return fams, "; ".join("%s, %s" % (p[0].strip(), p[1].strip()) for p in pairs)
     # Vancouver "Smith JA, Lee K" / Harvard "Smith, J. and Lee, K."
     van = re.findall(r"(" + NAME + r")\s+([A-Z]{1,3})(?:,|\.?$)", au)
+    # "Smith J.A., Lee K. and Diaz-Cabot G." (v3.1.1)
+    dotted = re.findall(r"(" + NAME + r")\s+((?:[A-Z]\.[\s\-]?)+)(?=\s*(?:,|;|and\b|&|$))", au)
+    if len(dotted) > len(van):
+        van = [(f, i.strip()) for f, i in dotted]
     if van:
         return [v[0] for v in van], "; ".join("%s, %s" % v for v in van)
     au = au.rstrip(".").strip()
@@ -256,6 +260,18 @@ def parse_authors(au):
 _JVP = re.compile(r"^(?P<jour>[A-Z][^\d]*?),?\s+(?P<vol>\d+)\s*(?:\((?P<iss>[^)]+)\))?\s*"
                   r"(?:[,:]\s*(?:Article\s+|e-?locator\s+)?(?P<pg>[A-Za-z]?\d[\w]*(?:\s*[–\-]\s*[A-Za-z]?\d[\w]*)?))?"
                   r"\s*\.?\s*$")
+# "Journal, vol.37, No.10, pp.1434-1452" (v3.1.1)
+_JVP_LABELED = re.compile(r"^(?P<jour>[A-Z][^\d]*?)[,.]*\s+[Vv]ol\.?\s*(?P<vol>\d+)\s*(?:,?\s*(?:No|no|Iss|iss)\.?\s*(?P<iss>[\w\-–/]+))?"
+                          r"\s*(?:,?\s*[Pp]p?[.:]?\s*(?P<pg>[A-Za-z]?\d[\w]*(?:\s*[–\-]\s*[A-Za-z]?\d[\w]*)?))?\s*\.?\s*$")
+
+
+def _sentence_inside(jour):
+    """True when a sentence ends inside the supposed journal name.  Names abbreviated word by word
+    ('Adv. Protein Chem. Struct. Biol.') are not sentences (v3.1.1)."""
+    words = jour.split()
+    if len(words) >= 3 and sum(w.endswith(".") for w in words) >= 0.6 * len(words):
+        return False
+    return bool(re.search(r"[a-z]{5,}[.?!]\s", jour))
 
 
 def split_title_journal(pr):
@@ -270,11 +286,11 @@ def split_title_journal(pr):
     best = None
     for m in re.finditer(r"[.?!](?=\s+[A-Z])", pr):
         title, tail = pr[:m.end()], pr[m.end():].strip()
-        j = _JVP.match(tail)
+        j = _JVP_LABELED.match(tail) or _JVP.match(tail)
         if not j:
             continue
         jour = j.group("jour").strip().rstrip(",")
-        if re.search(r"[a-z]{5,}[.?!]\s", jour):
+        if _sentence_inside(jour) or re.search(r"\bpp?\.?$", jour):
             continue                      # a sentence ends inside: title continues
         best = {"title": title, "jour": jour, "vol": j.group("vol"), "iss": j.group("iss"),
                 "pg": j.group("pg")}
@@ -374,6 +390,8 @@ def parse_entry(raw_it, position):
         return rec
 
     fams, au = parse_authors(m.group("au"))
+    if re.match(r"^(ibid|idem|id)\b", au, re.I):
+        fams, au = [], ""                     # "Ibid (1953)": the author stands in another entry (v3.1.1)
     yr = m.group("yr")
     rec.update(authors=au, families=fams, n_authors=len(fams), year=yr[:4] if yr[:4].isdigit() else "",
                year_label=yr, parse=style)
@@ -417,7 +435,8 @@ def parse_entry(raw_it, position):
                    edition=b.group("ed") or "")
         return rec
     # plain text (no italics):  Title. Journal, 12(3), 45–67.   /   Journal 12 (3): 45–67.
-    pr = clean_it(rest)
+    pr = re.sub(r"\.\s*[–—]\s*(?=[A-Z])|\.\s+-\s+(?=[A-Z])", ". ", clean_it(rest))   # "Title. - Journal"
+    pr = re.sub(r"\b(Vol|Part|Pt)\.\s+(?=[IVXL]+\b|\d)", r"\1 ", pr)                     # "Vol. III" ends no sentence
     p = split_title_journal(pr)
     if p:
         rec.update(title=p.group("title").rstrip("."), journal=p.group("jour").strip(), volume=p.group("vol"),

@@ -701,7 +701,7 @@ def test_v303_fixes():
                      ("PRL", "Physical Review Letters"),
                      ("JACS", "Journal of the American Chemical Society")):
         sc = js(ab, full)
-        check("acronym %s loose" % ab, vr.JOURNAL_BAD <= sc < vr.JOURNAL_OK, str(sc))
+        check("acronym %s no mismatch" % ab, vr.JOURNAL_BAD <= sc, str(sc))   # known acronyms match since 3.1.1
     check("acronym of another journal", js("PNAS", "Physical Review Letters") < vr.JOURNAL_BAD)
     check("lower-case word is no acronym", js("pnas", "Physical Review Letters") < vr.JOURNAL_BAD)
 
@@ -884,7 +884,7 @@ def test_v310_fixes():
     for acr, full in (("NeurIPS", nips), ("NIPS", nips), ("PNAS", "Proceedings of the National Academy of Sciences"),
                       ("ICLR", "International Conference on Learning Representations")):
         sim = vr.journal_similarity(acr, full)
-        check("310 acronym spelled " + acr, vr.JOURNAL_BAD <= sim < vr.JOURNAL_OK, str(sim))
+        check("310 acronym spelled " + acr, vr.JOURNAL_BAD <= sim, str(sim))
     check("310 wrong acronym", max(vr.journal_similarity("JAMA", "The Lancet"),
                                    vr.journal_similarity("ICML", cvpr)) < vr.JOURNAL_BAD)
 
@@ -993,7 +993,90 @@ def test_v310_fixes():
     for tool in ("make_apa7.py", "check_clean.py"):
         r = subprocess.run([sys.executable, os.path.join(src, tool), "--help"], capture_output=True, text=True)
         check("310 --help " + tool, r.returncode == 0 and "usage" in r.stdout, r.stderr[-200:])
-    check("version 3.1.0", vr.__version__ == "3.1.0")
+
+
+def test_v311_fixes():
+    """Faults that the held-out evaluation of version 3.1.0 brought to light."""
+    js = vr.journal_similarity
+    # venue acronyms: known ones are expanded, unknown ones contradict nothing, known wrong ones still do
+    check("311 WWW", js("WWW", "Proceedings of the ACM on Web Conference 2025") >= vr.JOURNAL_OK)
+    check("311 KDD", js("KDD", "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining") >= vr.JOURNAL_OK)
+    reg = lambda name: (0.4, "Quarterly Xylography", "") if name == "QXYZ" else (1.0, name, "1234-5678")
+    check("311 unknown acronym", vr.unknown_acronym({"journal": "QXYZ"}, reg))
+    check("311 acronym that is a journal title", not vr.unknown_acronym({"journal": "LEUKOS"}, reg))
+    check("311 known wrong acronym", js("CVPR", "Journal of Applied Botany") < vr.JOURNAL_BAD)
+    # bioRxiv preprints carry no container in Crossref
+    pre = {"title": "A long enough title about cellulosome structure", "container": "", "containers": [], "type": "posted-content",
+           "year": 2026, "families": ["minor"], "authors_full": ["Minor, C. M."], "doi": "10.64898/2026.02.05.704116"}
+    ref = {"title": pre["title"], "authors": "C. M. Minor", "journal": "biorxiv", "year": 2026}
+    check("311 bioRxiv cited as bioRxiv", vr.match_scores(ref, pre)["journal"] == 1.0 and not vr.venue_unconfirmed(ref, pre))
+    ref["journal"] = "AISTATS"
+    check("311 preprint cited as a conference", vr.venue_unconfirmed(ref, pre))
+    pre["type"] = "journal-article"
+    check("311 record without a venue", vr.venue_unconfirmed(ref, pre))
+    # family and given name exchanged on the record
+    rec = {"title": "The future of a demographic overachiever", "container": "Population and Development Review",
+           "containers": ["Population and Development Review"], "year": 2011, "families": ["feng"], "authors_full": ["Feng, W."],
+           "doi": "10.1/x", "type": "journal-article", "source": "crossref"}
+    ref = {"title": rec["title"], "authors": "F. Wang", "journal": "Population and Development Review", "year": 2011}
+    check("311 name order", not vr._author_disjoint(ref, rec) and vr.match_scores(ref, rec)["first_author"])
+    check("311 name order, comma", not vr._author_disjoint(dict(ref, authors="Wang, F."), rec))
+    check("311 other author", vr._author_disjoint(dict(ref, authors="G. Wang"), rec))
+    # other authors in one index are no accusation while the other general index is silent
+    keep = vr.multi_search, vr.cr_journal_registry
+    sc = vr.match_scores(dict(ref, authors="G. Miller"), rec)
+    agg = {"best": None, "chimera": (sc, rec), "closest": None, "answered": ["crossref"], "failed": ["openalex"],
+           "found_in": [], "per_source": {}, "accepted": []}
+    vr.multi_search = lambda *a, **k: agg
+    r = vr.check_reference(vr._normalise_entry(dict(ref, authors="G. Miller", id="1"), 1))
+    check("311 chimera during an outage", r["verdict"] == "LOOKUP_INCOMPLETE" and r["severity"] == "WARN", r["verdict"])
+    agg.update(answered=["crossref", "openalex"], failed=[])
+    r = vr.check_reference(vr._normalise_entry(dict(ref, authors="G. Miller", id="1"), 1))
+    check("311 chimera, both answered", r["verdict"] == "AUTHOR_MISMATCH" and r["severity"] == "ERROR", r["verdict"])
+    rec["doi"] = ""
+    r = vr.check_reference(vr._normalise_entry(dict(ref, authors="G. Miller", id="1"), 1))
+    check("311 other authors on a repository record", r["severity"] == "WARN", r["verdict"])
+    rec["doi"] = "10.1/x"
+    check("311 institution as author", vr.weak_author_evidence({"authors": "World Health Organization"}, rec)
+          and not vr.weak_author_evidence({"authors": "G. Miller", "title": rec["title"]}, rec))
+    check("311 one-word title", vr.weak_author_evidence({"authors": "Brown, G. H.", "title": "Photochromism"}, rec))
+    # a paper missing from both indexes, cited from a venue that registers no DOIs
+    agg.update(chimera=None)
+    vr.cr_journal_registry = lambda *a, **k: (0.0, None, None)
+    r = vr.check_reference(vr._normalise_entry(dict(ref, journal="OSDI", id="1"), 1))
+    check("311 USENIX venue", r["verdict"] == "UNVERIFIABLE_TYPE" and r["severity"] == "WARN", r["verdict"])
+    r = vr.check_reference(vr._normalise_entry(dict(ref, journal="Journal of Imaginary Results", id="1"), 1))
+    check("311 other unknown venue", r["verdict"] == "NOT_FOUND_ANYWHERE" and r["severity"] == "ERROR", r["verdict"])
+    vr.multi_search, vr.cr_journal_registry = keep
+    # initials decide when a family name is shared by chance
+    rec = {"families": ["tong", "mehfooz", "zhang"], "authors_full": ["Tong, M.", "Mehfooz, F.", "Zhang, S."]}
+    check("311 shared family name, other initial",
+          vr._author_disjoint({"authors": "Michael Zhang; Jennifer Liu; Robert Chen"}, rec)
+          and not vr._author_disjoint({"authors": "Shu Zhang; Jennifer Liu; Robert Chen"}, rec)
+          and not vr._author_disjoint({"authors": "Zhang, S.; Liu, J.; Chen, R."}, rec)
+          and not vr._author_disjoint({"authors": "Michael Zhang"}, rec))
+    check("311 openRxiv prefix", vr.prefix_hint_conflict("bioRxiv", "10.64898/2026.02.04.1") is None
+          and vr.prefix_hint_conflict("bioRxiv", "10.1016/j.x.2020.1") is not None)
+    # single words replaced in the title, and authors left out
+    t = "Artificial intelligence in ovarian management: a systematic review and meta-analysis"
+    check("311 replaced word", vr.title_word_changes(t.replace("review", "survey"), t) == ("survey", "review"))
+    check("311 spelling variants", vr.title_word_changes("Modelling of real time colour effects in cells", "Modeling of real-time color effect in cells") is None
+          and vr.title_word_changes("A short title", "A short title: with a subtitle") is None)
+    sc = {"title": 1.0}
+    rec = {"title": t, "families": ["liu", "jiang", "wu"], "authors_full": ["Liu, H.", "Jiang, D.", "Wu, B."]}
+    d = lambda au: " ".join(vr.field_differences({"title": t, "authors": au}, rec, sc))
+    check("311 authors left out", "names 2 authors" in d("H. Liu; B. Wu") and not d("H. Liu; D. Jiang; et al.") and not d("Liu, H.; Jiang, D.; Wu, B."))
+    # printed styles that the plain-text parser misread
+    import refinput
+    g = lambda x: refinput.parse_text(x)[0]
+    e = g("Hall R.B. and Ruiz-Diaz J. (1999): Generalized elasticity. - J. Thermal Stresses, vol.22, No.4, pp.451-470.")
+    check("311 'Title. - Journal, vol.22'", (e["journal"], e["volume"], e["issue"], e["pages"]) == ("J. Thermal Stresses", "22", "4", "451-470")
+          and e["authors"] == "Hall, R.B.; Ruiz-Diaz, J.", str(e))
+    e = g("Durand, J.K. and Baldwin, A.S. (2017) Targeting kinases for therapy. Adv. Protein Chem. Struct. Biol. 107, 77-115.")
+    check("311 abbreviated journal", e["title"] == "Targeting kinases for therapy" and e["journal"] == "Adv. Protein Chem. Struct. Biol.", str(e))
+    e = g("Nakane, R. and Ezawa, H. (eds.) (2007) Collected Correspondence, Vol. III. Misuzu Shobo, Tokyo, p. 952.")
+    check("311 volume of a book", e["type"] == "other" and e["title"].endswith("Vol III"), str(e))
+    check("311 ibid", not g("Ibid (1953): New aspects of convection. Trans. Am. Soc. Eng., vol.75, pp.12-19.").get("authors"))
 
 
 def main():
@@ -1011,6 +1094,7 @@ def main():
     test_cross_and_outputs()
     test_v303_fixes()
     test_v310_fixes()
+    test_v311_fixes()
     if live:
         test_live()
     total = PASS + FAIL

@@ -72,7 +72,7 @@ try:
 except ImportError:  # offline mode still works
     requests = None
 
-__version__ = "3.1.0"
+__version__ = "3.1.1"
 
 CROSSREF = "https://api.crossref.org"
 HANDLE_API = "https://doi.org/api/handles"
@@ -244,10 +244,34 @@ def _spelled_by_prefixes(acr, words):
                for k in range(len(words)) for n in range(1, len(acr)))
 
 
+# Venues usually cited by an acronym that the registry record does not print (v3.1.1).
+# The value lists words that identify the venue in the record's container title.
+VENUE_ACRONYMS = {
+    "WWW": ("web conference", "world wide web"), "KDD": ("knowledge discovery data mining",),
+    "CVPR": ("computer vision pattern recognition",), "ICCV": ("international computer vision",),
+    "ECCV": ("european computer vision", "computer vision eccv"), "NEURIPS": ("neural information processing systems",),
+    "NIPS": ("neural information processing systems",), "ICML": ("international machine learning",),
+    "ICLR": ("learning representations",), "AAAI": ("aaai",), "IJCAI": ("joint artificial intelligence",),
+    "ACL": ("computational linguistics",), "EMNLP": ("empirical methods natural language",),
+    "NAACL": ("north american computational linguistics",), "AISTATS": ("artificial intelligence statistics",),
+    "SIGIR": ("information retrieval",), "CIKM": ("information knowledge management",),
+    "CHI": ("human factors computing",), "CCS": ("computer communications security",), "SOSP": ("operating systems principles",),
+    "ICSE": ("software engineering",), "ICDM": ("data mining",), "ICDE": ("data engineering",),
+    "ICRA": ("robotics automation",), "IROS": ("intelligent robots systems",), "WACV": ("applications computer vision",),
+    "ICASSP": ("acoustics speech signal",), "STOC": ("theory computing",), "FOCS": ("foundations computer science",),
+    "PNAS": ("national academy sciences",), "JAMA": ("american medical association", "jama"),
+    "NEJM": ("new england medicine",), "BMJ": ("bmj", "british medical"), "PRL": ("physical review letters",),
+}
+
 # "sources" under which an index files repository copies; they name no journal
 REPOSITORY_RE = re.compile(
     r"^(arxiv|biorxiv|medrxiv|chemrxiv|psyarxiv|ssrn|pubmed|europe pmc|zenodo|figshare|research square|"
     r"repec|research papers in economics|doaj|osf|hal\b|datacite|preprints? ?org|crossref)")
+
+
+# USENIX proceedings are not registered with Crossref and OpenAlex holds them unevenly, so a paper
+# that is missing from both says little about whether it exists (v3.1.1).
+UNREGISTERED_VENUE_RE = re.compile(r"\b(usenix|osdi|nsdi|soups|hotos|hotcloud|hotstorage|woot)\b")
 
 
 def is_repository_copy(meta):
@@ -261,7 +285,27 @@ def is_repository_copy(meta):
 
 def venue_unconfirmed(ref, meta):
     j = norm_text(ref.get("journal") or "")
-    return bool(j) and not REPOSITORY_RE.match(j) and is_repository_copy(meta)
+    if not j or repository_cited(ref, meta):
+        return False
+    # a record that names no venue at all cannot contradict one either (v3.1.1)
+    return is_repository_copy(meta) or not norm_text(meta.get("container") or "")
+
+
+def unknown_acronym(ref, registry=None):
+    """The venue is cited by an acronym that the tool cannot expand and that is not itself the
+    title of a registered journal: it contradicts nothing, so it must not accuse (v3.1.1)."""
+    r = str(ref.get("journal") or "").strip()
+    if not re.fullmatch(r"[A-Z][A-Za-z]{1,9}", r) or sum(c.isupper() for c in r) < 2 or r.upper() in VENUE_ACRONYMS:
+        return False
+    reg = (registry or cr_journal_registry)(r)
+    return reg is None or norm_text(reg[1] or "") != norm_text(r)
+
+
+def repository_cited(ref, meta):
+    """The reference cites a preprint server and the record is a preprint (v3.1.1).  Crossref
+    leaves the container of bioRxiv and medRxiv preprints empty, so there is nothing to compare."""
+    j = norm_text(ref.get("journal") or "")
+    return bool(REPOSITORY_RE.match(j)) and is_repository_copy(meta) and not norm_text(meta.get("container") or "")
 
 
 def journal_similarity(a, b):
@@ -286,6 +330,11 @@ def journal_similarity(a, b):
     # name's words (PNAS, PRL, NeurIPS) it is a loose match: WARN, never a mismatch.
     for raw, shrt, full in ((a, ta, tb), (b, tb, ta)):
         r = str(raw).strip()
+        if len(shrt) == 1 and len(full) >= 2 and re.fullmatch(r"[A-Z][A-Za-z]{1,9}", r) \
+                and sum(c.isupper() for c in r) >= 2:
+            known = VENUE_ACRONYMS.get(r.upper())
+            if known and any(all(w in full for w in k.split()) for k in known):
+                best = max(best, 0.90)
         if len(shrt) == 1 and len(full) >= 2 and re.fullmatch(r"[A-Z][A-Za-z]{1,9}", r) \
                 and sum(c.isupper() for c in r) >= 2:
             if shrt[0] in full:
@@ -313,7 +362,7 @@ PREFIX_PUBLISHER = {
     "10.1046": "Wiley (legacy)", "10.1056": "NEJM", "10.1061": "ASCE",
     "10.1063": "AIP", "10.1073": "PNAS", "10.1080": "Taylor & Francis",
     "10.1088": "IOP", "10.1090": "AMS", "10.1093": "Oxford UP",
-    "10.1097": "Wolters Kluwer", "10.1101": "CSHL/bioRxiv", "10.1103": "APS",
+    "10.1097": "Wolters Kluwer", "10.1101": "CSHL/bioRxiv", "10.64898": "openRxiv (bioRxiv/medRxiv)", "10.1103": "APS",
     "10.1109": "IEEE", "10.1111": "Wiley", "10.1115": "ASME",
     "10.1117": "SPIE", "10.1126": "AAAS (Science)", "10.1136": "BMJ",
     "10.1137": "SIAM", "10.1145": "ACM", "10.1155": "Hindawi/Wiley",
@@ -351,7 +400,7 @@ JOURNAL_PREFIX_HINTS = [
      {"10.3390"}, "MDPI"),
     (re.compile(r"^frontiers in\b"), {"10.3389"}, "Frontiers"),
     (re.compile(r"^arxiv\b"), {"10.48550"}, "arXiv"),
-    (re.compile(r"^biorxiv\b"), {"10.1101"}, "bioRxiv"),
+    (re.compile(r"^(biorxiv|medrxiv)\b"), {"10.1101", "10.64898"}, "bioRxiv/medRxiv"),
 ]
 
 
@@ -797,9 +846,11 @@ def match_scores(ref, meta):
         cands = meta.get("containers") or ([meta.get("container")] if meta.get("container") else [])
         for c in cands:
             j = max(j, journal_similarity(cj, c or ""))
+        if repository_cited(ref, meta):
+            j = 1.0
     fams = cited_families(ref.get("authors"))
     meta_fams = meta.get("families") or []
-    first_ok = bool(fams) and bool(meta_fams) and fams[0] in meta_fams
+    first_ok = bool(fams) and bool(meta_fams) and (fams[0] in meta_fams or _name_order_swapped(ref, meta))
     inter = len(set(fams) & set(meta_fams))
     frac = inter / max(1, min(len(fams), len(meta_fams))) if fams and meta_fams else 0.0
     ydiff = None
@@ -822,11 +873,58 @@ def _author_disjoint(ref, meta):
     meta_fams = meta.get("families") or []
     if not fams or not meta_fams:
         return False
+    full = meta.get("authors_full") or []
     for a in fams:
-        for b in meta_fams:
+        for k, b in enumerate(meta_fams):
             if a == b or (len(a) >= 4 and len(b) >= 4 and (a in b or b in a)):
+                # v3.1.1: 'Michael Zhang' is not 'Zhang, S.'.  A shared family name counts for nothing
+                # when the initials contradict it, provided that several authors are cited.
+                if len(fams) >= 3 and a == b and len(full) == len(meta_fams) and _initials_conflict(ref, a, full[k]):
+                    continue
                 return False
-    return True
+    return not _name_order_swapped(ref, meta)
+
+
+def _initials(chunk, family):
+    words = re.findall(r"[a-z]+", re.sub(r"(?<=[A-Z])(?=[A-Z])", " ", strip_accents(chunk)).lower())
+    fam = re.findall(r"[a-z]+", family)
+    return {w[0] for w in words if w not in fam and w not in ("jr", "sr", "and")}
+
+
+def _initials_conflict(ref, family, found):
+    chunks = re.split(r";|\band\b|&", str(ref.get("authors") or ""))
+    if len(chunks) < 3:
+        return False                          # comma-separated names cannot be split safely
+    mine = [c for c in chunks if re.search(r"\b%s\b" % re.escape(family), strip_accents(c).lower())]
+    a, b = set().union(*[_initials(c, family) for c in mine]) if mine else set(), _initials(found, family)
+    return bool(a) and bool(b) and not a & b
+
+
+INSTITUTION_RE = re.compile(r"\b(organi[sz]ation|ministry|committee|commission|association|agency|institute?|"
+                            r"department|council|bureau|office|group|society|foundation|centre|center|university|"
+                            r"government|bank|nations|consortium|collaboration)\b", re.I)
+
+
+def weak_author_evidence(ref, meta):
+    """Different authors on this record do not show that the citation is a chimera."""
+    if len(norm_text(ref.get("title") or "").split()) <= (5 if ref.get("type") in NON_ARTICLE_TYPES else 2):
+        return True                       # many works share a title such as 'Photochromism'
+    return not meta.get("doi") or bool(INSTITUTION_RE.search(re.split(r";|,", str(ref.get("authors") or ""))[0]))
+
+
+def _name_order_swapped(ref, meta):
+    """The record files the first author's given name as the family name, as registries often do
+    for Chinese and Korean authors: 'F. Wang' against 'Feng, W.' (v3.1.1)."""
+    m = re.match(r"\s*([A-Z])[A-Za-z\-]*\.?\s+([A-Z][A-Za-z\-]+)\s*(?:;|,|$)", str(ref.get("authors") or "")) or None
+    if m:
+        given, family = m.group(1), m.group(2)
+    else:
+        m = re.match(r"\s*([A-Z][A-Za-z\-]+),\s*([A-Z])", str(ref.get("authors") or ""))
+        if not m:
+            return False
+        given, family = m.group(2), m.group(1)
+    r = re.match(r"\s*([A-Z][A-Za-z\-]+),\s*([A-Z])", str((meta.get("authors_full") or [""])[0]))
+    return bool(r) and r.group(1)[0] == given and r.group(2) == family[0] and r.group(1).lower() != family.lower()
 
 
 def search_source(ref, source, rows=5):
@@ -1037,7 +1135,7 @@ def offline_issues(ref):
             hint = prefix_hint_conflict(ref.get("journal") or "", doi)
             if hint:
                 issues.append(("WARN", "SUSPECT_PREFIX: " + hint))
-    if norm_text(ref.get("journal") or "").startswith("arxiv") or doi_prefix(doi) in ("10.48550", "10.1101"):
+    if norm_text(ref.get("journal") or "").startswith("arxiv") or doi_prefix(doi) in ("10.48550", "10.1101", "10.64898"):
         issues.append(("INFO", "preprint (arXiv/bioRxiv) -- not peer-reviewed"))
     return issues
 
@@ -1112,18 +1210,49 @@ def _pages_differ(cited, found):
     return a1 != b1 or not (a2.endswith(b2) or b2.endswith(a2))
 
 
+ETAL_RE = re.compile(r"\bet\.? ?al\b|\bothers\b|\.\.\.|\u2026|\bgroup\b|\bcollaboration\b", re.I)
+
+
+def norm_space(s):
+    return _WS_RE.sub(" ", _TAG_RE.sub(" ", str(s or ""))).strip()
+
+
+def title_word_changes(cited, found):
+    """Words replaced in an otherwise matching title ('survey' for 'review'), or None (v3.1.1).
+    Spacing, small function words, spelling variants and a missing subtitle are not reported."""
+    na, nb = norm_text(cited), norm_text(found)
+    if not na or not nb or na in nb or nb in na or na.replace(" ", "") == nb.replace(" ", ""):
+        return None
+    a, b = na.split(), nb.split()
+    changed = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op != "replace":
+            continue
+        x, y = " ".join(a[i1:i2]), " ".join(b[j1:j2])
+        if x in STOPWORDS and y in STOPWORDS or min(len(x), len(y)) < 3 or seq_ratio(x.replace(" ", ""), y.replace(" ", "")) >= 0.75:
+            continue
+        changed.append((x, y))
+    return ("; ".join(c[0] for c in changed), "; ".join(c[1] for c in changed)) if changed else None
+
+
 def field_differences(ref, meta, sc):
     """Differences in fields that do not decide the verdict (v3.1.0).  They were silently
     corrected or silently ignored before; now each one is reported."""
     out = []
-    if ref.get("title") and sc["title"] < TITLE_EXACT:
-        out.append("title is worded differently on the record: '%s'" % (meta.get("title") or "")[:160])
+    words = title_word_changes(ref.get("title"), meta.get("title"))
+    if ref.get("title") and (sc["title"] < TITLE_EXACT or words):
+        out.append("title is worded differently on the record: '%s'%s"
+                   % (norm_space(meta.get("title"))[:160], " (cited '%s', record '%s')" % words if words else ""))
     fams, mf = cited_families(ref.get("authors")), meta.get("families") or []
     lead = re.split(r";| & | and ", str(ref.get("authors") or ""))[0]       # skip institutional authors
     if len(fams) > 1 and mf and len(lead.split()) <= 5 and not any(fams[0] == x or (len(fams[0]) >= 4 and (fams[0] in x or x in fams[0]))
                                         for x in mf if x):
         out.append("first author '%s' is not among the authors on the record (%s)"
                    % (fams[0], ", ".join((meta.get("authors_full") or [])[:3])))
+    listed = [c for c in str(ref.get("authors") or "").split(";") if c.strip()]
+    if len(listed) > 1 and len(listed) < len(mf) and not ETAL_RE.search("%s %s" % (ref.get("authors"), (ref.get("raw") or "")[:600])):
+        out.append("the reference names %d authors, the record %d, and no 'et al.' is given"
+                   % (len(listed), len(mf)))
     cv, mv = (re.sub(r"\D", "", str(x or "")) for x in (ref.get("volume"), meta.get("volume")))
     if cv and mv and cv != mv:
         out.append("volume differs: cited %s vs %s" % (ref["volume"], meta["volume"]))
@@ -1252,7 +1381,8 @@ def _check_reference(ref, online=True):
                     _venue_note(res, ref, meta)
                     res["verdict"], res["severity"] = "VERIFIED_WARN", "WARN"
                     return res
-                if journal_given and sc["journal"] < JOURNAL_BAD:
+                acr = journal_given and sc["journal"] < JOURNAL_BAD and unknown_acronym(ref)
+                if journal_given and sc["journal"] < JOURNAL_BAD and not acr:
                     reg = cr_journal_registry(ref["journal"])
                     extra = ""
                     if reg is not None:
@@ -1409,6 +1539,9 @@ def _check_reference(ref, online=True):
             return res
         elif no_venue:
             pass                              # a publisher was cited, so there is no journal to compare
+        elif ref.get("journal") and cmeta.get("container") and sc["journal"] < JOURNAL_BAD \
+                and unknown_acronym(ref):
+            res["issues"].append("[WARN] journal name only loosely matches '%s' -- check abbreviation" % cmeta["container"])
         elif ref.get("journal") and cmeta.get("container") and sc["journal"] < JOURNAL_BAD:
             res["issues"].append("[ERROR] found the paper (%s) but in journal '%s', not the cited '%s'"
                                  % (cmeta["doi"] or cmeta.get("source"), cmeta["container"], ref["journal"]))
@@ -1431,6 +1564,26 @@ def _check_reference(ref, online=True):
             res["verdict"], res["severity"] = "VERIFIED_NO_DOI", "WARN"
         return res
 
+    if agg["chimera"] and any(x in SCHOLARLY_GENERAL for x in agg["failed"]):
+        # v3.1.1: the index that did not answer may hold the work under the cited authors
+        sc, cmeta = agg["chimera"]
+        res["lookup"] = "NOT_FOUND_INCOMPLETE"
+        res["issues"].append("[WARN] LOOKUP_INCOMPLETE: a work with this title exists under other authors (%s: %s), "
+                             "but %s did not answer -- undecided, rerun later"
+                             % (cmeta["doi"] or cmeta.get("source"), ", ".join((cmeta.get("authors_full") or [])[:3]),
+                                ", ".join(x for x in agg["failed"] if x in SCHOLARLY_GENERAL)))
+        res["verdict"], res["severity"] = "LOOKUP_INCOMPLETE", "WARN"
+        return res
+    if agg["chimera"] and weak_author_evidence(ref, agg["chimera"][1]):
+        # v3.1.1: a repository record without a DOI, or an institution as author, is no ground to accuse
+        sc, cmeta = agg["chimera"]
+        res.update({"title_sim": sc["title"], "found_title": cmeta["title"][:300],
+                    "found_journal": cmeta["container"], "year_found": cmeta["year"] or ""})
+        res["issues"].append("[WARN] a work with this title is filed under other authors (%s: %s), but the record is a "
+                             "repository entry or the cited author is an institution -- compare by hand"
+                             % (cmeta["doi"] or cmeta.get("source"), ", ".join((cmeta.get("authors_full") or [])[:4])))
+        res["verdict"], res["severity"] = "PARTIAL_MATCH", "WARN"
+        return res
     if agg["chimera"]:
         sc, cmeta = agg["chimera"]
         res.update({"title_sim": sc["title"], "found_title": cmeta["title"][:300],
@@ -1483,6 +1636,11 @@ def _check_reference(ref, online=True):
             res["issues"].append("[WARN] %s not found in %s; these indexes cover such sources unevenly "
                                  "-- check by hand" % ("source" if kind == "other" else kind,
                                                        "/".join(agg["answered"]) or "any index"))
+            res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
+            return res
+        if UNREGISTERED_VENUE_RE.search(norm_text(ref["journal"])):
+            res["issues"].append("[WARN] not found in %s, but USENIX proceedings carry no DOI and are indexed "
+                                 "unevenly -- look the paper up at usenix.org" % ("/".join(agg["answered"]) or "any index"))
             res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
             return res
         if _fabrication_consensus(agg):
