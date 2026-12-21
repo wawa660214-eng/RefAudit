@@ -19,7 +19,9 @@ import time
 
 import requests
 
-MIN_INTERVAL = {"api.crossref.org": 1.05, "eutils.ncbi.nlm.nih.gov": 0.40}   # published limits, no key
+# published limits without a key: Crossref 1 list query or 5 single records a second, one at a time
+MIN_INTERVAL = {"api.crossref.org": 0.25, "eutils.ncbi.nlm.nih.gov": 0.40}
+CROSSREF_LIST_INTERVAL = 1.05
 
 
 class MissingFixture(Exception):
@@ -86,7 +88,8 @@ class Recorder:
             fcntl.flock(lk, fcntl.LOCK_EX)
             lk.seek(0)
             last = float(lk.read() or 0)
-            time.sleep(max(0.0, last + MIN_INTERVAL.get(host, 0.12) - time.time()))
+            gap = CROSSREF_LIST_INTERVAL if "crossref.org/works?" in url else MIN_INTERVAL.get(host, 0.12)
+            time.sleep(max(0.0, last + gap - time.time()))
             start = time.time()
             try:
                 r = self.s.get(url, headers=headers, timeout=timeout)

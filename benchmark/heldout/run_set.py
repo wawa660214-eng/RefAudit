@@ -15,7 +15,8 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "src"))
+# REFAUDIT_SRC points to the src/ folder of another release (used for the v3.0.3 comparison)
+sys.path.insert(0, os.environ.get("REFAUDIT_SRC") or os.path.join(HERE, "..", "..", "src"))
 sys.path.insert(0, HERE)
 import refinput  # noqa: E402
 import replay  # noqa: E402
@@ -38,18 +39,27 @@ def main():
     ap.add_argument("--set", required=True)
     ap.add_argument("--live", action="store_true")
     ap.add_argument("--out", default="")
+    ap.add_argument("--tag", default="", help="suffix of the result and fixture files")
+    ap.add_argument("--shard", default="", help="i/n: process every n-th item (live runs only)")
     a = ap.parse_args()
     items = json.load(open(os.path.join(HERE, "data", a.set + ".json"), encoding="utf-8"))["items"]
-    fx = os.path.join(HERE, "fixtures", a.set + ".jsonl.gz")
+    tag = a.set + a.tag
+    if a.shard:
+        i, n = map(int, a.shard.split("/"))
+        items, tag = items[i::n], "%s%s.shard%d" % (a.set, a.tag, i)
+    fx = os.path.join(HERE, "fixtures", tag + ".jsonl.gz")
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
     os.makedirs(os.path.join(HERE, "fixtures"), exist_ok=True)
-    out = a.out or os.path.join(HERE, "results", a.set + ".jsonl")
+    out = a.out or os.path.join(HERE, "results", tag + ".jsonl")
     vr.QUIET, vr.SLEEP_S, vr.CACHE, vr.MAILTO = True, 0.0, {}, ""
     vr._session = replay.Recorder(fx) if a.live else replay.Replayer(fx)
+    main_fx = os.path.join(HERE, "fixtures", a.set + ".jsonl.gz")
+    if a.live and a.tag and os.path.exists(main_fx):     # same answers for the same questions
+        vr._session.db = {**replay.Replayer(main_fx).db, **vr._session.db}
     done = set()
     if a.live and os.path.exists(out):
         done = {json.loads(l)["id"] for l in open(out, encoding="utf-8")}
-    env = {"set": a.set, "version": vr.__version__, "live": a.live, "python": sys.version.split()[0],
+    env = {"set": tag, "version": vr.__version__, "live": a.live, "python": sys.version.split()[0],
            "platform": platform.platform(), "machine": platform.machine(), "cpu_count": os.cpu_count(),
            "started_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     if a.live:
@@ -63,7 +73,7 @@ def main():
             n0, t0 = vr.STATS["http_calls"], time.perf_counter()
             res = vr.check_reference(ref)
             first = ""
-            if a.live and res["verdict"] in vr.UNDECIDED_VERDICTS:
+            if a.live and res["verdict"] in ("NETWORK_ERROR", "LOOKUP_INCOMPLETE") and not a.tag:
                 first = res["verdict"]
                 time.sleep(20)
                 res = vr.check_reference(ref)
@@ -83,8 +93,6 @@ def main():
                 per[src] = {"status": r["status"], "found": bool(b), "chimera": bool(r["chimera"]),
                             "doi": b[1].get("doi", "") if b else "", "title_sim": b[0]["title"] if b else None,
                             "journal_sim": b[0]["journal"] if b else None}
-            reg = vr.cr_journal_registry(ref["journal"]) if ref.get("journal") else None
-            per["registry"] = reg[0] if reg else None
             row["per_source"] = per
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
             f.flush()

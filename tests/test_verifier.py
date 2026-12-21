@@ -952,6 +952,18 @@ def test_v310_fixes():
     finally:
         vr.http_get_json = real
 
+    # volume, pages, first author and wording are compared as well
+    rec = {"title": "Monitoring of long bridges with fibre sensors", "families": ["ito", "kato"], "volume": "21",
+           "page": "1273-1296", "authors_full": ["Ito, K.", "Kato, R."], "container": "Eng. Struct."}
+    base = dict(title=rec["title"], authors="Ito, K.; Kato, R.", year=2020, volume="21", pages="1273-96")
+    for name, change, word in (("none", {}, ""), ("volume", {"volume": "12"}, "volume"),
+                               ("pages", {"pages": "1373-1396"}, "pages"), ("start page only", {"pages": "1273"}, ""),
+                               ("first author", {"authors": "Smith, J.; Kato, R."}, "first author"),
+                               ("title", {"title": "Monitoring of short tunnels with fibre sensors"}, "title")):
+        ref = _ref(**dict(base, **change))
+        got = vr.field_differences(ref, rec, vr.match_scores(ref, rec))
+        check("310 field differences: " + name, (len(got) == 1 and word in got[0]) if word else got == [], str(got))
+
     # printed entries
     import run_audit as ra
     for name, text, want in (

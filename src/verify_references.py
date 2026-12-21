@@ -1092,6 +1092,46 @@ def _accept_raw_match(res, ref, meta, agg):
     res["verdict"], res["severity"] = "NO_DOI_SUGGESTED", "WARN"
 
 
+TITLE_EXACT = 0.93    # below this a matched title is reported as worded differently
+
+
+def _norm_pages(v):
+    v = re.sub(r"[\s.]", "", str(v or "").lower()).replace("\u2013", "-").replace("\u2014", "-")
+    return re.sub(r"^(pp?|article|art|e-?locator)", "", v)
+
+
+def _pages_differ(cited, found):
+    """True only for a real conflict: '1273-96' equals '1273-1296', and a start page alone
+    or an article number on one side only is not a conflict."""
+    a, b = _norm_pages(cited), _norm_pages(found)
+    if not a or not b or a == b:
+        return False
+    if ("-" in a) != ("-" in b):
+        return a.split("-")[0] != b.split("-")[0] and "-" in b
+    (a1, _, a2), (b1, _, b2) = a.partition("-"), b.partition("-")
+    return a1 != b1 or not (a2.endswith(b2) or b2.endswith(a2))
+
+
+def field_differences(ref, meta, sc):
+    """Differences in fields that do not decide the verdict (v3.1.0).  They were silently
+    corrected or silently ignored before; now each one is reported."""
+    out = []
+    if ref.get("title") and sc["title"] < TITLE_EXACT:
+        out.append("title is worded differently on the record: '%s'" % (meta.get("title") or "")[:160])
+    fams, mf = cited_families(ref.get("authors")), meta.get("families") or []
+    lead = re.split(r";| & | and ", str(ref.get("authors") or ""))[0]       # skip institutional authors
+    if len(fams) > 1 and mf and len(lead.split()) <= 5 and not any(fams[0] == x or (len(fams[0]) >= 4 and (fams[0] in x or x in fams[0]))
+                                        for x in mf if x):
+        out.append("first author '%s' is not among the authors on the record (%s)"
+                   % (fams[0], ", ".join((meta.get("authors_full") or [])[:3])))
+    cv, mv = (re.sub(r"\D", "", str(x or "")) for x in (ref.get("volume"), meta.get("volume")))
+    if cv and mv and cv != mv:
+        out.append("volume differs: cited %s vs %s" % (ref["volume"], meta["volume"]))
+    if _pages_differ(ref.get("pages"), meta.get("page")):
+        out.append("pages differ: cited %s vs %s" % (ref["pages"], meta["page"]))
+    return ["[WARN] FIELD_DIFFERS: " + x for x in out]
+
+
 def _venue_note(res, ref, meta):
     res["issues"].append("[WARN] VENUE_UNCONFIRMED: the work exists, but the record found is a preprint or "
                          "repository copy ('%s'); it neither confirms nor contradicts the cited '%s' -- "
@@ -1191,7 +1231,10 @@ def _check_reference(ref, online=True):
             year_ok = sc["year_diff"] is None or sc["year_diff"] <= 1
             journal_given = bool(ref.get("journal"))
 
-            if (not title_given) or sc["title"] >= TITLE_STRONG:
+            # the DOI, first author, journal and year agree: a misquoted title, not another work
+            misquoted = (TITLE_WEAK <= sc["title"] < TITLE_STRONG and sc["first_author"] and year_ok
+                         and journal_given and sc["journal"] >= JOURNAL_OK)
+            if (not title_given) or sc["title"] >= TITLE_STRONG or misquoted:
                 _attach_correction(res, ref, meta)
                 if title_given and _author_disjoint(ref, meta):
                     res["issues"].append(
@@ -1226,11 +1269,15 @@ def _check_reference(ref, online=True):
                                          % (ref["journal"], meta["container"], extra))
                     res["verdict"], res["severity"] = "JOURNAL_MISMATCH", "ERROR"
                     return res
+                diffs = field_differences(ref, meta, sc)
+                res["issues"] += diffs
                 if journal_given and sc["journal"] < JOURNAL_OK:
                     res["issues"].append("[WARN] journal name only loosely matches '%s' -- check abbreviation"
                                          % meta["container"])
                     res["verdict"] = "VERIFIED_WARN"
                 elif not authors_ok or (sc["year_diff"] or 0) > 1:
+                    res["verdict"] = "VERIFIED_WARN"
+                elif diffs and journal_given and title_given:
                     res["verdict"] = "VERIFIED_WARN"
                 elif not journal_given or not title_given:
                     res["verdict"] = "VERIFIED_WARN"
@@ -1369,6 +1416,8 @@ def _check_reference(ref, online=True):
             return res
         if sc["year_diff"] is not None and sc["year_diff"] > 1:
             res["issues"].append("[WARN] year differs: cited %s vs %s" % (ref.get("year"), cmeta["year"]))
+        if not is_repository_copy(cmeta):
+            res["issues"] += field_differences(ref, cmeta, sc)
         if bad_syntax:
             res["issues"].append("[FIX] malformed DOI; the work exists -> use DOI %s" % cmeta["doi"])
             res["verdict"], res["severity"] = "BAD_DOI_SYNTAX", "ERROR"
