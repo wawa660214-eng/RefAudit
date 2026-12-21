@@ -229,17 +229,17 @@ def split_sections(blocks):
 # ════════════════════════════════════════════════════════════════════════════
 YEARPAT = r"(?:1[6-9]\d\d|20\d\d)[a-z]?"
 PARTICLE = r"(?:(?:van|von|de|der|den|da|di|du|la|le|del|dos|ter|ten|op|al|el|bin|ibn)\s+)"
-NAME = PARTICLE + r"*[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+(?:\s[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+)?"
-APA_AUTHOR = re.compile(r"(" + NAME + r"),\s+((?:[A-Z][a-z]?\.(?:\s?-?\s?[A-Z][a-z]?\.)*\s?)+)")
+NAME = PARTICLE + r"*[A-ZÀ-ÖØ-ÞĀ-ſΑ-ΩЀ-ЯҐ][\w’'\-]+(?:\s[A-ZÀ-ÖØ-ÞĀ-ſΑ-ΩЀ-ЯҐ][\w’'\-]+)?"
+APA_AUTHOR = re.compile(r"(" + NAME + r"),\s+((?:[A-ZΑ-ΩЀ-ЯҐ][a-zа-џґ]?\.(?:\s?-?\s?[A-ZΑ-ΩЀ-ЯҐ][a-zа-џґ]?\.)*\s?)+)")
 
 
 def clean_it(s):
     return s.replace(I0, "").replace(I1, "")
 
 
-GIVEN = r"[A-ZÀ-ÖØ-ÞĀ-ſ][a-zß-öø-ÿĀ-ſ’'\-]+[\w’'\-]*"
-_INVERTED = re.compile(r"^(?P<fam>" + PARTICLE + r"*[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+(?:\s(?![A-Z]{1,3}\b)[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+)?),\s+"
-                       r"(?P<giv>" + GIVEN + r"(?:\s+(?:" + GIVEN + r"|[A-Z]\.))*)(?=\s*(?:,|;|&|$|\(|\band\b|\by\b|\be\b|\bet\b|\bund\b))")
+GIVEN = r"[A-ZÀ-ÖØ-ÞĀ-ſΑ-ΩЀ-ЯҐ][a-zß-öø-ÿĀ-ſα-ωа-џґ’'\-]+[\w’'\-]*"
+_INVERTED = re.compile(r"^(?P<fam>" + PARTICLE + r"*[A-ZÀ-ÖØ-ÞĀ-ſΑ-ΩЀ-ЯҐ][\w’'\-]+(?:\s(?![A-ZΑ-ΩЀ-ЯҐ]{1,3}\b)[A-ZÀ-ÖØ-ÞĀ-ſΑ-ΩЀ-ЯҐ][\w’'\-]+)?),\s+"
+                       r"(?P<giv>" + GIVEN + r"(?:\s+(?:" + GIVEN + r"|[A-ZΑ-ΩЀ-ЯҐ]\.))*)(?=\s*(?:,|;|&|$|\(|\band\b|\by\b|\be\b|\bet\b|\bund\b))")
 
 
 def parse_full_names(au):
@@ -268,8 +268,8 @@ def parse_full_names(au):
 def parse_authors(au):
     au = clean_it(au).strip()
     au = re.split(r",?\s*\bet\.? ?al\b", au)[0].strip() or au                # what follows "et al." names nobody
-    if re.match(r"^(?:[A-Z]\.[\s\-]?)+\s*[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+", au):      # "H. J. Kharat, K. P. Kakde, and ..." (v3.1.2)
-        given_first = re.findall(r"((?:[A-Z]\.[\s\-]?)+)\s*(" + PARTICLE + r"*[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+)", au.split(":")[0])
+    if re.match(r"^(?:[A-ZΑ-ΩЀ-ЯҐ]\.[\s\-]?)+\s*[A-ZÀ-ÖØ-ÞĀ-ſΑ-ΩЀ-ЯҐ][\w’'\-]+", au):      # "H. J. Kharat, K. P. Kakde, and ..." (v3.1.2)
+        given_first = re.findall(r"((?:[A-ZΑ-ΩЀ-ЯҐ]\.[\s\-]?)+)\s*(" + PARTICLE + r"*[A-ZÀ-ÖØ-ÞĀ-ſΑ-ΩЀ-ЯҐ][\w’'\-]+)", au.split(":")[0])
         return [f for _, f in given_first], "; ".join("%s, %s" % (f, g.strip()) for g, f in given_first)
     names = parse_full_names(au)
     if names:
@@ -281,9 +281,9 @@ def parse_authors(au):
         fams = [p[0].strip() for p in pairs]
         return fams, "; ".join("%s, %s" % (p[0].strip(), p[1].strip()) for p in pairs)
     # Vancouver "Smith JA, Lee K" / Harvard "Smith, J. and Lee, K."
-    van = re.findall(r"(" + NAME + r")\s+([A-Z](?:-?[A-Z]){0,2})(?:,|\.?$)", au)
+    van = re.findall(r"(" + NAME + r")\s+([A-ZΑ-ΩЀ-ЯҐ](?:-?[A-ZΑ-ΩЀ-ЯҐ]){0,2})(?:,|\.?$)", au)
     # "Smith J.A., Lee K. and Diaz-Cabot G." (v3.1.1)
-    dotted = re.findall(r"(" + NAME + r")\s+((?:[A-Z]\.[\s\-]?)+)(?=\s*(?:,|;|and\b|&|$))", au)
+    dotted = re.findall(r"(" + NAME + r")\s+((?:[A-ZΑ-ΩЀ-ЯҐ]\.[\s\-]?)+)(?=\s*(?:,|;|and\b|&|$))", au)
     if len(dotted) > len(van):
         van = [(f, i.strip()) for f, i in dotted]
     if van:
@@ -292,11 +292,11 @@ def parse_authors(au):
     return [au], au                          # group / institutional author
 
 
-_JVP = re.compile(r"^(?P<jour>[A-Z][^\d]*?),?\s+(?P<vol>\d+)\s*(?:\((?P<iss>[^)]+)\))?\s*"
+_JVP = re.compile(r"^(?P<jour>[A-ZΑ-ΩЀ-ЯҐ][^\d]*?),?\s+(?P<vol>\d+)\s*(?:\((?P<iss>[^)]+)\))?\s*"
                   r"(?:[,:]\s*(?:Article\s+|e-?locator\s+)?(?P<pg>[A-Za-z]?\d[\w]*(?:\s*[–\-]\s*[A-Za-z]?\d[\w]*)?))?"
                   r"\s*\.?\s*$")
 # "Journal, vol.37, No.10, pp.1434-1452" (v3.1.1)
-_JVP_LABELED = re.compile(r"^(?P<jour>[A-Z][^\d]*?)[,.]*\s+[Vv]ol\.?\s*(?P<vol>\d+)\s*(?:,?\s*(?:No|no|Iss|iss)\.?\s*(?P<iss>[\w\-–/]+))?"
+_JVP_LABELED = re.compile(r"^(?P<jour>[A-ZΑ-ΩЀ-ЯҐ][^\d]*?)[,.]*\s+[Vv]ol\.?\s*(?P<vol>\d+)\s*(?:,?\s*(?:No|no|Iss|iss)\.?\s*(?P<iss>[\w\-–/]+))?"
                           r"\s*(?:,?\s*[Pp]p?[.:]?\s*(?P<pg>[A-Za-z]?\d[\w]*(?:\s*[–\-]\s*[A-Za-z]?\d[\w]*)?))?\s*\.?\s*$")
 
 
@@ -309,7 +309,7 @@ def _sentence_inside(jour):
     words = jour.split()
     if len(words) >= 3 and sum(w.endswith(".") for w in words) >= 0.6 * len(words):
         return False
-    return bool(re.search(r"[a-z]{5,}[.?!]\s", jour))
+    return bool(re.search(r"[a-zа-џґ]{5,}[.?!]\s", jour))
 
 
 def split_title_journal(pr):
@@ -322,7 +322,7 @@ def split_title_journal(pr):
     whose journal part holds no full word ending a sentence is chosen."""
     pr = pr.strip()
     best = None
-    for m in re.finditer(r"[.?!](?=\s+[A-Z])", pr):
+    for m in re.finditer(r"[.?!](?=\s+[A-ZΑ-ΩЀ-ЯҐ])", pr):
         title, tail = pr[:m.end()], pr[m.end():].strip()
         j = _JVP_LABELED.match(tail) or _JVP.match(tail)
         if not j:
@@ -345,7 +345,7 @@ def split_title_journal(pr):
 _VAN_ART = re.compile(r"^(?P<au>[^.]+)\.\s+(?P<mid>.+?)\.?\s*(?P<yr>" + YEARPAT + r")[^;]{0,12};\s*"
                       r"(?P<vol>\d+)(?:\s*Suppl\.?\s*\w*)?\s*(?:\((?P<iss>[^)]+)\))?\s*:\s*(?P<pg>[\w\-–]+)")
 _VAN_BOOK = re.compile(r"^(?P<au>[^.]+)\.\s+(?P<title>.+?)\.\s+(?:(?:\d+\w\w|[Rr]ev\w*)\s+ed\.?\s+)?"
-                       r"(?P<city>[A-Z][^.:;\d]{2,40}):\s*(?P<pub>[^;:]{2,80});\s*(?P<yr>" + YEARPAT + r")\b")
+                       r"(?P<city>[A-ZΑ-ΩЀ-ЯҐ][^.:;\d]{2,40}):\s*(?P<pub>[^;:]{2,80});\s*(?P<yr>" + YEARPAT + r")\b")
 
 
 def parse_vancouver(s):
@@ -353,9 +353,9 @@ def parse_vancouver(s):
     v = _VAN_ART.match(s)
     if v:
         mid = v.group("mid")
-        for b in re.finditer(r"[.?!]\s+(?=[A-Z])", mid):
+        for b in re.finditer(r"[.?!]\s+(?=[A-ZΑ-ΩЀ-ЯҐ])", mid):
             jour = mid[b.end():].strip()
-            if re.search(r"[a-z]{5,}[.?!]\s", jour):
+            if re.search(r"[a-zа-џґ]{5,}[.?!]\s", jour):
                 continue                  # a sentence ends inside: the title continues
             return {"au": v.group("au"), "title": mid[:b.end()].strip().rstrip("."), "journal": jour.rstrip("."),
                     "year": v.group("yr")[:4], "volume": v.group("vol"), "issue": v.group("iss") or "",
@@ -376,7 +376,7 @@ _SPR = re.compile(r"^(?P<au>[^:]{3,300}?\.):\s+(?P<rest>.+?)\s*\((?P<yr>" + YEAR
 
 def parse_springer(s):
     m = _SPR.match(s)
-    if not m or not re.search(r",\s*[A-Z]\.", m.group("au")):
+    if not m or not re.search(r",\s*[A-ZΑ-ΩЀ-ЯҐ]\.", m.group("au")):
         return None
     out = {"au": m.group("au"), "year": m.group("yr")[:4], "type": "other"}
     p = split_title_journal(m.group("rest"))
@@ -387,6 +387,20 @@ def parse_springer(s):
         t = re.match(r"^(.+?[.?!])\s", m.group("rest") + " ")
         out["title"] = (t.group(1) if t else m.group("rest")).rstrip(".")
     return out
+
+
+# "S. Kirkpatrick, C.D. Gelatt, M.P. Vecchi, Science 220, 671 (1983)"  (physics, chemistry; no title) (v3.2.0)
+_UNTITLED = re.compile(r"^(?P<au>(?:[A-Z]\.[\s\-]?){1,4}[^\d]{2,400}?),\s+(?P<jour>[A-Z][A-Za-z.]*(?:\s+[A-Za-z&.]+){0,6}?),?\s+(?P<vol>\d{1,4})\s*(?:\((?P<iss>\d[\w\-–/]*)\))?,\s*"
+                       r"(?P<pg>[A-Za-z]?\d[\w\-–]*)\s*\((?P<yr>" + YEARPAT + r")\)\s*\.?$")
+
+
+def parse_untitled(s):
+    m = _UNTITLED.match(s)
+    if not m or re.search(r"[“”\"]|[a-z]{4,}\s+[a-z]{4,}\s+[a-z]{4,}", m.group("au")):
+        return None
+    au = re.sub(r"\((?:[^)]*)\)", "", m.group("au"))
+    return {"au": au, "journal": m.group("jour").strip(), "volume": m.group("vol"), "issue": m.group("iss") or "",
+            "pages": m.group("pg"), "year": m.group("yr")[:4], "type": "journal"}
 
 
 def parse_entry(raw_it, position):
@@ -407,7 +421,13 @@ def parse_entry(raw_it, position):
            "families": [], "n_authors": 0, "parse": ""}
     body = re.sub(r"\s*(?:https?://(?:dx\.)?doi\.org/|doi:\s*)\S+\s*$", "", s, flags=re.I)
     body = re.sub(r"\s*https?://\S+\s*$", "", body)
+    body = re.sub(r"\s*(?:Available (?:at|from|online)|Retrieved from|Accessed(?: on)?|Last accessed)\b:?.*$", "", body, flags=re.I) or body  # v3.2.0
 
+    v = parse_untitled(clean_it(body))
+    if v:
+        fams, au = parse_authors(v.pop("au"))
+        rec.update(authors=au, families=fams, n_authors=len(fams), parse="untitled", **v)
+        return rec
     v = parse_springer(clean_it(body))
     if v:
         fams, au = parse_authors(v.pop("au"))
@@ -437,7 +457,7 @@ def parse_entry(raw_it, position):
     # Harvard with a quoted title:  “Title”, Journal, Vol. 12 No. 3, pp. 45-67.
     q = re.match(r"^[“\"‘'](?P<title>.{8,}?)[,.]?[”\"’'][,.]?\s+(?P<more>.+)$", clean_it(rest))
     if q:
-        w = re.match(r"^(?P<jour>[A-Z][^\d]*?),?\s+(?:Vol\.?\s*)?(?P<vol>\d+)[,\s]*(?:(?:No|Iss|Issue)\.?\s*"
+        w = re.match(r"^(?P<jour>[A-ZΑ-ΩЀ-ЯҐ][^\d]*?),?\s+(?:Vol\.?\s*)?(?P<vol>\d+)[,\s]*(?:(?:No|Iss|Issue)\.?\s*"
                      r"(?P<iss>[\d\-–/]+)|\((?P<iss2>[^)]+)\))?[,:\s]*(?:pp?\.?\s*)?(?P<pg>\w?\d[\w\-–]*)?",
                      q.group("more"))
         rec.update(title=q.group("title").strip(), type="other", publisher=q.group("more").strip(" ."))
@@ -473,8 +493,13 @@ def parse_entry(raw_it, position):
                    edition=b.group("ed") or "")
         return rec
     # plain text (no italics):  Title. Journal, 12(3), 45–67.   /   Journal 12 (3): 45–67.
-    pr = re.sub(r"\.\s*[–—]\s*(?=[A-Z])|\.\s+-\s+(?=[A-Z])", ". ", clean_it(rest))   # "Title. - Journal"
+    pr = re.sub(r"\.\s*[–—]\s*(?=[A-ZΑ-ΩЀ-ЯҐ])|\.\s+-\s+(?=[A-ZΑ-ΩЀ-ЯҐ])", ". ", clean_it(rest))   # "Title. - Journal"
     pr = re.sub(r"\b(Vol|Part|Pt)\.\s+(?=[IVXL]+\b|\d)", r"\1 ", pr)                     # "Vol. III" ends no sentence
+    nt = re.match(r"^(?P<jour>[A-Z][A-Za-z.]*(?:\s+[A-Za-z&.]+){0,6}?),?\s+(?P<vol>\d{1,4})\s*(?:\((?P<iss>[\w\-–/]+)\))?\s*[:,]\s*(?P<pg>[A-Za-z]?\d[\w\-–]*)\s*\.?$", pr.strip())
+    if nt and not _sentence_inside(nt.group("jour")) and sum(len(w.strip(".")) for w in nt.group("jour").split()) / len(nt.group("jour").split()) <= 6:       # v3.2.0
+        rec.update(journal=nt.group("jour").strip(), volume=nt.group("vol"), issue=nt.group("iss") or "",
+                   pages=nt.group("pg"), type="journal", parse=style + "-untitled")
+        return rec
     p = split_title_journal(pr)
     if p:
         rec.update(title=p.group("title").rstrip("."), journal=p.group("jour").strip(), volume=p.group("vol"),

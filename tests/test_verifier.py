@@ -1109,6 +1109,63 @@ def test_v312_fixes():
     check("312 initials beside a group author", vr._author_disjoint({"authors": "Michael Zhang; Jennifer Liu; Robert Chen"}, rec))
 
 
+def test_v320_fixes():
+    """Repairs made after the third set of printed references (31 false alarms in 240)."""
+    import refinput
+    import run_audit
+    import sources
+    g = lambda x: refinput.parse_text(x)[0]
+    # letters outside a-z were deleted before two titles were compared
+    uk = "Європейські стандарти забезпечення якості вищої освіти"
+    check("320 a Cyrillic title equals itself", vr.title_similarity(uk, uk) == 1.0 and len(vr.norm_text(uk)) > 40, vr.norm_text(uk))
+    check("320 two Cyrillic titles differ", vr.title_similarity(uk, "Історія української літератури двадцятого століття") < vr.TITLE_WEAK)
+    check("320 a Chinese title keeps its characters", vr.norm_text("濕地環境教育") == "濕地環境教育" and vr.text_length("濕地環境教育") == 18)
+    check("320 letters without decomposition", vr.norm_text("Yıldız Øster Łódź Straße") == "yildiz oster lodz strasse", vr.norm_text("Yıldız Øster Łódź Straße"))
+    check("320 the query keeps the original script", vr.query_text(uk).startswith("європейські") and vr.query_text("β-carotene and vision").strip() == "carotene and vision",
+          vr.query_text("β-carotene and vision"))
+    check("320 Cyrillic author list", vr.cited_families("Луговий, В.І., Регейло, І.Ю.") == ["luhovyi", "reheilo"], str(vr.cited_families("Луговий, В.І., Регейло, І.Ю.")))
+    check("320 romanizations agree", vr._loose("lokshyna") == vr._loose("lokshina"))
+    check("320 family name printed first", vr.cited_families("Thomson, Elizabeth; McDonald, Elaine") == ["thomson", "mcdonald"])
+    # languages
+    check("320 language of a title", vr.not_english(uk) and vr.not_english("La escritura de la historia") and not vr.not_english("The writing of history")
+          and not vr.not_english("Nature"))
+    check("320 title with its translation", vr.split_translation("Yevropa osvity [The Europe of education]") == ["Yevropa osvity", "The Europe of education"]
+          and vr.split_translation("A title [sic]") == ["A title [sic]"])
+    # titles
+    check("320 a fragment is no short form", vr.title_similarity("Nature and Function", "Nature and functions of autoantibodies in health") < vr.TITLE_STRONG)
+    check("320 a missing subtitle still is", vr.title_similarity("The structure of scientific revolutions", "The structure of scientific revolutions: fiftieth anniversary edition") >= vr.TITLE_STRONG)
+    check("320 leading words abbreviated", vr.journal_similarity("Transp Res Rec", "Transportation Research Record: Journal of the Transportation Research Board") >= vr.JOURNAL_OK)
+    # sources that cannot contradict a venue
+    check("320 repository by source type", vr.is_repository_copy({"container": "AVESIS", "source_type": "repository"})
+          and not vr.is_repository_copy({"container": "Ecology", "source_type": "journal"}))
+    check("320 proceedings series", vr.venue_unconfirmed({"journal": "International Conference on Applied Physics"}, {"container": "Journal of Physics: Conference Series"}))
+    # books
+    book = {"title": "Microwave molecular spectra and the structure of small molecules", "authors": "Gordy, W.; Cook, R.L.", "type": "other", "venue_is_publisher": True, "journal": "Wiley, New York"}
+    check("320 books share titles", vr.weak_author_evidence(book, {"families": ["smith"], "doi": "10.1/y", "container": "J"})
+          and not vr.weak_author_evidence(dict(book, doi="10.1/x"), {"families": ["smith"], "doi": "10.1/y", "container": "J"}))
+    # template text in the author field
+    check("320 placeholder authors", vr.placeholder_authors("Jane Doe; John Doe") and vr.placeholder_authors("Firstname Lastname and Another Author")
+          and not vr.placeholder_authors("Doe, J.; Smith, A. et al."))
+    # when silence is weak evidence, and when it is not
+    silent = {"title": "Vplyv temperatury na vlastyvosti", "journal": "Naukovi zapysky", "year": "2015"}
+    check("320 silence on an unregistered foreign journal", bool(vr.coverage_gap(silent, 0.1)) and not vr.coverage_gap(silent, 1.0))
+    check("320 silence on an English article", not vr.coverage_gap({"title": "Deep learning for wetlands", "journal": "Journal of Wetland AI", "year": "2021"}, 0.1))
+    # entries printed without a title
+    e = g("S. Kirkpatrick, C.D. Gelatt, M.P. Vecchi, Science 220, 671 (1983).")
+    check("320 physics style without title", (e["journal"], e["volume"], e["pages"], e["year"], e.get("title") or "") == ("Science", "220", "671", "1983", ""), str(e))
+    rec = {"title": "Optimization by simulated annealing", "families": ["kirkpatrick", "gelatt", "vecchi"], "container": "Science", "containers": ["Science"],
+           "volume": "220", "page": "671-680", "year": 1983, "doi": "10.1126/science.220.4598.671"}
+    keep = sources.crossref_search
+    try:
+        sources.crossref_search = lambda *a, **k: ("ok", [rec])
+        check("320 found by its coordinates", (vr.coordinate_search(e)[1] or {}).get("doi") == rec["doi"])
+        check("320 not with another first page", vr.coordinate_search(dict(e, pages="672"))[1] is None)
+        check("320 not with another first author", vr.coordinate_search(dict(e, authors="Smith, A."))[1] is None)
+    finally:
+        sources.crossref_search = keep
+    check("320 access notes are no title", "Available" not in str(g("Petrenko, O. (2012). Quality of education. Osvita, 4(2), 11-19. Available at: http://x.org/a").get("pages")))
+
+
 def main():
     args = vr.fix_argv(sys.argv[1:])
     live = "--live" in args
@@ -1126,6 +1183,7 @@ def main():
     test_v310_fixes()
     test_v311_fixes()
     test_v312_fixes()
+    test_v320_fixes()
     if live:
         test_live()
     total = PASS + FAIL

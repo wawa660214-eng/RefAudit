@@ -63,6 +63,8 @@ def _family_from_display(name):
     if not name:
         return ""
     s = vr.strip_accents(str(name)).strip()
+    if re.search(r"[\u3040-\u9fff\uac00-\ud7af]", s):        # a Chinese, Japanese or Korean name in its own script
+        return re.sub(r"[\s,]", "", s).lower()
     if "," in s:
         s = s.split(",")[0]
         toks = re.findall(r"[A-Za-z][A-Za-z'\-]+", s)
@@ -155,6 +157,9 @@ def openalex_extract(w):
         "publisher": src.get("host_organization_name") or "",
         "authors_full": full,
         "source": "openalex",
+        "romanized": any(vr._NON_LATIN_RE.search(str((a.get("author") or {}).get("display_name") or "") + str(a.get("raw_author_name") or ""))
+                         for a in w.get("authorships") or []),
+        "source_type": src.get("type") or "",
         "openalex_id": w.get("id") or "",
     }
 
@@ -191,8 +196,8 @@ def _key_words(norm_title, n=4):
 def openalex_search(title, first_author=None, rows=5):
     """Title search through the `title.search` filter (a list request)."""
     vr = _vr()
-    t = vr.norm_text(title)[:200]
-    if len(t) < 8:
+    t = vr.query_text(title)[:200]
+    if vr.text_length(title) < 8:
         return "ok", []
     flt = "title.search:" + _q(t)
     url = _oa_url("/works?per-page=%d&filter=%s&select=%s" % (rows, flt, _OA_SELECT))

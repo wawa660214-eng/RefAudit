@@ -72,7 +72,7 @@ try:
 except ImportError:  # offline mode still works
     requests = None
 
-__version__ = "3.1.2"
+__version__ = "3.2.0"
 
 CROSSREF = "https://api.crossref.org"
 HANDLE_API = "https://doi.org/api/handles"
@@ -107,7 +107,7 @@ MIN_YEAR = 1800
 ERROR_VERDICTS = {
     "RETRACTED", "DOI_NOT_FOUND", "DOI_MISMATCH", "JOURNAL_MISMATCH",
     "NOT_FOUND_ANYWHERE", "LIKELY_FABRICATED", "AUTHOR_MISMATCH",
-    "GHOST", "BAD_DOI_SYNTAX", "OFFLINE_FAIL", "IMPLAUSIBLE_YEAR",
+    "GHOST", "BAD_DOI_SYNTAX", "OFFLINE_FAIL", "IMPLAUSIBLE_YEAR", "PLACEHOLDER_AUTHORS",
 }
 CHIMERA_TITLE = 0.90  # title this close but zero author overlap => chimeric reference
 HINT_MIN = 0.50       # closest real work reported as a hint (never as a fix)
@@ -132,7 +132,21 @@ IRREGULAR_ABBREV = {
 }
 
 
+# Letters that Unicode does not decompose, and the romanization of Cyrillic and Greek (v3.2.0).
+# Until v3.1.2 every letter outside a-z was dropped before two titles were compared, so the
+# title of a Ukrainian article did not match itself and a Turkish dotless i hid an author.
+_FOLD = {"ł": "l", "ø": "o", "đ": "d", "ð": "d", "þ": "th", "ß": "ss", "æ": "ae", "œ": "oe", "ı": "i", "ħ": "h", "ŋ": "n", "ə": "a",
+         "ʼ": "", "ь": "", "ъ": "", "’": "’"}
+_FOLD.update(zip("абвгґдеєжзиіїйклмнопрстуфхцчшщюяёыэ",
+                 "a b v h g d e ie zh z y i i i k l m n o p r s t u f kh ts ch sh shch iu ia e y e".split()))
+_FOLD.update(zip("αβγδεζηθικλμνξοπρσςτυφχψω", "a v g d e z i th i k l m n x o p r s s t y f ch ps o".split()))
+_FOLD.update({k.upper(): v[:1].upper() + v[1:] for k, v in list(_FOLD.items()) if k.upper() != k and len(k.upper()) == 1})
+_FOLD_TABLE = str.maketrans(_FOLD)
+_NON_LATIN_RE = re.compile(r"[\u0370-\u03ff\u0400-\u052f\u0530-\u0eff\u1100-\u11ff\u3040-\u9fff\uac00-\ud7af]")
+
+
 def strip_accents(s):
+    s = unicodedata.normalize("NFC", s).translate(_FOLD_TABLE)
     return "".join(c for c in unicodedata.normalize("NFKD", s)
                    if not unicodedata.combining(c))
 
@@ -146,8 +160,57 @@ def norm_text(s):
     s = strip_accents(s).lower()
     s = s.replace("&", " and ")
     s = re.sub(r"[\-–—_/]", " ", s)
-    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    s = re.sub(r"[^a-z0-9 ]", _keep_letter, s)
     return _WS_RE.sub(" ", s).strip()
+
+
+def _keep_letter(m):
+    """Chinese, Japanese, Korean, Arabic ... letters stay; punctuation and symbols become spaces."""
+    return m.group(0) if _NON_LATIN_RE.match(m.group(0)) and m.group(0).isalnum() else " "
+
+
+def text_length(s):
+    """Length of a normalised title; one ideograph carries about as much as three letters."""
+    n = norm_text(s)
+    return len(n) + 2 * len(re.findall(r"[\u3040-\u9fff\uac00-\ud7af]", n))
+
+
+def query_text(s):
+    """A title as a search term, in its own script: an index holds the Cyrillic title, not our romanization."""
+    s = str(s or "")
+    if len(_NON_LATIN_RE.findall(s)) <= 0.3 * len(re.findall(r"[^\W\d_]", s)):
+        return norm_text(_NON_LATIN_RE.sub(" ", s))          # Greek letters in a formula
+    s = html.unescape(_TAG_RE.sub(" ", str(s))).lower()
+    return _WS_RE.sub(" ", "".join(c if c.isalnum() or c in "’'ʼ" else " " for c in s)).strip()
+
+
+# --- language of a title or journal name (v3.2.0) ---------------------------------------------
+_EN = set("of the and for with from by on an to is are at its their how what between among using through under into within "
+          "journal research review studies science sciences letters international society annual transactions".split())
+_FOREIGN = set("""de la las los el del en y e da do dos das em um uma di della delle degli il lo le les des du et une un pour sur dans aux
+der die das und fur von zur zum im ein eine auf ve ile icin bir uzerine w i z na do dla ze pri o ob od po s v ta u za pro yak shcho
+och av för den det til og med dan yang untuk dalam pada terhadap van het een voor revista boletin cuadernos anales rivista zeitschrift
+jurnal dergisi vestnik visnyk zhurnal roczniki zeszyty naukowe naukovi zapysky trudy cahiers annales tidskrift problemy""".split())
+
+
+def not_english(s):
+    """True when a title or journal name is evidently not English: another script, or function
+    words of another language and none of English.  Doubtful cases count as English."""
+    s = str(s or "")
+    if len(_NON_LATIN_RE.findall(s)) > 0.3 * max(1, len(re.findall(r"\w", s))):
+        return True
+    words = re.sub(r"\[[^\]]*\]", " ", s)               # "Original title [English translation]"
+    toks = norm_text(words).split()
+    foreign = [t for t in toks if t in _FOREIGN]
+    if any(t in _EN for t in toks):
+        return False
+    return len(set(foreign)) >= 1 and (len(foreign) >= 2 or len(toks) <= 8 or bool(re.search(r"[^\x00-\x7f‘’“”–—]", words))) \
+        or words != s and len(toks) >= 3
+
+
+def languages_differ(a, b):
+    """One name is English and the other is not, so their wording cannot be compared."""
+    return bool(norm_text(a)) and bool(norm_text(b)) and not_english(a) != not_english(b)
 
 
 def tokens(s):
@@ -201,8 +264,14 @@ def title_similarity(a, b):
     if not na or not nb:
         return 0.0
     base = max(seq_ratio(na, nb), jaccard(na.split(), nb.split()))
-    # containment: one is a truncation / subtitle-less form of the other
-    if len(na) >= 15 and len(nb) >= 15 and (na in nb or nb in na):
+    # containment: one is a truncation / subtitle-less form of the other.  'Nature and function' is
+    # no short form of 'Nature and functions of autoantibodies' (v3.2.0: whole words, four at least)
+    shrt = min(na, nb, key=len)
+    if len(na) >= 15 and len(nb) >= 15 and (na in nb or nb in na) \
+            and (len(shrt) >= 25 or (" %s " % shrt in " %s " % max(na, nb, key=len) and len(shrt.split()) >= 2 and (na.startswith(nb) or nb.startswith(na)))):
+        base = max(base, 0.96)
+    ca, cb = na.replace(" ", ""), nb.replace(" ", "")
+    if min(len(ca), len(cb)) >= 25 and (ca in cb or cb in ca):         # formulas are spaced differently
         base = max(base, 0.96)
     return round(base, 3)
 
@@ -279,8 +348,8 @@ UNREGISTERED_VENUE_RE = re.compile(r"\b(usenix|osdi|nsdi|soups|hotos|hotcloud|ho
 def is_repository_copy(meta):
     """The matched record is a preprint or a repository copy, so its 'container' cannot
     confirm or contradict the journal or conference that the reference names (v3.1.0)."""
-    if (meta.get("type") or "").lower() in ("posted-content", "preprint"):
-        return True
+    if (meta.get("type") or "").lower() in ("posted-content", "preprint") or meta.get("source_type") == "repository":
+        return True                       # OpenAlex says what kind of source it is (v3.2.0)
     names = [norm_text(c) for c in (meta.get("containers") or [meta.get("container")]) if c]
     return bool(names) and all(REPOSITORY_RE.match(n) for n in names)
 
@@ -289,8 +358,20 @@ def venue_unconfirmed(ref, meta):
     j = norm_text(ref.get("journal") or "")
     if not j or repository_cited(ref, meta):
         return False
-    # a record that names no venue at all cannot contradict one either (v3.1.1)
-    return is_repository_copy(meta) or not norm_text(meta.get("container") or "")
+    # a record that names no venue at all cannot contradict one either (v3.1.1); nor can an English
+    # journal title contradict the same journal cited in its own language, or a proceedings
+    # series the conference it serves (v3.2.0)
+    c = meta.get("container") or ""
+    if not is_repository_copy(meta) and languages_differ(ref.get("journal"), c):
+        reg = cr_journal_registry(ref["journal"])
+        return reg is None or reg[0] < REGISTRY_MIN       # a registered journal has its own records
+    return is_repository_copy(meta) or not norm_text(c) \
+        or bool(CONFERENCE_RE.search(j) and SERIES_RE.search(norm_text(c)))
+
+
+CONFERENCE_RE = re.compile(r"\b(conference|symposium|congress|workshop|meeting|colloquium)\b")
+SERIES_RE = re.compile(r"\b(conference series|web of conferences|lecture notes|procedia|aip conference proceedings|communications in computer|"
+                       r"advances in intelligent systems|ifac|studies in computational)\b")
 
 
 def unknown_acronym(ref, registry=None):
@@ -325,6 +406,10 @@ def journal_similarity(a, b):
             mf, cov = _prefix_align(shrt, full)
             if mf == 1.0 and cov >= 0.5:
                 best = max(best, 0.93)
+            # 'Transp Res Rec' and 'Transportation Research Record: Journal of the ...' (v3.2.0)
+            lead = [t for t in full if t not in STOPWORDS][:len(shrt)]
+            if len(shrt) >= 3 and len(lead) == len(shrt) and all(len(x) >= 2 and y.startswith(x) for x, y in zip(shrt, lead)):
+                best = max(best, 0.90)
     if len(na) >= 8 and (na in nb or nb in na):
         best = max(best, 0.90)
     # 'CHI Extended Abstracts' in 'Extended Abstracts of the 2023 CHI Conference on ...' (v3.1.2)
@@ -541,6 +626,18 @@ PLACEHOLDER_NAMES = {"na", "nan", "none", "anonymous", "anon", "unknown", "autho
                      "et", "al", "n/a"}
 
 
+def _families_romanized(s):
+    out = []
+    for c in re.split(r"[;,&]|\bта\b|\bи\b|\bі\b", re.sub(r"\([^)]*\)", " ", s)):
+        words = [w for w in re.findall(r"[^\W\d_][^\W\d_'’ʼ\-]*(?:['’ʼ\-][^\W\d_]+)*\.?", c) if not w.endswith(".")]
+        words = [w for w in words if len(w) > 1 or _NON_LATIN_RE.match(w) and re.match(r"[\u3040-\u9fff\uac00-\ud7af]", w)]
+        if words:
+            f = re.sub(r"['’ʼ]", "", strip_accents(words[0] if len(words) == 1 or len(words[-1]) <= 2 else words[-1])).lower()
+            if f not in out and f not in PLACEHOLDER_NAMES:
+                out.append(f)
+    return out
+
+
 def cited_families(authors):
     """Extract probable family names (ordered, first author first)."""
     if authors is None:
@@ -557,6 +654,8 @@ def cited_families(authors):
     else:
         s = str(authors)
         s = re.sub(r"\bet al\.?", " ", s, flags=re.I)
+        if _NON_LATIN_RE.search(s):            # "Луговий, В.І., Регейло, І.Ю." (v3.2.0)
+            return _families_romanized(s)
         chunks = re.split(r";|\band\b|&", s)
         if len(chunks) == 1:
             # "Wang, F. C., Chen, T. H."  /  "Wang FC, Chen TH" patterns
@@ -570,6 +669,8 @@ def cited_families(authors):
             chunks = s.split(",")
     fams = []
     for c in chunks:
+        if len(chunks) > 1 and re.match(r"\s*[^,]{2,40},\s*[A-Z]", c) and c.count(",") == 1:
+            c = c.split(",")[0]           # "Thomson, Elizabeth": the family name is printed first (v3.2.0)
         words = [w for w in re.findall(r"[A-Za-z][A-Za-z'\-]+", strip_accents(c))
                  if len(w) >= 2]
         if words:
@@ -769,6 +870,8 @@ def cr_extract(item):
                     if norm_text(a.get("family") or a.get("name") or "") not in PLACEHOLDER_NAMES]
     fams = [strip_accents(a.get("family", "")).lower()
             for a in real_authors if a.get("family")]
+    fams += [a["family"] + a["given"] for a in real_authors          # '王' + '小明' is cited as '王小明'
+             if a.get("given") and re.match(r"[\u3040-\u9fff\uac00-\ud7af]", str(a.get("family") or ""))]
     full = []
     for a in real_authors:
         if a.get("family"):
@@ -844,8 +947,29 @@ def retraction_status(doi, work_meta):
 # --------------------------------------------------------------------------
 # matching + per-reference verdict
 # --------------------------------------------------------------------------
+def split_translation(title):
+    """'Yevropa osvity [The Europe of education]' -> the two titles; otherwise [title] (v3.2.0)."""
+    m = re.match(r"^\s*([^\[\]]{8,}?)\s*\[([^\[\]]{8,})\]\s*\.?$", str(title or ""))
+    return [m.group(1), m.group(2)] if m else [title or ""]
+
+
+def _loose(f):
+    """Romanizations differ (Lokshyna, Lokshina); reduce them to one form."""
+    for a, b in (("kh", "h"), ("g", "h"), ("shch", "sh"), ("iu", "u"), ("yu", "u"), ("ia", "a"), ("ya", "a"), ("ie", "e"),
+                 ("ye", "e"), ("y", "i"), ("j", "i"), ("w", "v"), ("ii", "i")):
+        f = f.replace(a, b)
+    return f
+
+
+def _families(ref, meta):
+    fams, mf = cited_families(ref.get("authors")), meta.get("families") or []
+    if _NON_LATIN_RE.search(str(ref.get("authors") or "") + " ".join(map(str, meta.get("authors_full") or []))) or meta.get("romanized"):
+        return [_loose(f) for f in fams], [_loose(f) for f in mf]      # v3.2.0
+    return fams, mf
+
+
 def match_scores(ref, meta):
-    t = title_similarity(ref.get("title") or "", meta.get("title") or "")
+    t = max([title_similarity(x, meta.get("title") or "") for x in [ref.get("title") or ""] + split_translation(ref.get("title"))])
     j = 0.0
     cj = ref.get("journal") or ""
     if cj:
@@ -854,8 +978,7 @@ def match_scores(ref, meta):
             j = max(j, journal_similarity(cj, c or ""))
         if repository_cited(ref, meta):
             j = 1.0
-    fams = cited_families(ref.get("authors"))
-    meta_fams = meta.get("families") or []
+    fams, meta_fams = _families(ref, meta)
     first_ok = bool(fams) and bool(meta_fams) and (fams[0] in meta_fams or _name_order_swapped(ref, meta))
     inter = len(set(fams) & set(meta_fams))
     frac = inter / max(1, min(len(fams), len(meta_fams))) if fams and meta_fams else 0.0
@@ -875,9 +998,12 @@ def _author_disjoint(ref, meta):
     """True when the reference names authors, the record names authors, and not a
     single family name is shared (allowing prefix/substring variants such as
     'van der berg' vs 'berg', or transliteration-truncated names)."""
-    fams = cited_families(ref.get("authors"))
-    meta_fams = meta.get("families") or []
+    fams, meta_fams = _families(ref, meta)
     if not fams or not meta_fams:
+        return False
+    # 'Evangelista' is cited, 'Evangelista García, A.' is filed under 'garcia' (v3.2.0)
+    parts = {w for x in meta.get("authors_full") or [] if "," in x for w in strip_accents(x.split(",")[0]).lower().split()[:-1]}
+    if any(len(a) >= 4 and a in parts for a in fams) and len(fams) < 3:
         return False
     full = {strip_accents(x.split(",")[0]).lower(): x for x in meta.get("authors_full") or [] if "," in x}
     for a in fams:
@@ -915,6 +1041,8 @@ def weak_author_evidence(ref, meta):
     """Different authors on this record do not show that the citation is a chimera."""
     if len(norm_text(ref.get("title") or "").split()) <= (5 if ref.get("type") in NON_ARTICLE_TYPES else 2):
         return True                       # many works share a title such as 'Photochromism'
+    if (ref.get("venue_is_publisher") or ref.get("type") == "book") and not ref.get("doi"):
+        return True                       # books share titles; a publisher is cited, no journal (v3.2.0)
     if ref.get("type") in ("book", "chapter", "other") and not ref.get("journal") and (ref.get("raw") or ref.get("venue_is_publisher")) \
             and meta.get("type") in ("journal-article", "article", "review") and not is_repository_copy(meta):
         return True                       # a book is cited; the article under its title is a review of it (v3.1.2)
@@ -942,7 +1070,7 @@ def search_source(ref, source, rows=5):
      'chimera': (score, meta)|None, 'closest': (score, meta)|None}."""
     out = {"status": "skipped", "best": None, "chimera": None, "closest": None, "accepted": []}
     title = ref.get("title")
-    if not title or len(norm_text(title)) < 8:
+    if not title or text_length(title) < 8:
         return out
     import sources as _src
     fn = _src.SEARCHERS.get(source)
@@ -950,6 +1078,10 @@ def search_source(ref, source, rows=5):
         return out
     fams = cited_families(ref.get("authors"))
     status, items = fn(title, fams[0] if fams else None, rows)
+    alt = split_translation(title)
+    if status == "ok" and len(alt) == 2 and not any(match_scores(ref, m)["title"] >= SUGGEST_MIN for m in items):
+        status, more = fn(alt[1], fams[0] if fams else None, rows)       # the translated title (v3.2.0)
+        items = items + more
     out["status"] = status
     best = chim = close = None
     for meta in items:
@@ -1180,6 +1312,22 @@ def raw_text_search(ref, rows=5):
     return status, None
 
 
+def coordinate_search(ref, rows=5):
+    """An entry printed without a title (v3.2.0).  A record is accepted when the first author, the
+    journal, the volume and the first page all agree and the years differ by one at most."""
+    fams, page = cited_families(ref.get("authors")), _norm_pages(ref.get("pages")).split("-")[0]
+    if ref.get("title") or not (fams and page and ref.get("journal") and ref.get("volume")) or "crossref" not in SOURCES:
+        return "skipped", None
+    import sources as _src
+    status, items = _src.crossref_search(" ".join(str(ref.get(k) or "") for k in ("authors", "journal", "volume", "pages", "year"))[:250], fams[0], rows)
+    for meta in items:
+        sc = match_scores(ref, meta)
+        if sc["first_author"] and sc["journal"] >= JOURNAL_OK and str(meta.get("volume") or "") == str(ref["volume"]) \
+                and _norm_pages(meta.get("page")).split("-")[0] == page and (sc["year_diff"] or 0) <= 1:
+            return status, meta
+    return status, None
+
+
 def _accept_raw_match(res, ref, meta, agg):
     """Fill `res` for a work recognised from the printed string.  True if accepted."""
     raw_n = " %s " % norm_text(ref.get("raw") or "")
@@ -1191,12 +1339,23 @@ def _accept_raw_match(res, ref, meta, agg):
                 "found_in": "crossref"})
     _attach_correction(res, ref, meta, agg)
     res["issues"].append("[INFO] recognised from the full text of the entry, because its fields could "
-                         "not be separated reliably")
+                         "not be separated reliably" if ref.get("title") or not ref.get("journal") else
+                         "[INFO] the entry prints no title; first author, journal, volume, first page and year agree")
     if names and not any(" %s " % norm_text(c) in raw_n for c in names):
         res["issues"].append("[WARN] the record names '%s' as the source; compare it with the entry"
                              % meta["container"])
     res["issues"].append("[FIX] no DOI cited; crossref match found -> back-fill DOI %s" % meta["doi"])
     res["verdict"], res["severity"] = "NO_DOI_SUGGESTED", "WARN"
+
+
+# template text left in the author field (v3.2.0)
+PLACEHOLDER_AUTHOR_RE = re.compile(r"\b(first ?name|last ?name|another ?author|author ?(one|two|[a-c1-3])|(first|second|third) author|"
+                                   r"(jane|john) doe|your name|name surname)\b", re.I)
+
+
+def placeholder_authors(authors):
+    names = [n.strip() for n in re.split(r";|\band\b|&", str(authors or "")) if n.strip()]
+    return [n for n in names if PLACEHOLDER_AUTHOR_RE.search(n) and not re.fullmatch(r"(.*\W)?et al\.?", n, re.I)]
 
 
 TITLE_EXACT = 0.93    # below this a matched title is reported as worded differently
@@ -1270,11 +1429,32 @@ def field_differences(ref, meta, sc):
     return ["[WARN] FIELD_DIFFERS: " + x for x in out]
 
 
+def _not_comparable(ref, meta):
+    """Reason why a low title score on the cited DOI does not show another work (v3.2.0), or ''."""
+    cited, found = ref.get("title") or "", meta.get("title") or ""
+    if not cited or not found:
+        return ""
+    fams, mf = _families(ref, meta)
+    year_ok = not (ref.get("year") and meta.get("year")) or abs(int(ref["year"]) - int(meta["year"])) <= 1
+    if languages_differ(cited, found) and year_ok and not (fams and mf and _author_disjoint(ref, meta)):
+        # without authors to compare, the cited title must not turn up under another DOI
+        if fams and mf or multi_search(ref)["best"] is None:
+            return "a title in another language than the one cited"
+    # the DOI of the book or report that contains the chapter cited
+    rest = norm_text(str(ref.get("raw") or "").replace(cited, " ")).split()
+    book = norm_text(re.split(r"[(:]", found)[0]).split()[:12]
+    if len(book) >= 4 and any(seq_ratio(_loose(" ".join(book)), _loose(" ".join(rest[k:k + len(book)]))) >= 0.85
+                              for k in range(max(0, len(rest) - len(book)) + 1)):
+        return "the volume that contains the chapter cited"
+    return ""
+
+
 def _venue_note(res, ref, meta):
-    res["issues"].append("[WARN] VENUE_UNCONFIRMED: the work exists, but the record found is a preprint or "
-                         "repository copy ('%s'); it neither confirms nor contradicts the cited '%s' -- "
-                         "check the venue by hand" % (meta.get("container") or meta.get("source") or "",
-                                                      ref["journal"]))
+    why = ("is a preprint or repository copy" if is_repository_copy(meta) or not meta.get("container") else
+           "names its source in another language or by its series")
+    res["issues"].append("[WARN] VENUE_UNCONFIRMED: the work exists, but the record found %s ('%s'); it neither "
+                         "confirms nor contradicts the cited '%s' -- check the venue by hand"
+                         % (why, meta.get("container") or meta.get("source") or "", ref["journal"]))
 
 
 def check_reference(ref, online=True):
@@ -1288,6 +1468,10 @@ def check_reference(ref, online=True):
         res["issues"].append("[ERROR] IMPLAUSIBLE_YEAR: %s lies in the future%s" % (
             ref["year"], "; the matched record says %s" % res["year_found"] if res["year_found"] else ""))
         res["verdict"], res["severity"] = "IMPLAUSIBLE_YEAR", "ERROR"
+    ph = placeholder_authors(ref.get("authors"))
+    if online and ph and res["severity"] != "ERROR":
+        res["issues"].append("[ERROR] PLACEHOLDER_AUTHORS: '%s' is template text, not a name" % "; ".join(ph)[:80])
+        res["verdict"], res["severity"] = "PLACEHOLDER_AUTHORS", "ERROR"
     return res
 
 
@@ -1317,7 +1501,9 @@ def _check_reference(ref, online=True):
 
     if ghost:
         # v3.1.0: a printed entry whose fields could not be separated is not an empty one
-        st, meta = raw_text_search(ref)
+        st, meta = coordinate_search(ref)
+        if not meta:
+            st, meta = raw_text_search(ref)
         if meta:
             res["issues"] = []
             _accept_raw_match(res, ref, meta, None)
@@ -1427,6 +1613,11 @@ def _check_reference(ref, online=True):
                 res["severity"] = "OK" if res["verdict"] == "VERIFIED" else "WARN"
                 return res
 
+            other = _not_comparable(ref, meta)
+            if other:                     # v3.2.0
+                res["issues"].append("[WARN] the DOI leads to '%s', %s -- compare by hand" % (norm_space(meta["title"])[:120], other))
+                res["verdict"], res["severity"] = "PARTIAL_MATCH", "WARN"
+                return res
             if sc["title"] < TITLE_WEAK or (ref.get("authors") and _author_disjoint(ref, meta)):
                 res["issues"].append("[ERROR] DOI_MISMATCH: DOI resolves to a DIFFERENT paper: '%s'"
                                      % meta["title"][:120])
@@ -1473,6 +1664,10 @@ def _check_reference(ref, online=True):
                         res["issues"].append("[INFO] registered at DataCite (dataset/preprint), not Crossref")
                         if sc["journal"] < JOURNAL_OK and venue_unconfirmed(ref, dc):
                             _venue_note(res, ref, dc)
+                    elif _not_comparable(ref, dc) or sc["title"] >= TITLE_WEAK:      # as for Crossref records (v3.2.0)
+                        res["verdict"], res["severity"] = "PARTIAL_MATCH", "WARN"
+                        res["issues"].append("[WARN] the DOI leads to '%s'%s -- compare by hand" % (
+                            norm_space(dc["title"])[:120], ", " + _not_comparable(ref, dc) if _not_comparable(ref, dc) else ""))
                     else:
                         res["verdict"], res["severity"] = "DOI_MISMATCH", "ERROR"
                         res["issues"].append("[ERROR] DataCite record does not match cited title")
@@ -1647,6 +1842,12 @@ def _check_reference(ref, online=True):
                                                        "/".join(agg["answered"]) or "any index"))
             res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
             return res
+        gap = coverage_gap(ref, rsc)
+        if gap:
+            res["issues"].append("[WARN] not found in %s, but %s; the indexes cover such works unevenly, so their silence says "
+                                 "little -- check by hand" % ("/".join(agg["answered"]) or "any index", gap))
+            res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
+            return res
         if UNREGISTERED_VENUE_RE.search(norm_text(ref["journal"])):
             res["issues"].append("[WARN] not found in %s, but USENIX proceedings carry no DOI and are indexed "
                                  "unevenly -- look the paper up at usenix.org" % ("/".join(agg["answered"]) or "any index"))
@@ -1682,6 +1883,27 @@ def _check_reference(ref, online=True):
                          % ("/".join(agg["answered"]) or "any index"))
     res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
     return res
+
+
+REPORT_RE = re.compile(r"\b(technical (paper|report|note|bulletin)|working paper|discussion paper|report no|bulletin no|preprint no|press release)\b")
+
+
+def coverage_gap(ref, registry_score):
+    """Why the silence of Crossref and OpenAlex is weak evidence for this entry, or '' (v3.2.0).
+    A journal that Crossref has registered deposits its articles there, so silence keeps its weight."""
+    if registry_score >= REGISTRY_MIN:
+        return ""
+    if not_english(ref.get("title")) or not_english(ref.get("journal")):
+        return "the work is not in English and its journal is not registered with Crossref"
+    if ref.get("year") and int(ref["year"]) < 1980:
+        return "the work appeared before 1980 in a journal not registered with Crossref"
+    if REPORT_RE.search(norm_text(ref.get("journal") or "")):
+        return "it is a report"
+    if re.search(r"https?://|\bretrieved from\b", str(ref.get("journal") or ""), re.I):
+        return "it is a web page"
+    if unknown_acronym(ref, lambda j: (registry_score, "", "")):
+        return "its journal is given only by an acronym that no register expands"
+    return ""
 
 
 def _record_search(res, agg):
