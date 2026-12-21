@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-verify_references.py  v3.0  --  Reference forensic checker for fabricated ("hallucinated")
+verify_references.py  v3.1  --  Reference forensic checker for fabricated ("hallucinated")
                                   and erroneous citations
 
 v3.0 adds multi-source verification (Crossref + OpenAlex + PubMed), a
@@ -72,7 +72,7 @@ try:
 except ImportError:  # offline mode still works
     requests = None
 
-__version__ = "3.0.3"
+__version__ = "3.1.0"
 
 CROSSREF = "https://api.crossref.org"
 HANDLE_API = "https://doi.org/api/handles"
@@ -80,12 +80,14 @@ DATACITE = "https://api.datacite.org/dois"
 
 # Filled in by main(); used for the Crossref "polite pool".
 MAILTO = ""
-CACHE = None          # dict url -> [status, json]  (only 200/404 cached)
+CACHE = None          # dict url -> [status, json, unix time]  (only 200/404 cached)
+CACHE_MAX_AGE_S = 7 * 86400   # older entries are fetched again (--cache-days)
 CACHE_PATH = None
 CACHE_DIRTY = False
 SLEEP_S = 1.0
 TIMEOUT_S = 30
 QUIET = False
+SCHOLARLY_GENERAL = ("crossref", "openalex")  # v3.1.0: only these can testify to ABSENCE
 # bibliographic indexes consulted when a reference must be FOUND by search
 SOURCES = ["crossref", "openalex", "pubmed"]
 
@@ -494,9 +496,11 @@ def http_get_json(url, timeout=None, retries=3):
     """GET url, return (status_code, parsed_json_or_None).  -1 = network error."""
     global _session, CACHE_DIRTY
     if CACHE is not None and url in CACHE:
-        STATS["cache_hits"] += 1
-        st, data = CACHE[url]
-        return st, data
+        hit = CACHE[url]
+        # v3.1.0: entries carry their retrieval time; stale or undated ones are refetched
+        if len(hit) > 2 and time.time() - hit[2] <= CACHE_MAX_AGE_S:
+            STATS["cache_hits"] += 1
+            return hit[0], hit[1]
     STATS["http_calls"] += 1
     if requests is None:
         return -1, None
@@ -518,13 +522,13 @@ def http_get_json(url, timeout=None, retries=3):
                 except ValueError:
                     data = None
                 if CACHE is not None and data is not None:   # v3.0.3: never cache a malformed body
-                    CACHE[url] = [200, data]
+                    CACHE[url] = [200, data, int(time.time())]
                     CACHE_DIRTY = True
                 time.sleep(SLEEP_S)
                 return 200, data
             if r.status_code == 404:
                 if CACHE is not None:
-                    CACHE[url] = [404, None]
+                    CACHE[url] = [404, None, int(time.time())]
                     CACHE_DIRTY = True
                 time.sleep(SLEEP_S)
                 return 404, None
@@ -563,7 +567,7 @@ def cr_get_updates(doi):
     st, data = http_get_json(CROSSREF + "/works?rows=10&filter=updates:" + _q(doi))
     if st == 200 and data:
         return data.get("message", {}).get("items", []) or []
-    return []
+    return None      # v3.1.0: the query failed; "no notice" must not be inferred
 
 
 def cr_search(title, first_author=None, rows=5):
@@ -643,7 +647,7 @@ def datacite_get(doi):
             "families": fams,
             "type": (a.get("types") or {}).get("resourceTypeGeneral", ""),
         }
-    return None
+    return None if st in (200, 404) else False     # False: DataCite did not answer
 
 
 def cr_extract(item):
@@ -706,12 +710,16 @@ CONCERN_TYPES = {"expression_of_concern", "expression-of-concern"}
 
 
 def retraction_status(doi, work_meta):
-    """Return ('RETRACTED'|'CONCERN'|'CORRECTED'|'', detail)."""
+    """Return ('RETRACTED'|'CONCERN'|'CORRECTED'|'UNCHECKED'|'', detail).
+    UNCHECKED: the update query failed, so the absence of a notice is unknown."""
     title_n = norm_text(work_meta.get("title", ""))
     if title_n.startswith("retracted") or title_n.startswith("withdrawn"):
         return "RETRACTED", "title is marked RETRACTED/WITHDRAWN"
     worst, detail = "", ""
-    for it in cr_get_updates(doi):
+    updates = cr_get_updates(doi)
+    if updates is None:
+        return "UNCHECKED", "Crossref did not answer the retraction query"
+    for it in updates:
         for u in it.get("update-to", []):
             if norm_doi(u.get("DOI", "")) != doi:
                 continue
@@ -773,7 +781,7 @@ def search_source(ref, source, rows=5):
     """Query ONE index for the reference.  Returns
     {'status': 'ok'|'error'|'skipped', 'best': (score, meta)|None,
      'chimera': (score, meta)|None, 'closest': (score, meta)|None}."""
-    out = {"status": "skipped", "best": None, "chimera": None, "closest": None}
+    out = {"status": "skipped", "best": None, "chimera": None, "closest": None, "accepted": []}
     title = ref.get("title")
     if not title or len(norm_text(title)) < 8:
         return out
@@ -795,6 +803,7 @@ def search_source(ref, source, rows=5):
         rank = sc["title"] + (0.05 if ok_author else 0) + (0.03 if ok_year else 0) + \
             (0.04 if ok_journal else 0)
         if sc["title"] >= SUGGEST_MIN and ok_author:
+            out["accepted"].append((rank, sc, meta))
             if best is None or rank > best[0]:
                 best = (rank, sc, meta)
         elif sc["title"] >= CHIMERA_TITLE and _author_disjoint(ref, meta):
@@ -820,10 +829,11 @@ def multi_search(ref, sources=None, stop_at_first=True):
     """
     sources = list(sources or SOURCES)
     agg = {"best": None, "chimera": None, "closest": None,
-           "answered": [], "failed": [], "found_in": [], "per_source": {}}
+           "answered": [], "failed": [], "found_in": [], "per_source": {}, "accepted": []}
     for src in sources:
         r = search_source(ref, src)
         agg["per_source"][src] = r
+        agg["accepted"] += r["accepted"]
         if r["status"] == "ok":
             agg["answered"].append(src)
         elif r["status"] == "error":
@@ -906,10 +916,24 @@ def format_apa(rec):
     return s
 
 
-def _attach_correction(res, ref, meta):
+def _attach_correction(res, ref, meta, agg=None):
+    """Attach the proposed replacement.  When the search accepted several registry
+    records with different DOIs (duplicates, versions, similar titles), the others are
+    listed in alternative_records so that a person can choose (v3.1.0)."""
     rec = corrected_record(ref, meta)
     res["corrected"] = rec
     res["corrected_apa"] = format_apa(rec)
+    alts, seen = [], {meta.get("doi") or ""}
+    for _, sc, m in sorted((agg or {}).get("accepted") or [], key=lambda x: -x[0]):
+        d = m.get("doi") or ""
+        if d and d not in seen:
+            seen.add(d)
+            alts.append("%s | %s | %s | %s" % (d, (m.get("title") or "")[:120], m.get("container") or "",
+                                              m.get("year") or ""))
+    if alts:
+        res["alternative_records"] = alts[:4]
+        res["issues"].append("[REVIEW] %d other registry record(s) also match this citation; confirm "
+                             "which one was meant: %s" % (len(alts), "; ".join(alts[:4])))
 
 
 def blank_result(ref):
@@ -922,7 +946,8 @@ def blank_result(ref):
         "found_journal": "", "doi": ref.get("doi") or "",
         "doi_status": "", "suggested_doi": "", "retraction": "",
         "source": "", "url": "",
-        "sources_answered": "", "found_in": "", "closest_match": "",
+        "sources_answered": "", "sources_failed": "", "found_in": "", "closest_match": "",
+        "lookup": "", "first_pass_verdict": "", "alternative_records": [],
         "corrected": None, "corrected_apa": "",
     }
 
@@ -993,6 +1018,7 @@ def check_reference(ref, online=True):
     # ---------- online, DOI present ----------
     if doi and not bad_syntax:
         st, item = cr_get_work(doi)
+        res["lookup"] = "FOUND" if st == 200 else ("" if st == 404 else "UNAVAILABLE")
         if st == -1:
             res["verdict"], res["severity"] = "NETWORK_ERROR", "WARN"
             res["issues"].append("[WARN] could not reach api.crossref.org")
@@ -1019,6 +1045,9 @@ def check_reference(ref, online=True):
             elif ret == "CORRECTED":
                 res["retraction"] = "HAS_CORRECTION (%s)" % detail
                 res["issues"].append("[INFO] has correction/erratum: " + detail)
+            elif ret == "UNCHECKED":
+                res["retraction"] = "NOT_CHECKED (%s)" % detail
+                res["issues"].append("[INFO] retraction status not checked: " + detail)
 
             title_given = bool(ref.get("title"))
             authors_ok = sc["first_author"] or sc["author_frac"] >= 0.5 or not ref.get("authors")
@@ -1080,7 +1109,7 @@ def check_reference(ref, online=True):
                 if cand:
                     csc, cmeta = cand
                     res["suggested_doi"] = cmeta["doi"]
-                    _attach_correction(res, ref, cmeta)
+                    _attach_correction(res, ref, cmeta, agg)
                     res["issues"].append("[FIX] correct DOI is probably %s ('%s', %s) [%s]"
                                          % (cmeta["doi"], cmeta["container"], cmeta["year"],
                                             cmeta.get("source", "")))
@@ -1114,6 +1143,12 @@ def check_reference(ref, online=True):
                         res["verdict"], res["severity"] = "DOI_MISMATCH", "ERROR"
                         res["issues"].append("[ERROR] DataCite record does not match cited title")
                     return res
+                if dc is False:
+                    res["lookup"] = "UNAVAILABLE"
+                    res["verdict"], res["severity"] = "NETWORK_ERROR", "WARN"
+                    res["issues"].append("[WARN] DOI exists (doi.org), is not in Crossref, and DataCite "
+                                         "did not answer -- rerun later")
+                    return res
                 res["verdict"], res["severity"] = "DOI_NOT_IN_CROSSREF", "WARN"
                 res["issues"].append("[WARN] DOI exists (doi.org) but is not in Crossref/DataCite -- verify manually")
                 res["url"] = "https://doi.org/" + doi
@@ -1128,7 +1163,7 @@ def check_reference(ref, online=True):
                     res["suggested_doi"] = cmeta["doi"]
                     res["found_title"] = cmeta["title"][:300]
                     res["found_journal"] = cmeta["container"]
-                    _attach_correction(res, ref, cmeta)
+                    _attach_correction(res, ref, cmeta, agg)
                     res["issues"].append("[FIX] real DOI is probably %s ('%s', %s) [%s]"
                                          % (cmeta["doi"], cmeta["container"], cmeta["year"],
                                             cmeta.get("source", "")))
@@ -1140,6 +1175,7 @@ def check_reference(ref, online=True):
                 res["doi_status"] = "handle:404"
                 return res
             res["verdict"], res["severity"] = "NETWORK_ERROR", "WARN"
+            res["lookup"] = "UNAVAILABLE"
             res["issues"].append("[WARN] Crossref 404 and doi.org unreachable -- rerun later")
             return res
 
@@ -1161,7 +1197,7 @@ def check_reference(ref, online=True):
             "source": cmeta.get("source", "crossref") + "-search", "doi_status": "no-doi",
             "url": ("https://doi.org/" + cmeta["doi"]) if cmeta["doi"] else "",
         })
-        _attach_correction(res, ref, cmeta)
+        _attach_correction(res, ref, cmeta, agg)
         if ref.get("journal") and cmeta.get("container") and sc["journal"] < JOURNAL_BAD:
             res["issues"].append("[ERROR] found the paper (%s) but in journal '%s', not the cited '%s'"
                                  % (cmeta["doi"] or cmeta.get("source"), cmeta["container"], ref["journal"]))
@@ -1188,7 +1224,7 @@ def check_reference(ref, online=True):
                     "found_journal": cmeta["container"], "year_found": cmeta["year"] or "",
                     "suggested_doi": cmeta["doi"], "author_ok": "no",
                     "source": cmeta.get("source", "") + "-search", "doi_status": "no-doi"})
-        _attach_correction(res, ref, cmeta)
+        _attach_correction(res, ref, cmeta, agg)
         res["issues"].append(
             "[ERROR] AUTHOR_MISMATCH: a work with this title exists (%s) but none of the cited "
             "authors wrote it (actual: %s)" % (cmeta["doi"] or cmeta.get("source"),
@@ -1206,44 +1242,73 @@ def check_reference(ref, online=True):
                              % "/".join(agg["failed"]))
         return res
     _closest_hint(res, agg)
-    reg = cr_journal_registry(ref["journal"]) if ref.get("journal") else None
-    if reg is not None:
-        rsc, rtitle, rissn = reg
-        if rsc < REGISTRY_MIN:
-            res["issues"].append("[ERROR] article not found AND journal '%s' is not in the Crossref "
-                                 "registry -- possibly fabricated reference/journal" % ref["journal"])
-            res["verdict"], res["severity"] = "NOT_FOUND_ANYWHERE", "ERROR"
+    general_failed = [x for x in agg["failed"] if x in SCHOLARLY_GENERAL]
+    if ref.get("journal"):
+        reg = cr_journal_registry(ref["journal"])
+        # v3.1.0: every absence verdict, including NOT_FOUND_ANYWHERE, now passes the
+        # same gate; an unanswered service leads to LOOKUP_INCOMPLETE, never to ERROR.
+        if general_failed or (reg is None and _fabrication_consensus(agg)):
+            down = general_failed + (["journal registry"] if reg is None else [])
+            res["lookup"] = "NOT_FOUND_INCOMPLETE"
+            res["issues"].append("[WARN] LOOKUP_INCOMPLETE: nothing found in %s, but %s did not answer "
+                                 "-- undecided, rerun later"
+                                 % ("/".join(agg["answered"]) or "any index", ", ".join(down)))
+            res["verdict"], res["severity"] = "LOOKUP_INCOMPLETE", "WARN"
             return res
+        rsc, rtitle, rissn = reg if reg is not None else (0.0, None, None)
         if _fabrication_consensus(agg):
+            if rsc < REGISTRY_MIN:
+                res["issues"].append("[ERROR] article not found in %s AND journal '%s' is not in the "
+                                     "Crossref registry -- possibly fabricated reference/journal, or a "
+                                     "source these indexes do not cover"
+                                     % ("/".join(agg["answered"]), ref["journal"]))
+                res["verdict"], res["severity"] = "NOT_FOUND_ANYWHERE", "ERROR"
+                return res
             res["issues"].append(
                 "[ERROR] LIKELY_FABRICATED: journal '%s' exists (ISSN %s) but no article with this "
                 "title is indexed in %s" % (rtitle, rissn, "/".join(agg["answered"])))
             res["verdict"], res["severity"] = "LIKELY_FABRICATED", "ERROR"
             return res
-        res["issues"].append("[WARN] journal '%s' exists (ISSN %s) but this article was not "
-                             "found (indexes answering: %s) -- verify manually"
-                             % (rtitle, rissn, "/".join(agg["answered"]) or "none"))
+        known = ("journal '%s' exists (ISSN %s)" % (rtitle, rissn) if rsc >= REGISTRY_MIN else
+                 "journal '%s' was not confirmed in the Crossref registry" % ref["journal"])
+        res["issues"].append("[WARN] %s and this article was not found, but fewer than two general "
+                             "indexes were consulted (%s) -- verify manually"
+                             % (known, "/".join(agg["answered"]) or "none"))
         res["verdict"], res["severity"] = "NOT_FOUND_IN_CROSSREF", "WARN"
         return res
-    if ref.get("url") or not ref.get("journal"):
-        res["issues"].append("[WARN] non-journal or web reference not found in %s -- automatic "
-                             "verification limited; check the book/web source by hand"
-                             % ("/".join(agg["answered"]) or "any index"))
-        res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
+    if general_failed:
+        res["issues"].append("[WARN] LOOKUP_INCOMPLETE: %s did not answer -- undecided, rerun later"
+                             % ", ".join(general_failed))
+        res["verdict"], res["severity"] = "LOOKUP_INCOMPLETE", "WARN"
         return res
-    res["verdict"], res["severity"] = "NOT_FOUND_IN_CROSSREF", "WARN"
+    res["issues"].append("[WARN] non-journal or web reference not found in %s -- automatic "
+                         "verification limited; check the book/web source by hand"
+                         % ("/".join(agg["answered"]) or "any index"))
+    res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
     return res
 
 
 def _record_search(res, agg):
+    """Record which indexes answered and what the search as a whole established:
+    FOUND, NOT_FOUND_COMPLETE (both general indexes answered, nothing matched),
+    NOT_FOUND_INCOMPLETE (a general index failed or was switched off) or UNAVAILABLE."""
     res["sources_answered"] = "/".join(agg["answered"])
+    res["sources_failed"] = "/".join(agg["failed"])
+    if agg["best"] or agg["chimera"]:
+        res["lookup"] = "FOUND"
+    elif _fabrication_consensus(agg):
+        res["lookup"] = "NOT_FOUND_COMPLETE"
+    else:
+        res["lookup"] = "NOT_FOUND_INCOMPLETE" if agg["answered"] else "UNAVAILABLE"
     res["found_in"] = "/".join(agg["found_in"])
 
 
 def _fabrication_consensus(agg):
-    """'Not found' counts as evidence of fabrication only when at least two
-    independent indexes answered the query.  A failed index is never evidence."""
-    return len(agg["answered"]) >= 2
+    """'Not found' counts as evidence of fabrication only when both general-purpose
+    indexes (Crossref and OpenAlex) answered the query.  A failed index is never
+    evidence.  PubMed can confirm a work but cannot testify to its absence, because it
+    covers only biomedicine (v3.1.0; until v3.0.3 any two answering indexes sufficed)."""
+    return all(x in agg["answered"] for x in SCHOLARLY_GENERAL)
 
 
 def _closest_hint(res, agg):
@@ -1333,8 +1398,8 @@ def orphan_check(refs, manuscript_path):
 CSV_COLS = ["id", "verdict", "severity", "title_sim", "journal_sim", "author_ok",
             "year_cited", "year_found", "cited_title", "found_title",
             "cited_journal", "found_journal", "doi", "doi_status",
-            "suggested_doi", "retraction", "sources_answered", "found_in",
-            "closest_match", "corrected_apa", "issues", "url"]
+            "suggested_doi", "retraction", "lookup", "sources_answered", "sources_failed",
+            "first_pass_verdict", "found_in", "closest_match", "alternative_records", "corrected_apa", "issues", "url"]
 
 
 def write_csv(results, path):
@@ -1344,6 +1409,7 @@ def write_csv(results, path):
         for r in results:
             row = dict(r)
             row["issues"] = " | ".join(r.get("issues") or [])
+            row["alternative_records"] = " || ".join(r.get("alternative_records") or [])
             w.writerow(row)
 
 
@@ -1388,7 +1454,7 @@ def write_fixed(refs, results, path):
         rec = res.get("corrected")
         sug = res.get("suggested_doi")
         if rec and verdict in CORRECTABLE:
-            changes = []
+            changes, before = [], {}
             for field in ("authors", "year", "title", "journal", "volume", "issue", "pages", "doi"):
                 new = rec.get(field)
                 if new in (None, ""):
@@ -1399,8 +1465,14 @@ def write_fixed(refs, results, path):
                     continue          # same first author: keep the user's author formatting
                 if not _same(old, new):
                     entry[_key_for(orig, field)] = new
+                    before[field] = old if old not in (None, "") else ""
                     changes.append("%s: '%s' -> '%s'" % (field, str(old or "")[:60], str(new)[:60]))
             if changes:
+                # full, untruncated trail from the original citation to the proposal
+                entry["_original"] = before
+                entry["_source_record"] = {"index": rec.get("source_index") or "", "doi": rec.get("doi") or ""}
+                if res.get("alternative_records"):
+                    entry["_alternative_records"] = res["alternative_records"]
                 entry["_fix_note"] = ("corrected from %s record (%s): %s"
                                       % (rec.get("source_index") or "registry", verdict, "; ".join(changes)))
                 fixed += 1
@@ -1466,7 +1538,7 @@ def p(msg=""):
 # --------------------------------------------------------------------------
 KNOWN_LONG_FLAGS = {"offline", "csv", "json", "fix", "mailto", "manuscript",
                     "limit", "only", "sleep", "timeout", "no-cache", "quiet",
-                    "version", "help", "live", "sources", "apa", "cache"}
+                    "version", "help", "live", "sources", "apa", "cache", "cache-days", "recheck", "recheck-wait"}
 
 
 def fix_argv(argv):
@@ -1482,7 +1554,7 @@ def fix_argv(argv):
 
 
 def main(argv=None):
-    global MAILTO, CACHE, CACHE_PATH, CACHE_DIRTY, SLEEP_S, TIMEOUT_S, QUIET, SOURCES
+    global MAILTO, CACHE, CACHE_PATH, CACHE_DIRTY, CACHE_MAX_AGE_S, SLEEP_S, TIMEOUT_S, QUIET, SOURCES
     import argparse
     ap = argparse.ArgumentParser(
         description="Forensic reference checker: fabricated references, fake DOIs, chimeric "
@@ -1509,11 +1581,18 @@ def main(argv=None):
                          "(default: crossref,openalex,pubmed)")
     ap.add_argument("--cache", default="", help="path of the response cache "
                     "(default: .refcheck_cache.json next to the input)")
+    ap.add_argument("--cache-days", type=float, default=7.0,
+                    help="cached answers older than this many days are fetched again (default 7)")
     ap.add_argument("--only", default="", help="comma-separated ref ids to re-check")
     ap.add_argument("--limit", type=int, default=0, help="check only the first N refs")
     ap.add_argument("--sleep", type=float, default=1.0, help="seconds between API calls")
     ap.add_argument("--timeout", type=float, default=30, help="per-request timeout")
-    ap.add_argument("--no-cache", action="store_true", help="ignore the local response cache")
+    ap.add_argument("--recheck", type=int, default=1, metavar="N",
+                    help="check references left undecided by a service failure again, up to N times "
+                         "(default 1; 0 = off)")
+    ap.add_argument("--recheck-wait", type=float, default=20.0, metavar="S",
+                    help="pause before each recheck round, seconds (default 20)")
+    ap.add_argument("--no-cache", action="store_true", help="ignore the local response cache (neither read nor written)")
     ap.add_argument("--quiet", action="store_true")
     ap.add_argument("--version", action="version", version="%(prog)s " + __version__)
     args = ap.parse_args(fix_argv(list(sys.argv[1:] if argv is None else argv)))
@@ -1526,6 +1605,7 @@ def main(argv=None):
     MAILTO = args.mailto.strip()
     SLEEP_S = max(0.0, args.sleep)
     TIMEOUT_S = args.timeout
+    CACHE_MAX_AGE_S = max(0.0, args.cache_days) * 86400
     QUIET = args.quiet
     online = not args.offline
     SOURCES = [x.strip().lower() for x in args.sources.split(",") if x.strip()]
@@ -1544,6 +1624,10 @@ def main(argv=None):
     import refinput
     try:
         refs = refinput.load_any(args.refs)
+    except ImportError as e:              # v3.1.0: .docx input needs python-docx
+        sys.stderr.write("!! reading %s needs an extra package (%s).\n   Install it with:  pip install "
+                         "python-docx\n" % (args.refs, e))
+        return 2
     except (OSError, ValueError) as e:    # v3.0.3: plain message instead of a traceback
         sys.stderr.write("!! cannot read the reference list %s: %s\n" % (args.refs, e))
         return 2
@@ -1576,7 +1660,9 @@ def main(argv=None):
         p("\nInterrupted: %d of %d reference(s) checked; responses so far are cached, "
           "rerun the same command to resume." % (len(results), len(refs)))
         return 130
-    net_fail = sum(1 for r in results if r["verdict"] == "NETWORK_ERROR")
+    if online and args.recheck > 0:
+        recheck_undecided(refs, results, dup_issues, args.recheck, args.recheck_wait, p)
+    net_fail = sum(1 for r in results if r["verdict"] in UNDECIDED_VERDICTS)
 
     orphans = uncited = None
     if args.manuscript:
@@ -1636,6 +1722,35 @@ def main(argv=None):
           "sandbox, api.crossref.org / doi.org must be allowed by the egress proxy.")
         return 3
     return 1 if bad else 0
+
+
+UNDECIDED_VERDICTS = ("NETWORK_ERROR", "LOOKUP_INCOMPLETE")
+
+
+def recheck_undecided(refs, results, dup_issues, rounds=1, wait_s=20.0, p=lambda m="": None):
+    """Self-correction pass (v3.1.0).  References left undecided because a service failed
+    are checked again, up to `rounds` times, after a pause.  Failed answers are never
+    cached, so only the failed queries are repeated.  The first verdict is kept in
+    first_pass_verdict; a reference that stays undecided stays undecided.
+    Returns the number of references whose verdict was settled."""
+    by_id, settled = {}, 0
+    for r in refs:
+        by_id[r["id"]] = r
+    for _ in range(int(rounds)):
+        todo = [k for k, r in enumerate(results) if r["verdict"] in UNDECIDED_VERDICTS]
+        if not todo:
+            break
+        p("\n%d reference(s) undecided because a service did not answer; rechecking in %g s ..."
+          % (len(todo), wait_s))
+        time.sleep(max(0.0, wait_s))
+        for k in todo:
+            again = []
+            first = results[k].get("first_pass_verdict") or results[k]["verdict"]
+            _check_all([by_id[results[k]["id"]]], True, dup_issues, again, p)
+            again[0]["first_pass_verdict"] = first
+            results[k] = again[0]
+            settled += again[0]["verdict"] not in UNDECIDED_VERDICTS
+    return settled
 
 
 def _check_all(refs, online, dup_issues, results, p):

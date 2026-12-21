@@ -206,12 +206,12 @@ def pubmed_extract(rec):
         if aid.get("idtype") == "doi":
             doi = vr.norm_doi(aid.get("value"))
     year = vr.extract_year(rec.get("pubdate") or rec.get("epubdate") or "")
-    full = rec.get("fulljournalname") or ""
+    journal_full = rec.get("fulljournalname") or ""
     abbr = rec.get("source") or ""
     return {
         "title": re.sub(r"\.$", "", rec.get("title") or ""),
-        "container": full or abbr,
-        "containers": [c for c in (full, abbr) if c],
+        "container": journal_full or abbr,
+        "containers": [c for c in (journal_full, abbr) if c],
         "short_container": [abbr] if abbr else [],
         "year": year,
         "families": fams,

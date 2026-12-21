@@ -12,7 +12,7 @@ Anything the record still does not supply is printed as a visible <...> marker
 rather than guessed. Search the output for "<" before pasting into the
 manuscript; if none remain, the list is complete.
 """
-import json, re, sys
+import json, os, re, sys
 
 def apa_authors(a):
     if isinstance(a, str):
@@ -54,7 +54,13 @@ def entry(r):
     return s
 
 def main():
+    if any(a in ("-h", "--help") for a in sys.argv[1:]):
+        print("usage: make_apa7.py [refs.json]\n\n" + __doc__.strip())
+        return 0
     path = sys.argv[1] if len(sys.argv) > 1 else "refs_full_v2.json"
+    if not os.path.exists(path):
+        print("make_apa7.py: no such file: %s (try --help)" % path, file=sys.stderr)
+        return 2
     data = json.load(open(path, encoding="utf-8-sig"))
     refs = data["references"] if isinstance(data, dict) else data
     lines = sorted((entry(r) for r in refs), key=lambda s: s.lower())
@@ -64,4 +70,4 @@ def main():
           file=sys.stderr)
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -441,7 +441,7 @@ def test_v3_scenarios():
         r = vr.check_reference(_ref(
             id="22", title="Pollinator corridors openalex down pubmed down urban heat islands",
             journal="Journal of Applied Ecology", authors="Harper, L.", year=2021, doi=""))
-        check("v3 single source answered -> warn", r["verdict"] == "NOT_FOUND_IN_CROSSREF", r["verdict"])
+        check("v3 single source answered -> warn", r["verdict"] == "LOOKUP_INCOMPLETE" and r["severity"] == "WARN", r["verdict"])
 
         # found only in OpenAlex -> DOI suggested from OpenAlex, corrected APA produced
         r = vr.check_reference(_ref(
@@ -750,7 +750,146 @@ def test_v303_fixes():
     finally:
         vr.check_reference = real
     check("Ctrl-C -> exit 130", rc == 130, str(rc))
-    check("version 3.0.3", vr.__version__ == "3.0.3")
+
+
+# ==========================================================================
+# v3.1.0: fixes requested in peer review
+# ==========================================================================
+def test_v310_fixes():
+    import subprocess
+    import sources as S
+    real, real_sources = vr.http_get_json, list(vr.SOURCES)
+    fab = dict(title="Nano-enhanced perpetual motion harvesting device with zero point energy",
+               authors="Q. Nobody", year=2022)
+
+    # PubMed author list is no longer overwritten by the journal title
+    m = S.pubmed_extract(PM_REC)
+    check("310 pubmed authors", m["authors_full"] == ["Okafor, C. N.", "Lindqvist, P."], str(m["authors_full"]))
+    check("310 pubmed journal", m["container"] == "Kidney International", m["container"])
+    lancet = dict(PM_REC, fulljournalname="Lancet (London, England)", source="Lancet")
+    apa = vr.format_apa(vr.corrected_record(_ref(title="x"), S.pubmed_extract(lancet)))
+    check("310 pubmed apa", apa.startswith("Okafor, C. N., & Lindqvist, P. (2018)"), apa)
+
+    def router(down=(), registry=True):
+        def get(url, timeout=None, retries=3):
+            u = unquote(url).lower()
+            if "openalex" in down and "api.openalex.org" in u: return 503, None
+            if "crossref" in down and "query.bibliographic" in u: return 429, None
+            if "pubmed" in down and "eutils" in u: return 429, None
+            if "updates" in down and "filter=updates" in u: return 429, None
+            if "datacite" in down and "datacite" in u: return 503, None
+            if not registry and "/journals?" in u: return 429, None
+            return fake_http_get_json(url)
+        return get
+
+    try:
+        vr.SOURCES = ["crossref", "openalex", "pubmed"]
+        for jn in ("Journal of Infinite Energy Research", "Journal of Applied Ecology"):
+            known = "Applied" in jn
+            tag = "known" if known else "unregistered"
+            vr.http_get_json = router()
+            r = vr.check_reference(_ref(journal=jn, **fab))
+            check("310 %s complete -> ERROR" % tag, r["severity"] == "ERROR" and r["lookup"] == "NOT_FOUND_COMPLETE",
+                  r["verdict"])
+            for down in (["openalex"], ["crossref"], ["openalex", "pubmed"], ["crossref", "pubmed"]):
+                vr.http_get_json = router(down)
+                r = vr.check_reference(_ref(journal=jn, **fab))
+                check("310 %s, %s down -> undecided" % (tag, "+".join(down)),
+                      r["verdict"] == "LOOKUP_INCOMPLETE" and r["severity"] == "WARN"
+                      and r["lookup"] == "NOT_FOUND_INCOMPLETE", r["verdict"])
+            vr.http_get_json = router(["pubmed"])
+            r = vr.check_reference(_ref(journal=jn, **fab))
+            check("310 %s, pubmed down -> still decided" % tag, r["severity"] == "ERROR", r["verdict"])
+            vr.http_get_json = router(registry=False)
+            r = vr.check_reference(_ref(journal=jn, **fab))
+            check("310 %s, registry down -> undecided" % tag, r["verdict"] == "LOOKUP_INCOMPLETE", r["verdict"])
+            vr.http_get_json, vr.SOURCES = router(), ["crossref"]
+            r = vr.check_reference(_ref(journal=jn, **fab))
+            check("310 %s, --sources crossref never accuses" % tag, r["verdict"] == "NOT_FOUND_IN_CROSSREF", r["verdict"])
+            vr.SOURCES = ["crossref", "openalex", "pubmed"]
+        vr.http_get_json = router(["crossref", "openalex", "pubmed"])
+        r = vr.check_reference(_ref(journal="Journal of Applied Ecology", **fab))
+        check("310 all down -> UNAVAILABLE", r["verdict"] == "NETWORK_ERROR" and r["lookup"] == "UNAVAILABLE", r["verdict"])
+
+        # a failed retraction query is reported, not read as "no retraction"
+        gw = _ref(title=GW_MSG["title"][0], journal="Physical Review Letters", authors="B. P. Abbott",
+                  year=2016, doi="10.1103/physrevlett.116.061102")
+        vr.http_get_json = router(["updates"])
+        r = vr.check_reference(gw)
+        check("310 retraction unchecked", r["retraction"].startswith("NOT_CHECKED"), r["retraction"])
+        vr.http_get_json = router(["datacite"])
+        r = vr.check_reference(_ref(title="Dataset of vibration measurements", doi="10.5281/zenodo.1234567"))
+        check("310 datacite down -> NETWORK_ERROR", r["verdict"] == "NETWORK_ERROR", r["verdict"])
+
+        # several registry records match: all are listed for the user
+        vr.http_get_json = router()
+        r = vr.check_reference(_ref(title=DUP_A["title"][0], authors="Pastushenkov, Y. G.", year=2002))
+        check("310 alternatives listed", len(r["alternative_records"]) == 1
+              and any("[REVIEW]" in i for i in r["issues"]), str(r["alternative_records"]))
+        long_title = ("Deep learning for structural health monitoring of bridges")
+        ref = _ref(title=long_title, authors="Zhang, Y.", journal="Engineering Structures", year=2017)
+        res = vr.check_reference(ref)
+        out = os.path.join(tempfile.mkdtemp(), "f.json")
+        vr.write_fixed([ref], [res], out)
+        e = json.load(open(out, encoding="utf-8"))[0]
+        check("310 original kept", e["_original"].get("year") == 2017 and e["year"] == 2020
+              and e["_source_record"]["doi"] == "10.1016/j.engstruct.2020.111234", str(e))
+
+        # self-correction: an outage that ends is settled in the recheck pass
+        ref = _ref(id="1", journal="Journal of Applied Ecology", **fab)
+        vr.http_get_json = router(["openalex"])
+        results = [vr.check_reference(ref)]
+        vr.http_get_json = router()
+        n = vr.recheck_undecided([ref], results, {}, 1, 0)
+        check("310 recheck settles", n == 1 and results[0]["verdict"] == "LIKELY_FABRICATED"
+              and results[0]["first_pass_verdict"] == "LOOKUP_INCOMPLETE", str(results[0]["verdict"]))
+        vr.http_get_json = router(["openalex"])
+        results = [vr.check_reference(ref)]
+        n = vr.recheck_undecided([ref], results, {}, 2, 0)
+        check("310 lasting outage stays undecided", n == 0 and results[0]["verdict"] == "LOOKUP_INCOMPLETE")
+    finally:
+        vr.http_get_json, vr.SOURCES = real, real_sources
+
+    # cache: fresh entries are used, stale and undated entries are fetched again; failures never stored
+    class Resp:
+        def __init__(self, code, body): self.status_code, self._b, self.headers = code, body, {}
+        def json(self): return self._b
+
+    class Sess:
+        def __init__(self, code): self.code, self.n = code, 0
+        def get(self, *a, **k): self.n += 1; return Resp(self.code, {"new": 1})
+    old = (vr._session, vr.CACHE, vr.SLEEP_S, vr.requests)
+    try:
+        vr.requests, vr.SLEEP_S = vr.requests or object(), 0.0
+        now = int(vr.time.time())
+        vr._session = s = Sess(200)
+        vr.CACHE = {"u1": [200, {"old": 1}, now], "u2": [200, {"old": 1}, now - 30 * 86400], "u3": [200, {"old": 1}]}
+        check("310 cache fresh", vr.http_get_json("u1")[1] == {"old": 1} and s.n == 0)
+        check("310 cache stale", vr.http_get_json("u2")[1] == {"new": 1} and s.n == 1)
+        check("310 cache undated", vr.http_get_json("u3")[1] == {"new": 1} and s.n == 2)
+        sleep, vr.time.sleep = vr.time.sleep, lambda s_: None
+        try:
+            vr._session = Sess(429)
+            st, _ = vr.http_get_json("u4", retries=2)
+        finally:
+            vr.time.sleep = sleep
+        check("310 failures never cached", st == 429 and "u4" not in vr.CACHE and vr._session.n == 2)
+    finally:
+        vr._session, vr.CACHE, vr.SLEEP_S, vr.requests = old
+
+    # missing python-docx -> one-line hint, exit 2; --help on the small utilities
+    src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src")
+    d = tempfile.mkdtemp()
+    open(os.path.join(d, "p.docx"), "wb").close()
+    code = ("import sys; sys.modules['docx']=None; sys.path.insert(0, %r); import verify_references as v; "
+            "sys.exit(v.main([%r, '--offline']))" % (src, os.path.join(d, "p.docx")))
+    r = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)
+    check("310 docx hint", r.returncode == 2 and "pip install python-docx" in r.stderr
+          and "Traceback" not in r.stderr, r.stderr[-200:])
+    for tool in ("make_apa7.py", "check_clean.py"):
+        r = subprocess.run([sys.executable, os.path.join(src, tool), "--help"], capture_output=True, text=True)
+        check("310 --help " + tool, r.returncode == 0 and "usage" in r.stdout, r.stderr[-200:])
+    check("version 3.1.0", vr.__version__ == "3.1.0")
 
 
 def main():
@@ -767,6 +906,7 @@ def main():
     test_v301_fixes()
     test_cross_and_outputs()
     test_v303_fixes()
+    test_v310_fixes()
     if live:
         test_live()
     total = PASS + FAIL

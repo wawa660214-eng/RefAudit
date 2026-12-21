@@ -142,6 +142,10 @@ def check_image(path: Path) -> list[str]:
 
 
 def main(argv: list[str]) -> int:
+    if any(a in ("-h", "--help") for a in argv):
+        print("usage: check_clean.py [file.docx | image | folder ...]   (default: current folder)\n\n"
+              + (__doc__ or "").strip())
+        return 0
     targets: list[Path] = []
     for a in argv or ["."]:
         p = Path(a)
@@ -150,7 +154,7 @@ def main(argv: list[str]) -> int:
         elif p.exists():
             targets.append(p)
     if not targets:
-        print("nothing to check"); return 0
+        print("nothing to check: no .docx, .png or .jpg found (try --help)"); return 0
 
     total = 0
     for t in targets:
