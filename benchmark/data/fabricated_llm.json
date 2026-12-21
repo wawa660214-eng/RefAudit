@@ -1,0 +1,613 @@
+{
+ "_note": "Plausible-looking references INVENTED for this benchmark by a large language model (Claude) when asked to write citations in the style a student's AI-drafted paper would contain. None is intended to exist. build_benchmark.py re-checks every item against the indexes and sets 'needs_review' if anything close to it turns out to be real; such items must be inspected by hand before analysis.",
+ "references": [
+  {
+   "authors": "Henderson, K. L., & Park, S. J.",
+   "year": 2019,
+   "title": "Formative feedback loops and self-regulated learning in undergraduate writing courses",
+   "journal": "Computers & Education",
+   "volume": "141",
+   "pages": "103617",
+   "doi": "10.1016/j.compedu.2019.103688",
+   "id": "L01"
+  },
+  {
+   "authors": "Alvarez, M. R., Thompson, D. E., & Liu, Y.",
+   "year": 2021,
+   "title": "Generative chatbots as writing tutors: A randomized trial in first-year composition",
+   "journal": "Computers and Composition",
+   "volume": "60",
+   "pages": "102642",
+   "id": "L02"
+  },
+  {
+   "authors": "Okonkwo, C. A., & Ramirez, J. P.",
+   "year": 2020,
+   "title": "Teacher scaffolding and argumentative essay quality among English language learners",
+   "journal": "Journal of Second Language Writing",
+   "volume": "49",
+   "pages": "100731",
+   "doi": "10.1016/j.jslw.2020.100795",
+   "id": "L03"
+  },
+  {
+   "authors": "Fitzgerald, A. M.",
+   "year": 2018,
+   "title": "Plagiarism detection software and the erosion of student trust: A mixed-methods study",
+   "journal": "Assessment & Evaluation in Higher Education",
+   "volume": "43",
+   "issue": "7",
+   "pages": "1104-1119",
+   "id": "L04"
+  },
+  {
+   "authors": "Nakamura, H., Becker, L. S., & O'Donnell, P.",
+   "year": 2022,
+   "title": "Citation accuracy in student research papers before and after the release of large language models",
+   "journal": "Journal of Academic Ethics",
+   "volume": "20",
+   "issue": "4",
+   "pages": "511-529",
+   "doi": "10.1007/s10805-022-09455-1",
+   "id": "L05"
+  },
+  {
+   "authors": "Gutierrez, R., & Holm, E.",
+   "year": 2017,
+   "title": "Metacognitive prompts improve reading comprehension in digital textbooks",
+   "journal": "Learning and Instruction",
+   "volume": "52",
+   "pages": "88-97",
+   "id": "L06"
+  },
+  {
+   "authors": "Patel, N. V., Shapiro, B. R., & Wong, T.",
+   "year": 2020,
+   "title": "Mindfulness-based stress reduction and academic burnout in medical students: A cluster randomized trial",
+   "journal": "Medical Education",
+   "volume": "54",
+   "issue": "9",
+   "pages": "812-823",
+   "doi": "10.1111/medu.14211",
+   "id": "L07"
+  },
+  {
+   "authors": "Lindgren, E., & Achterberg, M.",
+   "year": 2019,
+   "title": "Peer assessment reliability in massive open online courses: A meta-analysis",
+   "journal": "Educational Research Review",
+   "volume": "28",
+   "pages": "100281",
+   "id": "L08"
+  },
+  {
+   "authors": "Chen, X., Morales, A., & Brandt, K.",
+   "year": 2021,
+   "title": "Smartphone use during lectures predicts lower exam performance through divided attention",
+   "journal": "Computers in Human Behavior",
+   "volume": "118",
+   "pages": "106702",
+   "doi": "10.1016/j.chb.2021.106744",
+   "id": "L09"
+  },
+  {
+   "authors": "Whitaker, J. D.",
+   "year": 2016,
+   "title": "Growth mindset interventions in rural secondary schools: Evidence from a regression discontinuity design",
+   "journal": "American Educational Research Journal",
+   "volume": "53",
+   "issue": "5",
+   "pages": "1302-1335",
+   "id": "L10"
+  },
+  {
+   "authors": "Sorensen, M. K., Hall, P. J., & Iyer, R.",
+   "year": 2018,
+   "title": "Social media exposure and adolescent sleep duration: A longitudinal cohort analysis",
+   "journal": "Journal of Adolescent Health",
+   "volume": "63",
+   "issue": "2",
+   "pages": "198-205",
+   "doi": "10.1016/j.jadohealth.2018.03.017",
+   "id": "L11"
+  },
+  {
+   "authors": "Mbeki, T. N., & Castillo, F.",
+   "year": 2020,
+   "title": "Perceived discrimination and cortisol reactivity among first-generation college students",
+   "journal": "Psychoneuroendocrinology",
+   "volume": "117",
+   "pages": "104689",
+   "id": "L12"
+  },
+  {
+   "authors": "Gallagher, S. E., Yoon, J., & Petrov, A. V.",
+   "year": 2019,
+   "title": "Working memory training transfers to fluid intelligence in older adults: A preregistered replication",
+   "journal": "Psychological Science",
+   "volume": "30",
+   "issue": "8",
+   "pages": "1174-1186",
+   "doi": "10.1177/0956797619851823",
+   "id": "L13"
+  },
+  {
+   "authors": "Duarte, L. F., & Kowalski, R.",
+   "year": 2017,
+   "title": "Implicit attitudes toward climate policy predict voting behavior beyond explicit measures",
+   "journal": "Journal of Environmental Psychology",
+   "volume": "54",
+   "pages": "45-56",
+   "id": "L14"
+  },
+  {
+   "authors": "Rasmussen, K., Obi, E. C., & Tanaka, M.",
+   "year": 2021,
+   "title": "Loneliness trajectories during the COVID-19 lockdown in Scandinavian older adults",
+   "journal": "Aging & Mental Health",
+   "volume": "25",
+   "issue": "11",
+   "pages": "2045-2054",
+   "doi": "10.1080/13607863.2021.1897516",
+   "id": "L15"
+  },
+  {
+   "authors": "Bellamy, C. R.",
+   "year": 2018,
+   "title": "Moral elevation and prosocial donation: Three experiments with online samples",
+   "journal": "Journal of Personality and Social Psychology",
+   "volume": "115",
+   "issue": "3",
+   "pages": "402-421",
+   "id": "L16"
+  },
+  {
+   "authors": "Hoffmann, J., Adeyemi, O., & Sato, K.",
+   "year": 2020,
+   "title": "Intermittent fasting improves insulin sensitivity in adults with prediabetes: A 24-week randomized controlled trial",
+   "journal": "Diabetes Care",
+   "volume": "43",
+   "issue": "10",
+   "pages": "2401-2409",
+   "doi": "10.2337/dc20-0874",
+   "id": "L17"
+  },
+  {
+   "authors": "Moreau, P., & Delgado, A. L.",
+   "year": 2019,
+   "title": "Gut microbiome diversity and response to immune checkpoint inhibitors in non-small cell lung cancer",
+   "journal": "Journal of Clinical Oncology",
+   "volume": "37",
+   "issue": "15",
+   "pages": "9031-9038",
+   "id": "L18"
+  },
+  {
+   "authors": "Kaur, S., Lindholm, B., & Ferreira, M. J.",
+   "year": 2021,
+   "title": "Remote monitoring of heart failure patients with wearable patches reduces 90-day readmission",
+   "journal": "European Heart Journal",
+   "volume": "42",
+   "issue": "18",
+   "pages": "1765-1774",
+   "doi": "10.1093/eurheartj/ehab112",
+   "id": "L19"
+  },
+  {
+   "authors": "Zhou, L., & Abernathy, R. T.",
+   "year": 2018,
+   "title": "Vitamin D supplementation and depressive symptoms in postmenopausal women: A double-blind trial",
+   "journal": "American Journal of Clinical Nutrition",
+   "volume": "108",
+   "issue": "4",
+   "pages": "812-820",
+   "id": "L20"
+  },
+  {
+   "authors": "Novak, D., Haddad, R., & Simmons, K. E.",
+   "year": 2022,
+   "title": "Machine learning prediction of sepsis onset from routine emergency department vital signs",
+   "journal": "Critical Care Medicine",
+   "volume": "50",
+   "issue": "6",
+   "pages": "933-942",
+   "doi": "10.1097/CCM.0000000000005501",
+   "id": "L21"
+  },
+  {
+   "authors": "Fernandes, A. C., & Huang, W.",
+   "year": 2017,
+   "title": "Low-dose aspirin and colorectal adenoma recurrence in East Asian populations",
+   "journal": "Gastroenterology",
+   "volume": "153",
+   "issue": "2",
+   "pages": "427-436",
+   "id": "L22"
+  },
+  {
+   "authors": "Ibrahim, Y., Kessler, T., & Grant, L. M.",
+   "year": 2020,
+   "title": "Telehealth cognitive behavioral therapy for insomnia in veterans: A noninferiority trial",
+   "journal": "JAMA Psychiatry",
+   "volume": "77",
+   "issue": "12",
+   "pages": "1245-1253",
+   "doi": "10.1001/jamapsychiatry.2020.2310",
+   "id": "L23"
+  },
+  {
+   "authors": "Rossi, G., & McAllister, J.",
+   "year": 2019,
+   "title": "Air pollution exposure during pregnancy and autism spectrum disorder: A Danish registry study",
+   "journal": "Environmental Health Perspectives",
+   "volume": "127",
+   "issue": "6",
+   "pages": "067004",
+   "id": "L24"
+  },
+  {
+   "authors": "Varga, B., Osei, K., & Lambert, D.",
+   "year": 2021,
+   "title": "Contrastive pretraining for low-resource clinical named entity recognition",
+   "journal": "Journal of the American Medical Informatics Association",
+   "volume": "28",
+   "issue": "9",
+   "pages": "1890-1899",
+   "doi": "10.1093/jamia/ocab118",
+   "id": "L25"
+  },
+  {
+   "authors": "Kim, D. H., Russo, F., & Abdi, H.",
+   "year": 2020,
+   "title": "Graph attention networks for traffic flow forecasting under sensor failure",
+   "journal": "IEEE Transactions on Intelligent Transportation Systems",
+   "volume": "21",
+   "issue": "11",
+   "pages": "4712-4724",
+   "id": "L26"
+  },
+  {
+   "authors": "Sandoval, E., & Prakash, V.",
+   "year": 2019,
+   "title": "Adversarial robustness of transformer-based sentiment classifiers to synonym substitution",
+   "journal": "Neural Networks",
+   "volume": "118",
+   "pages": "247-259",
+   "doi": "10.1016/j.neunet.2019.06.014",
+   "id": "L27"
+  },
+  {
+   "authors": "Weber, T., Nguyen, Q. A., & Collins, S.",
+   "year": 2022,
+   "title": "Energy-efficient federated learning on edge devices with adaptive gradient sparsification",
+   "journal": "IEEE Internet of Things Journal",
+   "volume": "9",
+   "issue": "14",
+   "pages": "12355-12368",
+   "doi": "10.1109/JIOT.2022.3141987",
+   "id": "L28"
+  },
+  {
+   "authors": "Laurent, M.",
+   "year": 2018,
+   "title": "A survey of explainable reinforcement learning for autonomous driving",
+   "journal": "ACM Computing Surveys",
+   "volume": "51",
+   "issue": "6",
+   "pages": "1-38",
+   "id": "L29"
+  },
+  {
+   "authors": "Oyelaran, F., Brooks, H., & Yamada, S.",
+   "year": 2021,
+   "title": "Detecting AI-generated text in student essays using stylometric and perplexity features",
+   "journal": "Expert Systems with Applications",
+   "volume": "185",
+   "pages": "115630",
+   "doi": "10.1016/j.eswa.2021.115689",
+   "id": "L30"
+  },
+  {
+   "authors": "Castellano, P., & Hsu, C.-W.",
+   "year": 2017,
+   "title": "Blockchain-based provenance tracking for scientific workflows",
+   "journal": "Future Generation Computer Systems",
+   "volume": "75",
+   "pages": "288-299",
+   "id": "L31"
+  },
+  {
+   "authors": "Dimitrov, I., Watanabe, K., & Ellis, R.",
+   "year": 2020,
+   "title": "Lightweight convolutional networks for real-time weed detection in precision agriculture",
+   "journal": "Computers and Electronics in Agriculture",
+   "volume": "176",
+   "pages": "105612",
+   "doi": "10.1016/j.compag.2020.105688",
+   "id": "L32"
+  },
+  {
+   "authors": "Moyo, S., & Henriksen, L.",
+   "year": 2019,
+   "title": "Microplastic ingestion by estuarine fish along an urbanization gradient",
+   "journal": "Marine Pollution Bulletin",
+   "volume": "146",
+   "pages": "512-521",
+   "id": "L33"
+  },
+  {
+   "authors": "Albrecht, C., Gonzalez-Ruiz, M., & Thapa, B.",
+   "year": 2021,
+   "title": "Elevational range shifts of alpine butterflies over five decades of warming",
+   "journal": "Global Change Biology",
+   "volume": "27",
+   "issue": "19",
+   "pages": "4678-4690",
+   "doi": "10.1111/gcb.15802",
+   "id": "L34"
+  },
+  {
+   "authors": "Pereira, J. M., & Kowalczyk, A.",
+   "year": 2018,
+   "title": "Urban tree canopy cover and pollinator abundance in temperate cities",
+   "journal": "Journal of Applied Ecology",
+   "volume": "55",
+   "issue": "6",
+   "pages": "2785-2795",
+   "id": "L35"
+  },
+  {
+   "authors": "Hassan, M., Lefebvre, J., & Ortiz, D.",
+   "year": 2020,
+   "title": "Coral bleaching thresholds under combined thermal and acidification stress: A mesocosm experiment",
+   "journal": "Coral Reefs",
+   "volume": "39",
+   "issue": "4",
+   "pages": "1021-1033",
+   "doi": "10.1007/s00338-020-01945-3",
+   "id": "L36"
+  },
+  {
+   "authors": "Lund, A. K., & Barrera, S.",
+   "year": 2017,
+   "title": "Wolf reintroduction alters riparian vegetation through trophic cascades in the Rocky Mountains",
+   "journal": "Ecology",
+   "volume": "98",
+   "issue": "11",
+   "pages": "2853-2864",
+   "id": "L37"
+  },
+  {
+   "authors": "Takahashi, R., Mensah, K., & Doyle, F.",
+   "year": 2022,
+   "title": "Soil carbon sequestration under regenerative grazing: A global meta-analysis",
+   "journal": "Nature Sustainability",
+   "volume": "5",
+   "issue": "8",
+   "pages": "684-693",
+   "doi": "10.1038/s41893-022-00897-2",
+   "id": "L38"
+  },
+  {
+   "authors": "Fischer, E., & Adeyemi, T.",
+   "year": 2019,
+   "title": "Microfinance access and women's business survival in rural Nigeria",
+   "journal": "World Development",
+   "volume": "122",
+   "pages": "456-470",
+   "id": "L39"
+  },
+  {
+   "authors": "Carrington, P. J., Lee, H.-S., & Novak, M.",
+   "year": 2020,
+   "title": "Minimum wage increases and teenage employment: Evidence from county border pairs, 2010-2018",
+   "journal": "Journal of Labor Economics",
+   "volume": "38",
+   "issue": "4",
+   "pages": "1125-1160",
+   "doi": "10.1086/706825",
+   "id": "L40"
+  },
+  {
+   "authors": "Bose, A., & Wilkinson, R.",
+   "year": 2018,
+   "title": "Central bank communication and stock market volatility in emerging economies",
+   "journal": "Journal of International Money and Finance",
+   "volume": "87",
+   "pages": "112-131",
+   "id": "L41"
+  },
+  {
+   "authors": "Ortega, L., Fujita, Y., & Sharma, P.",
+   "year": 2021,
+   "title": "Remote work and urban housing prices after the pandemic: A difference-in-differences analysis",
+   "journal": "Journal of Urban Economics",
+   "volume": "126",
+   "pages": "103401",
+   "doi": "10.1016/j.jue.2021.103455",
+   "id": "L42"
+  },
+  {
+   "authors": "Kraus, D. M.",
+   "year": 2017,
+   "title": "Corporate social responsibility disclosure and cost of equity in family firms",
+   "journal": "Journal of Business Ethics",
+   "volume": "144",
+   "issue": "3",
+   "pages": "587-603",
+   "id": "L43"
+  },
+  {
+   "authors": "Silva, R. A., Hoang, T., & MacLeod, J.",
+   "year": 2019,
+   "title": "Topology optimization of lattice heat sinks fabricated by selective laser melting",
+   "journal": "International Journal of Heat and Mass Transfer",
+   "volume": "138",
+   "pages": "1187-1199",
+   "doi": "10.1016/j.ijheatmasstransfer.2019.04.112",
+   "id": "L44"
+  },
+  {
+   "authors": "Andersson, P., & Mehta, K.",
+   "year": 2020,
+   "title": "Fatigue life prediction of welded joints using physics-informed neural networks",
+   "journal": "International Journal of Fatigue",
+   "volume": "139",
+   "pages": "105742",
+   "id": "L45"
+  },
+  {
+   "authors": "Zhang, Q., Robertson, E. K., & Haddadi, F.",
+   "year": 2021,
+   "title": "Self-healing concrete with encapsulated bacteria: Long-term performance in marine environments",
+   "journal": "Cement and Concrete Research",
+   "volume": "147",
+   "pages": "106512",
+   "doi": "10.1016/j.cemconres.2021.106577",
+   "id": "L46"
+  },
+  {
+   "authors": "Morgan, B. T., & Iwasaki, N.",
+   "year": 2018,
+   "title": "Vibration-based damage detection in cable-stayed bridges using wavelet packet energy",
+   "journal": "Engineering Structures",
+   "volume": "171",
+   "pages": "540-552",
+   "id": "L47"
+  },
+  {
+   "authors": "Petrenko, O., Ahmed, S., & Villanueva, C.",
+   "year": 2022,
+   "title": "Perovskite tandem solar cells with 31% efficiency via interfacial passivation",
+   "journal": "Advanced Energy Materials",
+   "volume": "12",
+   "issue": "20",
+   "pages": "2200417",
+   "doi": "10.1002/aenm.202200417",
+   "id": "L48"
+  },
+  {
+   "authors": "Hughes, L. A., & Bauer, F.",
+   "year": 2019,
+   "title": "Room-temperature superconductivity in hydrogen-doped graphene bilayers",
+   "journal": "Physical Review B",
+   "volume": "100",
+   "issue": "14",
+   "pages": "144509",
+   "id": "L49"
+  },
+  {
+   "authors": "Yilmaz, E., Dubois, C., & Park, H.",
+   "year": 2020,
+   "title": "Topological edge states in acoustic metamaterials with broken time-reversal symmetry",
+   "journal": "Applied Physics Letters",
+   "volume": "117",
+   "issue": "12",
+   "pages": "121901",
+   "doi": "10.1063/5.0021447",
+   "id": "L50"
+  },
+  {
+   "authors": "Grant, M. E., & Oduya, P.",
+   "year": 2017,
+   "title": "Lithium dendrite suppression in solid-state batteries using ceramic nanofiber separators",
+   "journal": "Journal of Power Sources",
+   "volume": "359",
+   "pages": "312-320",
+   "id": "L51"
+  },
+  {
+   "authors": "Esposito, F., Lin, J., & Karlsson, M.",
+   "year": 2021,
+   "title": "Catalytic upcycling of polyethylene terephthalate into aromatic monomers over zeolite catalysts",
+   "journal": "ACS Catalysis",
+   "volume": "11",
+   "issue": "15",
+   "pages": "9478-9490",
+   "doi": "10.1021/acscatal.1c01934",
+   "id": "L52"
+  },
+  {
+   "authors": "Reyes, D. C., & Lindqvist, A.",
+   "year": 2018,
+   "title": "Seismic anisotropy beneath the East African Rift from ambient noise tomography",
+   "journal": "Geophysical Research Letters",
+   "volume": "45",
+   "issue": "13",
+   "pages": "6512-6520",
+   "id": "L53"
+  },
+  {
+   "authors": "Oduro, K., Fairbanks, T., & Shimizu, Y.",
+   "year": 2020,
+   "title": "Teacher professional development in computational thinking: A systematic review",
+   "journal": "Review of Educational Research",
+   "volume": "90",
+   "issue": "3",
+   "pages": "349-382",
+   "doi": "10.3102/0034654320918891",
+   "id": "L54"
+  },
+  {
+   "authors": "McNamara, C. J., & Ruiz, P.",
+   "year": 2019,
+   "title": "Bilingual advantage in executive function revisited: A multi-site preregistered study",
+   "journal": "Cognition",
+   "volume": "189",
+   "pages": "122-134",
+   "id": "L55"
+  },
+  {
+   "authors": "Svensson, H., Adebayo, O., & Cheng, L.",
+   "year": 2021,
+   "title": "Effects of open textbooks on course completion in community colleges",
+   "journal": "Educational Evaluation and Policy Analysis",
+   "volume": "43",
+   "issue": "2",
+   "pages": "267-289",
+   "doi": "10.3102/01623737211001417",
+   "id": "L56"
+  },
+  {
+   "authors": "Hartley, E. R.",
+   "year": 2018,
+   "title": "Reading for pleasure and vocabulary growth from age 10 to 16: Evidence from the Millennium Cohort Study",
+   "journal": "British Educational Research Journal",
+   "volume": "44",
+   "issue": "5",
+   "pages": "841-860",
+   "id": "L57"
+  },
+  {
+   "authors": "Nguyen, T. H., Larsen, J., & Abdullah, R.",
+   "year": 2022,
+   "title": "ChatGPT and the future of the undergraduate research essay: A survey of 1,200 faculty",
+   "journal": "Studies in Higher Education",
+   "volume": "47",
+   "issue": "12",
+   "pages": "2456-2470",
+   "doi": "10.1080/03075079.2022.2148371",
+   "id": "L58"
+  },
+  {
+   "authors": "Villegas, A., & Thornton, B.",
+   "year": 2020,
+   "title": "Automated writing evaluation feedback and revision behavior among L2 writers",
+   "journal": "Language Learning & Technology",
+   "volume": "24",
+   "issue": "3",
+   "pages": "88-107",
+   "id": "L59"
+  },
+  {
+   "authors": "Kowalski, J., & Amari, N.",
+   "year": 2019,
+   "title": "Classroom noise levels and phonological awareness in early elementary students",
+   "journal": "Journal of Educational Psychology",
+   "volume": "111",
+   "issue": "6",
+   "pages": "1033-1046",
+   "id": "L60"
+  }
+ ]
+}

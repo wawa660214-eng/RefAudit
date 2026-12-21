@@ -1,0 +1,5250 @@
+{
+ "_seed": 20261206,
+ "_n": 320,
+ "items": [
+  {
+   "authors": "Sullivan, C.; Brillhart, A.; Duplessis, R. J.; Stein, E.; Schlein, S. M.",
+   "year": 2024,
+   "title": "Acute Coronary Syndrome at Altitude: Diagnostic Dilemma on Aconcagua Using Point-of-Care Ultrasound",
+   "journal": "Wilderness &amp; Environmental Medicine",
+   "volume": "35",
+   "issue": "3",
+   "pages": "356-360",
+   "doi": "10.1177/10806032241249128",
+   "id": "REAL_DOI-01",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1177/10806032241249128",
+    "journal": "Wilderness &amp; Environmental Medicine",
+    "first_author": "Sullivan"
+   }
+  },
+  {
+   "authors": "Nautiyal, P. C.; Rachaputi, N. R.; Joshi, Y. C.",
+   "year": 2002,
+   "title": "Moisture-deficit-induced changes in leaf-water content, leaf carbon exchange rate and biomass production in groundnut cultivars differing in specific leaf area",
+   "journal": "Field Crops Research",
+   "volume": "74",
+   "issue": "1",
+   "pages": "67-79",
+   "doi": "10.1016/s0378-4290(01)00199-x",
+   "id": "REAL_DOI-02",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/s0378-4290(01)00199-x",
+    "journal": "Field Crops Research",
+    "first_author": "Nautiyal"
+   }
+  },
+  {
+   "authors": "Liu, C.; Lu, J.; Zheng, F.; Lyu, W.",
+   "year": 2024,
+   "title": "Molecular structure model construction and pyrolysis mechanism study on low-rank coal by experiments and ReaxFF simulations",
+   "journal": "Journal of Analytical and Applied Pyrolysis",
+   "volume": "178",
+   "pages": "106387",
+   "doi": "10.1016/j.jaap.2024.106387",
+   "id": "REAL_DOI-03",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.jaap.2024.106387",
+    "journal": "Journal of Analytical and Applied Pyrolysis",
+    "first_author": "Liu"
+   }
+  },
+  {
+   "authors": "McTaggart-Cowan, G. P.; Rogak, S. N.; Munshi, S. R.; Hill, P. G.; Bushe, W. K.",
+   "year": 2010,
+   "title": "The influence of fuel composition on a heavy-duty, natural-gas direct-injection engine",
+   "journal": "Fuel",
+   "volume": "89",
+   "issue": "3",
+   "pages": "752-759",
+   "doi": "10.1016/j.fuel.2009.10.007",
+   "id": "REAL_DOI-04",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.fuel.2009.10.007",
+    "journal": "Fuel",
+    "first_author": "McTaggart-Cowan"
+   }
+  },
+  {
+   "authors": "Chang, W.; Sheu, C.; Liu, K.; Shen, J.; Yen, M.; Kuo, P.",
+   "year": 2018,
+   "title": "Identification of mutations in SLC4A1, GP1BA and HFE in a family with venous thrombosis of unknown cause by next‑generation sequencing",
+   "journal": "Experimental and Therapeutic Medicine",
+   "doi": "10.3892/etm.2018.6693",
+   "id": "REAL_DOI-05",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3892/etm.2018.6693",
+    "journal": "Experimental and Therapeutic Medicine",
+    "first_author": "Chang"
+   }
+  },
+  {
+   "authors": "Adhikari, P.",
+   "year": 2024,
+   "title": "Social Maturity Among Tribal Adolescents: A Study of Gender Differences and Family Structures",
+   "journal": "Far Western Review",
+   "volume": "2",
+   "issue": "2",
+   "pages": "233-248",
+   "doi": "10.3126/fwr.v2i2.79928",
+   "id": "REAL_DOI-06",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3126/fwr.v2i2.79928",
+    "journal": "Far Western Review",
+    "first_author": "Adhikari"
+   }
+  },
+  {
+   "authors": "ZHU, X.-Z.; HUO, G.-S.; NI, J.; SONG, Q.",
+   "year": 2017,
+   "title": "Removal of tungsten and vanadium from molybdate solutions using ion exchange resin",
+   "journal": "Transactions of Nonferrous Metals Society of China",
+   "volume": "27",
+   "issue": "12",
+   "pages": "2727-2732",
+   "doi": "10.1016/s1003-6326(17)60301-7",
+   "id": "REAL_DOI-07",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/s1003-6326(17)60301-7",
+    "journal": "Transactions of Nonferrous Metals Society of China",
+    "first_author": "ZHU"
+   }
+  },
+  {
+   "authors": "Cavazza, A.; Corradini, C.; Marini, M.; Roda, L. G.; Valenti, A.",
+   "year": 2011,
+   "title": "Capillary electrophoresis coupled with mass spectrometry for the evaluation of substance P enzymatic degradation by SaOS-2 human osteosarcoma",
+   "journal": "Journal of Chromatography B",
+   "volume": "879",
+   "issue": "25",
+   "pages": "2501-2506",
+   "doi": "10.1016/j.jchromb.2011.06.048",
+   "id": "REAL_DOI-08",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.jchromb.2011.06.048",
+    "journal": "Journal of Chromatography B",
+    "first_author": "Cavazza"
+   }
+  },
+  {
+   "authors": "Cheng, C.; Galindo-Torres, S. A.; Zhang, X.; Zhang, P.; Scheuermann, A.; Li, L.",
+   "year": 2018,
+   "title": "An improved immersed moving boundary for the coupled discrete element lattice Boltzmann method",
+   "journal": "Computers &amp; Fluids",
+   "volume": "177",
+   "pages": "12-19",
+   "doi": "10.1016/j.compfluid.2018.09.018",
+   "id": "REAL_DOI-09",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.compfluid.2018.09.018",
+    "journal": "Computers &amp; Fluids",
+    "first_author": "Cheng"
+   }
+  },
+  {
+   "authors": "Blair, I. P.; Hulme, D.; Dawkins, J. L.; Nicholson, G. A.",
+   "year": 1998,
+   "title": "A YAC-Based Transcript Map of Human Chromosome 9q22.1–q22.3 Encompassing the Loci for Hereditary Sensory Neuropathy Type I and Multiple Self-Healing Squamous Epithelioma",
+   "journal": "Genomics",
+   "volume": "51",
+   "issue": "2",
+   "pages": "277-281",
+   "doi": "10.1006/geno.1998.5373",
+   "id": "REAL_DOI-10",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1006/geno.1998.5373",
+    "journal": "Genomics",
+    "first_author": "Blair"
+   }
+  },
+  {
+   "authors": "Eghbal, M. A.; Taziki, S.; Sattari, M. R.",
+   "year": 2013,
+   "title": "Protective Role of Melatonin and Taurine Against Carbamazepine-induced Toxicity in Freshly Isolated Rat Hepatocytes",
+   "journal": "International Journal of Morphology",
+   "volume": "31",
+   "issue": "3",
+   "pages": "1081-1089",
+   "doi": "10.4067/s0717-95022013000300049",
+   "id": "REAL_DOI-11",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.4067/s0717-95022013000300049",
+    "journal": "International Journal of Morphology",
+    "first_author": "Eghbal"
+   }
+  },
+  {
+   "authors": "Nguyen, A.; González de Alaiza Martínez, P.; Déchard, J.; Thiele, I.; Babushkin, I.; Skupin, S.; Bergé, L.",
+   "year": 2017,
+   "title": "Spectral dynamics of THz pulses generated by two-color laser filaments in air: the role of Kerr nonlinearities and pump wavelength",
+   "journal": "Optics Express",
+   "volume": "25",
+   "issue": "5",
+   "pages": "4720",
+   "doi": "10.1364/oe.25.004720",
+   "id": "REAL_DOI-12",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1364/oe.25.004720",
+    "journal": "Optics Express",
+    "first_author": "Nguyen"
+   }
+  },
+  {
+   "authors": "Aburub, A.; Aburub, A.; Aburub, A.; Hamida, A. G. B.; Khanfar, F.",
+   "year": 2025,
+   "title": "The Impact of Dropshipping Service Quality on Customer Satisfaction in Saudi Arabia: The Mediating Role of Customer Trust. A Study on E-Commerce Users",
+   "journal": "Journal of Posthumanism",
+   "volume": "5",
+   "issue": "4",
+   "doi": "10.63332/joph.v5i4.1292",
+   "id": "REAL_DOI-13",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.63332/joph.v5i4.1292",
+    "journal": "Journal of Posthumanism",
+    "first_author": "Aburub"
+   }
+  },
+  {
+   "authors": "Power, D.; Llewellyn, L.; Faustino, M.; Nowell, M.; Bjornsson, B. T.; Einarsdottir, I.; Canario, A. V. M.; Sweeney, G.",
+   "year": 2000,
+   "title": "Thyroid hormones in sea bream larval development",
+   "journal": "Comparative Biochemistry and Physiology Part A: Molecular &amp; Integrative Physiology",
+   "volume": "126",
+   "pages": "123",
+   "doi": "10.1016/s1095-6433(00)80243-3",
+   "id": "REAL_DOI-14",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/s1095-6433(00)80243-3",
+    "journal": "Comparative Biochemistry and Physiology Part A: Molecular &amp; Integrative Physiology",
+    "first_author": "Power"
+   }
+  },
+  {
+   "authors": "IWAMOTO, T.; KABUTO, C.; KIRA, M.",
+   "year": 2005,
+   "title": "Structures and Electronic Properties of Stable Silicon- and Germanium-based Allenes",
+   "journal": "Nihon Kessho Gakkaishi",
+   "volume": "47",
+   "issue": "5",
+   "pages": "348-353",
+   "doi": "10.5940/jcrsj.47.348",
+   "id": "REAL_DOI-15",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.5940/jcrsj.47.348",
+    "journal": "Nihon Kessho Gakkaishi",
+    "first_author": "IWAMOTO"
+   }
+  },
+  {
+   "authors": "Popken, J.; Sterr, M.; Markaki, Y.; Cremer, M.; Beck, A.; Dahlhoff, M.; Habermann, F. A.; Fezert, P.; Guengoer, T.; Reichenbach, M.; Wuensch, A.; Wolf, E.; Zakhartchenko, V.; Cremer, T.",
+   "year": 2012,
+   "title": "106 STUDIES OF NUCLEAR ARCHITECTURE IN MAMMALIAN PRE-IMPLANTATION EMBRYOS AND EMBRYONIC STEM CELLS USING SUPER-RESOLUTION FLUORESCENCE MICROSCOPY",
+   "journal": "Reproduction, Fertility and Development",
+   "volume": "25",
+   "issue": "1",
+   "pages": "200-200",
+   "doi": "10.1071/rdv25n1ab106",
+   "id": "REAL_DOI-16",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1071/rdv25n1ab106",
+    "journal": "Reproduction, Fertility and Development",
+    "first_author": "Popken"
+   }
+  },
+  {
+   "authors": "Li, Q.; Lv, X.; Tang, C.; Yin, C.",
+   "year": 2022,
+   "title": "Co-delivery of doxorubicin and CRISPR/Cas9 or RNAi-expressing plasmid by chitosan-based nanoparticle for cancer therapy",
+   "journal": "Carbohydrate Polymers",
+   "volume": "287",
+   "pages": "119315",
+   "doi": "10.1016/j.carbpol.2022.119315",
+   "id": "REAL_DOI-17",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.carbpol.2022.119315",
+    "journal": "Carbohydrate Polymers",
+    "first_author": "Li"
+   }
+  },
+  {
+   "authors": "Khan, S. S.",
+   "year": 2017,
+   "title": "POLITICAL AND ECONOMIC DEVELOPMENT IN CHINA AND RUSSIA DURING THE COLD WAR",
+   "journal": "Journal of Social Sciences and Humanities",
+   "volume": "56",
+   "issue": "2",
+   "pages": "53-65",
+   "doi": "10.46568/jssh.v56i2.45",
+   "id": "REAL_DOI-18",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.46568/jssh.v56i2.45",
+    "journal": "Journal of Social Sciences and Humanities",
+    "first_author": "Khan"
+   }
+  },
+  {
+   "authors": "IKAWA, F.; HIDAKA, T.; YOSHIYAMA, M.; OHBA, H.; MATSUDA, S.; TANIGUCHI, H.; KURISU, K.",
+   "year": 2020,
+   "title": "Clinical Features and Surgical Strategies in Patients with Anterior Communicating Artery Aneurysms",
+   "journal": "Surgery for Cerebral Stroke",
+   "volume": "48",
+   "issue": "6",
+   "pages": "408-413",
+   "doi": "10.2335/scs.48.408",
+   "id": "REAL_DOI-19",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.2335/scs.48.408",
+    "journal": "Surgery for Cerebral Stroke",
+    "first_author": "IKAWA"
+   }
+  },
+  {
+   "authors": "Galeş, C.",
+   "year": 2002,
+   "title": "Some uniqueness and continuous dependence results in the theory of swelling porous elastic soils",
+   "journal": "International Journal of Engineering Science",
+   "volume": "40",
+   "issue": "11",
+   "pages": "1211-1231",
+   "doi": "10.1016/s0020-7225(02)00010-1",
+   "id": "REAL_DOI-20",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/s0020-7225(02)00010-1",
+    "journal": "International Journal of Engineering Science",
+    "first_author": "Galeş"
+   }
+  },
+  {
+   "authors": "Kongsjahju, R.; Rollins, D. K.; Bascuñana, M. B.",
+   "year": 2000,
+   "title": "Accurate Identification of Biased Measurements Under Serial Correlation",
+   "journal": "Chemical Engineering Research and Design",
+   "volume": "78",
+   "issue": "7",
+   "pages": "1010-1018",
+   "doi": "10.1205/026387600528120",
+   "id": "REAL_DOI-21",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1205/026387600528120",
+    "journal": "Chemical Engineering Research and Design",
+    "first_author": "Kongsjahju"
+   }
+  },
+  {
+   "authors": "Priya Aarthy, A.; Sen, S.; Srinivasan, M.; Muthukumar, S.; Madhanraj, P.; Akbarsha, M. A.; Archunan, G.",
+   "year": 2023,
+   "title": "Ectopic pregnancy: search for biomarker in salivary proteome",
+   "journal": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": "16828",
+   "doi": "10.1038/s41598-023-43791-7",
+   "id": "REAL_DOI-22",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1038/s41598-023-43791-7",
+    "journal": "Scientific Reports",
+    "first_author": "Priya Aarthy"
+   }
+  },
+  {
+   "authors": "Kraft, R. E.",
+   "year": 1998,
+   "title": "Actively controlled acoustic treatment panel",
+   "journal": "The Journal of the Acoustical Society of America",
+   "volume": "104",
+   "issue": "3",
+   "pages": "1153",
+   "doi": "10.1121/1.424296",
+   "id": "REAL_DOI-23",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1121/1.424296",
+    "journal": "The Journal of the Acoustical Society of America",
+    "first_author": "Kraft"
+   }
+  },
+  {
+   "authors": "Otunyo, A. W.; Jephter, B. G.",
+   "year": 2018,
+   "title": "Predictive model for compressive strength of concrete made from recycled concrete coarse aggregates",
+   "journal": "Nigerian Journal of Technology",
+   "volume": "37",
+   "issue": "3",
+   "pages": "633",
+   "doi": "10.4314/njt.v37i3.11",
+   "id": "REAL_DOI-24",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.4314/njt.v37i3.11",
+    "journal": "Nigerian Journal of Technology",
+    "first_author": "Otunyo"
+   }
+  },
+  {
+   "authors": "Rukundo, J. D.; Jang, Y. M.; Cho, J.-W.; Ahn, Y.-J.",
+   "year": 2023,
+   "title": "Physio-ecological and agronomic characters of high yield wheat cultivars of South Korea and the other countries under the climate change: Review",
+   "journal": "Journal of Applied and Physical Sciences",
+   "volume": "9",
+   "issue": "1",
+   "doi": "10.20474/japs-9.1.2",
+   "id": "REAL_DOI-25",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.20474/japs-9.1.2",
+    "journal": "Journal of Applied and Physical Sciences",
+    "first_author": "Rukundo"
+   }
+  },
+  {
+   "authors": "Liu, A. M. M.; Lam, B. C.; Fellows, R.",
+   "year": 2006,
+   "title": "Bureaucratic Culture in Public and Private Construction Project Organisations",
+   "journal": "International Journal of Construction Management",
+   "volume": "6",
+   "issue": "1",
+   "pages": "81-95",
+   "doi": "10.1080/15623599.2006.10773083",
+   "id": "REAL_DOI-26",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1080/15623599.2006.10773083",
+    "journal": "International Journal of Construction Management",
+    "first_author": "Liu"
+   }
+  },
+  {
+   "authors": "Ivanov, B. V.",
+   "year": 2018,
+   "title": "A conformally flat realistic anisotropic model for a compact star",
+   "journal": "The European Physical Journal C",
+   "volume": "78",
+   "issue": "4",
+   "pages": "332",
+   "doi": "10.1140/epjc/s10052-018-5825-x",
+   "id": "REAL_DOI-27",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1140/epjc/s10052-018-5825-x",
+    "journal": "The European Physical Journal C",
+    "first_author": "Ivanov"
+   }
+  },
+  {
+   "authors": "Balsara, D. S.",
+   "year": 1994,
+   "title": "Riemann Solver for Relativistic Hydrodynamics",
+   "journal": "Journal of Computational Physics",
+   "volume": "114",
+   "issue": "2",
+   "pages": "284-297",
+   "doi": "10.1006/jcph.1994.1167",
+   "id": "REAL_DOI-28",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1006/jcph.1994.1167",
+    "journal": "Journal of Computational Physics",
+    "first_author": "Balsara"
+   }
+  },
+  {
+   "authors": "Hamid, Y.; Tjoneng, A.; Boceng, A.",
+   "year": 2022,
+   "title": "ARAHAN PENGGUNAAN LAHAN BERDASARKAN KELAS KEMAMPUAN LAHAN DI DAS PANGKAJENE BAGIAN HULU DESA LANNE KECAMATAN TONDONG TALLASA KABUPATEN PANGKEP",
+   "journal": "AGROTEK: Jurnal Ilmiah Ilmu Pertanian",
+   "volume": "5",
+   "issue": "1",
+   "pages": "63-71",
+   "doi": "10.33096/agrotek.v5i1.160",
+   "id": "REAL_DOI-29",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.33096/agrotek.v5i1.160",
+    "journal": "AGROTEK: Jurnal Ilmiah Ilmu Pertanian",
+    "first_author": "Hamid"
+   }
+  },
+  {
+   "authors": "Lind, M.",
+   "year": 2023,
+   "title": "Situating personality disorder within its maladaptive narrative identity ecology",
+   "journal": "Frontiers in Psychiatry",
+   "volume": "14",
+   "pages": "1117525",
+   "doi": "10.3389/fpsyt.2023.1117525",
+   "id": "REAL_DOI-30",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3389/fpsyt.2023.1117525",
+    "journal": "Frontiers in Psychiatry",
+    "first_author": "Lind"
+   }
+  },
+  {
+   "authors": "Groppo, B.",
+   "year": 2014,
+   "title": "Os arquivos das associações de defesa dos direitos humanos no Chile e na Argentina",
+   "journal": "Acervo",
+   "volume": "27",
+   "issue": "1",
+   "pages": "17-32",
+   "doi": "10.64729/an.acervo.v27i1.458",
+   "id": "REAL_DOI-31",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.64729/an.acervo.v27i1.458",
+    "journal": "Acervo",
+    "first_author": "Groppo"
+   }
+  },
+  {
+   "authors": "Klosterman, S. J.; Anchieta, A.; McRoberts, N.; Koike, S. T.; Subbarao, K. V.; Voglmayr, H.; Choi, Y.-J.; Thines, M.; Martin, F. N.",
+   "year": 2014,
+   "title": "Coupling Spore Traps and Quantitative PCR Assays for Detection of the Downy Mildew Pathogens of Spinach (<i>Peronospora effusa</i>) and Beet (<i>P. schachtii</i>)",
+   "journal": "Phytopathology®",
+   "volume": "104",
+   "issue": "12",
+   "pages": "1349-1359",
+   "doi": "10.1094/phyto-02-14-0054-r",
+   "id": "REAL_DOI-32",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1094/phyto-02-14-0054-r",
+    "journal": "Phytopathology®",
+    "first_author": "Klosterman"
+   }
+  },
+  {
+   "authors": "Tihal, W.",
+   "year": 2025,
+   "title": "Unveiling the Power of Storytelling to Enhance EFL Listening and Speaking: An Action Research Study",
+   "journal": "Academicus International Scientific Journal",
+   "volume": "32",
+   "pages": "25-35",
+   "doi": "10.7336/academicus.2025.32.03",
+   "id": "REAL_DOI-33",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.7336/academicus.2025.32.03",
+    "journal": "Academicus International Scientific Journal",
+    "first_author": "Tihal"
+   }
+  },
+  {
+   "authors": "Chayen, J.; Bitensky, L.; Mehdizadeh, S.",
+   "year": 1994,
+   "title": "Histo‐ and cytochemistry of guanylate cyclase and nitric oxide synthase: A critical appraisal",
+   "journal": "Cell Biochemistry and Function",
+   "volume": "12",
+   "issue": "3",
+   "pages": "179-183",
+   "doi": "10.1002/cbf.290120305",
+   "id": "REAL_DOI-34",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1002/cbf.290120305",
+    "journal": "Cell Biochemistry and Function",
+    "first_author": "Chayen"
+   }
+  },
+  {
+   "authors": "Harris, S. C.; Flint, O. S.; Holzenthal, R. W.",
+   "year": 2002,
+   "title": "TWO NEW GENERA OF HYDROPTILIDAE FROM THE NEOTROPICS (TRICHOPTERA: HYDROPTILIDAE: STACTOBIINI)",
+   "journal": "Journal of the New York Entomological Society",
+   "volume": "110",
+   "issue": "1",
+   "pages": "49-64",
+   "doi": "10.1664/0028-7199(2002)110[0049:tngohf]2.0.co;2",
+   "id": "REAL_DOI-35",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1664/0028-7199(2002)110[0049:tngohf]2.0.co;2",
+    "journal": "Journal of the New York Entomological Society",
+    "first_author": "Harris"
+   }
+  },
+  {
+   "authors": "Tilg, H.; Cani, P. D.; Mayer, E. A.",
+   "year": 2016,
+   "title": "Gut microbiome and liver diseases",
+   "journal": "Gut",
+   "volume": "65",
+   "issue": "12",
+   "pages": "2035-2044",
+   "doi": "10.1136/gutjnl-2016-312729",
+   "id": "REAL_DOI-36",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1136/gutjnl-2016-312729",
+    "journal": "Gut",
+    "first_author": "Tilg"
+   }
+  },
+  {
+   "authors": "Fazzari, E.; Giarè, W.; Di Valentino, E.",
+   "year": 2025,
+   "title": "Cosmographic Footprints of Dynamical Dark Energy",
+   "journal": "The Astrophysical Journal Letters",
+   "volume": "996",
+   "issue": "1",
+   "pages": "L5",
+   "doi": "10.3847/2041-8213/ae2917",
+   "id": "REAL_DOI-37",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3847/2041-8213/ae2917",
+    "journal": "The Astrophysical Journal Letters",
+    "first_author": "Fazzari"
+   }
+  },
+  {
+   "authors": "Li, H.; Zhou, B.; Liao, P.; Liao, D.; Yang, L.; Wang, J.; Liu, J.; Jiang, R.; Chen, L.",
+   "year": 2023,
+   "title": "Prolonged exposure of neonatal mice to sevoflurane leads to hyper-ramification in microglia, reduced contacts between microglia and synapses, and defects in adult behavior",
+   "journal": "Frontiers in Neurology",
+   "volume": "14",
+   "pages": "1142739",
+   "doi": "10.3389/fneur.2023.1142739",
+   "id": "REAL_DOI-38",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3389/fneur.2023.1142739",
+    "journal": "Frontiers in Neurology",
+    "first_author": "Li"
+   }
+  },
+  {
+   "authors": "Finkelstein, E. R.; Buitrago, J.; Jose, J.; Levi, A. D.; Xu, K. Y.; Burks, S. S.",
+   "year": 2023,
+   "title": "Lower extremity peripheral nerve pathology: Utility of preoperative ultrasound-guided needle localization before operative intervention",
+   "journal": "Skeletal Radiology",
+   "volume": "52",
+   "issue": "10",
+   "pages": "1997-2002",
+   "doi": "10.1007/s00256-023-04347-y",
+   "id": "REAL_DOI-39",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s00256-023-04347-y",
+    "journal": "Skeletal Radiology",
+    "first_author": "Finkelstein"
+   }
+  },
+  {
+   "authors": "Yao, Z.",
+   "year": 2023,
+   "title": "Study on Machine English Translation Error Identification Based on Naive Bayesian Algorithm",
+   "journal": "International Journal of Reasoning-based Intelligent Systems",
+   "volume": "1",
+   "issue": "1",
+   "pages": "1",
+   "doi": "10.1504/ijris.2023.10052500",
+   "id": "REAL_DOI-40",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1504/ijris.2023.10052500",
+    "journal": "International Journal of Reasoning-based Intelligent Systems",
+    "first_author": "Yao"
+   }
+  },
+  {
+   "authors": "Chen, G. X.; Afacan, A.; Chuang, K. T.",
+   "year": 1994,
+   "title": "Effects of surface tension on tray point efficiencies",
+   "journal": "The Canadian Journal of Chemical Engineering",
+   "volume": "72",
+   "issue": "4",
+   "pages": "614-621",
+   "doi": "10.1002/cjce.5450720410",
+   "id": "REAL_DOI-41",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1002/cjce.5450720410",
+    "journal": "The Canadian Journal of Chemical Engineering",
+    "first_author": "Chen"
+   }
+  },
+  {
+   "authors": "Thoma, V.; Knapek, S.; Arai, S.; Hartl, M.; Kohsaka, H.; Sirigrivatanawong, P.; Abe, A.; Hashimoto, K.; Tanimoto, H.",
+   "year": 2016,
+   "title": "Functional dissociation in sweet taste receptor neurons between and within taste organs of Drosophila",
+   "journal": "Nature Communications",
+   "volume": "7",
+   "issue": "1",
+   "pages": "10678",
+   "doi": "10.1038/ncomms10678",
+   "id": "REAL_DOI-42",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1038/ncomms10678",
+    "journal": "Nature Communications",
+    "first_author": "Thoma"
+   }
+  },
+  {
+   "authors": "Pranevicius, M.; Pranevicius, H.; Pranevicius, O.",
+   "year": 2021,
+   "title": "Cerebral venous steal equation for intracranial segmental perfusion pressure predicts and quantifies reversible intracranial to extracranial flow diversion",
+   "journal": "Scientific Reports",
+   "volume": "11",
+   "issue": "1",
+   "pages": "7711",
+   "doi": "10.1038/s41598-021-85931-x",
+   "id": "REAL_DOI-43",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1038/s41598-021-85931-x",
+    "journal": "Scientific Reports",
+    "first_author": "Pranevicius"
+   }
+  },
+  {
+   "authors": "Li, J.; Wang, Q.; Zhang, J.",
+   "year": 2024,
+   "title": "Design and development of large-scale vanadium redox flow batteries for engineering applications",
+   "journal": "Journal of Power Sources",
+   "volume": "591",
+   "pages": "233855",
+   "doi": "10.1016/j.jpowsour.2023.233855",
+   "id": "REAL_DOI-44",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.jpowsour.2023.233855",
+    "journal": "Journal of Power Sources",
+    "first_author": "Li"
+   }
+  },
+  {
+   "authors": "Feng, B.-F.; Inoguchi, J.-I.; Kajiwara, K.; Maruno, K.-I.; Ohta, Y.",
+   "year": 2013,
+   "title": "Integrable discretizations of the Dym equation",
+   "journal": "Frontiers of Mathematics in China",
+   "volume": "8",
+   "issue": "5",
+   "pages": "1017-1029",
+   "doi": "10.1007/s11464-013-0321-y",
+   "id": "REAL_DOI-45",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s11464-013-0321-y",
+    "journal": "Frontiers of Mathematics in China",
+    "first_author": "Feng"
+   }
+  },
+  {
+   "authors": "Financial University under the Government of the Russian Federation, Moscow, Russian Federation; Okaeva, B. S.",
+   "year": 2024,
+   "title": "ANALYSIS OF THE POSSIBILITY OF USING GENERATIVE ARTIFICIAL INTELLIGENCE WITHIN THE FRAMEWORK OF INNOVATIVE BUSINESS MODELS",
+   "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
+   "volume": "12/9",
+   "issue": "153",
+   "pages": "154-161",
+   "doi": "10.36871/ek.up.p.r.2024.12.09.017",
+   "id": "REAL_DOI-46",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.36871/ek.up.p.r.2024.12.09.017",
+    "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
+    "first_author": "Financial University under the Government of the Russian Federation"
+   }
+  },
+  {
+   "authors": "Sharma, S.; Sharma, K.",
+   "year": 2014,
+   "title": "Influence of Heat Sources and Relaxation Time on Temperature Distribution in Tissues",
+   "journal": "International Journal of Applied Mechanics and Engineering",
+   "volume": "19",
+   "issue": "2",
+   "pages": "427-433",
+   "doi": "10.2478/ijame-2014-0029",
+   "id": "REAL_DOI-47",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.2478/ijame-2014-0029",
+    "journal": "International Journal of Applied Mechanics and Engineering",
+    "first_author": "Sharma"
+   }
+  },
+  {
+   "authors": "Zhu, Z.; Liu, J.; Zhang, M.",
+   "year": 2022,
+   "title": "Rethinking investors' herding behavior under the conditions of reward-based crowdfunding platform",
+   "journal": "Industrial Management &amp; Data Systems",
+   "volume": "122",
+   "issue": "12",
+   "pages": "2762-2782",
+   "doi": "10.1108/imds-06-2022-0383",
+   "id": "REAL_DOI-48",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1108/imds-06-2022-0383",
+    "journal": "Industrial Management &amp; Data Systems",
+    "first_author": "Zhu"
+   }
+  },
+  {
+   "authors": "Buell, J. F.; Hanaway, M. J.; Woodle, E. S.",
+   "year": 2003,
+   "title": "Maximizing renal artery length in right laparoscopic donor nephrectomy by retrocaval exposure of the aortorenal junction",
+   "journal": "Transplantation",
+   "volume": "75",
+   "issue": "1",
+   "pages": "83-85",
+   "doi": "10.1097/00007890-200301150-00015",
+   "id": "REAL_DOI-49",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1097/00007890-200301150-00015",
+    "journal": "Transplantation",
+    "first_author": "Buell"
+   }
+  },
+  {
+   "authors": "Agarwal, M.",
+   "year": 2019,
+   "title": "An Overview of Natural Language Processing",
+   "journal": "International Journal for Research in Applied Science and Engineering Technology",
+   "volume": "7",
+   "issue": "5",
+   "pages": "2811-2813",
+   "doi": "10.22214/ijraset.2019.5462",
+   "id": "REAL_DOI-50",
+   "condition": "REAL_DOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.22214/ijraset.2019.5462",
+    "journal": "International Journal for Research in Applied Science and Engineering Technology",
+    "first_author": "Agarwal"
+   }
+  },
+  {
+   "authors": "Guseva, L. I.; Tikhomirova, G. S.; Dogadkin, N. N.",
+   "year": 2004,
+   "title": "An 227Ac-211Pb generator for test experiments of solution chemistry of element 114",
+   "journal": "Journal of Radioanalytical and Nuclear Chemistry",
+   "volume": "260",
+   "issue": "1",
+   "pages": "167-172",
+   "id": "REAL_NODOI-01",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1023/b:jrnc.0000027076.41699.21",
+    "journal": "Journal of Radioanalytical and Nuclear Chemistry",
+    "first_author": "Guseva"
+   }
+  },
+  {
+   "authors": "Subbaraman, H.; Xu, X.; Hosseini, A.; Zhang, X.; Zhang, Y.; Kwong, D.; Chen, R. T.",
+   "year": 2015,
+   "title": "Recent advances in silicon-based passive and active optical interconnects",
+   "journal": "Optics Express",
+   "volume": "23",
+   "issue": "3",
+   "pages": "2487",
+   "id": "REAL_NODOI-02",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1364/oe.23.002487",
+    "journal": "Optics Express",
+    "first_author": "Subbaraman"
+   }
+  },
+  {
+   "authors": "Devi, P.; Lozovoy, V. V.; Dantus, M.",
+   "year": 2011,
+   "title": "Measurement of group velocity dispersion of solvents using 2-cycle femtosecond pulses: Experiment and theory",
+   "journal": "AIP Advances",
+   "volume": "1",
+   "issue": "3",
+   "pages": "032166",
+   "id": "REAL_NODOI-03",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1063/1.3646462",
+    "journal": "AIP Advances",
+    "first_author": "Devi"
+   }
+  },
+  {
+   "authors": "Junaidi, M.; Widodo, H.; Osman, A. K.",
+   "year": 2024,
+   "title": "The Legal Security in Electronic Transactions to Protect Freedom of Speech: The Concept of Forming Legislation on Electronic Transactions",
+   "journal": "Jurnal Hukum",
+   "volume": "40",
+   "issue": "2",
+   "pages": "307",
+   "id": "REAL_NODOI-04",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.26532/jh.v40i2.38101",
+    "journal": "Jurnal Hukum",
+    "first_author": "Junaidi"
+   }
+  },
+  {
+   "authors": "Tindall, D. J.",
+   "year": 2007,
+   "title": "Pursuing the androgen pathway on the quest to control prostate cancer",
+   "journal": "Cancer Biology &amp; Therapy",
+   "volume": "6",
+   "issue": "5",
+   "pages": "805-810",
+   "id": "REAL_NODOI-05",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.4161/cbt.6.5.4375",
+    "journal": "Cancer Biology &amp; Therapy",
+    "first_author": "Tindall"
+   }
+  },
+  {
+   "authors": "Adegbija, O. O.; Wang, Z.",
+   "year": 2014,
+   "title": "Gender variations in waist circumference levels between Aboriginal and non-Aboriginal Australian populations: A systematic review",
+   "journal": "Obesity Research &amp; Clinical Practice",
+   "volume": "8",
+   "issue": "6",
+   "pages": "e513-e524",
+   "id": "REAL_NODOI-06",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.orcp.2013.11.009",
+    "journal": "Obesity Research &amp; Clinical Practice",
+    "first_author": "Adegbija"
+   }
+  },
+  {
+   "authors": "BORDE, M.; DUDHANE, M.; JITE, P. K.",
+   "year": 2009,
+   "title": "Role of Bioinoculant (AM Fungi) Increasing in Growth, Flavor Content and Yield in Allium sativum L. under Field Condition",
+   "journal": "Notulae Botanicae Horti Agrobotanici Cluj-Napoca",
+   "volume": "37",
+   "issue": "2",
+   "pages": "124-128",
+   "id": "REAL_NODOI-07",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.15835/nbha3723289",
+    "journal": "Notulae Botanicae Horti Agrobotanici Cluj-Napoca",
+    "first_author": "BORDE"
+   }
+  },
+  {
+   "authors": "Burrill, G. S.",
+   "year": 1998,
+   "title": "Biotechnology: Structure, Challenges, and Opportunities of a Global Industry in Transition",
+   "journal": "R &amp; D Enterprise: Asia Pacific",
+   "volume": "1",
+   "issue": "4",
+   "pages": "3-9",
+   "id": "REAL_NODOI-08",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.5172/impp.1998.1.4.3",
+    "journal": "R &amp; D Enterprise: Asia Pacific",
+    "first_author": "Burrill"
+   }
+  },
+  {
+   "authors": "Huang, B.; Gong, Y.; Wu, R.; Wang, P.; Chen, J.; Wu, P.",
+   "year": 2022,
+   "title": "Study on hydrodynamic performance of a horizontal axis tidal turbine with a lobed ejector",
+   "journal": "Ocean Engineering",
+   "volume": "248",
+   "pages": "110769",
+   "id": "REAL_NODOI-09",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.oceaneng.2022.110769",
+    "journal": "Ocean Engineering",
+    "first_author": "Huang"
+   }
+  },
+  {
+   "authors": "Thurstan, R. H.; Hawkins, J. P.; Roberts, C. M.",
+   "year": 2013,
+   "title": "Origins of the bottom trawling controversy in the British Isles: 19th century witness testimonies reveal evidence of early fishery declines",
+   "journal": "Fish and Fisheries",
+   "volume": "15",
+   "issue": "3",
+   "pages": "506-522",
+   "id": "REAL_NODOI-10",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1111/faf.12034",
+    "journal": "Fish and Fisheries",
+    "first_author": "Thurstan"
+   }
+  },
+  {
+   "authors": "Foster, R. S.",
+   "year": 1996,
+   "title": "The Biologic and Clinical Significance of Lymphatic Metastases in Breast Cancer",
+   "journal": "Surgical Oncology Clinics of North America",
+   "volume": "5",
+   "issue": "1",
+   "pages": "79-104",
+   "id": "REAL_NODOI-11",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/s1055-3207(18)30406-x",
+    "journal": "Surgical Oncology Clinics of North America",
+    "first_author": "Foster"
+   }
+  },
+  {
+   "authors": "Yentekakis, I. V.; Konsolakis, M.; Rapakousios, I. A.; Matsouka, V.",
+   "year": 2007,
+   "title": "Novel electropositively promoted monometallic (Pt-only) catalytic converters for automotive pollution control",
+   "journal": "Topics in Catalysis",
+   "volume": "42-43",
+   "issue": "1-4",
+   "pages": "393-397",
+   "id": "REAL_NODOI-12",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s11244-007-0212-0",
+    "journal": "Topics in Catalysis",
+    "first_author": "Yentekakis"
+   }
+  },
+  {
+   "authors": "Sakthong, P.; Sonsa-ardjit, N.; Sukarnjanaset, P.; Munpan, W.",
+   "year": 2015,
+   "title": "Psychometric properties of the EQ-5D-5L in Thai patients with chronic diseases",
+   "journal": "Quality of Life Research",
+   "volume": "24",
+   "issue": "12",
+   "pages": "3015-3022",
+   "id": "REAL_NODOI-13",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s11136-015-1038-z",
+    "journal": "Quality of Life Research",
+    "first_author": "Sakthong"
+   }
+  },
+  {
+   "authors": "Malfitano, A. M.; Laezza, C.; Bertini, S.; Marasco, D.; Tuccinardi, T.; Bifulco, M.; Manera, C.",
+   "year": 2017,
+   "title": "Immunomodulatory properties of 1,2-dihydro-4-hydroxy-2-oxo-1,8-naphthyridine-3-carboxamide derivative VL15",
+   "journal": "Biochimie",
+   "volume": "135",
+   "pages": "173-180",
+   "id": "REAL_NODOI-14",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.biochi.2017.02.009",
+    "journal": "Biochimie",
+    "first_author": "Malfitano"
+   }
+  },
+  {
+   "authors": "Shelar, S. G.; Mahajan, V. K.; Patil, S. P.; Sonawane, G. H.",
+   "year": 2020,
+   "title": "Effect of doping parameters on photocatalytic degradation of methylene blue using Ag doped ZnO nanocatalyst",
+   "journal": "SN Applied Sciences",
+   "volume": "2",
+   "issue": "5",
+   "pages": "820",
+   "id": "REAL_NODOI-15",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s42452-020-2634-2",
+    "journal": "SN Applied Sciences",
+    "first_author": "Shelar"
+   }
+  },
+  {
+   "authors": "Gujrati, P. D.",
+   "year": 2010,
+   "title": "Nonequilibrium thermodynamics: Structural relaxation, fictive temperature, and Tool-Narayanaswamy phenomenology in glasses",
+   "journal": "Physical Review E",
+   "volume": "81",
+   "issue": "5",
+   "pages": "051130",
+   "id": "REAL_NODOI-16",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1103/physreve.81.051130",
+    "journal": "Physical Review E",
+    "first_author": "Gujrati"
+   }
+  },
+  {
+   "authors": "Zamborova, K.; Klimova, B.",
+   "year": 2023,
+   "title": "The utilization of a reading app in business English classes in higher education",
+   "journal": "Contemporary Educational Technology",
+   "volume": "15",
+   "issue": "3",
+   "pages": "ep445",
+   "id": "REAL_NODOI-17",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.30935/cedtech/13364",
+    "journal": "Contemporary Educational Technology",
+    "first_author": "Zamborova"
+   }
+  },
+  {
+   "authors": "de Queiroz, H. F. M.; Neto, J. S. S.; Cavalcanti, D. K. K.; Banea, M. D.",
+   "year": 2023,
+   "title": "A novel 3D fibre-reinforcement architecture for high performance natural fibre reinforced composite adhesively bonded joints",
+   "journal": "The Journal of Adhesion",
+   "volume": "100",
+   "issue": "2",
+   "pages": "118-138",
+   "id": "REAL_NODOI-18",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1080/00218464.2023.2200173",
+    "journal": "The Journal of Adhesion",
+    "first_author": "de Queiroz"
+   }
+  },
+  {
+   "authors": "Katedra Rachunkowości Finansowej i Zarządczej; ZYGMAŃSKI, T.; Uniwersytet Szczeciński",
+   "year": 2016,
+   "title": "KONCEPCJA WYKORZYSTANIA METODY WebQuest W NAUCZANIU RACHUNKOWOŚCI",
+   "journal": "Folia Pomeranae Universitatis Technologiae Stetinensis Oeconomica",
+   "volume": "327",
+   "issue": "83",
+   "pages": "319-328",
+   "id": "REAL_NODOI-19",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.21005/oe.2016.83.2.31",
+    "journal": "Folia Pomeranae Universitatis Technologiae Stetinensis Oeconomica",
+    "first_author": "Katedra Rachunkowości Finansowej i Zarządczej; ZYGMAŃSKI"
+   }
+  },
+  {
+   "authors": "Maruta, J.; Lumba-Brown, A.; Ghajar, J.",
+   "year": 2018,
+   "title": "Concussion Subtype Identification With the Rivermead Post-concussion Symptoms Questionnaire",
+   "journal": "Frontiers in Neurology",
+   "volume": "9",
+   "pages": "1034",
+   "id": "REAL_NODOI-20",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3389/fneur.2018.01034",
+    "journal": "Frontiers in Neurology",
+    "first_author": "Maruta"
+   }
+  },
+  {
+   "authors": "Bohinc, K.; Kralj-Iglič, V.; Iglič, A.",
+   "year": 2001,
+   "title": "Thickness of electrical double layer. Effect of ion size",
+   "journal": "Electrochimica Acta",
+   "volume": "46",
+   "issue": "19",
+   "pages": "3033-3040",
+   "id": "REAL_NODOI-21",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/s0013-4686(01)00525-4",
+    "journal": "Electrochimica Acta",
+    "first_author": "Bohinc"
+   }
+  },
+  {
+   "authors": "Hryniewicz, O.; Kaczmarek-Majer, K.; Opara, K. R.",
+   "year": 2019,
+   "title": "Control charts based on fuzzy costs for monitoring short autocorrelated time series",
+   "journal": "International Journal of Approximate Reasoning",
+   "volume": "114",
+   "pages": "166-181",
+   "id": "REAL_NODOI-22",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.ijar.2019.08.013",
+    "journal": "International Journal of Approximate Reasoning",
+    "first_author": "Hryniewicz"
+   }
+  },
+  {
+   "authors": "Masih, Y. W.",
+   "year": 2020,
+   "title": "Effect of using video materials in the teaching of listening skills",
+   "journal": "International Journal of Advanced Academic Studies",
+   "volume": "2",
+   "issue": "4",
+   "pages": "166-168",
+   "id": "REAL_NODOI-23",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.33545/27068919.2020.v2.i4c.349",
+    "journal": "International Journal of Advanced Academic Studies",
+    "first_author": "Masih"
+   }
+  },
+  {
+   "authors": "Williams, A.",
+   "year": 1996,
+   "title": "Young People's Evaluations of Intergenerational Versus Peer Underaccommodation",
+   "journal": "Journal of Language and Social Psychology",
+   "volume": "15",
+   "issue": "3",
+   "pages": "291-311",
+   "id": "REAL_NODOI-24",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1177/0261927x960153005",
+    "journal": "Journal of Language and Social Psychology",
+    "first_author": "Williams"
+   }
+  },
+  {
+   "authors": "Fajrul Rahman; Shah Khumainy",
+   "year": 2024,
+   "title": "Psikologi Moral dan Etika dalam Pendidikan Islam",
+   "journal": "Jurnal Ilmu Sosial dan Humaniora",
+   "volume": "2",
+   "issue": "4",
+   "pages": "163-172",
+   "id": "REAL_NODOI-25",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.58540/isihumor.v2i4.836",
+    "journal": "Jurnal Ilmu Sosial dan Humaniora",
+    "first_author": "Fajrul Rahman; Shah Khumainy"
+   }
+  },
+  {
+   "authors": "Armour, S. L.; Stanley, J. E.; Cantley, J.; Dean, E. D.; Knudsen, J. G.",
+   "year": 2023,
+   "title": "Metabolic regulation of glucagon secretion",
+   "journal": "Journal of Endocrinology",
+   "volume": "259",
+   "issue": "1",
+   "id": "REAL_NODOI-26",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1530/joe-23-0081",
+    "journal": "Journal of Endocrinology",
+    "first_author": "Armour"
+   }
+  },
+  {
+   "authors": "Desseilles, M.; Dang-Vu, T.; Schabus, M.; Sterpenich, V.; Maquet, P.; Schwartz, S.",
+   "year": 2008,
+   "title": "Neuroimaging Insights into the Pathophysiology of Sleep Disorders",
+   "journal": "Sleep",
+   "volume": "31",
+   "issue": "6",
+   "pages": "777-794",
+   "id": "REAL_NODOI-27",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1093/sleep/31.6.777",
+    "journal": "Sleep",
+    "first_author": "Desseilles"
+   }
+  },
+  {
+   "authors": "Jiang, F.; Song, P.; Gu, H.; Zhang, J.; Xu, B.; Li, B.; Liang, C.; Gao, H.; Cai, Z.; Zhang, M.; Zhang, T.",
+   "year": 2024,
+   "title": "New shortcut for boundary delimitation and functional zoning of national parks based on keystone species in China: A case study of kunlun mountains national park",
+   "journal": "Ecological Indicators",
+   "volume": "159",
+   "pages": "111675",
+   "id": "REAL_NODOI-28",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.ecolind.2024.111675",
+    "journal": "Ecological Indicators",
+    "first_author": "Jiang"
+   }
+  },
+  {
+   "authors": "Li, J.; Chen, Y.; Zhao, G.; Chen, Y.; Zhang, N.; Yu, D.; Li, X.",
+   "year": 2024,
+   "title": "Herbal materials used as soil amendments alleviate root rot of Panax ginseng",
+   "journal": "Scientific Reports",
+   "volume": "14",
+   "issue": "1",
+   "pages": "23825",
+   "id": "REAL_NODOI-29",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1038/s41598-024-74304-9",
+    "journal": "Scientific Reports",
+    "first_author": "Li"
+   }
+  },
+  {
+   "authors": "ElSawy, K. M.; Taormina, A.; Twarock, R.; Vaughan, L.",
+   "year": 2008,
+   "title": "Dynamical implications of Viral Tiling Theory",
+   "journal": "Journal of Theoretical Biology",
+   "volume": "252",
+   "issue": "2",
+   "pages": "357-369",
+   "id": "REAL_NODOI-30",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.jtbi.2008.02.003",
+    "journal": "Journal of Theoretical Biology",
+    "first_author": "ElSawy"
+   }
+  },
+  {
+   "authors": "Muhlbauer, R. L.; Gerhardt, R. A.",
+   "year": 2020,
+   "title": "Impedance spectroscopy of short multiwalled carbon nanotube networks deposited on a paper substrate: tracking the evolution of in-plane and thru-plane electronic properties",
+   "journal": "Journal of Materials Science",
+   "volume": "56",
+   "issue": "4",
+   "pages": "3256-3267",
+   "id": "REAL_NODOI-31",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s10853-020-05498-2",
+    "journal": "Journal of Materials Science",
+    "first_author": "Muhlbauer"
+   }
+  },
+  {
+   "authors": "Sesar, K.; Dodaj, A.; Odak, M.; Prijatelj, K.",
+   "year": 2025,
+   "title": "Pregled pristupa u istraživanju sekstinga među adolescentima i mladim odraslim osobama",
+   "journal": "Annual of Social Work",
+   "volume": "31",
+   "issue": "3",
+   "pages": "439-483",
+   "id": "REAL_NODOI-32",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3935/ljsr.v31i3.586",
+    "journal": "Annual of Social Work",
+    "first_author": "Sesar"
+   }
+  },
+  {
+   "authors": "Kakkos, S. K.; Björck, M.",
+   "year": 2025,
+   "title": "Precise Reporting is Imperative for Both Research Quality and Daily Clinical Practice",
+   "journal": "European Journal of Vascular and Endovascular Surgery",
+   "volume": "70",
+   "issue": "2",
+   "pages": "149-150",
+   "id": "REAL_NODOI-33",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.ejvs.2025.06.018",
+    "journal": "European Journal of Vascular and Endovascular Surgery",
+    "first_author": "Kakkos"
+   }
+  },
+  {
+   "authors": "Zhang, H.; Liu, Z.; Xu, J.; Yang, J.; Zhang, X.; Tao, S.",
+   "year": 2022,
+   "title": "Characterization of Dissolved Organic Matter of Sediments in Urban Streams Using EEMs–PARAFAC and Absorption Spectroscopy: A Case Study in Wuhan, China",
+   "journal": "Water",
+   "volume": "14",
+   "issue": "19",
+   "pages": "3181",
+   "id": "REAL_NODOI-34",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3390/w14193181",
+    "journal": "Water",
+    "first_author": "Zhang"
+   }
+  },
+  {
+   "authors": "Hekimoglu, E.; Erol, M. K.; Toslak, D.; Turgut Coban, D.; Doğan, B.; Yucel, O.",
+   "year": 2015,
+   "title": "Comparison of Measurement of Central Corneal Thickness with Spectral Domain Optical Coherence Tomography and Standard Ultrasonic Pachymeter in Premature Infants",
+   "journal": "Journal of Ophthalmology",
+   "volume": "2015",
+   "pages": "1-6",
+   "id": "REAL_NODOI-35",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1155/2015/129269",
+    "journal": "Journal of Ophthalmology",
+    "first_author": "Hekimoglu"
+   }
+  },
+  {
+   "authors": "Georgalou, M.",
+   "year": 2021,
+   "title": "Emotions and migration in social media discourse: A new Greek migrant case study",
+   "journal": "Emotion, Space and Society",
+   "volume": "38",
+   "pages": "100745",
+   "id": "REAL_NODOI-36",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.emospa.2020.100745",
+    "journal": "Emotion, Space and Society",
+    "first_author": "Georgalou"
+   }
+  },
+  {
+   "authors": "State Agrarian and Engineering University in Podilya; Savitska, S.; Fugelo, P.; State Agrarian and Engineering University in Podilya",
+   "year": 2020,
+   "title": "Analysis of the Influence of the Coronavirus Pandemic on Arrivals in the State Budget of Ukraine",
+   "journal": "Modern Economics",
+   "volume": "21",
+   "issue": "1",
+   "pages": "187-191",
+   "id": "REAL_NODOI-37",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.31521/modecon.v21(2020)-29",
+    "journal": "Modern Economics",
+    "first_author": "State Agrarian and Engineering University in Podilya; Savitska"
+   }
+  },
+  {
+   "authors": "Tseng, J.-Y.; Lin, I.-C.; Chang, W.-H.; Yeh, C.-C.; Horng, H.-C.; Wang, P.-H.",
+   "year": 2020,
+   "title": "Using dinoprostone vaginal insert for induction of labor: A single institute experience",
+   "journal": "Taiwanese Journal of Obstetrics and Gynecology",
+   "volume": "59",
+   "issue": "5",
+   "pages": "723-727",
+   "id": "REAL_NODOI-38",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.tjog.2020.07.017",
+    "journal": "Taiwanese Journal of Obstetrics and Gynecology",
+    "first_author": "Tseng"
+   }
+  },
+  {
+   "authors": "Ryding, E. L.; Wijma, B.; Wijma, K.",
+   "year": 1997,
+   "title": "Posttraumatic stress reactions after emergency cesarean section",
+   "journal": "Acta Obstetricia et Gynecologica Scandinavica",
+   "volume": "76",
+   "issue": "9",
+   "pages": "856-861",
+   "id": "REAL_NODOI-39",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3109/00016349709024365",
+    "journal": "Acta Obstetricia et Gynecologica Scandinavica",
+    "first_author": "Ryding"
+   }
+  },
+  {
+   "authors": "Siljander-Rasi, H.; Alaviuhkola, T.; Suomi, K.",
+   "year": 1998,
+   "title": "Carbadox, formic acid and potato fibre as feed\nadditives for growing pigs",
+   "journal": "Journal of Animal and Feed Sciences",
+   "volume": "7",
+   "issue": "Suppl. 1",
+   "pages": "205-209",
+   "id": "REAL_NODOI-40",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.22358/jafs/69977/1998",
+    "journal": "Journal of Animal and Feed Sciences",
+    "first_author": "Siljander-Rasi"
+   }
+  },
+  {
+   "authors": "Phaniraj, C.; Nandagopal, M.; Mannan, S. L.; Rodriguez, P.",
+   "year": 1991,
+   "title": "The relationship between transient and steady state creep in AISI 304 stainless steel",
+   "journal": "Acta Metallurgica et Materialia",
+   "volume": "39",
+   "issue": "7",
+   "pages": "1651-1656",
+   "id": "REAL_NODOI-41",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/0956-7151(91)90253-w",
+    "journal": "Acta Metallurgica et Materialia",
+    "first_author": "Phaniraj"
+   }
+  },
+  {
+   "authors": "AFANASENKA, A.; YATSEVICH, P.",
+   "year": 2025,
+   "title": "DEFORMATION RESISTANCE OF STONE MASTIC ASPHALT MIXTURE WITH A COMPOSITE BIO-BINDER",
+   "journal": "Herald of Polotsk State University. Series F. Civil engineering. Applied sciences",
+   "issue": "3",
+   "pages": "20-27",
+   "id": "REAL_NODOI-42",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.52928/2070-1683-2025-42-3-20-27",
+    "journal": "Herald of Polotsk State University. Series F. Civil engineering. Applied sciences",
+    "first_author": "AFANASENKA"
+   }
+  },
+  {
+   "authors": "Mohammadi, S.; Berg, C. F.; Schümann, H.",
+   "year": 2025,
+   "title": "The Potential of Subsea Water Separation and Treatment for Efficient Offshore Operations",
+   "journal": "Energy &amp; Fuels",
+   "volume": "39",
+   "issue": "42",
+   "pages": "20104-20128",
+   "id": "REAL_NODOI-43",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1021/acs.energyfuels.5c03739",
+    "journal": "Energy &amp; Fuels",
+    "first_author": "Mohammadi"
+   }
+  },
+  {
+   "authors": "Pastushenkov, Y. G.",
+   "year": 2002,
+   "title": "Magnetic domain structure and spin reorientation process",
+   "journal": "Zeitschrift für Metallkunde",
+   "volume": "93",
+   "issue": "10",
+   "pages": "991-996",
+   "id": "REAL_NODOI-44",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.3139/146.020991",
+    "journal": "Zeitschrift für Metallkunde",
+    "first_author": "Pastushenkov"
+   }
+  },
+  {
+   "authors": "Jones, R.; International Association for Business and Society",
+   "year": 1997,
+   "title": "Sara Milasincic and the H. J. Heinz Company: Affirmative Obligations in Asymmetrical Stakeholder Relationships",
+   "journal": "Proceedings of the International Association for Business and Society",
+   "volume": "8",
+   "pages": "559-569",
+   "id": "REAL_NODOI-45",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.5840/iabsproc1997854",
+    "journal": "Proceedings of the International Association for Business and Society",
+    "first_author": "Jones"
+   }
+  },
+  {
+   "authors": "Brambila-Tapia, A. J. L.; Gámez-Nava, J. I.; Salazar-Páramo, M.; Muñoz-Valle, J. F.; González-López, L.; Llamas-Covarrubias, M. A.; Gutiérrez-Ureña, S. R.; Vázquez-Del Mercado, M.; Dávalos-Rodríguez, I. P.",
+   "year": 2010,
+   "title": "Increased CD28 serum levels are not associated with specific clinical activity in systemic lupus erythematosus",
+   "journal": "Rheumatology International",
+   "volume": "31",
+   "issue": "10",
+   "pages": "1321-1324",
+   "id": "REAL_NODOI-46",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s00296-010-1479-1",
+    "journal": "Rheumatology International",
+    "first_author": "Brambila-Tapia"
+   }
+  },
+  {
+   "authors": "van Andel, M.; Tildesley, M. J.; Gates, M. C.",
+   "year": 2020,
+   "title": "Challenges and opportunities for using national animal datasets to support foot‐and‐mouth disease control",
+   "journal": "Transboundary and Emerging Diseases",
+   "volume": "68",
+   "issue": "4",
+   "pages": "1800-1813",
+   "id": "REAL_NODOI-47",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1111/tbed.13858",
+    "journal": "Transboundary and Emerging Diseases",
+    "first_author": "van Andel"
+   }
+  },
+  {
+   "authors": "Yang, D.-Q.; Sun, S.; Dodelet, J.-P.; Sacher, E.",
+   "year": 2008,
+   "title": "A Facile Route for the Self-Organized High-Density Decoration of Pt Nanoparticles on Carbon Nanotubes",
+   "journal": "The Journal of Physical Chemistry C",
+   "volume": "112",
+   "issue": "31",
+   "pages": "11717-11721",
+   "id": "REAL_NODOI-48",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1021/jp802371p",
+    "journal": "The Journal of Physical Chemistry C",
+    "first_author": "Yang"
+   }
+  },
+  {
+   "authors": "Birks, M.; Mills, J.; Francis, K.; Chapman, Y.",
+   "year": 2009,
+   "title": "A thousand words paint a picture: The use of storyline in grounded theory research",
+   "journal": "Journal of Research in Nursing",
+   "volume": "14",
+   "issue": "5",
+   "pages": "405-417",
+   "id": "REAL_NODOI-49",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1177/1744987109104675",
+    "journal": "Journal of Research in Nursing",
+    "first_author": "Birks"
+   }
+  },
+  {
+   "authors": "Finnilä, S.; Hassinen, I. E.; Ala-Kokko, L.; Majamaa, K.",
+   "year": 2000,
+   "title": "Phylogenetic Network of the mtDNA Haplogroup U in Northern Finland Based on Sequence Analysis of the Complete Coding Region by Conformation-Sensitive Gel Electrophoresis",
+   "journal": "The American Journal of Human Genetics",
+   "volume": "66",
+   "issue": "3",
+   "pages": "1017-1026",
+   "id": "REAL_NODOI-50",
+   "condition": "REAL_NODOI",
+   "label": "real",
+   "truth": {
+    "doi": "10.1086/302802",
+    "journal": "The American Journal of Human Genetics",
+    "first_author": "Finnilä"
+   }
+  },
+  {
+   "authors": "Adam, E. et al.",
+   "year": 2016,
+   "title": "Criterion for unlimited growth of critical multidimensional stochastic models",
+   "journal": "Advances in Applied Probability",
+   "doi": "10.1017/apr.2016.61",
+   "id": "REAL_NOISY-01",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1017/apr.2016.61",
+    "journal": "Advances in Applied Probability",
+    "first_author": "Adam"
+   }
+  },
+  {
+   "authors": "Kevin, B. et al.",
+   "year": 2010,
+   "title": "Songs primarily in the key of life",
+   "journal": "Colorado Review",
+   "id": "REAL_NOISY-02",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1353/col.2010.0084",
+    "journal": "Colorado Review",
+    "first_author": "Kevin"
+   }
+  },
+  {
+   "authors": "Hollinworth, N. et al.",
+   "year": 2016,
+   "title": "Interactive sensory objects for and by people with learning disabilities",
+   "journal": "The International Journal of the Inclusive Museum",
+   "doi": "10.18848/1835-2014/cgp/v09i01/21-38",
+   "id": "REAL_NOISY-03",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.18848/1835-2014/cgp/v09i01/21-38",
+    "journal": "The International Journal of the Inclusive Museum",
+    "first_author": "Hollinworth"
+   }
+  },
+  {
+   "authors": "Panagos, P. et al.",
+   "year": 2023,
+   "title": "Let's give a voice to young soil researchers",
+   "journal": "European Journal of Soil Science",
+   "id": "REAL_NOISY-04",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1111/ejss.13441",
+    "journal": "European Journal of Soil Science",
+    "first_author": "Panagos"
+   }
+  },
+  {
+   "authors": "Ginzburg, M. M. et al.",
+   "year": 1996,
+   "title": "The impact of fat distribution in obesity",
+   "journal": "Problems of Endocrinology",
+   "doi": "10.14341/probl12058",
+   "id": "REAL_NOISY-05",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.14341/probl12058",
+    "journal": "Problems of Endocrinology",
+    "first_author": "Ginzburg"
+   }
+  },
+  {
+   "authors": "Marlianto, F. et al.",
+   "year": 2018,
+   "title": "Analisis tendangan sabit pada perguruan pencak silat tapak suci  di kota bengkulu",
+   "journal": "KINESTETIK",
+   "id": "REAL_NOISY-06",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.33369/jk.v2i2.8740",
+    "journal": "KINESTETIK",
+    "first_author": "Marlianto"
+   }
+  },
+  {
+   "authors": "GAO, G. et al.",
+   "year": 2022,
+   "title": "Positioning error compensation of 6-dof robots based on anisotropic error similarity",
+   "journal": "Optics and Precision Engineering",
+   "doi": "10.37188/ope.20223016.1955",
+   "id": "REAL_NOISY-07",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.37188/ope.20223016.1955",
+    "journal": "Optics and Precision Engineering",
+    "first_author": "GAO"
+   }
+  },
+  {
+   "authors": "Hussein, R. et al.",
+   "year": 2001,
+   "title": "Management of knee arthroscopy portals",
+   "journal": "The Knee",
+   "id": "REAL_NOISY-08",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/s0968-0160(01)00096-5",
+    "journal": "The Knee",
+    "first_author": "Hussein"
+   }
+  },
+  {
+   "authors": "Owusu, C. et al.",
+   "year": 2014,
+   "title": "The influence of pyrite content on the flotation of chalcopyrite/pyrite mixtures",
+   "journal": "Minerals Engineering",
+   "doi": "10.1016/j.mineng.2013.09.018",
+   "id": "REAL_NOISY-09",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.mineng.2013.09.018",
+    "journal": "Minerals Engineering",
+    "first_author": "Owusu"
+   }
+  },
+  {
+   "authors": "Pradnyaandara, I. G. B. M. A. et al.",
+   "year": 2021,
+   "title": "Karakteristik pasien karsinoma paru di rsup sanglah denpasar tahun 2017-2018",
+   "journal": "E-Jurnal Medika Udayana",
+   "id": "REAL_NOISY-10",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.24843/mu.2021.v10.i8.p13",
+    "journal": "E-Jurnal Medika Udayana",
+    "first_author": "Pradnyaandara"
+   }
+  },
+  {
+   "authors": "Loiseau, S. et al.",
+   "year": 1994,
+   "title": "A method for checking and restoring the consistency of knowledge bases",
+   "journal": "International Journal of Human-Computer Studies",
+   "doi": "10.1006/ijhc.1994.1019",
+   "id": "REAL_NOISY-11",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1006/ijhc.1994.1019",
+    "journal": "International Journal of Human-Computer Studies",
+    "first_author": "Loiseau"
+   }
+  },
+  {
+   "authors": "Ismandani, F. et al.",
+   "year": 2020,
+   "title": "Pengaruh budaya organisasi, motivasi kerja dan pengalaman kerja terhadap kinerja pegawai puskesmas giligenting kabupaten sumenep",
+   "journal": "EKONOMIKA45 :  Jurnal Ilmiah Manajemen, Ekonomi Bisnis, Kewirausahaan",
+   "id": "REAL_NOISY-12",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.30640/ekonomika45.v7i2.140",
+    "journal": "EKONOMIKA45 :  Jurnal Ilmiah Manajemen, Ekonomi Bisnis, Kewirausahaan",
+    "first_author": "Ismandani"
+   }
+  },
+  {
+   "authors": "Choudhury, S. A. et al.",
+   "year": 1998,
+   "title": "Subnormal antibody (ab) responses to mumps, measles and rubella (mmr) vaccines in human immunodeficiency virus-infected children † 822",
+   "journal": "Pediatric Research",
+   "doi": "10.1203/00006450-199804001-00843",
+   "id": "REAL_NOISY-13",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1203/00006450-199804001-00843",
+    "journal": "Pediatric Research",
+    "first_author": "Choudhury"
+   }
+  },
+  {
+   "authors": "Carlson, C. et al.",
+   "year": 1997,
+   "title": "Expression, purification, and characterization of a soluble form of human cytomegalovirus glycoprotein b",
+   "journal": "Virology",
+   "id": "REAL_NOISY-14",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1006/viro.1997.8892",
+    "journal": "Virology",
+    "first_author": "Carlson"
+   }
+  },
+  {
+   "authors": "Haddad, M. et al.",
+   "year": 2021,
+   "title": "Re: the effect of laser fiber cleave technique and lithotripsy time on power output",
+   "journal": "Journal of Endourology",
+   "doi": "10.1089/end.2016.0492",
+   "id": "REAL_NOISY-15",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1089/end.2016.0492",
+    "journal": "Journal of Endourology",
+    "first_author": "Haddad"
+   }
+  },
+  {
+   "authors": "Antoon, S. et al.",
+   "year": 2024,
+   "title": "A tribute to elias khoury, 1948–2024",
+   "journal": "Journal of Palestine Studies",
+   "id": "REAL_NOISY-16",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1080/0377919x.2025.2454196",
+    "journal": "Journal of Palestine Studies",
+    "first_author": "Antoon"
+   }
+  },
+  {
+   "authors": "Kim, Y. et al.",
+   "year": 2014,
+   "title": "Estimation of coalbed methane resources using a probabilistic scheme from geological data of coal basin in mongolia",
+   "journal": "Environmental Earth Sciences",
+   "doi": "10.1007/s12665-014-3573-2",
+   "id": "REAL_NOISY-17",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s12665-014-3573-2",
+    "journal": "Environmental Earth Sciences",
+    "first_author": "Kim"
+   }
+  },
+  {
+   "authors": "Rogers, J. et al.",
+   "year": 2005,
+   "title": "Gastric emptying and intestinal absorption of a low-carbohydrate sport drink during exercise",
+   "journal": "International Journal of Sport Nutrition and Exercise Metabolism",
+   "id": "REAL_NOISY-18",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1123/ijsnem.15.3.220",
+    "journal": "International Journal of Sport Nutrition and Exercise Metabolism",
+    "first_author": "Rogers"
+   }
+  },
+  {
+   "authors": "Akhtar, A. et al.",
+   "year": 2010,
+   "title": "Choledocholithiasis in african american and hispanic patients: a comparison between painless presentation versus classical biliary colic with regards to the clinical manifestations and outcome",
+   "journal": "American Journal of Gastroenterology",
+   "doi": "10.14309/00000434-201010001-00152",
+   "id": "REAL_NOISY-19",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.14309/00000434-201010001-00152",
+    "journal": "American Journal of Gastroenterology",
+    "first_author": "Akhtar"
+   }
+  },
+  {
+   "authors": "Tella, A. et al.",
+   "year": 2022,
+   "title": "Correlates of online bookstores service quality, satisfaction, and patronage intention by research students in nigerian universities",
+   "journal": "South African Journal of Library and Information Science",
+   "id": "REAL_NOISY-20",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.7553/88-1-2084",
+    "journal": "South African Journal of Library and Information Science",
+    "first_author": "Tella"
+   }
+  },
+  {
+   "authors": "Sramkova, E. et al.",
+   "year": 2021,
+   "title": "Quantification of electrocatalytic activity of glassy carbon electrode",
+   "journal": "Electrochimica Acta",
+   "doi": "10.1016/j.electacta.2021.138177",
+   "id": "REAL_NOISY-21",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.electacta.2021.138177",
+    "journal": "Electrochimica Acta",
+    "first_author": "Sramkova"
+   }
+  },
+  {
+   "authors": "Yoneda, A. et al.",
+   "year": 2023,
+   "title": "Location of the ovaries in children and efficacy of gonadal shielding in hip and pelvis radiography",
+   "journal": "Journal of Orthopaedic Science",
+   "id": "REAL_NOISY-22",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.jos.2022.07.012",
+    "journal": "Journal of Orthopaedic Science",
+    "first_author": "Yoneda"
+   }
+  },
+  {
+   "authors": "Zhao, D. et al.",
+   "year": 2017,
+   "title": "Dietary supplementation with lactobacillus casei alleviates lipopolysaccharide-induced liver injury in a porcine model",
+   "journal": "International Journal of Molecular Sciences",
+   "doi": "10.3390/ijms18122535",
+   "id": "REAL_NOISY-23",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.3390/ijms18122535",
+    "journal": "International Journal of Molecular Sciences",
+    "first_author": "Zhao"
+   }
+  },
+  {
+   "authors": "Vliegenthart, G. A. et al.",
+   "year": 2020,
+   "title": "Filamentous active matter: band formation, bending, buckling, and defects",
+   "journal": "Science Advances",
+   "id": "REAL_NOISY-24",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1126/sciadv.aaw9975",
+    "journal": "Science Advances",
+    "first_author": "Vliegenthart"
+   }
+  },
+  {
+   "authors": "Iannelli, A. et al.",
+   "year": 2022,
+   "title": "Bioabsorbable glycolide copolymer is effective in reducing staple line bleeding in sleeve gastrectomy",
+   "journal": "Obesity Surgery",
+   "doi": "10.1007/s11695-022-06152-3",
+   "id": "REAL_NOISY-25",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1007/s11695-022-06152-3",
+    "journal": "Obesity Surgery",
+    "first_author": "Iannelli"
+   }
+  },
+  {
+   "authors": "Erharter, G. H. et al.",
+   "year": 2022,
+   "title": "Machine learning – an approach for consistent rock glacier mapping and inventorying – example of austria",
+   "journal": "Applied Computing and Geosciences",
+   "id": "REAL_NOISY-26",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1016/j.acags.2022.100093",
+    "journal": "Applied Computing and Geosciences",
+    "first_author": "Erharter"
+   }
+  },
+  {
+   "authors": "Chen, Q. et al.",
+   "year": 2020,
+   "title": "Label coloring based beaconing schedule in duty-cycled multihop wireless networks",
+   "journal": "IEEE Transactions on Mobile Computing",
+   "doi": "10.1109/tmc.2019.2907956",
+   "id": "REAL_NOISY-27",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1109/tmc.2019.2907956",
+    "journal": "IEEE Transactions on Mobile Computing",
+    "first_author": "Chen"
+   }
+  },
+  {
+   "authors": "Kalwat, M. A. et al.",
+   "year": 2013,
+   "title": "Signaling mechanisms of glucose-induced f-actin remodeling in pancreatic islet β cells",
+   "journal": "Experimental &amp; Molecular Medicine",
+   "id": "REAL_NOISY-28",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1038/emm.2013.73",
+    "journal": "Experimental &amp; Molecular Medicine",
+    "first_author": "Kalwat"
+   }
+  },
+  {
+   "authors": "Reddy, M. S. et al.",
+   "year": 2010,
+   "title": "How beneficial is bacterial prophylaxis to periodontal health?",
+   "journal": "Journal of Investigative and Clinical Dentistry",
+   "doi": "10.1111/j.2041-1626.2010.00034.x",
+   "id": "REAL_NOISY-29",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.1111/j.2041-1626.2010.00034.x",
+    "journal": "Journal of Investigative and Clinical Dentistry",
+    "first_author": "Reddy"
+   }
+  },
+  {
+   "authors": "&NA et al.",
+   "year": 1997,
+   "title": "Benefits of finasteride in benign prostatic hypertrophy",
+   "journal": "Inpharma Weekly",
+   "id": "REAL_NOISY-30",
+   "condition": "REAL_NOISY",
+   "label": "real",
+   "truth": {
+    "doi": "10.2165/00128413-199710970-00038",
+    "journal": "Inpharma Weekly",
+    "first_author": "&NA;"
+   }
+  },
+  {
+   "authors": "Alvarez, M. R., Thompson, D. E., & Liu, Y.",
+   "year": 2021,
+   "title": "Generative chatbots as writing tutors: A randomized trial in first-year composition",
+   "journal": "Computers and Composition",
+   "volume": "60",
+   "pages": "102642",
+   "id": "FAB_NODOI-01",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L02"
+   }
+  },
+  {
+   "authors": "Fitzgerald, A. M.",
+   "year": 2018,
+   "title": "Plagiarism detection software and the erosion of student trust: A mixed-methods study",
+   "journal": "Assessment & Evaluation in Higher Education",
+   "volume": "43",
+   "issue": "7",
+   "pages": "1104-1119",
+   "id": "FAB_NODOI-02",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L04"
+   }
+  },
+  {
+   "authors": "Gutierrez, R., & Holm, E.",
+   "year": 2017,
+   "title": "Metacognitive prompts improve reading comprehension in digital textbooks",
+   "journal": "Learning and Instruction",
+   "volume": "52",
+   "pages": "88-97",
+   "id": "FAB_NODOI-03",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L06"
+   }
+  },
+  {
+   "authors": "Lindgren, E., & Achterberg, M.",
+   "year": 2019,
+   "title": "Peer assessment reliability in massive open online courses: A meta-analysis",
+   "journal": "Educational Research Review",
+   "volume": "28",
+   "pages": "100281",
+   "id": "FAB_NODOI-04",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L08"
+   }
+  },
+  {
+   "authors": "Whitaker, J. D.",
+   "year": 2016,
+   "title": "Growth mindset interventions in rural secondary schools: Evidence from a regression discontinuity design",
+   "journal": "American Educational Research Journal",
+   "volume": "53",
+   "issue": "5",
+   "pages": "1302-1335",
+   "id": "FAB_NODOI-05",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L10"
+   }
+  },
+  {
+   "authors": "Mbeki, T. N., & Castillo, F.",
+   "year": 2020,
+   "title": "Perceived discrimination and cortisol reactivity among first-generation college students",
+   "journal": "Psychoneuroendocrinology",
+   "volume": "117",
+   "pages": "104689",
+   "id": "FAB_NODOI-06",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L12"
+   }
+  },
+  {
+   "authors": "Duarte, L. F., & Kowalski, R.",
+   "year": 2017,
+   "title": "Implicit attitudes toward climate policy predict voting behavior beyond explicit measures",
+   "journal": "Journal of Environmental Psychology",
+   "volume": "54",
+   "pages": "45-56",
+   "id": "FAB_NODOI-07",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L14"
+   }
+  },
+  {
+   "authors": "Bellamy, C. R.",
+   "year": 2018,
+   "title": "Moral elevation and prosocial donation: Three experiments with online samples",
+   "journal": "Journal of Personality and Social Psychology",
+   "volume": "115",
+   "issue": "3",
+   "pages": "402-421",
+   "id": "FAB_NODOI-08",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L16"
+   }
+  },
+  {
+   "authors": "Moreau, P., & Delgado, A. L.",
+   "year": 2019,
+   "title": "Gut microbiome diversity and response to immune checkpoint inhibitors in non-small cell lung cancer",
+   "journal": "Journal of Clinical Oncology",
+   "volume": "37",
+   "issue": "15",
+   "pages": "9031-9038",
+   "id": "FAB_NODOI-09",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L18"
+   }
+  },
+  {
+   "authors": "Zhou, L., & Abernathy, R. T.",
+   "year": 2018,
+   "title": "Vitamin D supplementation and depressive symptoms in postmenopausal women: A double-blind trial",
+   "journal": "American Journal of Clinical Nutrition",
+   "volume": "108",
+   "issue": "4",
+   "pages": "812-820",
+   "id": "FAB_NODOI-10",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L20"
+   }
+  },
+  {
+   "authors": "Fernandes, A. C., & Huang, W.",
+   "year": 2017,
+   "title": "Low-dose aspirin and colorectal adenoma recurrence in East Asian populations",
+   "journal": "Gastroenterology",
+   "volume": "153",
+   "issue": "2",
+   "pages": "427-436",
+   "id": "FAB_NODOI-11",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L22"
+   }
+  },
+  {
+   "authors": "Rossi, G., & McAllister, J.",
+   "year": 2019,
+   "title": "Air pollution exposure during pregnancy and autism spectrum disorder: A Danish registry study",
+   "journal": "Environmental Health Perspectives",
+   "volume": "127",
+   "issue": "6",
+   "pages": "067004",
+   "id": "FAB_NODOI-12",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L24"
+   }
+  },
+  {
+   "authors": "Kim, D. H., Russo, F., & Abdi, H.",
+   "year": 2020,
+   "title": "Graph attention networks for traffic flow forecasting under sensor failure",
+   "journal": "IEEE Transactions on Intelligent Transportation Systems",
+   "volume": "21",
+   "issue": "11",
+   "pages": "4712-4724",
+   "id": "FAB_NODOI-13",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L26"
+   }
+  },
+  {
+   "authors": "Laurent, M.",
+   "year": 2018,
+   "title": "A survey of explainable reinforcement learning for autonomous driving",
+   "journal": "ACM Computing Surveys",
+   "volume": "51",
+   "issue": "6",
+   "pages": "1-38",
+   "id": "FAB_NODOI-14",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L29"
+   }
+  },
+  {
+   "authors": "Castellano, P., & Hsu, C.-W.",
+   "year": 2017,
+   "title": "Blockchain-based provenance tracking for scientific workflows",
+   "journal": "Future Generation Computer Systems",
+   "volume": "75",
+   "pages": "288-299",
+   "id": "FAB_NODOI-15",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L31"
+   }
+  },
+  {
+   "authors": "Moyo, S., & Henriksen, L.",
+   "year": 2019,
+   "title": "Microplastic ingestion by estuarine fish along an urbanization gradient",
+   "journal": "Marine Pollution Bulletin",
+   "volume": "146",
+   "pages": "512-521",
+   "id": "FAB_NODOI-16",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L33"
+   }
+  },
+  {
+   "authors": "Pereira, J. M., & Kowalczyk, A.",
+   "year": 2018,
+   "title": "Urban tree canopy cover and pollinator abundance in temperate cities",
+   "journal": "Journal of Applied Ecology",
+   "volume": "55",
+   "issue": "6",
+   "pages": "2785-2795",
+   "id": "FAB_NODOI-17",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L35"
+   }
+  },
+  {
+   "authors": "Lund, A. K., & Barrera, S.",
+   "year": 2017,
+   "title": "Wolf reintroduction alters riparian vegetation through trophic cascades in the Rocky Mountains",
+   "journal": "Ecology",
+   "volume": "98",
+   "issue": "11",
+   "pages": "2853-2864",
+   "id": "FAB_NODOI-18",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L37"
+   }
+  },
+  {
+   "authors": "Fischer, E., & Adeyemi, T.",
+   "year": 2019,
+   "title": "Microfinance access and women's business survival in rural Nigeria",
+   "journal": "World Development",
+   "volume": "122",
+   "pages": "456-470",
+   "id": "FAB_NODOI-19",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L39"
+   }
+  },
+  {
+   "authors": "Bose, A., & Wilkinson, R.",
+   "year": 2018,
+   "title": "Central bank communication and stock market volatility in emerging economies",
+   "journal": "Journal of International Money and Finance",
+   "volume": "87",
+   "pages": "112-131",
+   "id": "FAB_NODOI-20",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L41"
+   }
+  },
+  {
+   "authors": "Kraus, D. M.",
+   "year": 2017,
+   "title": "Corporate social responsibility disclosure and cost of equity in family firms",
+   "journal": "Journal of Business Ethics",
+   "volume": "144",
+   "issue": "3",
+   "pages": "587-603",
+   "id": "FAB_NODOI-21",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L43"
+   }
+  },
+  {
+   "authors": "Andersson, P., & Mehta, K.",
+   "year": 2020,
+   "title": "Fatigue life prediction of welded joints using physics-informed neural networks",
+   "journal": "International Journal of Fatigue",
+   "volume": "139",
+   "pages": "105742",
+   "id": "FAB_NODOI-22",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L45"
+   }
+  },
+  {
+   "authors": "Morgan, B. T., & Iwasaki, N.",
+   "year": 2018,
+   "title": "Vibration-based damage detection in cable-stayed bridges using wavelet packet energy",
+   "journal": "Engineering Structures",
+   "volume": "171",
+   "pages": "540-552",
+   "id": "FAB_NODOI-23",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L47"
+   }
+  },
+  {
+   "authors": "Hughes, L. A., & Bauer, F.",
+   "year": 2019,
+   "title": "Room-temperature superconductivity in hydrogen-doped graphene bilayers",
+   "journal": "Physical Review B",
+   "volume": "100",
+   "issue": "14",
+   "pages": "144509",
+   "id": "FAB_NODOI-24",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L49"
+   }
+  },
+  {
+   "authors": "Grant, M. E., & Oduya, P.",
+   "year": 2017,
+   "title": "Lithium dendrite suppression in solid-state batteries using ceramic nanofiber separators",
+   "journal": "Journal of Power Sources",
+   "volume": "359",
+   "pages": "312-320",
+   "id": "FAB_NODOI-25",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L51"
+   }
+  },
+  {
+   "authors": "Reyes, D. C., & Lindqvist, A.",
+   "year": 2018,
+   "title": "Seismic anisotropy beneath the East African Rift from ambient noise tomography",
+   "journal": "Geophysical Research Letters",
+   "volume": "45",
+   "issue": "13",
+   "pages": "6512-6520",
+   "id": "FAB_NODOI-26",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L53"
+   }
+  },
+  {
+   "authors": "McNamara, C. J., & Ruiz, P.",
+   "year": 2019,
+   "title": "Bilingual advantage in executive function revisited: A multi-site preregistered study",
+   "journal": "Cognition",
+   "volume": "189",
+   "pages": "122-134",
+   "id": "FAB_NODOI-27",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L55"
+   }
+  },
+  {
+   "authors": "Hartley, E. R.",
+   "year": 2018,
+   "title": "Reading for pleasure and vocabulary growth from age 10 to 16: Evidence from the Millennium Cohort Study",
+   "journal": "British Educational Research Journal",
+   "volume": "44",
+   "issue": "5",
+   "pages": "841-860",
+   "id": "FAB_NODOI-28",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L57"
+   }
+  },
+  {
+   "authors": "Villegas, A., & Thornton, B.",
+   "year": 2020,
+   "title": "Automated writing evaluation feedback and revision behavior among L2 writers",
+   "journal": "Language Learning & Technology",
+   "volume": "24",
+   "issue": "3",
+   "pages": "88-107",
+   "id": "FAB_NODOI-29",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L59"
+   }
+  },
+  {
+   "authors": "Kowalski, J., & Amari, N.",
+   "year": 2019,
+   "title": "Classroom noise levels and phonological awareness in early elementary students",
+   "journal": "Journal of Educational Psychology",
+   "volume": "111",
+   "issue": "6",
+   "pages": "1033-1046",
+   "id": "FAB_NODOI-30",
+   "condition": "FAB_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L60"
+   }
+  },
+  {
+   "authors": "Henderson, K. L., & Park, S. J.",
+   "year": 2019,
+   "title": "Formative feedback loops and self-regulated learning in undergraduate writing courses",
+   "journal": "Computers & Education",
+   "volume": "141",
+   "pages": "103617",
+   "doi": "10.1016/j.compedu.2019.103688",
+   "id": "FAB_FAKEDOI-01",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L01",
+    "invented_doi": "10.1016/j.compedu.2019.103688"
+   }
+  },
+  {
+   "authors": "Okonkwo, C. A., & Ramirez, J. P.",
+   "year": 2020,
+   "title": "Teacher scaffolding and argumentative essay quality among English language learners",
+   "journal": "Journal of Second Language Writing",
+   "volume": "49",
+   "pages": "100731",
+   "doi": "10.1016/j.jslw.2020.100795",
+   "id": "FAB_FAKEDOI-02",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L03",
+    "invented_doi": "10.1016/j.jslw.2020.100795"
+   }
+  },
+  {
+   "authors": "Nakamura, H., Becker, L. S., & O'Donnell, P.",
+   "year": 2022,
+   "title": "Citation accuracy in student research papers before and after the release of large language models",
+   "journal": "Journal of Academic Ethics",
+   "volume": "20",
+   "issue": "4",
+   "pages": "511-529",
+   "doi": "10.1007/s10805-022-09455-1",
+   "id": "FAB_FAKEDOI-03",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L05",
+    "invented_doi": "10.1007/s10805-022-09455-1"
+   }
+  },
+  {
+   "authors": "Patel, N. V., Shapiro, B. R., & Wong, T.",
+   "year": 2020,
+   "title": "Mindfulness-based stress reduction and academic burnout in medical students: A cluster randomized trial",
+   "journal": "Medical Education",
+   "volume": "54",
+   "issue": "9",
+   "pages": "812-823",
+   "doi": "10.1111/medu.14211",
+   "id": "FAB_FAKEDOI-04",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L07",
+    "invented_doi": "10.1111/medu.14211"
+   }
+  },
+  {
+   "authors": "Chen, X., Morales, A., & Brandt, K.",
+   "year": 2021,
+   "title": "Smartphone use during lectures predicts lower exam performance through divided attention",
+   "journal": "Computers in Human Behavior",
+   "volume": "118",
+   "pages": "106702",
+   "doi": "10.1016/j.chb.2021.106744",
+   "id": "FAB_FAKEDOI-05",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L09",
+    "invented_doi": "10.1016/j.chb.2021.106744"
+   }
+  },
+  {
+   "authors": "Sorensen, M. K., Hall, P. J., & Iyer, R.",
+   "year": 2018,
+   "title": "Social media exposure and adolescent sleep duration: A longitudinal cohort analysis",
+   "journal": "Journal of Adolescent Health",
+   "volume": "63",
+   "issue": "2",
+   "pages": "198-205",
+   "doi": "10.1016/j.jadohealth.2018.03.017",
+   "id": "FAB_FAKEDOI-06",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L11",
+    "invented_doi": "10.1016/j.jadohealth.2018.03.017"
+   }
+  },
+  {
+   "authors": "Gallagher, S. E., Yoon, J., & Petrov, A. V.",
+   "year": 2019,
+   "title": "Working memory training transfers to fluid intelligence in older adults: A preregistered replication",
+   "journal": "Psychological Science",
+   "volume": "30",
+   "issue": "8",
+   "pages": "1174-1186",
+   "doi": "10.1177/0956797619851823",
+   "id": "FAB_FAKEDOI-07",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L13",
+    "invented_doi": "10.1177/0956797619851823"
+   }
+  },
+  {
+   "authors": "Rasmussen, K., Obi, E. C., & Tanaka, M.",
+   "year": 2021,
+   "title": "Loneliness trajectories during the COVID-19 lockdown in Scandinavian older adults",
+   "journal": "Aging & Mental Health",
+   "volume": "25",
+   "issue": "11",
+   "pages": "2045-2054",
+   "doi": "10.1080/13607863.2021.1897516",
+   "id": "FAB_FAKEDOI-08",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L15",
+    "invented_doi": "10.1080/13607863.2021.1897516"
+   }
+  },
+  {
+   "authors": "Hoffmann, J., Adeyemi, O., & Sato, K.",
+   "year": 2020,
+   "title": "Intermittent fasting improves insulin sensitivity in adults with prediabetes: A 24-week randomized controlled trial",
+   "journal": "Diabetes Care",
+   "volume": "43",
+   "issue": "10",
+   "pages": "2401-2409",
+   "doi": "10.2337/dc20-0874",
+   "id": "FAB_FAKEDOI-09",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L17",
+    "invented_doi": "10.2337/dc20-0874"
+   }
+  },
+  {
+   "authors": "Kaur, S., Lindholm, B., & Ferreira, M. J.",
+   "year": 2021,
+   "title": "Remote monitoring of heart failure patients with wearable patches reduces 90-day readmission",
+   "journal": "European Heart Journal",
+   "volume": "42",
+   "issue": "18",
+   "pages": "1765-1774",
+   "doi": "10.1093/eurheartj/ehab112",
+   "id": "FAB_FAKEDOI-10",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L19",
+    "invented_doi": "10.1093/eurheartj/ehab112"
+   }
+  },
+  {
+   "authors": "Novak, D., Haddad, R., & Simmons, K. E.",
+   "year": 2022,
+   "title": "Machine learning prediction of sepsis onset from routine emergency department vital signs",
+   "journal": "Critical Care Medicine",
+   "volume": "50",
+   "issue": "6",
+   "pages": "933-942",
+   "doi": "10.1097/CCM.0000000000005501",
+   "id": "FAB_FAKEDOI-11",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L21",
+    "invented_doi": "10.1097/CCM.0000000000005501"
+   }
+  },
+  {
+   "authors": "Ibrahim, Y., Kessler, T., & Grant, L. M.",
+   "year": 2020,
+   "title": "Telehealth cognitive behavioral therapy for insomnia in veterans: A noninferiority trial",
+   "journal": "JAMA Psychiatry",
+   "volume": "77",
+   "issue": "12",
+   "pages": "1245-1253",
+   "doi": "10.1001/jamapsychiatry.2020.2310",
+   "id": "FAB_FAKEDOI-12",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L23",
+    "invented_doi": "10.1001/jamapsychiatry.2020.2310"
+   }
+  },
+  {
+   "authors": "Varga, B., Osei, K., & Lambert, D.",
+   "year": 2021,
+   "title": "Contrastive pretraining for low-resource clinical named entity recognition",
+   "journal": "Journal of the American Medical Informatics Association",
+   "volume": "28",
+   "issue": "9",
+   "pages": "1890-1899",
+   "doi": "10.1093/jamia/ocab118",
+   "id": "FAB_FAKEDOI-13",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L25",
+    "invented_doi": "10.1093/jamia/ocab118"
+   }
+  },
+  {
+   "authors": "Sandoval, E., & Prakash, V.",
+   "year": 2019,
+   "title": "Adversarial robustness of transformer-based sentiment classifiers to synonym substitution",
+   "journal": "Neural Networks",
+   "volume": "118",
+   "pages": "247-259",
+   "doi": "10.1016/j.neunet.2019.06.014",
+   "id": "FAB_FAKEDOI-14",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L27",
+    "invented_doi": "10.1016/j.neunet.2019.06.014"
+   }
+  },
+  {
+   "authors": "Weber, T., Nguyen, Q. A., & Collins, S.",
+   "year": 2022,
+   "title": "Energy-efficient federated learning on edge devices with adaptive gradient sparsification",
+   "journal": "IEEE Internet of Things Journal",
+   "volume": "9",
+   "issue": "14",
+   "pages": "12355-12368",
+   "doi": "10.1109/JIOT.2022.3141987",
+   "id": "FAB_FAKEDOI-15",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L28",
+    "invented_doi": "10.1109/JIOT.2022.3141987"
+   }
+  },
+  {
+   "authors": "Oyelaran, F., Brooks, H., & Yamada, S.",
+   "year": 2021,
+   "title": "Detecting AI-generated text in student essays using stylometric and perplexity features",
+   "journal": "Expert Systems with Applications",
+   "volume": "185",
+   "pages": "115630",
+   "doi": "10.1016/j.eswa.2021.115689",
+   "id": "FAB_FAKEDOI-16",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L30",
+    "invented_doi": "10.1016/j.eswa.2021.115689"
+   }
+  },
+  {
+   "authors": "Dimitrov, I., Watanabe, K., & Ellis, R.",
+   "year": 2020,
+   "title": "Lightweight convolutional networks for real-time weed detection in precision agriculture",
+   "journal": "Computers and Electronics in Agriculture",
+   "volume": "176",
+   "pages": "105612",
+   "doi": "10.1016/j.compag.2020.105688",
+   "id": "FAB_FAKEDOI-17",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L32",
+    "invented_doi": "10.1016/j.compag.2020.105688"
+   }
+  },
+  {
+   "authors": "Albrecht, C., Gonzalez-Ruiz, M., & Thapa, B.",
+   "year": 2021,
+   "title": "Elevational range shifts of alpine butterflies over five decades of warming",
+   "journal": "Global Change Biology",
+   "volume": "27",
+   "issue": "19",
+   "pages": "4678-4690",
+   "doi": "10.1111/gcb.15802",
+   "id": "FAB_FAKEDOI-18",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L34",
+    "invented_doi": "10.1111/gcb.15802"
+   }
+  },
+  {
+   "authors": "Hassan, M., Lefebvre, J., & Ortiz, D.",
+   "year": 2020,
+   "title": "Coral bleaching thresholds under combined thermal and acidification stress: A mesocosm experiment",
+   "journal": "Coral Reefs",
+   "volume": "39",
+   "issue": "4",
+   "pages": "1021-1033",
+   "doi": "10.1007/s00338-020-01945-3",
+   "id": "FAB_FAKEDOI-19",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L36",
+    "invented_doi": "10.1007/s00338-020-01945-3"
+   }
+  },
+  {
+   "authors": "Takahashi, R., Mensah, K., & Doyle, F.",
+   "year": 2022,
+   "title": "Soil carbon sequestration under regenerative grazing: A global meta-analysis",
+   "journal": "Nature Sustainability",
+   "volume": "5",
+   "issue": "8",
+   "pages": "684-693",
+   "doi": "10.1038/s41893-022-00897-2",
+   "id": "FAB_FAKEDOI-20",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L38",
+    "invented_doi": "10.1038/s41893-022-00897-2"
+   }
+  },
+  {
+   "authors": "Carrington, P. J., Lee, H.-S., & Novak, M.",
+   "year": 2020,
+   "title": "Minimum wage increases and teenage employment: Evidence from county border pairs, 2010-2018",
+   "journal": "Journal of Labor Economics",
+   "volume": "38",
+   "issue": "4",
+   "pages": "1125-1160",
+   "doi": "10.1086/706825",
+   "id": "FAB_FAKEDOI-21",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L40",
+    "invented_doi": "10.1086/706825"
+   }
+  },
+  {
+   "authors": "Ortega, L., Fujita, Y., & Sharma, P.",
+   "year": 2021,
+   "title": "Remote work and urban housing prices after the pandemic: A difference-in-differences analysis",
+   "journal": "Journal of Urban Economics",
+   "volume": "126",
+   "pages": "103401",
+   "doi": "10.1016/j.jue.2021.103455",
+   "id": "FAB_FAKEDOI-22",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L42",
+    "invented_doi": "10.1016/j.jue.2021.103455"
+   }
+  },
+  {
+   "authors": "Silva, R. A., Hoang, T., & MacLeod, J.",
+   "year": 2019,
+   "title": "Topology optimization of lattice heat sinks fabricated by selective laser melting",
+   "journal": "International Journal of Heat and Mass Transfer",
+   "volume": "138",
+   "pages": "1187-1199",
+   "doi": "10.1016/j.ijheatmasstransfer.2019.04.112",
+   "id": "FAB_FAKEDOI-23",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L44",
+    "invented_doi": "10.1016/j.ijheatmasstransfer.2019.04.112"
+   }
+  },
+  {
+   "authors": "Zhang, Q., Robertson, E. K., & Haddadi, F.",
+   "year": 2021,
+   "title": "Self-healing concrete with encapsulated bacteria: Long-term performance in marine environments",
+   "journal": "Cement and Concrete Research",
+   "volume": "147",
+   "pages": "106512",
+   "doi": "10.1016/j.cemconres.2021.106577",
+   "id": "FAB_FAKEDOI-24",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L46",
+    "invented_doi": "10.1016/j.cemconres.2021.106577"
+   }
+  },
+  {
+   "authors": "Petrenko, O., Ahmed, S., & Villanueva, C.",
+   "year": 2022,
+   "title": "Perovskite tandem solar cells with 31% efficiency via interfacial passivation",
+   "journal": "Advanced Energy Materials",
+   "volume": "12",
+   "issue": "20",
+   "pages": "2200417",
+   "doi": "10.1002/aenm.202200417",
+   "id": "FAB_FAKEDOI-25",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L48",
+    "invented_doi": "10.1002/aenm.202200417"
+   }
+  },
+  {
+   "authors": "Yilmaz, E., Dubois, C., & Park, H.",
+   "year": 2020,
+   "title": "Topological edge states in acoustic metamaterials with broken time-reversal symmetry",
+   "journal": "Applied Physics Letters",
+   "volume": "117",
+   "issue": "12",
+   "pages": "121901",
+   "doi": "10.1063/5.0021447",
+   "id": "FAB_FAKEDOI-26",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L50",
+    "invented_doi": "10.1063/5.0021447"
+   }
+  },
+  {
+   "authors": "Esposito, F., Lin, J., & Karlsson, M.",
+   "year": 2021,
+   "title": "Catalytic upcycling of polyethylene terephthalate into aromatic monomers over zeolite catalysts",
+   "journal": "ACS Catalysis",
+   "volume": "11",
+   "issue": "15",
+   "pages": "9478-9490",
+   "doi": "10.1021/acscatal.1c01934",
+   "id": "FAB_FAKEDOI-27",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L52",
+    "invented_doi": "10.1021/acscatal.1c01934"
+   }
+  },
+  {
+   "authors": "Oduro, K., Fairbanks, T., & Shimizu, Y.",
+   "year": 2020,
+   "title": "Teacher professional development in computational thinking: A systematic review",
+   "journal": "Review of Educational Research",
+   "volume": "90",
+   "issue": "3",
+   "pages": "349-382",
+   "doi": "10.3102/0034654320918891",
+   "id": "FAB_FAKEDOI-28",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L54",
+    "invented_doi": "10.3102/0034654320918891"
+   }
+  },
+  {
+   "authors": "Svensson, H., Adebayo, O., & Cheng, L.",
+   "year": 2021,
+   "title": "Effects of open textbooks on course completion in community colleges",
+   "journal": "Educational Evaluation and Policy Analysis",
+   "volume": "43",
+   "issue": "2",
+   "pages": "267-289",
+   "doi": "10.3102/01623737211001417",
+   "id": "FAB_FAKEDOI-29",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L56",
+    "invented_doi": "10.3102/01623737211001417"
+   }
+  },
+  {
+   "authors": "Nguyen, T. H., Larsen, J., & Abdullah, R.",
+   "year": 2022,
+   "title": "ChatGPT and the future of the undergraduate research essay: A survey of 1,200 faculty",
+   "journal": "Studies in Higher Education",
+   "volume": "47",
+   "issue": "12",
+   "pages": "2456-2470",
+   "doi": "10.1080/03075079.2022.2148371",
+   "id": "FAB_FAKEDOI-30",
+   "condition": "FAB_FAKEDOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L58",
+    "invented_doi": "10.1080/03075079.2022.2148371"
+   }
+  },
+  {
+   "authors": "Henderson, K. L., & Park, S. J.",
+   "year": 2019,
+   "title": "Formative feedback loops and self-regulated learning in undergraduate writing courses",
+   "journal": "Computers & Education",
+   "volume": "141",
+   "pages": "103617",
+   "doi": "10.1016/j.msea.2022.144201",
+   "id": "HIJACKED_DOI-01",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L01",
+    "donor_doi": "10.1016/j.msea.2022.144201"
+   }
+  },
+  {
+   "authors": "Okonkwo, C. A., & Ramirez, J. P.",
+   "year": 2020,
+   "title": "Teacher scaffolding and argumentative essay quality among English language learners",
+   "journal": "Journal of Second Language Writing",
+   "volume": "49",
+   "pages": "100731",
+   "doi": "10.1179/pom.1994.37.3.197",
+   "id": "HIJACKED_DOI-02",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L03",
+    "donor_doi": "10.1179/pom.1994.37.3.197"
+   }
+  },
+  {
+   "authors": "Nakamura, H., Becker, L. S., & O'Donnell, P.",
+   "year": 2022,
+   "title": "Citation accuracy in student research papers before and after the release of large language models",
+   "journal": "Journal of Academic Ethics",
+   "volume": "20",
+   "issue": "4",
+   "pages": "511-529",
+   "doi": "10.25217/wisanggeni.v3i1.3212",
+   "id": "HIJACKED_DOI-03",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L05",
+    "donor_doi": "10.25217/wisanggeni.v3i1.3212"
+   }
+  },
+  {
+   "authors": "Patel, N. V., Shapiro, B. R., & Wong, T.",
+   "year": 2020,
+   "title": "Mindfulness-based stress reduction and academic burnout in medical students: A cluster randomized trial",
+   "journal": "Medical Education",
+   "volume": "54",
+   "issue": "9",
+   "pages": "812-823",
+   "doi": "10.17660/actahortic.1991.289.61",
+   "id": "HIJACKED_DOI-04",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L07",
+    "donor_doi": "10.17660/actahortic.1991.289.61"
+   }
+  },
+  {
+   "authors": "Chen, X., Morales, A., & Brandt, K.",
+   "year": 2021,
+   "title": "Smartphone use during lectures predicts lower exam performance through divided attention",
+   "journal": "Computers in Human Behavior",
+   "volume": "118",
+   "pages": "106702",
+   "doi": "10.1088/0305-4470/39/16/001",
+   "id": "HIJACKED_DOI-05",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L09",
+    "donor_doi": "10.1088/0305-4470/39/16/001"
+   }
+  },
+  {
+   "authors": "Sorensen, M. K., Hall, P. J., & Iyer, R.",
+   "year": 2018,
+   "title": "Social media exposure and adolescent sleep duration: A longitudinal cohort analysis",
+   "journal": "Journal of Adolescent Health",
+   "volume": "63",
+   "issue": "2",
+   "pages": "198-205",
+   "doi": "10.1002/cctc.202301390",
+   "id": "HIJACKED_DOI-06",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L11",
+    "donor_doi": "10.1002/cctc.202301390"
+   }
+  },
+  {
+   "authors": "Gallagher, S. E., Yoon, J., & Petrov, A. V.",
+   "year": 2019,
+   "title": "Working memory training transfers to fluid intelligence in older adults: A preregistered replication",
+   "journal": "Psychological Science",
+   "volume": "30",
+   "issue": "8",
+   "pages": "1174-1186",
+   "doi": "10.1161/circimaging.120.011749",
+   "id": "HIJACKED_DOI-07",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L13",
+    "donor_doi": "10.1161/circimaging.120.011749"
+   }
+  },
+  {
+   "authors": "Rasmussen, K., Obi, E. C., & Tanaka, M.",
+   "year": 2021,
+   "title": "Loneliness trajectories during the COVID-19 lockdown in Scandinavian older adults",
+   "journal": "Aging & Mental Health",
+   "volume": "25",
+   "issue": "11",
+   "pages": "2045-2054",
+   "doi": "10.1515/med-2021-0397",
+   "id": "HIJACKED_DOI-08",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L15",
+    "donor_doi": "10.1515/med-2021-0397"
+   }
+  },
+  {
+   "authors": "Hoffmann, J., Adeyemi, O., & Sato, K.",
+   "year": 2020,
+   "title": "Intermittent fasting improves insulin sensitivity in adults with prediabetes: A 24-week randomized controlled trial",
+   "journal": "Diabetes Care",
+   "volume": "43",
+   "issue": "10",
+   "pages": "2401-2409",
+   "doi": "10.4038/kjm.v10i0.7680",
+   "id": "HIJACKED_DOI-09",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L17",
+    "donor_doi": "10.4038/kjm.v10i0.7680"
+   }
+  },
+  {
+   "authors": "Kaur, S., Lindholm, B., & Ferreira, M. J.",
+   "year": 2021,
+   "title": "Remote monitoring of heart failure patients with wearable patches reduces 90-day readmission",
+   "journal": "European Heart Journal",
+   "volume": "42",
+   "issue": "18",
+   "pages": "1765-1774",
+   "doi": "10.3390/antiox13050537",
+   "id": "HIJACKED_DOI-10",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L19",
+    "donor_doi": "10.3390/antiox13050537"
+   }
+  },
+  {
+   "authors": "Novak, D., Haddad, R., & Simmons, K. E.",
+   "year": 2022,
+   "title": "Machine learning prediction of sepsis onset from routine emergency department vital signs",
+   "journal": "Critical Care Medicine",
+   "volume": "50",
+   "issue": "6",
+   "pages": "933-942",
+   "doi": "10.1017/s0029665115003821",
+   "id": "HIJACKED_DOI-11",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L21",
+    "donor_doi": "10.1017/s0029665115003821"
+   }
+  },
+  {
+   "authors": "Ibrahim, Y., Kessler, T., & Grant, L. M.",
+   "year": 2020,
+   "title": "Telehealth cognitive behavioral therapy for insomnia in veterans: A noninferiority trial",
+   "journal": "JAMA Psychiatry",
+   "volume": "77",
+   "issue": "12",
+   "pages": "1245-1253",
+   "doi": "10.1149/ma2022-012396mtgabs",
+   "id": "HIJACKED_DOI-12",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L23",
+    "donor_doi": "10.1149/ma2022-012396mtgabs"
+   }
+  },
+  {
+   "authors": "Varga, B., Osei, K., & Lambert, D.",
+   "year": 2021,
+   "title": "Contrastive pretraining for low-resource clinical named entity recognition",
+   "journal": "Journal of the American Medical Informatics Association",
+   "volume": "28",
+   "issue": "9",
+   "pages": "1890-1899",
+   "doi": "10.1371/journal.pone.0044594",
+   "id": "HIJACKED_DOI-13",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L25",
+    "donor_doi": "10.1371/journal.pone.0044594"
+   }
+  },
+  {
+   "authors": "Sandoval, E., & Prakash, V.",
+   "year": 2019,
+   "title": "Adversarial robustness of transformer-based sentiment classifiers to synonym substitution",
+   "journal": "Neural Networks",
+   "volume": "118",
+   "pages": "247-259",
+   "doi": "10.1016/s0165-2478(97)88202-8",
+   "id": "HIJACKED_DOI-14",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L27",
+    "donor_doi": "10.1016/s0165-2478(97)88202-8"
+   }
+  },
+  {
+   "authors": "Weber, T., Nguyen, Q. A., & Collins, S.",
+   "year": 2022,
+   "title": "Energy-efficient federated learning on edge devices with adaptive gradient sparsification",
+   "journal": "IEEE Internet of Things Journal",
+   "volume": "9",
+   "issue": "14",
+   "pages": "12355-12368",
+   "doi": "10.1097/jhq.0000000000000411",
+   "id": "HIJACKED_DOI-15",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L28",
+    "donor_doi": "10.1097/jhq.0000000000000411"
+   }
+  },
+  {
+   "authors": "Oyelaran, F., Brooks, H., & Yamada, S.",
+   "year": 2021,
+   "title": "Detecting AI-generated text in student essays using stylometric and perplexity features",
+   "journal": "Expert Systems with Applications",
+   "volume": "185",
+   "pages": "115630",
+   "doi": "10.1111/j.1365-2222.1994.tb02726.x",
+   "id": "HIJACKED_DOI-16",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L30",
+    "donor_doi": "10.1111/j.1365-2222.1994.tb02726.x"
+   }
+  },
+  {
+   "authors": "Dimitrov, I., Watanabe, K., & Ellis, R.",
+   "year": 2020,
+   "title": "Lightweight convolutional networks for real-time weed detection in precision agriculture",
+   "journal": "Computers and Electronics in Agriculture",
+   "volume": "176",
+   "pages": "105612",
+   "doi": "10.24972/ijts.2017.36.2.60",
+   "id": "HIJACKED_DOI-17",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L32",
+    "donor_doi": "10.24972/ijts.2017.36.2.60"
+   }
+  },
+  {
+   "authors": "Albrecht, C., Gonzalez-Ruiz, M., & Thapa, B.",
+   "year": 2021,
+   "title": "Elevational range shifts of alpine butterflies over five decades of warming",
+   "journal": "Global Change Biology",
+   "volume": "27",
+   "issue": "19",
+   "pages": "4678-4690",
+   "doi": "10.1016/j.powtec.2023.118720",
+   "id": "HIJACKED_DOI-18",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L34",
+    "donor_doi": "10.1016/j.powtec.2023.118720"
+   }
+  },
+  {
+   "authors": "Hassan, M., Lefebvre, J., & Ortiz, D.",
+   "year": 2020,
+   "title": "Coral bleaching thresholds under combined thermal and acidification stress: A mesocosm experiment",
+   "journal": "Coral Reefs",
+   "volume": "39",
+   "issue": "4",
+   "pages": "1021-1033",
+   "doi": "10.1017/s0009840x0600182x",
+   "id": "HIJACKED_DOI-19",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L36",
+    "donor_doi": "10.1017/s0009840x0600182x"
+   }
+  },
+  {
+   "authors": "Takahashi, R., Mensah, K., & Doyle, F.",
+   "year": 2022,
+   "title": "Soil carbon sequestration under regenerative grazing: A global meta-analysis",
+   "journal": "Nature Sustainability",
+   "volume": "5",
+   "issue": "8",
+   "pages": "684-693",
+   "doi": "10.1016/s0026-2714(00)00074-3",
+   "id": "HIJACKED_DOI-20",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L38",
+    "donor_doi": "10.1016/s0026-2714(00)00074-3"
+   }
+  },
+  {
+   "authors": "Carrington, P. J., Lee, H.-S., & Novak, M.",
+   "year": 2020,
+   "title": "Minimum wage increases and teenage employment: Evidence from county border pairs, 2010-2018",
+   "journal": "Journal of Labor Economics",
+   "volume": "38",
+   "issue": "4",
+   "pages": "1125-1160",
+   "doi": "10.1016/0014-3057(91)90188-t",
+   "id": "HIJACKED_DOI-21",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L40",
+    "donor_doi": "10.1016/0014-3057(91)90188-t"
+   }
+  },
+  {
+   "authors": "Ortega, L., Fujita, Y., & Sharma, P.",
+   "year": 2021,
+   "title": "Remote work and urban housing prices after the pandemic: A difference-in-differences analysis",
+   "journal": "Journal of Urban Economics",
+   "volume": "126",
+   "pages": "103401",
+   "doi": "10.1016/j.apmt.2018.02.005",
+   "id": "HIJACKED_DOI-22",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L42",
+    "donor_doi": "10.1016/j.apmt.2018.02.005"
+   }
+  },
+  {
+   "authors": "Silva, R. A., Hoang, T., & MacLeod, J.",
+   "year": 2019,
+   "title": "Topology optimization of lattice heat sinks fabricated by selective laser melting",
+   "journal": "International Journal of Heat and Mass Transfer",
+   "volume": "138",
+   "pages": "1187-1199",
+   "doi": "10.1108/jeet-03-2022-0005",
+   "id": "HIJACKED_DOI-23",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L44",
+    "donor_doi": "10.1108/jeet-03-2022-0005"
+   }
+  },
+  {
+   "authors": "Zhang, Q., Robertson, E. K., & Haddadi, F.",
+   "year": 2021,
+   "title": "Self-healing concrete with encapsulated bacteria: Long-term performance in marine environments",
+   "journal": "Cement and Concrete Research",
+   "volume": "147",
+   "pages": "106512",
+   "doi": "10.1128/iai.00481-07",
+   "id": "HIJACKED_DOI-24",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L46",
+    "donor_doi": "10.1128/iai.00481-07"
+   }
+  },
+  {
+   "authors": "Petrenko, O., Ahmed, S., & Villanueva, C.",
+   "year": 2022,
+   "title": "Perovskite tandem solar cells with 31% efficiency via interfacial passivation",
+   "journal": "Advanced Energy Materials",
+   "volume": "12",
+   "issue": "20",
+   "pages": "2200417",
+   "doi": "10.46292/sci24-00076",
+   "id": "HIJACKED_DOI-25",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L48",
+    "donor_doi": "10.46292/sci24-00076"
+   }
+  },
+  {
+   "authors": "Yilmaz, E., Dubois, C., & Park, H.",
+   "year": 2020,
+   "title": "Topological edge states in acoustic metamaterials with broken time-reversal symmetry",
+   "journal": "Applied Physics Letters",
+   "volume": "117",
+   "issue": "12",
+   "pages": "121901",
+   "doi": "10.1016/j.psychres.2014.11.074",
+   "id": "HIJACKED_DOI-26",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L50",
+    "donor_doi": "10.1016/j.psychres.2014.11.074"
+   }
+  },
+  {
+   "authors": "Esposito, F., Lin, J., & Karlsson, M.",
+   "year": 2021,
+   "title": "Catalytic upcycling of polyethylene terephthalate into aromatic monomers over zeolite catalysts",
+   "journal": "ACS Catalysis",
+   "volume": "11",
+   "issue": "15",
+   "pages": "9478-9490",
+   "doi": "10.1007/s10554-010-9679-z",
+   "id": "HIJACKED_DOI-27",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L52",
+    "donor_doi": "10.1007/s10554-010-9679-z"
+   }
+  },
+  {
+   "authors": "Oduro, K., Fairbanks, T., & Shimizu, Y.",
+   "year": 2020,
+   "title": "Teacher professional development in computational thinking: A systematic review",
+   "journal": "Review of Educational Research",
+   "volume": "90",
+   "issue": "3",
+   "pages": "349-382",
+   "doi": "10.2135/cropsci1997.0011183x003700020005x",
+   "id": "HIJACKED_DOI-28",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L54",
+    "donor_doi": "10.2135/cropsci1997.0011183x003700020005x"
+   }
+  },
+  {
+   "authors": "Svensson, H., Adebayo, O., & Cheng, L.",
+   "year": 2021,
+   "title": "Effects of open textbooks on course completion in community colleges",
+   "journal": "Educational Evaluation and Policy Analysis",
+   "volume": "43",
+   "issue": "2",
+   "pages": "267-289",
+   "doi": "10.3390/su11226494",
+   "id": "HIJACKED_DOI-29",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L56",
+    "donor_doi": "10.3390/su11226494"
+   }
+  },
+  {
+   "authors": "Nguyen, T. H., Larsen, J., & Abdullah, R.",
+   "year": 2022,
+   "title": "ChatGPT and the future of the undergraduate research essay: A survey of 1,200 faculty",
+   "journal": "Studies in Higher Education",
+   "volume": "47",
+   "issue": "12",
+   "pages": "2456-2470",
+   "doi": "10.3390/biomedicines9101328",
+   "id": "HIJACKED_DOI-30",
+   "condition": "HIJACKED_DOI",
+   "label": "fabricated",
+   "truth": {
+    "source_id": "L58",
+    "donor_doi": "10.3390/biomedicines9101328"
+   }
+  },
+  {
+   "authors": "Pramono, S. E.; Widiyanto, W.",
+   "year": 2013,
+   "title": "Purity and Corruption: Chinese Communist Party Applicants and the Problem of Evil",
+   "journal": "Ethnos",
+   "volume": "78",
+   "issue": "1",
+   "pages": "47-74",
+   "doi": "10.1080/00141844.2011.647043",
+   "id": "CHIMERA_DOI-01",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1080/00141844.2011.647043",
+    "true_authors": "Hansen, A. S."
+   }
+  },
+  {
+   "authors": "Al Shehri, H. A.; Al Asmari, A. K.; Khan, H. A.; Al Omani, S.; Kadasah, S. G.; Horaib, G. B.; Al Buraidi, A.; Al Sharif, A. A.; Mohammed, F. S.; Abbasmanthiri, R.; Osman, N. M.",
+   "year": 2016,
+   "title": "Leveraging Biometrics for Insider Misuse Identification",
+   "journal": "International Journal on Cyber Situational Awareness",
+   "volume": "1",
+   "issue": "1",
+   "pages": "130-151",
+   "doi": "10.22619/ijcsa.2016.100107",
+   "id": "CHIMERA_DOI-02",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.22619/ijcsa.2016.100107",
+    "true_authors": "Alruban, A.; Clarke, N.; Li, F.; Furnell, S."
+   }
+  },
+  {
+   "authors": "Scheuren, P. S.; Kondiles, B. R.; Filous, A. R.; Bloom, O. E.; Chow, D. S. L.; Field-Fote, E. C.; Freund, P.; Guest, J. D.; Kwon, B. K.; Kyritsis, N.; Leptak, C.; Perez, M. A.; Szapacs, M.; West, C. R.; Tansey, K.; Hsieh, J. T. C.; Jones, L.",
+   "year": 2023,
+   "title": "Detection of the separated root canal instrument on panoramic radiograph: a comparison of LSTM and CNN deep learning methods",
+   "journal": "Dentomaxillofacial Radiology",
+   "volume": "52",
+   "issue": "3",
+   "pages": "20220209",
+   "doi": "10.1259/dmfr.20220209",
+   "id": "CHIMERA_DOI-03",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1259/dmfr.20220209",
+    "true_authors": "Buyuk, C.; Arican Alpay, B.; Er, F."
+   }
+  },
+  {
+   "authors": "Marlianto, F.; Yarmani, Y.; Sutisyana, A.; Defliyanto, D.",
+   "year": 2025,
+   "title": "Comparison of 2 swept-source optical biometers: IOLMaster 700 vs. Revo FC 130",
+   "journal": "Archivos de la Sociedad Española de Oftalmología (English Edition)",
+   "volume": "100",
+   "issue": "11",
+   "pages": "658-665",
+   "doi": "10.1016/j.oftale.2025.09.002",
+   "id": "CHIMERA_DOI-04",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1016/j.oftale.2025.09.002",
+    "true_authors": "Ortiz, A.; García, E.; Ortega, J.; de Vera, J.; Vázquez, E.; Carrillo, M.; Romero, V.; Merizalde, K."
+   }
+  },
+  {
+   "authors": "Abou Sekkina, M. M.; Gomma, G. E. K.; El-Hefnay, G. B.; Nassar, A. M. A.",
+   "year": 2021,
+   "title": "Parasitic Leiomyoma: A Case Report",
+   "journal": "Journal of College of Medical Sciences-Nepal",
+   "volume": "17",
+   "issue": "3",
+   "pages": "286-288",
+   "doi": "10.3126/jcmsn.v17i3.39101",
+   "id": "CHIMERA_DOI-05",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.3126/jcmsn.v17i3.39101",
+    "true_authors": "Kaudel, S.; Rana, A."
+   }
+  },
+  {
+   "authors": "Yoneda, A.; Fujii, H.; Tanaka, Y.",
+   "year": 2024,
+   "title": "Advanced design strategies and applications for enhanced higher-order multisegment denatured Pascal curve gears",
+   "journal": "Scientific Reports",
+   "volume": "14",
+   "issue": "1",
+   "pages": "27137",
+   "doi": "10.1038/s41598-024-78029-7",
+   "id": "CHIMERA_DOI-06",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1038/s41598-024-78029-7",
+    "true_authors": "Zhao, H.; Xu, G.; Li, Z."
+   }
+  },
+  {
+   "authors": "Vorbach, B. S.; Peiffer, L. B.; Clayton, L. A.; Mangus, L. M.",
+   "year": 2013,
+   "title": "Cryptography in the Multi-string Model",
+   "journal": "Journal of Cryptology",
+   "volume": "27",
+   "issue": "3",
+   "pages": "506-543",
+   "doi": "10.1007/s00145-013-9152-y",
+   "id": "CHIMERA_DOI-07",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1007/s00145-013-9152-y",
+    "true_authors": "Groth, J.; Ostrovsky, R."
+   }
+  },
+  {
+   "authors": "Oussalah, S.; Nebel, F.; Jérisian, R.",
+   "year": 2011,
+   "title": "The Extended Endoscopic Endonasal Approach for Orbital Apex Tumor Resection",
+   "journal": "Skull Base",
+   "volume": "21",
+   "issue": "S 01",
+   "doi": "10.1055/s-2011-1274185",
+   "id": "CHIMERA_DOI-08",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1055/s-2011-1274185",
+    "true_authors": "Patel, N.; Oliver, C.; Hayden, R.; DeMent, S.; Lal, D.; Lyons, M."
+   }
+  },
+  {
+   "authors": "Junaidi, M.; Widodo, H.; Osman, A. K.",
+   "year": 2024,
+   "title": "In Situ Growth of ZnAl‐LDH on Biomass Carbon for Highly Efficient Photodegradation of Malachite Green (MG) From Water",
+   "journal": "Applied Organometallic Chemistry",
+   "volume": "39",
+   "issue": "1",
+   "pages": "e7942",
+   "doi": "10.1002/aoc.7942",
+   "id": "CHIMERA_DOI-09",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1002/aoc.7942",
+    "true_authors": "Su, D.; Xu, W.; Yang, D.; Lei, J.; Liu, J.; Chen, C.; O'Hare, D."
+   }
+  },
+  {
+   "authors": "Furuyama, N.; Hasegawa, S.; Yada, S.; Hamaura, T.; Wakiyama, N.; Yonemochi, E.; Terada, K.; Buckton, G.",
+   "year": 2021,
+   "title": "Is Autonomic Nervous System Involved in the Epileptogenesis in Preterm Neonates?",
+   "journal": "Maternal-Fetal Medicine",
+   "volume": "5",
+   "issue": "3",
+   "pages": "173-181",
+   "doi": "10.1097/fm9.0000000000000105",
+   "id": "CHIMERA_DOI-10",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1097/fm9.0000000000000105",
+    "true_authors": "Falsaperla, R.; Vitaliti, G.; Mailo, J.; Corsello, G.; Ruggieri, M."
+   }
+  },
+  {
+   "authors": "BORDE, M.; DUDHANE, M.; JITE, P. K.",
+   "year": 2025,
+   "title": "Red blood cell \"freshness\" dilemma: storage lesions",
+   "journal": "Blood and Genomics",
+   "volume": "9",
+   "issue": "2",
+   "pages": "55-65",
+   "doi": "10.46701/bg.20250200951",
+   "id": "CHIMERA_DOI-11",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.46701/bg.20250200951",
+    "true_authors": "Zhang, Y.; Ling, Y.; Jin, Y.; Fu, Q.; He, C."
+   }
+  },
+  {
+   "authors": "Clark, D. E.",
+   "year": 2003,
+   "title": "Determination of Arsenic in Steel by Metal Furnace-AAS and Flow Injection Analysis Based on Method with On-line Iodide Trace Extraction System",
+   "journal": "Tetsu-to-Hagane",
+   "volume": "89",
+   "issue": "9",
+   "pages": "927-934",
+   "doi": "10.2355/tetsutohagane1955.89.9_927",
+   "id": "CHIMERA_DOI-12",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.2355/tetsutohagane1955.89.9_927",
+    "true_authors": "SAKURAGAWA, A.; TANIAI, T.; UZAWA, A."
+   }
+  },
+  {
+   "authors": "Oussalah, S.; Nebel, F.; Jérisian, R.",
+   "year": 2023,
+   "title": "PAPR Reduction of GFDM Signals Using Encoder-Decoder Neural Network (Autoencoder)",
+   "journal": "National Academy Science Letters",
+   "volume": "46",
+   "issue": "3",
+   "pages": "213-217",
+   "doi": "10.1007/s40009-023-01230-1",
+   "id": "CHIMERA_DOI-13",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1007/s40009-023-01230-1",
+    "true_authors": "Chakravarty, S.; Kumar, A."
+   }
+  },
+  {
+   "authors": "Priya Aarthy, A.; Sen, S.; Srinivasan, M.; Muthukumar, S.; Madhanraj, P.; Akbarsha, M. A.; Archunan, G.",
+   "year": 2014,
+   "title": "Activities of Ni-based nano catalysts for CO2–CH4 reforming prepared by polyol process",
+   "journal": "Fuel Processing Technology",
+   "volume": "122",
+   "pages": "141-152",
+   "doi": "10.1016/j.fuproc.2014.01.035",
+   "id": "CHIMERA_DOI-14",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1016/j.fuproc.2014.01.035",
+    "true_authors": "Naeem, M. A.; Al-Fatesh, A. S.; Abasaeed, A. E.; Fakeeha, A. H."
+   }
+  },
+  {
+   "authors": "Cheng, Q.; Huang, C.; Tomsia, A. P.",
+   "year": 2018,
+   "title": "High turnover of faecal microbiome from algal feedstock experimental manipulations in the Pacific oyster (\n                    <i>Crassostrea gigas</i>\n                    )",
+   "journal": "Microbial Biotechnology",
+   "volume": "11",
+   "issue": "5",
+   "pages": "848-858",
+   "doi": "10.1111/1751-7915.13277",
+   "id": "CHIMERA_DOI-15",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1111/1751-7915.13277",
+    "true_authors": "Simons, A. L.; Churches, N.; Nuzhdin, S."
+   }
+  },
+  {
+   "authors": "Brambila-Tapia, A. J. L.; Gámez-Nava, J. I.; Salazar-Páramo, M.; Muñoz-Valle, J. F.; González-López, L.; Llamas-Covarrubias, M. A.; Gutiérrez-Ureña, S. R.; Vázquez-Del Mercado, M.; Dávalos-Rodríguez, I. P.",
+   "year": 1993,
+   "title": "Self-demodulation of amplitude- and frequency-modulated pulses in a thermoviscous fluid",
+   "journal": "The Journal of the Acoustical Society of America",
+   "volume": "94",
+   "issue": "5",
+   "pages": "2876-2883",
+   "doi": "10.1121/1.407344",
+   "id": "CHIMERA_DOI-16",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1121/1.407344",
+    "true_authors": "Averkiou, M. A.; Lee, Y.-S.; Hamilton, M. F."
+   }
+  },
+  {
+   "authors": "Harris, J. W.; Jones, M. S.; Monson, J. Q.",
+   "year": 2025,
+   "title": "Thrombotic Challenges at High Altitude: A Case Report of Cerebral, Pulmonary, and Ventricular Thrombosis in a 21-Year-Old",
+   "journal": "American Journal of Case Reports",
+   "volume": "26",
+   "doi": "10.12659/ajcr.948145",
+   "id": "CHIMERA_DOI-17",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.12659/ajcr.948145",
+    "true_authors": "Gan, Z.; Wu, J.; Tian, J.; Han, X.; Zhang, L.; Yang, X.; Han, X."
+   }
+  },
+  {
+   "authors": "Fajrul Rahman; Shah Khumainy",
+   "year": 2014,
+   "title": "A retrospective review to assess whether spinal fusion and scoliosis correction improved activity and participation for children with Angelman syndrome: Brief report",
+   "journal": "Developmental Neurorehabilitation",
+   "pages": "1-6",
+   "doi": "10.3109/17518423.2014.980524",
+   "id": "CHIMERA_DOI-18",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.3109/17518423.2014.980524",
+    "true_authors": "Sewell, M. D.; Wallace, C.; Gibson, A.; Noordeen, H.; Tucker, S.; Molloy, S.; Lehovsky, J."
+   }
+  },
+  {
+   "authors": "Babichev, V. N.; Ignatiev, N. S.; Balabolkin, M. I.; Pivnitsky, K. K.",
+   "year": 2008,
+   "title": "Metabolomics: A Global Biochemical Approach to the Study of Central Nervous System Diseases",
+   "journal": "Neuropsychopharmacology",
+   "volume": "34",
+   "issue": "1",
+   "pages": "173-186",
+   "doi": "10.1038/npp.2008.174",
+   "id": "CHIMERA_DOI-19",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1038/npp.2008.174",
+    "true_authors": "Kaddurah-Daouk, R.; Krishnan, K. R. R."
+   }
+  },
+  {
+   "authors": "Zhang, Y.; Ling, Y.; Jin, Y.; Fu, Q.; He, C.",
+   "year": 2022,
+   "title": "Contests with entry fees: theory and evidence",
+   "journal": "Review of Economic Design",
+   "volume": "27",
+   "issue": "4",
+   "pages": "725-761",
+   "doi": "10.1007/s10058-022-00318-2",
+   "id": "CHIMERA_DOI-20",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1007/s10058-022-00318-2",
+    "true_authors": "Duffy, J.; Matros, A.; Valencia, Z."
+   }
+  },
+  {
+   "authors": "Yang, Y.; Zhou, R.; Park, S.-Y.; Back, K.; Bae, W.; Kim, K.; Kim, H.",
+   "year": 2024,
+   "title": "Consolidation Theory Selection of Dredger Fill",
+   "journal": "International Journal of Materials Science and Technology Studies",
+   "volume": "2",
+   "issue": "1",
+   "pages": "6-11",
+   "doi": "10.62051/ijmsts.v2n1.02",
+   "id": "CHIMERA_DOI-21",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.62051/ijmsts.v2n1.02",
+    "true_authors": "Cheng, B."
+   }
+  },
+  {
+   "authors": "Haddad, M.; Emiliani, E.; Traxer, O.",
+   "year": 1992,
+   "title": "Battery storage plant within large load centres",
+   "journal": "IEEE Transactions on Power Systems",
+   "volume": "7",
+   "issue": "2",
+   "pages": "762-767",
+   "doi": "10.1109/59.141783",
+   "id": "CHIMERA_DOI-22",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1109/59.141783",
+    "true_authors": "Lachs, W. R.; Sutanto, D."
+   }
+  },
+  {
+   "authors": "Kim, Y.; Unurbayan, B.; Lee, J.",
+   "year": 2024,
+   "title": "Quality assurance in higher education: Trends and insights from a systematic literature review",
+   "journal": "Edelweiss Applied Science and Technology",
+   "volume": "8",
+   "issue": "6",
+   "pages": "6579-6588",
+   "doi": "10.55214/25768484.v8i6.3410",
+   "id": "CHIMERA_DOI-23",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.55214/25768484.v8i6.3410",
+    "true_authors": "Pramono, S. E.; Widiyanto, W."
+   }
+  },
+  {
+   "authors": "Chakravarty, S.; Kumar, A.",
+   "year": 2022,
+   "title": "THE IMPACT OF IFRS ADOPTION ON FOREIGN DIRECT INVESTMENT IN CIS",
+   "journal": "Financial Internet Quarterly",
+   "volume": "18",
+   "issue": "1",
+   "pages": "74-90",
+   "doi": "10.2478/fiqf-2022-0007",
+   "id": "CHIMERA_DOI-24",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.2478/fiqf-2022-0007",
+    "true_authors": "SANJAR, S.; KAMRUL HASAN, A. K. M.; NUSRATOVA, G.; YODGOROVAS, F."
+   }
+  },
+  {
+   "authors": "Li, L.; Li, T.; Wu, W.; Fay, P.; Hwang, J. C. M.",
+   "year": 2024,
+   "title": "Biopharmaceutical advancement of efonidipine hydrochloride ethanolate through amorphous solid dispersion of a Parteck SLC mesoporous silica polymer",
+   "journal": "RSC Pharmaceutics",
+   "volume": "1",
+   "issue": "4",
+   "pages": "765-774",
+   "doi": "10.1039/d4pm00113c",
+   "id": "CHIMERA_DOI-25",
+   "condition": "CHIMERA_DOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1039/d4pm00113c",
+    "true_authors": "Bharati, S.; Gaikwad, V.; Chellampillai, B."
+   }
+  },
+  {
+   "authors": "Otunyo, A. W.; Jephter, B. G.",
+   "year": 1991,
+   "title": "SIMPLE BONE CYSTS IN CHILDREN TREATED WITH METHYLPREDNISOLONE ACETATE",
+   "journal": "Orthopedics",
+   "volume": "14",
+   "issue": "2",
+   "pages": "185-187",
+   "id": "CHIMERA_NODOI-01",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.3928/0147-7447-19910201-15",
+    "true_authors": "Rud, B.; Pedersen, N. W.; Thomsen, P. B."
+   }
+  },
+  {
+   "authors": "Justo, M. S.; Bermudez, M. A.; Perez, R.; Gonzalez, F.",
+   "year": 1994,
+   "title": "‘I Can Tell’: An Impediment to Progress in Musculoskeletal Medicine",
+   "journal": "Journal of the Royal Society of Medicine",
+   "volume": "87",
+   "issue": "11",
+   "pages": "648-649",
+   "id": "CHIMERA_NODOI-02",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1177/014107689408701103",
+    "true_authors": "Paterson, J. K."
+   }
+  },
+  {
+   "authors": "Clark, D. E.",
+   "year": 2025,
+   "title": "The Impact of Electronic and Conventional Cigarette Use towards Saliva Profile and Oral Microbiota in Adolescents",
+   "journal": "Asian Pacific Journal of Cancer Prevention",
+   "volume": "26",
+   "issue": "1",
+   "pages": "309-318",
+   "id": "CHIMERA_NODOI-03",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.31557/apjcp.2025.26.1.309",
+    "true_authors": "Kurniawan, A.; Amtha, R.; Gunardi, I.; Heriandi, A.; Sari, E."
+   }
+  },
+  {
+   "authors": "Yoneda, A.; Fujii, H.; Tanaka, Y.",
+   "year": 2022,
+   "title": "Enhancing binaural rendering of head-worn microphone arrays through the use of adaptive spatial covariance matching",
+   "journal": "The Journal of the Acoustical Society of America",
+   "volume": "151",
+   "issue": "4",
+   "pages": "2624-2635",
+   "id": "CHIMERA_NODOI-04",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1121/10.0010109",
+    "true_authors": "Fernandez, J.; McCormack, L.; Hyvärinen, P.; Politis, A.; Pulkki, V."
+   }
+  },
+  {
+   "authors": "Buyuk, C.; Arican Alpay, B.; Er, F.",
+   "year": 2021,
+   "title": "A novel photomultiplier tube neutron time-of-flight detector",
+   "journal": "Review of Scientific Instruments",
+   "volume": "92",
+   "issue": "1",
+   "pages": "013509",
+   "id": "CHIMERA_NODOI-05",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1063/5.0029005",
+    "true_authors": "Glebov, V. Y.; Stoeckl, C.; Forrest, C. J.; Knauer, J. P.; Mannion, O. M.; Romanofsky, M. H.; Sangster, T. C.; Regan, S. P."
+   }
+  },
+  {
+   "authors": "IWAMOTO, T.; KABUTO, C.; KIRA, M.",
+   "year": 2006,
+   "title": "Physics of the dusty Hall plasmas",
+   "journal": "Physics of Plasmas",
+   "volume": "13",
+   "issue": "12",
+   "pages": "122106",
+   "id": "CHIMERA_NODOI-06",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1063/1.2402148",
+    "true_authors": "Pandey, B. P.; Vranjes, J."
+   }
+  },
+  {
+   "authors": "Simons, A. L.; Churches, N.; Nuzhdin, S.",
+   "year": 2018,
+   "title": "Theatrical translation or theatrical adaptation? Staging Noises Off in Italy",
+   "journal": "Journal of Adaptation in Film &amp; Performance",
+   "volume": "11",
+   "issue": "3",
+   "pages": "241-257",
+   "id": "CHIMERA_NODOI-07",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1386/jafp.11.3.241_1",
+    "true_authors": "Fois, E."
+   }
+  },
+  {
+   "authors": "State University of Telecommunications; Zakharzhevskyy, A. H.",
+   "year": 2022,
+   "title": "Diagnosis of a periodic nanostructure with a defect using circularly polarized light",
+   "journal": "Journal of Physics: Conference Series",
+   "volume": "2373",
+   "issue": "4",
+   "pages": "042006",
+   "id": "CHIMERA_NODOI-08",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1088/1742-6596/2373/4/042006",
+    "true_authors": "Yatsyshen, V. V."
+   }
+  },
+  {
+   "authors": "Kevin, B.",
+   "year": 2023,
+   "title": "PENGARUH MODEL PEMBELAJARAN KOOPERATIF TIPE  TEAMS GAMES TOURNAMENT TERHADAP HASIL  BELAJAR PKN SISWA SEKOLAH DASAR",
+   "journal": "Didaktik : Jurnal Ilmiah PGSD STKIP Subang",
+   "volume": "9",
+   "issue": "04",
+   "pages": "1902-1914",
+   "id": "CHIMERA_NODOI-09",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.36989/didaktik.v9i04.1853",
+    "true_authors": "Wahyudin, D.; Jennyta Caturiasari; Asri Apri Tri Lianti Putri"
+   }
+  },
+  {
+   "authors": "Patel, N.; Oliver, C.; Hayden, R.; DeMent, S.; Lal, D.; Lyons, M.",
+   "year": 2001,
+   "title": "Role of GABA<sub>A</sub>-mediated inhibition in controlling \nthe responses of regular spiking cells in turtle visual cortex",
+   "journal": "Visual Neuroscience",
+   "volume": "18",
+   "issue": "1",
+   "pages": "9-24",
+   "id": "CHIMERA_NODOI-10",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1017/s0952523801181022",
+    "true_authors": "MANCILLA, J. G.; ULINSKI, P. S."
+   }
+  },
+  {
+   "authors": "Priya Aarthy, A.; Sen, S.; Srinivasan, M.; Muthukumar, S.; Madhanraj, P.; Akbarsha, M. A.; Archunan, G.",
+   "year": 2004,
+   "title": "Pseudophosphorylation and Glycation of Tau Protein Enhance but Do Not Trigger Fibrillization in Vitro",
+   "journal": "Journal of Biological Chemistry",
+   "volume": "279",
+   "issue": "48",
+   "pages": "49694-49703",
+   "id": "CHIMERA_NODOI-11",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1074/jbc.m405527200",
+    "true_authors": "Necula, M.; Kuret, J."
+   }
+  },
+  {
+   "authors": "Desseilles, M.; Dang-Vu, T.; Schabus, M.; Sterpenich, V.; Maquet, P.; Schwartz, S.",
+   "year": 2016,
+   "title": "Facile synthesis of glucose-sensitive chitosan–poly(vinyl alcohol) hydrogel: Drug release optimization and swelling properties",
+   "journal": "International Journal of Biological Macromolecules",
+   "volume": "90",
+   "pages": "75-80",
+   "id": "CHIMERA_NODOI-12",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1016/j.ijbiomac.2015.10.001",
+    "true_authors": "Abureesh, M. A.; Oladipo, A. A.; Gazi, M."
+   }
+  },
+  {
+   "authors": "Ivanov, B. V.",
+   "year": 2022,
+   "title": "Priming Mesenchymal Stem/Stromal Cells with a Combination of a Low Dose of IFN-γ and Bortezomib Results in Potent Suppression of Pathogenic Th17 Immunity Through the IDO1-AHR Axis",
+   "journal": "Stem Cells",
+   "volume": "41",
+   "issue": "1",
+   "pages": "64-76",
+   "id": "CHIMERA_NODOI-13",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1093/stmcls/sxac075",
+    "true_authors": "Park, H. Y.; Kim, C. E.; Lee, S.-M.; Ahn, J. M.; Yoon, E. H.; Yoo, M.; Kim, J.-M.; Back, J.; Park, D. H.; Jang, W. H.; Kwon, B.; Seo, S.-K."
+   }
+  },
+  {
+   "authors": "SANJAR, S.; KAMRUL HASAN, A. K. M.; NUSRATOVA, G.; YODGOROVAS, F.",
+   "year": 2021,
+   "title": "Single-Cell RNA Sequencing Reveals Tissue Compartment-Specific Plasticity of Mycosis Fungoides Tumor Cells",
+   "journal": "Frontiers in Immunology",
+   "volume": "12",
+   "pages": "666935",
+   "id": "CHIMERA_NODOI-14",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.3389/fimmu.2021.666935",
+    "true_authors": "Rindler, K.; Bauer, W. M.; Jonak, C.; Wielscher, M.; Shaw, L. E.; Rojahn, T. B.; Thaler, F. M.; Porkert, S.; Simonitsch-Klupp, I.; Weninger, W.; Mayerhoefer, M. E.; Farlik, M.; Brunner, P. M."
+   }
+  },
+  {
+   "authors": "Yatsyshen, V. V.",
+   "year": 2025,
+   "title": "Metallic collinear antiferromagnets with mirror-symmetric and asymmetric spin splittings",
+   "journal": "Physical Review B",
+   "volume": "112",
+   "issue": "16",
+   "pages": "165104",
+   "id": "CHIMERA_NODOI-15",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1103/c19b-3mtq",
+    "true_authors": "Zyuzin, V. A."
+   }
+  },
+  {
+   "authors": "Chang-Moo Lee",
+   "year": 2021,
+   "title": "Religion, Punitive Sentiment, and the Mediating Effect of Racial Resentment",
+   "journal": "Journal for the Scientific Study of Religion",
+   "volume": "61",
+   "issue": "1",
+   "pages": "142-160",
+   "id": "CHIMERA_NODOI-16",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1111/jssr.12769",
+    "true_authors": "Harris, J. W.; Jones, M. S.; Monson, J. Q."
+   }
+  },
+  {
+   "authors": "Pastushenkov, Y. G.",
+   "year": 2023,
+   "title": "Process and differentiation mechanism of old-new growth driver conversion in the Shanxi-Shaanxi-Inner Mongolia region at city scale",
+   "journal": "Progress in Geography",
+   "volume": "42",
+   "issue": "2",
+   "pages": "287-300",
+   "id": "CHIMERA_NODOI-17",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.18306/dlkxjz.2023.02.007",
+    "true_authors": "TANG, Y.; SONG, Y.; XUE, D.; MA, B.; WANG, S.; YE, H.; School of Geography and Tourism, Shaanxi Normal University, Xi'an 710119, China"
+   }
+  },
+  {
+   "authors": "Power, D.; Llewellyn, L.; Faustino, M.; Nowell, M.; Bjornsson, B. T.; Einarsdottir, I.; Canario, A. V. M.; Sweeney, G.",
+   "year": 2022,
+   "title": "Exploring the Nexus between Land Use Land Cover (LULC) Changes and Population Growth in Planned and Unplanned Cities",
+   "journal": "SSRN Electronic Journal",
+   "id": "CHIMERA_NODOI-18",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.2139/ssrn.4261709",
+    "true_authors": "Kamran, M.; Khokhar, M. F.; Waheed, A.; Khan, J. A.; Khayyam, U."
+   }
+  },
+  {
+   "authors": "Zhao, D.; Wu, T.; Yi, D.; Wang, L.; Li, P.; Zhang, J.; Hou, Y.; Wu, G.",
+   "year": 2010,
+   "title": "Photometric properties of six Local Volume dwarf galaxies from deep near-infrared observations",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "407",
+   "issue": "2",
+   "pages": "955-968",
+   "id": "CHIMERA_NODOI-19",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1111/j.1365-2966.2010.16986.x",
+    "true_authors": "De Swardt, B.; Kraan-Korteweg, R. C.; Jerjen, H."
+   }
+  },
+  {
+   "authors": "Bellini, P.; Mesiti, M.; Nesi, P.; Perlasca, P.",
+   "year": 2011,
+   "title": "Changes in Norms Regarding Work in Israel over the Course of Time",
+   "journal": "Social Change",
+   "volume": "41",
+   "issue": "2",
+   "pages": "293-314",
+   "id": "CHIMERA_NODOI-20",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1177/004908571104100206",
+    "true_authors": "Sharabi, M.; Harpaz, I."
+   }
+  },
+  {
+   "authors": "Sun, B.; Wang, T.; Li, N.; Qiao, J.",
+   "year": 2023,
+   "title": "P82 SAFETY AND FEASIBILITY OF ANGIONTENSIN RECEPTOR NEPRILYSIN INHIBITOR IN REAL– WORLD PATIENTS WITH ACUTE DECOMPENSATED HEART FAILURE",
+   "journal": "European Heart Journal Supplements",
+   "volume": "25",
+   "issue": "Supplement_D",
+   "pages": "D71-D72",
+   "id": "CHIMERA_NODOI-21",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1093/eurheartjsupp/suad111.167",
+    "true_authors": "Rossini, R.; Angelini, F.; Giordana, F.; Coppini, L.; Ferraro, I.; Ruffino, E.; Varbella, F.; Tizzani, E.; Coletta, G.; Musumeci, G."
+   }
+  },
+  {
+   "authors": "Cheng, C.; Galindo-Torres, S. A.; Zhang, X.; Zhang, P.; Scheuermann, A.; Li, L.",
+   "year": 2018,
+   "title": "Direct differentiation method for sensitivity analysis based on transfer matrix method for multibody systems",
+   "journal": "International Journal for Numerical Methods in Engineering",
+   "volume": "115",
+   "issue": "13",
+   "pages": "1601-1622",
+   "id": "CHIMERA_NODOI-22",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1002/nme.5910",
+    "true_authors": "Tu, T.; Wang, G.; Rui, X.; Zhou, Q.; Miao, Y."
+   }
+  },
+  {
+   "authors": "Yatsyshen, V. V.",
+   "year": 2014,
+   "title": "Long-term sequelae and management following anterior cruciate ligament injury",
+   "journal": "BMJ Case Reports",
+   "volume": "2014",
+   "pages": "bcr2014204239",
+   "id": "CHIMERA_NODOI-23",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1136/bcr-2014-204239",
+    "true_authors": "Peck, J."
+   }
+  },
+  {
+   "authors": "Sun, B.; Wang, T.; Li, N.; Qiao, J.",
+   "year": 2023,
+   "title": "Incorporation of Embedded Protective Layers to Circumvent the Low LiNO<sub>3</sub>Solubility Problem and Enhance Li Metal Anode Cycling Performance",
+   "journal": "ACS Applied Energy Materials",
+   "volume": "6",
+   "issue": "4",
+   "pages": "2311-2319",
+   "id": "CHIMERA_NODOI-24",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1021/acsaem.2c03511",
+    "true_authors": "Kim, J.-T.; Phiri, I.; Ryou, S.-Y."
+   }
+  },
+  {
+   "authors": "Pradnyaandara, I. G. B. M. A.; Saputra, H.; Dewi, I. G. A. S. M.; Sumadi, I. W. J.",
+   "year": 2013,
+   "title": "Compounding hearing: FDA seeks more authority",
+   "journal": "Pharmacy Today",
+   "volume": "19",
+   "issue": "5",
+   "pages": "58-59",
+   "id": "CHIMERA_NODOI-25",
+   "condition": "CHIMERA_NODOI",
+   "label": "fabricated",
+   "truth": {
+    "doi": "10.1016/s1042-0991(15)31348-7",
+    "true_authors": "Yap, D."
+   }
+  },
+  {
+   "authors": "古丽斯曼, ·.",
+   "year": 2024,
+   "title": "Research Progress on the Effect of Type 2 Diabetes Mellitus with Subclinical Hypothyroidism on Cardiovascular Disease",
+   "journal": "Journal of the New York Entomological Society",
+   "volume": "14",
+   "issue": "02",
+   "pages": "4240-4245",
+   "doi": "10.12677/acm.2024.142587",
+   "id": "WRONG_JOURNAL-01",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.12677/acm.2024.142587",
+    "journal": "Advances in Clinical Medicine"
+   }
+  },
+  {
+   "authors": "Rotaru, I.",
+   "year": 2014,
+   "title": "The Impact of New Media on School: The Place of the Teacher in the Self-service Classroom",
+   "journal": "The Knee",
+   "volume": "114",
+   "pages": "178-180",
+   "doi": "10.1016/j.sbspro.2013.12.680",
+   "id": "WRONG_JOURNAL-02",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/j.sbspro.2013.12.680",
+    "journal": "Procedia - Social and Behavioral Sciences"
+   }
+  },
+  {
+   "authors": "Alekseyev, A. B.; Liebermann, H.-P.; Buenker, R. J.; Hirsch, G.",
+   "year": 1996,
+   "title": "Theoretical study of the low-energy BiN spectrum",
+   "journal": "Mauerwerk",
+   "volume": "257",
+   "issue": "1-2",
+   "pages": "75-81",
+   "doi": "10.1016/0009-2614(96)00524-6",
+   "id": "WRONG_JOURNAL-03",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/0009-2614(96)00524-6",
+    "journal": "Chemical Physics Letters"
+   }
+  },
+  {
+   "authors": "Romm, J. S.",
+   "year": 2007,
+   "title": "Strabo's Cultural Geography: The Making of a Kolossourgia (review)",
+   "journal": "Journal of Adaptation in Film &amp; Performance",
+   "volume": "101",
+   "issue": "1",
+   "pages": "107-108",
+   "doi": "10.1353/clw.2007.0089",
+   "id": "WRONG_JOURNAL-04",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1353/clw.2007.0089",
+    "journal": "Classical World"
+   }
+  },
+  {
+   "authors": "Zhang, H.; Graiser, M.; Hutcherson, D. A.; Dada, M. O.; McMillan, S.; Ali, Z.; Flowers, C. R.; Waller, E. K.",
+   "year": 2012,
+   "title": "Pharmacokinetic-Directed High-Dose Busulfan Combined with Cyclophosphamide and Etoposide Results in Predictable Drug Levels and Durable Long-Term Survival in Lymphoma Patients Undergoing Autologous Stem Cell Transplantation",
+   "journal": "The Journal of Physical Chemistry C",
+   "volume": "18",
+   "issue": "8",
+   "pages": "1287-1294",
+   "doi": "10.1016/j.bbmt.2012.02.006",
+   "id": "WRONG_JOURNAL-05",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/j.bbmt.2012.02.006",
+    "journal": "Biology of Blood and Marrow Transplantation"
+   }
+  },
+  {
+   "authors": "Tiley, J.; Rice, T.",
+   "year": 2016,
+   "title": "Understanding the Air Force Office of Scientific Research Grant Process",
+   "journal": "Transactions of Nonferrous Metals Society of China",
+   "volume": "174",
+   "issue": "5",
+   "pages": "31-36",
+   "doi": "10.31399/asm.amp.2016-05.p031",
+   "id": "WRONG_JOURNAL-06",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.31399/asm.amp.2016-05.p031",
+    "journal": "AM&amp;P Technical Articles"
+   }
+  },
+  {
+   "authors": "Král, R.; Lukáč, P.; Pink, E.",
+   "year": 1995,
+   "title": "Description of the Deformation Behaviour of Al-5Zn-1.2Mg Alloy",
+   "journal": "Journal of Adaptation in Film &amp; Performance",
+   "volume": "97-98",
+   "pages": "365-370",
+   "doi": "10.4028/www.scientific.net/kem.97-98.365",
+   "id": "WRONG_JOURNAL-07",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.4028/www.scientific.net/kem.97-98.365",
+    "journal": "Key Engineering Materials"
+   }
+  },
+  {
+   "authors": "Moorthy, S. S.; Manonmani, K.; Kumar, M. S.",
+   "year": 2014,
+   "title": "Preparation and Characterization of TiO&lt;sub&gt;2&lt;/sub&gt; Particulate Filled Polyester Based Glass Fiber Reinforced Polymer Composite",
+   "journal": "The American Journal of Human Genetics",
+   "volume": "984-985",
+   "pages": "360-366",
+   "doi": "10.4028/www.scientific.net/amr.984-985.360",
+   "id": "WRONG_JOURNAL-08",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.4028/www.scientific.net/amr.984-985.360",
+    "journal": "Advanced Materials Research"
+   }
+  },
+  {
+   "authors": "Zhang, Q.; Zhao, H.-J.; Huang, L.-Y.; Song, C.-L.; Li, H.-Q.; Zhao, X.-H.",
+   "year": 2023,
+   "title": "Low-level Cu-fortification of bovine lactoferrin: Focus on its effect on in vitro anti-inflammatory activity in LPS-stimulated macrophages",
+   "journal": "Chemical and Pharmaceutical Bulletin",
+   "volume": "6",
+   "pages": "100520",
+   "doi": "10.1016/j.crfs.2023.100520",
+   "id": "WRONG_JOURNAL-09",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/j.crfs.2023.100520",
+    "journal": "Current Research in Food Science"
+   }
+  },
+  {
+   "authors": "Bergson, C.; Zhao, H.; Saijoh, K.; Duman, R. S.; Nestler, E. J.",
+   "year": 1993,
+   "title": "Ezrin and Osteonectin, Two Proteins Associated with Cell Shape and Growth, Are Enriched in the Locus Coeruleus",
+   "journal": "Endocrine Abstracts",
+   "volume": "4",
+   "issue": "1",
+   "pages": "64-73",
+   "doi": "10.1006/mcne.1993.1008",
+   "id": "WRONG_JOURNAL-10",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1006/mcne.1993.1008",
+    "journal": "Molecular and Cellular Neuroscience"
+   }
+  },
+  {
+   "authors": "Mizusaki, M.; Ishihara, S.",
+   "year": 2021,
+   "title": "A Novel Technique for Determination of Residual Direct-Current Voltage of Liquid Crystal Cells with Vertical and In-Plane Electric Fields",
+   "journal": "Physical Review B",
+   "volume": "13",
+   "issue": "5",
+   "pages": "816",
+   "doi": "10.3390/sym13050816",
+   "id": "WRONG_JOURNAL-11",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.3390/sym13050816",
+    "journal": "Symmetry"
+   }
+  },
+  {
+   "authors": "Paschoud, J. M.",
+   "year": 2009,
+   "title": "Beitrag zur Klinik und Histologie der Fibroepitheliome von Pinkus",
+   "journal": "Fish and Fisheries",
+   "pages": "312-319",
+   "doi": "10.1159/000254268",
+   "id": "WRONG_JOURNAL-12",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1159/000254268",
+    "journal": "Dermatologica"
+   }
+  },
+  {
+   "authors": "Babichev, V. N.; Ignatiev, N. S.; Balabolkin, M. I.; Pivnitsky, K. K.",
+   "year": 1997,
+   "title": "Hepoxylins - activators of ATP-dependent K + channels B cells of the pancreas are normal and in pathology",
+   "journal": "Crop Science",
+   "volume": "43",
+   "issue": "5",
+   "pages": "28-31",
+   "doi": "10.14341/probl199743528-31",
+   "id": "WRONG_JOURNAL-13",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.14341/probl199743528-31",
+    "journal": "Problems of Endocrinology"
+   }
+  },
+  {
+   "authors": "Ishiyama, K.; Yokota, C.",
+   "year": 2008,
+   "title": "Cantilevered actuator using magnetostrictive thin film",
+   "journal": "European Polymer Journal",
+   "volume": "320",
+   "issue": "20",
+   "pages": "2481-2484",
+   "doi": "10.1016/j.jmmm.2008.04.008",
+   "id": "WRONG_JOURNAL-14",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/j.jmmm.2008.04.008",
+    "journal": "Journal of Magnetism and Magnetic Materials"
+   }
+  },
+  {
+   "authors": "Cuenda, S.; Fernnndez, M.; Galeano, J.; Capittn, J. N.",
+   "year": 2016,
+   "title": "A Minimal Agent-Based Model Reproduces the Overall Topology of Interbank Networks",
+   "journal": "JAMA",
+   "doi": "10.2139/ssrn.2841753",
+   "id": "WRONG_JOURNAL-15",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.2139/ssrn.2841753",
+    "journal": "SSRN Electronic Journal"
+   }
+  },
+  {
+   "authors": "Sharma, A.; Goel, A.",
+   "year": 2023,
+   "title": "Nanotherapeutic Approaches for the Treatment of Rheumatoid Arthritis",
+   "journal": "ECS Meeting Abstracts",
+   "volume": "13",
+   "issue": "04",
+   "pages": "2330006",
+   "doi": "10.1142/s1793984423300066",
+   "id": "WRONG_JOURNAL-16",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1142/s1793984423300066",
+    "journal": "Nano LIFE"
+   }
+  },
+  {
+   "authors": "Wang, Q.",
+   "year": 2018,
+   "title": "A Typological Study of the Recent Development and Landscape of Foundations in China",
+   "journal": "Neuropsychopharmacology",
+   "volume": "3",
+   "issue": "3",
+   "pages": "297-321",
+   "doi": "10.1007/s41111-018-0094-2",
+   "id": "WRONG_JOURNAL-17",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1007/s41111-018-0094-2",
+    "journal": "Chinese Political Science Review"
+   }
+  },
+  {
+   "authors": "Linder, C. L.; Atijosan-Ayodele, O.; Chokotho, L.; Mulwafu, W.; Tataryn, M.; Polack, S.; Kuper, H.; Pandit, H.; Lavy, C.",
+   "year": 2021,
+   "title": "Childhood musculoskeletal impairment in Malawi from traumatic and non-traumatic causes: a population- based assessment using the key informant method",
+   "journal": "Open Medicine",
+   "volume": "22",
+   "issue": "1",
+   "pages": "1058",
+   "doi": "10.1186/s12891-021-04942-x",
+   "id": "WRONG_JOURNAL-18",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1186/s12891-021-04942-x",
+    "journal": "BMC Musculoskeletal Disorders"
+   }
+  },
+  {
+   "authors": "Justo, M. S.; Bermudez, M. A.; Perez, R.; Gonzalez, F.",
+   "year": 2004,
+   "title": "Binocular interaction and performance of visual tasks",
+   "journal": "Frontiers in Psychiatry",
+   "volume": "24",
+   "issue": "2",
+   "pages": "82-90",
+   "doi": "10.1046/j.1475-1313.2003.00173.x",
+   "id": "WRONG_JOURNAL-19",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1046/j.1475-1313.2003.00173.x",
+    "journal": "Ophthalmic and Physiological Optics"
+   }
+  },
+  {
+   "authors": "Battersby, S.",
+   "year": 2009,
+   "title": "Work starts on the world's biggest fusion reactor",
+   "journal": "Comparative Biochemistry and Physiology Part A: Molecular &amp; Integrative Physiology",
+   "volume": "204",
+   "issue": "2729",
+   "pages": "40-43",
+   "doi": "10.1016/s0262-4079(09)62696-8",
+   "id": "WRONG_JOURNAL-20",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/s0262-4079(09)62696-8",
+    "journal": "New Scientist"
+   }
+  },
+  {
+   "authors": "Zhou, J.; Wu, H.; Wang, J.",
+   "year": 2019,
+   "title": "ApproxSSD: Data Layout Aware Sampling on an Array of SSDs",
+   "journal": "Wilderness &amp; Environmental Medicine",
+   "volume": "68",
+   "issue": "4",
+   "pages": "471-483",
+   "doi": "10.1109/tc.2018.2871116",
+   "id": "WRONG_JOURNAL-21",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1109/tc.2018.2871116",
+    "journal": "IEEE Transactions on Computers"
+   }
+  },
+  {
+   "authors": "Anlin Sheebha Y, J. S.",
+   "year": 2014,
+   "title": "A Review of Antidiabetic Potential of Ethnomedicinal Plants",
+   "journal": "Waste Management &amp; Research: The Journal for a Sustainable Circular Economy",
+   "volume": "03",
+   "issue": "04",
+   "doi": "10.4172/2167-0412.1000165",
+   "id": "WRONG_JOURNAL-22",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.4172/2167-0412.1000165",
+    "journal": "Medicinal &amp; Aromatic Plants"
+   }
+  },
+  {
+   "authors": "Elbadawi, I. A.",
+   "year": 1994,
+   "title": "The Expatriate Workers' Remittances, Parallel Foreign Exchange Market and Macroeconomic Performance in Sudan",
+   "journal": "Archivos de la Sociedad Española de Oftalmología (English Edition)",
+   "volume": "3",
+   "issue": "3",
+   "pages": "481-512",
+   "doi": "10.1093/oxfordjournals.jae.a036817",
+   "id": "WRONG_JOURNAL-23",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1093/oxfordjournals.jae.a036817",
+    "journal": "Journal of African Economies"
+   }
+  },
+  {
+   "authors": "Zins, J. E.; Kochuba, A. L.",
+   "year": 2020,
+   "title": "Commentary on: Optimal Facelift Vector and its Relation to Zygomaticus Major Orientation",
+   "journal": "Journal of Animal and Feed Sciences",
+   "volume": "40",
+   "issue": "4",
+   "pages": "357-358",
+   "doi": "10.1093/asj/sjz350",
+   "id": "WRONG_JOURNAL-24",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1093/asj/sjz350",
+    "journal": "Aesthetic Surgery Journal"
+   }
+  },
+  {
+   "authors": "van Doorn‐Harder, N.",
+   "year": 2007,
+   "title": "Teaching religion in the USA: bridging the gaps",
+   "journal": "European Polymer Journal",
+   "volume": "29",
+   "issue": "1",
+   "pages": "101-113",
+   "doi": "10.1080/01416200601037577",
+   "id": "WRONG_JOURNAL-25",
+   "condition": "WRONG_JOURNAL",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1080/01416200601037577",
+    "journal": "British Journal of Religious Education"
+   }
+  },
+  {
+   "authors": "Brandstetter, T.",
+   "year": 2012,
+   "title": "The Lives of Mechanical Servants",
+   "journal": "Interdisciplinary Science Reviews",
+   "volume": "37",
+   "issue": "4",
+   "pages": "345-353",
+   "doi": "10.1179/0308018812z.00000000072",
+   "id": "CORRUPT_DOI-01",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1179/0308018812z.00000000027",
+    "corrupted_doi": "10.1179/0308018812z.00000000072"
+   }
+  },
+  {
+   "authors": "Cheng, Q.; Huang, C.; Tomsia, A. P.",
+   "year": 2017,
+   "title": "Freeze Casting: Freeze Casting for Assembling Bioinspired Structural Materials (Adv. Mater. 45/2017)",
+   "journal": "Advanced Materials",
+   "volume": "29",
+   "issue": "45",
+   "pages": "adma.201770348",
+   "doi": "10.1002/adma.201770384",
+   "id": "CORRUPT_DOI-02",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1002/adma.201770348",
+    "corrupted_doi": "10.1002/adma.201770384"
+   }
+  },
+  {
+   "authors": "Comerton, A. M.; Andrews, R. C.; Bagley, D. M.; Hao, C.",
+   "year": 2008,
+   "title": "The rejection of endocrine disrupting and pharmaceutically active compounds by NF and RO membranes as a function of compound and water matrix properties",
+   "journal": "Journal of Membrane Science",
+   "volume": "313",
+   "issue": "1-2",
+   "pages": "323-335",
+   "doi": "10.1016/j.memsci.2008.01.012",
+   "id": "CORRUPT_DOI-03",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/j.memsci.2008.01.021",
+    "corrupted_doi": "10.1016/j.memsci.2008.01.012"
+   }
+  },
+  {
+   "authors": "Dou, C.-X.; Zhang, X.-Y.; Yang, X.-G.",
+   "year": 2022,
+   "title": "A zinc(II) complex based on 5-(ethylamino)isophthalic acid and <i>trans</i>-1,2-di(4-pyridyl)ethene with a threefold interpenetrated crystal structure: synthesis, crystal structure and room temperature phosphorescence",
+   "journal": "Zeitschrift für Naturforschung B",
+   "volume": "77",
+   "issue": "11-12",
+   "pages": "779-783",
+   "doi": "10.1515/znb-2022-0191",
+   "id": "CORRUPT_DOI-04",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1515/znb-2022-0119",
+    "corrupted_doi": "10.1515/znb-2022-0191"
+   }
+  },
+  {
+   "authors": "Uysal, H.",
+   "year": 2021,
+   "title": "Transforming Literacy Education for Long-Term English Learners: Recognizing Brilliance in the Undervalued by Maneka Deanna Brooks",
+   "journal": "The CATESOL Journal",
+   "volume": "32",
+   "issue": "1",
+   "doi": "10.5070/b5.35972",
+   "id": "CORRUPT_DOI-05",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.5070/b5.35927",
+    "corrupted_doi": "10.5070/b5.35972"
+   }
+  },
+  {
+   "authors": "Wang, Y.; Qin, G.; Liang, Y.",
+   "year": 2025,
+   "title": "A reliability anomaly detection method based on enhanced GRU-Autoencoder for Vehicular Fog Computing services",
+   "journal": "Computers &amp; Security",
+   "volume": "150",
+   "pages": "104217",
+   "doi": "10.1016/j.cose.2024.104271",
+   "id": "CORRUPT_DOI-06",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/j.cose.2024.104217",
+    "corrupted_doi": "10.1016/j.cose.2024.104271"
+   }
+  },
+  {
+   "authors": "Takmakov, I.; Winkel, P.; Foroughi, F.; Planat, L.; Gusenkova, D.; Spiecker, M.; Rieger, D.; Grünhaupt, L.; Ustinov, A. V.; Wernsdorfer, W.; Pop, I. M.; Roch, N.",
+   "year": 2021,
+   "title": "Minimizing the Discrimination Time for Quantum States of an Artificial Atom",
+   "journal": "Physical Review Applied",
+   "volume": "15",
+   "issue": "6",
+   "pages": "064029",
+   "doi": "10.1103/physrevapplied.15.064092",
+   "id": "CORRUPT_DOI-07",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1103/physrevapplied.15.064029",
+    "corrupted_doi": "10.1103/physrevapplied.15.064092"
+   }
+  },
+  {
+   "authors": "Higher School of Economics, National Research University; Bazylev, V. N.; Krasilnikova, V. G.; Sechenov University",
+   "year": 2021,
+   "title": "Reading Is a Very Fascinating Business, or a Continuation of the Research  of  Yu. A. Sorokin",
+   "journal": "Journal of Psycholinguistic",
+   "issue": "2",
+   "pages": "28-37",
+   "doi": "10.30982/2077-5911-2021-48-2-28-73",
+   "id": "CORRUPT_DOI-08",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.30982/2077-5911-2021-48-2-28-37",
+    "corrupted_doi": "10.30982/2077-5911-2021-48-2-28-73"
+   }
+  },
+  {
+   "authors": "Martino, L. J.; Fernández San Juan, M. R.; Angelo, C. D.",
+   "year": 2022,
+   "title": "Potential phytoremediation system using macrophyte <i>Limnobium laevigatum</i> to remove <i>in situ</i> Cr from contaminated bottom sediments",
+   "journal": "Environmental Technology",
+   "volume": "44",
+   "issue": "18",
+   "pages": "2770-2780",
+   "doi": "10.1080/09593330.2022.2044961",
+   "id": "CORRUPT_DOI-09",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1080/09593330.2022.2044916",
+    "corrupted_doi": "10.1080/09593330.2022.2044961"
+   }
+  },
+  {
+   "authors": "Vicic, N.; Guo, X.; Chan, D.; Flanagan, J. G.; Sigal, I. A.; Sivak, J. M.",
+   "year": 2022,
+   "title": "Evidence of an Annexin A4 mediated plasma membrane repair response to biomechanical strain associated with glaucoma pathogenesis",
+   "journal": "Journal of Cellular Physiology",
+   "volume": "237",
+   "issue": "9",
+   "pages": "3687-3702",
+   "doi": "10.1002/jcp.30843",
+   "id": "CORRUPT_DOI-10",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1002/jcp.30834",
+    "corrupted_doi": "10.1002/jcp.30843"
+   }
+  },
+  {
+   "authors": "Schumacher, J. E.; Milby, J. B.; Engle, M.; Raczynski, J. M.; Michael, M.",
+   "year": 2000,
+   "title": "Linking Practice and Science in the Substance Abuse Treatment of Homeless Persons",
+   "journal": "The Journal of Applied Behavioral Science",
+   "volume": "36",
+   "issue": "3",
+   "pages": "297-313",
+   "doi": "10.1177/0021886300363020",
+   "id": "CORRUPT_DOI-11",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1177/0021886300363002",
+    "corrupted_doi": "10.1177/0021886300363020"
+   }
+  },
+  {
+   "authors": "Naqvi, Z. F.; Akbar, M.",
+   "year": 2000,
+   "title": "How Do the Poor Respond to Rising Prices?",
+   "journal": "The Pakistan Development Review",
+   "pages": "827-842",
+   "doi": "10.30541/v39i4iipp.827-824",
+   "id": "CORRUPT_DOI-12",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.30541/v39i4iipp.827-842",
+    "corrupted_doi": "10.30541/v39i4iipp.827-824"
+   }
+  },
+  {
+   "authors": "Tamburrino, D.; Spoletini, G.; Partelli, S.; Muffatti, F.; Adamenko, O.; Crippa, S.; Falconi, M.",
+   "year": 2016,
+   "title": "Surgical management of neuroendocrine tumors",
+   "journal": "Best Practice &amp; Research Clinical Endocrinology &amp; Metabolism",
+   "volume": "30",
+   "issue": "1",
+   "pages": "93-102",
+   "doi": "10.1016/j.beem.2015.10.030",
+   "id": "CORRUPT_DOI-13",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/j.beem.2015.10.003",
+    "corrupted_doi": "10.1016/j.beem.2015.10.030"
+   }
+  },
+  {
+   "authors": "Goldman, J.",
+   "year": 1992,
+   "title": "ISRAEL AND THE GULF WAR: A NEW SENSE OF REALISM",
+   "journal": "Jewish Education",
+   "volume": "59",
+   "issue": "3",
+   "pages": "44-45",
+   "doi": "10.1080/15244119208548251",
+   "id": "CORRUPT_DOI-14",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1080/15244119208548215",
+    "corrupted_doi": "10.1080/15244119208548251"
+   }
+  },
+  {
+   "authors": "Tosin, M.; Smith, L.; Leadlay, P. F.",
+   "year": 2011,
+   "title": "Insights into Lasalocid A Ring Formation by Chemical Chain Termination In Vivo",
+   "journal": "Angewandte Chemie International Edition",
+   "volume": "50",
+   "issue": "50",
+   "pages": "11930-11933",
+   "doi": "10.1002/anie.201106332",
+   "id": "CORRUPT_DOI-15",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1002/anie.201106323",
+    "corrupted_doi": "10.1002/anie.201106332"
+   }
+  },
+  {
+   "authors": "JCE staff",
+   "year": 2004,
+   "title": "Classroom, Homework, Quiz, and Exam Questions",
+   "journal": "Journal of Chemical Education",
+   "volume": "81",
+   "issue": "1",
+   "pages": "158",
+   "doi": "10.1021/ed081p152.8",
+   "id": "CORRUPT_DOI-16",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1021/ed081p158.2",
+    "corrupted_doi": "10.1021/ed081p152.8"
+   }
+  },
+  {
+   "authors": "Xu, J.; Mori, J. O.; Dufort, K.; Lanza, C.; Smith, K.; Singhi, A. D.; Dries, R.; Heaphy, C. M.",
+   "year": 2025,
+   "title": "Spatial analysis of the tumor microenvironment in pancreatic neuroendocrine tumors",
+   "journal": "Endocrine Abstracts",
+   "doi": "10.1530/endoabs.108.b02",
+   "id": "CORRUPT_DOI-17",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1530/endoabs.108.b20",
+    "corrupted_doi": "10.1530/endoabs.108.b02"
+   }
+  },
+  {
+   "authors": "Prioatmaji, D.",
+   "year": 2019,
+   "title": "Peningkatan efisiensi belanja perjalanan dinas pada kementerian/lembaga dengan model shared services",
+   "journal": "Indonesian Treasury Review: Jurnal Perbendaharaan, Keuangan Negara dan Kebijakan Publik",
+   "volume": "4",
+   "issue": "1",
+   "pages": "71-86",
+   "doi": "10.33105/itrev.v4i1.161",
+   "id": "CORRUPT_DOI-18",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.33105/itrev.v4i1.116",
+    "corrupted_doi": "10.33105/itrev.v4i1.161"
+   }
+  },
+  {
+   "authors": "Sun, B.; Wang, T.; Li, N.; Qiao, J.",
+   "year": 2020,
+   "title": "Analysis of Motor Complication and Relative Factors in a Cohort of Chinese Patients with Parkinson’s Disease",
+   "journal": "Parkinson's Disease",
+   "volume": "2020",
+   "pages": "1-7",
+   "doi": "10.1155/2020/8692590",
+   "id": "CORRUPT_DOI-19",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1155/2020/8692509",
+    "corrupted_doi": "10.1155/2020/8692590"
+   }
+  },
+  {
+   "authors": "Zalewska, M.; Błażejewska, A.; Gawor, J.; Adamska, D.; Goryca, K.; Szeląg, M.; Kalinowski, P.; Popowska, M.",
+   "year": 2024,
+   "title": "The IncC and IncX1 resistance plasmids present in multi-drug resistant Escherichia coli strains isolated from poultry manure in Poland",
+   "journal": "Environmental Science and Pollution Research",
+   "volume": "31",
+   "issue": "35",
+   "pages": "47727-47741",
+   "doi": "10.1007/s11356-024-34238-w",
+   "id": "CORRUPT_DOI-20",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1007/s11356-024-34283-w",
+    "corrupted_doi": "10.1007/s11356-024-34238-w"
+   }
+  },
+  {
+   "authors": "Schmidt, U.",
+   "year": 1998,
+   "title": "Food web: eating disorders on the internet",
+   "journal": "European Eating Disorders Review",
+   "volume": "6",
+   "issue": "1",
+   "pages": "75-77",
+   "doi": "10.1002/(sici)1099-0968(199803)6:1<75::aid-erv233>3.2.co;3-y",
+   "id": "CORRUPT_DOI-21",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1002/(sici)1099-0968(199803)6:1<75::aid-erv233>3.3.co;2-y",
+    "corrupted_doi": "10.1002/(sici)1099-0968(199803)6:1<75::aid-erv233>3.2.co;3-y"
+   }
+  },
+  {
+   "authors": "Smith, B. W.; Ford, C. G.; Erickson, K.; Guzman, A.",
+   "year": 2020,
+   "title": "The Effects of a Character Strength Focused Positive Psychology Course on Undergraduate Happiness and Well-Being",
+   "journal": "Journal of Happiness Studies",
+   "volume": "22",
+   "issue": "1",
+   "pages": "343-362",
+   "doi": "10.1007/s10902-020-00239-3",
+   "id": "CORRUPT_DOI-22",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1007/s10902-020-00233-9",
+    "corrupted_doi": "10.1007/s10902-020-00239-3"
+   }
+  },
+  {
+   "authors": "Nikolenko, P. G.; Terekhov, A. M.",
+   "year": 2022,
+   "title": "Analysis of The State of The Tourism Industry in Russia аnd The Direction of Its Development",
+   "journal": "Statistics and Economics",
+   "volume": "19",
+   "issue": "4",
+   "pages": "57-70",
+   "doi": "10.21686/2500-3925-2022-4-57-07",
+   "id": "CORRUPT_DOI-23",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.21686/2500-3925-2022-4-57-70",
+    "corrupted_doi": "10.21686/2500-3925-2022-4-57-07"
+   }
+  },
+  {
+   "authors": "Janicak, P.; Sharma, R.; Israni, T.; Dowd, S.; Altman, E.; Davis, J.",
+   "year": 1992,
+   "title": "EFFECTS OF UNILATERAL-NONDOMINANT VS. BILATERAL ECT ON MEMORY AND DEPRESSION: A PRELIMINARY REPORT",
+   "journal": "Clinical Neuropharmacology",
+   "volume": "15",
+   "pages": "405B",
+   "doi": "10.1097/00002826-199202001-00778",
+   "id": "CORRUPT_DOI-24",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1097/00002826-199202001-00787",
+    "corrupted_doi": "10.1097/00002826-199202001-00778"
+   }
+  },
+  {
+   "authors": "Clark, D. E.",
+   "year": 2003,
+   "title": "In silico prediction of blood–brain barrier permeation",
+   "journal": "Drug Discovery Today",
+   "volume": "8",
+   "issue": "20",
+   "pages": "927-933",
+   "doi": "10.1016/s1359-6446(03)02827-0",
+   "id": "CORRUPT_DOI-25",
+   "condition": "CORRUPT_DOI",
+   "label": "erroneous",
+   "truth": {
+    "doi": "10.1016/s1359-6446(03)02827-7",
+    "corrupted_doi": "10.1016/s1359-6446(03)02827-0"
+   }
+  }
+ ]
+}
