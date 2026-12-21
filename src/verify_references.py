@@ -72,7 +72,7 @@ try:
 except ImportError:  # offline mode still works
     requests = None
 
-__version__ = "3.1.1"
+__version__ = "3.1.2"
 
 CROSSREF = "https://api.crossref.org"
 HANDLE_API = "https://doi.org/api/handles"
@@ -118,7 +118,8 @@ HINT_MIN = 0.50       # closest real work reported as a hint (never as a fix)
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
 DOI_RE = re.compile(r"^10\.\d{4,9}/\S+$", re.I)
-DOI_FIND_RE = re.compile(r"10\.\d{4,9}/[^\s\"'<>\]\)},]+", re.I)
+# parentheses belong to the DOI when they are balanced: 10.1016/S0300-9572(03)00037-6 (v3.1.2)
+DOI_FIND_RE = re.compile(r"10\.\d{4,9}/(?:\([^\s()<>\"']*\)|[^\s\"'<>\]\)(},])+", re.I)
 YEAR_RE = re.compile(r"\b(1[89]\d\d|20\d\d)\b")
 
 STOPWORDS = {"of", "the", "and", "for", "in", "on", "a", "an", "de", "la",
@@ -266,7 +267,8 @@ VENUE_ACRONYMS = {
 # "sources" under which an index files repository copies; they name no journal
 REPOSITORY_RE = re.compile(
     r"^(arxiv|biorxiv|medrxiv|chemrxiv|psyarxiv|ssrn|pubmed|europe pmc|zenodo|figshare|research square|"
-    r"repec|research papers in economics|doaj|osf|hal\b|datacite|preprints? ?org|crossref)")
+    r"repec|research papers in economics|doaj|osf|hal\b|datacite|preprints? ?org|crossref|zbmath|dialnet|la referencia|"
+    r"cinii|.*\b(repository|repositorio|research archive)\b)")
 
 
 # USENIX proceedings are not registered with Crossref and OpenAlex holds them unevenly, so a paper
@@ -325,6 +327,10 @@ def journal_similarity(a, b):
                 best = max(best, 0.93)
     if len(na) >= 8 and (na in nb or nb in na):
         best = max(best, 0.90)
+    # 'CHI Extended Abstracts' in 'Extended Abstracts of the 2023 CHI Conference on ...' (v3.1.2)
+    for raw, shrt, full in ((a, ta, tb), (b, tb, ta)):
+        if 2 <= len(shrt) < len(full) and re.search(r"\b[A-Z]{3,}\b", str(raw)) and str(raw) != str(raw).upper() and set(shrt) <= set(full):
+            best = max(best, 0.90)
     # A bare acronym (v3.0.3; mixed case and containers such as "... (CVPR)" v3.1.0).
     # Printed inside the other name it is a match; spelled by the beginnings of the other
     # name's words (PNAS, PRL, NeurIPS) it is a loose match: WARN, never a mismatch.
@@ -873,13 +879,13 @@ def _author_disjoint(ref, meta):
     meta_fams = meta.get("families") or []
     if not fams or not meta_fams:
         return False
-    full = meta.get("authors_full") or []
+    full = {strip_accents(x.split(",")[0]).lower(): x for x in meta.get("authors_full") or [] if "," in x}
     for a in fams:
-        for k, b in enumerate(meta_fams):
+        for b in meta_fams:
             if a == b or (len(a) >= 4 and len(b) >= 4 and (a in b or b in a)):
                 # v3.1.1: 'Michael Zhang' is not 'Zhang, S.'.  A shared family name counts for nothing
                 # when the initials contradict it, provided that several authors are cited.
-                if len(fams) >= 3 and a == b and len(full) == len(meta_fams) and _initials_conflict(ref, a, full[k]):
+                if len(fams) >= 3 and a == b and b in full and _initials_conflict(ref, a, full[b]):
                     continue
                 return False
     return not _name_order_swapped(ref, meta)
@@ -909,7 +915,10 @@ def weak_author_evidence(ref, meta):
     """Different authors on this record do not show that the citation is a chimera."""
     if len(norm_text(ref.get("title") or "").split()) <= (5 if ref.get("type") in NON_ARTICLE_TYPES else 2):
         return True                       # many works share a title such as 'Photochromism'
-    return not meta.get("doi") or bool(INSTITUTION_RE.search(re.split(r";|,", str(ref.get("authors") or ""))[0]))
+    if ref.get("type") in ("book", "chapter", "other") and not ref.get("journal") and (ref.get("raw") or ref.get("venue_is_publisher")) \
+            and meta.get("type") in ("journal-article", "article", "review") and not is_repository_copy(meta):
+        return True                       # a book is cited; the article under its title is a review of it (v3.1.2)
+    return not meta.get("doi") and (is_repository_copy(meta) or not meta.get("container")) or bool(INSTITUTION_RE.search(re.split(r";|,", str(ref.get("authors") or ""))[0]))
 
 
 def _name_order_swapped(ref, meta):

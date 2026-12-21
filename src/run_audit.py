@@ -237,8 +237,43 @@ def clean_it(s):
     return s.replace(I0, "").replace(I1, "")
 
 
+GIVEN = r"[A-ZÀ-ÖØ-ÞĀ-ſ][a-zß-öø-ÿĀ-ſ’'\-]+[\w’'\-]*"
+_INVERTED = re.compile(r"^(?P<fam>" + PARTICLE + r"*[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+(?:\s(?![A-Z]{1,3}\b)[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+)?),\s+"
+                       r"(?P<giv>" + GIVEN + r"(?:\s+(?:" + GIVEN + r"|[A-Z]\.))*)(?=\s*(?:,|;|&|$|\(|\band\b|\by\b|\be\b|\bet\b|\bund\b))")
+
+
+def parse_full_names(au):
+    """'Barnes, Douglas F., Kerry Krutilla y William Hyde' and 'Yu, Da-Yong and Han, Jun-Wei':
+    given names in full, first author inverted (v3.1.2).  Returns [(family, given)] or []."""
+    m = _INVERTED.match(au)
+    if not m or re.search(r"[:“”\"(\[\d]", au):
+        return []
+    out = [(m.group("fam"), m.group("giv").strip())]
+    rest = [t.strip(" .") for t in re.split(r",|;|&|\band\b|\by\b|\be\b|\bund\b", au[m.end():]) if t.strip(" .")]
+    k = 0
+    while k < len(rest):
+        words, nxt = rest[k].split(), rest[k + 1].split() if k + 1 < len(rest) else []
+        if len(words) == 1 and nxt or len(words) == 2 and len(nxt) == 1:
+            out.append((rest[k], rest[k + 1]))              # inverted as well
+            k += 2
+            continue
+        if len(words) > 1:
+            out.append((words[-1], " ".join(words[:-1])))   # given name first
+        k += 1
+    if any(len((f + " " + g).split()) > 5 for f, g in out):
+        return []                                          # a title was swept in: not a list of names
+    return out
+
+
 def parse_authors(au):
     au = clean_it(au).strip()
+    au = re.split(r",?\s*\bet\.? ?al\b", au)[0].strip() or au                # what follows "et al." names nobody
+    if re.match(r"^(?:[A-Z]\.[\s\-]?)+\s*[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+", au):      # "H. J. Kharat, K. P. Kakde, and ..." (v3.1.2)
+        given_first = re.findall(r"((?:[A-Z]\.[\s\-]?)+)\s*(" + PARTICLE + r"*[A-ZÀ-ÖØ-ÞĀ-ſ][\w’'\-]+)", au.split(":")[0])
+        return [f for _, f in given_first], "; ".join("%s, %s" % (f, g.strip()) for g, f in given_first)
+    names = parse_full_names(au)
+    if names:
+        return [f for f, _ in names], "; ".join("%s, %s" % n for n in names)
     if not au.endswith("."):
         au += "."
     pairs = APA_AUTHOR.findall(au)
@@ -246,7 +281,7 @@ def parse_authors(au):
         fams = [p[0].strip() for p in pairs]
         return fams, "; ".join("%s, %s" % (p[0].strip(), p[1].strip()) for p in pairs)
     # Vancouver "Smith JA, Lee K" / Harvard "Smith, J. and Lee, K."
-    van = re.findall(r"(" + NAME + r")\s+([A-Z]{1,3})(?:,|\.?$)", au)
+    van = re.findall(r"(" + NAME + r")\s+([A-Z](?:-?[A-Z]){0,2})(?:,|\.?$)", au)
     # "Smith J.A., Lee K. and Diaz-Cabot G." (v3.1.1)
     dotted = re.findall(r"(" + NAME + r")\s+((?:[A-Z]\.[\s\-]?)+)(?=\s*(?:,|;|and\b|&|$))", au)
     if len(dotted) > len(van):
@@ -263,6 +298,9 @@ _JVP = re.compile(r"^(?P<jour>[A-Z][^\d]*?),?\s+(?P<vol>\d+)\s*(?:\((?P<iss>[^)]
 # "Journal, vol.37, No.10, pp.1434-1452" (v3.1.1)
 _JVP_LABELED = re.compile(r"^(?P<jour>[A-Z][^\d]*?)[,.]*\s+[Vv]ol\.?\s*(?P<vol>\d+)\s*(?:,?\s*(?:No|no|Iss|iss)\.?\s*(?P<iss>[\w\-–/]+))?"
                           r"\s*(?:,?\s*[Pp]p?[.:]?\s*(?P<pg>[A-Za-z]?\d[\w]*(?:\s*[–\-]\s*[A-Za-z]?\d[\w]*)?))?\s*\.?\s*$")
+
+
+MONTH_RE = re.compile(r"^(january|february|march|april|may|june|july|august|september|october|november|december)$", re.I)
 
 
 def _sentence_inside(jour):
@@ -290,7 +328,7 @@ def split_title_journal(pr):
         if not j:
             continue
         jour = j.group("jour").strip().rstrip(",")
-        if _sentence_inside(jour) or re.search(r"\bpp?\.?$", jour):
+        if _sentence_inside(jour) or re.search(r"\bpp?\.?$", jour) or MONTH_RE.match(jour):
             continue                      # a sentence ends inside: title continues
         best = {"title": title, "jour": jour, "vol": j.group("vol"), "iss": j.group("iss"),
                 "pg": j.group("pg")}
@@ -375,7 +413,7 @@ def parse_entry(raw_it, position):
         fams, au = parse_authors(v.pop("au"))
         rec.update(authors=au, families=fams, n_authors=len(fams), parse="springer", **v)
         return rec
-    m = re.match(r"^(?P<au>.+?)\s*\((?P<yr>" + YEARPAT + r"|n\.d\.|in press)(?:,[^)]*)?\)\.?\s*(?P<rest>.*)$", body)
+    m = re.match(r"^(?P<au>.+?)\s*\((?P<yr>" + YEARPAT + r"|n\.d\.|in press)(?:\s*\[[^\]]*\])?(?:,[^)]*)?\)\.?\s*(?P<rest>.*)$", body)
     style = "apa"
     if not m:
         m = re.match(r"^(?P<au>.+?)[.,]\s+(?P<yr>" + YEARPAT + r")[.,]\s+(?P<rest>.*)$", body)

@@ -1033,10 +1033,10 @@ def test_v311_fixes():
     agg.update(answered=["crossref", "openalex"], failed=[])
     r = vr.check_reference(vr._normalise_entry(dict(ref, authors="G. Miller", id="1"), 1))
     check("311 chimera, both answered", r["verdict"] == "AUTHOR_MISMATCH" and r["severity"] == "ERROR", r["verdict"])
-    rec["doi"] = ""
+    rec.update(doi="", container="Rothamsted Repository (Rothamsted)", containers=["Rothamsted Repository (Rothamsted)"])
     r = vr.check_reference(vr._normalise_entry(dict(ref, authors="G. Miller", id="1"), 1))
     check("311 other authors on a repository record", r["severity"] == "WARN", r["verdict"])
-    rec["doi"] = "10.1/x"
+    rec.update(doi="10.1/x", container="Population and Development Review", containers=["Population and Development Review"])
     check("311 institution as author", vr.weak_author_evidence({"authors": "World Health Organization"}, rec)
           and not vr.weak_author_evidence({"authors": "G. Miller", "title": rec["title"]}, rec))
     check("311 one-word title", vr.weak_author_evidence({"authors": "Brown, G. H.", "title": "Photochromism"}, rec))
@@ -1079,6 +1079,36 @@ def test_v311_fixes():
     check("311 ibid", not g("Ibid (1953): New aspects of convection. Trans. Am. Soc. Eng., vol.75, pp.12-19.").get("authors"))
 
 
+def test_v312_fixes():
+    """Faults found on the first contact of version 3.1.1 with the confirmation sets."""
+    import refinput
+    g = lambda x: refinput.parse_text(x)[0]
+    au = lambda x: g(x)["authors"]
+    check("312 parentheses in a DOI", vr.DOI_FIND_RE.search("doi: https://doi.org/10.1016/S0300-9572(03)00037-6.").group(0).rstrip(".")
+          == "10.1016/S0300-9572(03)00037-6" and vr.DOI_FIND_RE.search("(see 10.1000/abc-1)").group(0) == "10.1000/abc-1")
+    e = g("Mazer SP, Bai D, et al. Reverse CPR: a pilot study. Resuscitation. 2003;57(3):279-85. doi: 10.1016/S0300-9572(03)00037-6.")
+    check("312 such a DOI in a printed entry", e["doi"] == "10.1016/s0300-9572(03)00037-6" and e["authors"] == "Mazer, SP; Bai, D", str(e))
+    check("312 full given names", au("Ortner, Sherry B. (1984). Theory in Anthropology. Society and History, 26(1), 126-166.") == "Ortner, Sherry B.")
+    check("312 first author inverted", au("Barnes, Douglas F., Kerry Krutilla y William Hyde (2004), The Urban Transition. Nueva York, Banco Mundial.")
+          == "Barnes, Douglas F.; Krutilla, Kerry; Hyde, William")
+    check("312 all authors inverted", au("Thomson, Elizabeth, McDonald, Elaine y Bumpass, Larry L. (1990). Fertility desires. Demography, 27(4), 579-588.")
+          == "Thomson, Elizabeth; McDonald, Elaine; Bumpass, Larry L")
+    check("312 initials first", au("H. J. Kharat, K. P. Kakde, and M. D. Shrisat (2007). Polymer films. Polymer, 18, 397.") == "Kharat, H. J.; Kakde, K. P.; Shrisat, M. D.")
+    check("312 hyphenated initials", au("Kwon M-J, Kim E-H. Optimizing resuscitation. Anesth Analg. 2017;124(2):520-3.") == "Kwon, M-J; Kim, E-H")
+    check("312 institutions stay whole", au("Ministry of Education (2014). People and culture. Taipei: MOE.") == "Ministry of Education"
+          and au("Smith, J., & Lee, K. (2014). A title. Journal X, 1(2), 3-4.") == "Smith, J.; Lee, K.")
+    check("312 month is no journal", not g("Milton, S. 2018. Refugees long for home. Al Jazeera. November 12.").get("journal"))
+    check("312 reprint year", g("De Certeau, M. (2006 [1975]). La escritura de la historia. Mexico: UIA.").get("year") == "2006")
+    rev = {"doi": "10.1/r", "type": "journal-article", "container": "Region y Sociedad", "containers": ["Region y Sociedad"], "families": ["vasquez"]}
+    book = {"title": "Como negocian las mujeres sus derechos en el mundo", "authors": "Petchesky, R.", "type": "other", "raw": "x"}
+    check("312 review of the book cited", vr.weak_author_evidence(book, rev) and not vr.weak_author_evidence(dict(book, type="journal", journal="J"), rev))
+    check("312 aggregator is no venue", vr.is_repository_copy({"container": "zbMATH Open"}) and not vr.is_repository_copy({"container": "Mathematics"}))
+    check("312 acronym inside a longer name", vr.journal_similarity("CHI Extended Abstracts", "Extended Abstracts of the 2023 CHI Conference on Human Factors") >= vr.JOURNAL_OK
+          and vr.journal_similarity("Journal of Chemistry", "Journal of Medicinal Chemistry") < 0.9)
+    rec = {"families": ["tong", "zhang", "initiative"], "authors_full": ["Tong, M.", "Zhang, S.", "the Neuroimaging Initiative"]}
+    check("312 initials beside a group author", vr._author_disjoint({"authors": "Michael Zhang; Jennifer Liu; Robert Chen"}, rec))
+
+
 def main():
     args = vr.fix_argv(sys.argv[1:])
     live = "--live" in args
@@ -1095,6 +1125,7 @@ def main():
     test_v303_fixes()
     test_v310_fixes()
     test_v311_fixes()
+    test_v312_fixes()
     if live:
         test_live()
     total = PASS + FAIL
