@@ -1,0 +1,110 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c120.bib.out
+
+  c120.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (43.3s)
+Wrote halref_headtohead/c120.bib.out/report.json
+Wrote halref_headtohead/c120.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c120.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   3 │ 0.45  │ Amir Sokolov, Ina       │ Yixuan Wang, Simon      │ 1st        │
+│     │       │ Diallo, and Saki Sato   │ Sinong Zhan, Ruochen    │ author:    │
+│     │       │ (2023)                  │ Jiao, Zhilu Wang,       │ Amir       │
+│     │       │ Enforcing Hard          │ Wanxin Jin, Zhuoran     │ Sokolov    │
+│     │       │ Constraints with Soft   │ Yang, Zhaoran Wang,     │ vs Yixuan  │
+│     │       │ Barriers: Safe          │ Chao Huang, and Qi Zhu  │ Wang       │
+│     │       │ Reinforcement Learning  │ (2023)                  │ Author     │
+│     │       │ in Unknown Stochastic   │ Enforcing Hard          │ count: 3   │
+│     │       │ Environments            │ Constraints with Soft   │ vs 9       │
+│     │       │ ICML                    │ Barriers: Safe          │            │
+│     │       │                         │ Reinforcement Learning  │            │
+│     │       │                         │ in Unknown Stochastic   │            │
+│     │       │                         │ Environments            │            │
+│     │       │                         │ International           │            │
+│     │       │                         │ Conference on Machine   │            │
+│     │       │                         │ Learning | [openalex]   │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.30  │ Zeyuan Allen-Zhu, Faeze │ Zeyuan Allen-Zhu, Faeze │ Year: 2021 │
+│     │       │ Ebrahimianghazani,      │ Ebrahimian, J. Li, and  │ vs 2020    │
+│     │       │ Jerry Li, and Dan       │ Martin Jaggi (2020)     │            │
+│     │       │ Alistarh (2021)         │ Byzantine-Resilient     │            │
+│     │       │ Byzantine-Resilient     │ Non-Convex Stochastic   │            │
+│     │       │ Non-Convex Stochastic   │ Gradient Descent        │            │
+│     │       │ Gradient Descent        │ International           │            │
+│     │       │ ICLR                    │ Conference on Learning  │            │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.10  │ C. A. Anderson and K.   │ C. Anderson and Karen   │ OK         │
+│     │       │ E. Dill (2000)          │ E. Dill (2000)          │            │
+│     │       │ Video games and         │ Video games and         │            │
+│     │       │ aggressive thoughts,    │ aggressive thoughts,    │            │
+│     │       │ feelings, and behavior  │ feelings, and behavior  │            │
+│     │       │ in the laboratory and   │ in the laboratory and   │            │
+│     │       │ in life                 │ in life.                │            │
+│     │       │ Journal of Personality  │ Journal of Personality  │            │
+│     │       │ and Social Psychology   │ and Social Psychology | │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ S Wen, Y He, X Li, Z    │ Song Wen, Yan-Fei He,   │ OK         │
+│     │       │ Xu, D Liu, J Li, and L  │ Xiu-Cai Li, Zhi-Min Xu, │            │
+│     │       │ Zhou (2026)             │ Dan Liu, Ji-Yu Li, and  │            │
+│     │       │ Enhanced independent    │ L. Zhou (2026)          │            │
+│     │       │ discriminative          │ Enhanced independent    │            │
+│     │       │ performance of elevated │ discriminative          │            │
+│     │       │ lipoprotein(a) for      │ performance of elevated │            │
+│     │       │ cardiovascular outcomes │ lipoprotein(a) for      │            │
+│     │       │ in patients with        │ cardiovascular outcomes │            │
+│     │       │ diabetes: a comparative │ in patients with        │            │
+│     │       │ analysis of optimal     │ diabetes: a comparative │            │
+│     │       │ cutoff values           │ analysis of optimal     │            │
+│     │       │ Frontiers in            │ cutoff values           │            │
+│     │       │ endocrinology           │ Frontiers in            │            │
+│     │       │                         │ Endocrinology |         │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ Guoqiang Zhang, Kenta   │ Guoqiang Zhang, Kenta   │ OK         │
+│     │       │ Niwa, and W. Bastiaan   │ Niwa, and W. Bastiaan   │            │
+│     │       │ Kleijn (2023)           │ Kleijn (2023)           │            │
+│     │       │ Lookahead Diffusion     │ Lookahead Diffusion     │            │
+│     │       │ Probabilistic Models    │ Probabilistic Models    │            │
+│     │       │ for Refining Mean       │ for Refining Mean       │            │
+│     │       │ Estimation              │ Estimation              │            │
+│     │       │ ECCV                    │ 2023 IEEE/CVF           │            │
+│     │       │                         │ Conference on Computer  │            │
+│     │       │                         │ Vision and Pattern      │            │
+│     │       │                         │ Recognition (CVPR) |    │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 43.3s

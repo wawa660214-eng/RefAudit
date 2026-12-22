@@ -1,0 +1,137 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c220.bib.out
+
+  c220.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 2 flagged of 5 (1m08s)
+Wrote halref_headtohead/c220.bib.out/report.json
+Wrote halref_headtohead/c220.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c220.bib                                       │
+│ References: 5 | Flagged (>=0.5): 2 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   5 │ 0.60  │ J. Park and S. Lee      │ Beomsu Park, Su Hyeong  │ Year: 2022 │
+│     │       │ (2022)                  │ Kim, Sung Joong Kim,    │ vs 2026    │
+│     │       │ A Study of the          │ Dong-Joo Kim, and Young │ Author     │
+│     │       │ Technical and           │ Soo Yoon (2026)         │ count: 2   │
+│     │       │ Regulatory Challenges   │ Corrosion and           │ vs 5       │
+│     │       │ Facing the Deployment   │ mitigation of           │ Title: low │
+│     │       │ of Molten Salt Reactors │ structural materials in │ match      │
+│     │       │ Energy Policy           │ chloride-based molten   │ (60%)      │
+│     │       │                         │ salt reactors:          │            │
+│     │       │                         │ Mechanisms, challenges, │            │
+│     │       │                         │ and design strategies   │            │
+│     │       │                         │ Progress in Nuclear     │            │
+│     │       │                         │ Energy | [crossref]     │            │
+│     │       │                         │ (sim: 60%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.50  │ Olga Sokolova, James    │ Stephen P. Ellner,      │ 1st        │
+│     │       │ Wright, and Mei Lin     │ Nicolas Buchon, Tobias  │ author:    │
+│     │       │ (2026)                  │ Dörr, Misha I. Kazi,    │ Olga       │
+│     │       │ Improved Shielded by    │ Brian P. Lazzaro, and   │ Sokolova   │
+│     │       │ the dead: how killed    │ Alexander Vladimirsky   │ vs Stephen │
+│     │       │ bacteria shape the      │ (2026)                  │ P. Ellner  │
+│     │       │ dynamics and evolution  │ Shielded by the Dead:   │ Author     │
+│     │       │ of innate immunity      │ How Killed Bacteria     │ count: 3   │
+│     │       │ biorxiv                 │ Shape the Dynamics and  │ vs 6       │
+│     │       │                         │ Evolution of Innate     │            │
+│     │       │                         │ Immunity                │            │
+│     │       │                         │ The American Naturalist │            │
+│     │       │                         │ | [openalex] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.13  │ Wei Deng, Qian Zhang,   │ Wei Deng, Qian Zhang,   │ Year: 2023 │
+│     │       │ Qi Feng, Faming Liang,  │ Qi Feng, Fa-Ming Liang, │ vs 2022    │
+│     │       │ and Guang Lin (2023)    │ and Guang Lin (2022)    │            │
+│     │       │ Non-reversible Parallel │ Non-reversible Parallel │            │
+│     │       │ Tempering for Deep      │ Tempering for Deep      │            │
+│     │       │ Posterior Approximation │ Posterior Approximation │            │
+│     │       │ AAAI                    │ AAAI Conference on      │            │
+│     │       │                         │ Artificial Intelligence │            │
+│     │       │                         │ | [semantic_scholar]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Mallikarjun B. R.,      │ B R Mallikarjun, Ayush  │ 1st        │
+│     │       │ Ayush Tewari, Tae-Hyun  │ Tewari, Tae-Hyun Oh,    │ author:    │
+│     │       │ Oh, Tim Weyrich, Bernd  │ Tim Weyrich, Bernd      │ Mallikarj… │
+│     │       │ Bickel, Hans-Peter      │ Bickel, Hans‐Peter      │ B. R.      │
+│     │       │ Seidel, Hanspeter       │ Seidel, Hanspeter       │ vs B R     │
+│     │       │ Pfister, Wojciech       │ Pfister, Wojciech       │ Mallikarj… │
+│     │       │ Matusik, Mohamed        │ Matusik, Mohamed A.     │            │
+│     │       │ Elgharib, and Christian │ Elgharib, and Christian │            │
+│     │       │ Theobalt (2021)         │ Theobalt (2021)         │            │
+│     │       │ Monocular               │ Monocular               │            │
+│     │       │ Reconstruction of       │ Reconstruction of       │            │
+│     │       │ Neural Face Reflectance │ Neural Face Reflectance │            │
+│     │       │ Fields                  │ Fields                  │            │
+│     │       │ CVPR                    │ IEEE Computer Society   │            │
+│     │       │                         │ Conference on Computer  │            │
+│     │       │                         │ Vision and Pattern      │            │
+│     │       │                         │ Recognition/Proceedings │            │
+│     │       │                         │ - IEEE Computer Society │            │
+│     │       │                         │ Conference on Computer  │            │
+│     │       │                         │ Vision and Pattern      │            │
+│     │       │                         │ Recognition/Proceedings │            │
+│     │       │                         │ | [openalex] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ Jasmin Novotny, Saliou  │ Kenta Watanabe, Sho     │ 1st        │
+│     │       │ Ndiaye, and Rina        │ Fukuda, Dai Kubota,     │ author:    │
+│     │       │ Taniguchi (2026)        │ Nobutake Yamamichi, Yu  │ Jasmin     │
+│     │       │ Five-Year Unified Risk  │ Takahashi, Yoshitaka    │ Novotny    │
+│     │       │ Prediction Model for    │ Watanabe, Kyoichi       │ vs Kenta   │
+│     │       │ Gastric and Esophageal  │ Adachi, Norihisa        │ Watanabe   │
+│     │       │ Cancer Based on         │ Ishimura, Tomoyuki      │ Author     │
+│     │       │ Nationwide Health       │ Koike, Hideyuki         │ count: 3   │
+│     │       │ Check-Up Data in Japan: │ Sugawara, Kiyotaka      │ vs 27      │
+│     │       │ J-GESS Score            │ Asanuma, Yasuhiko Abe,  │            │
+│     │       │ Journal of              │ Takashi Kon, Eikichi    │            │
+│     │       │ gastroenterology and    │ Ihara, 原口和大,        │            │
+│     │       │ hepatology              │ Yoshihiro Otsuka, Rie   │            │
+│     │       │                         │ Yoshimura, Yugo Iwaya,  │            │
+│     │       │                         │ Takuma Okamura, Noriaki │            │
+│     │       │                         │ Manabe, Akira Horiuchi, │            │
+│     │       │                         │ Mio Matsumoto, Kengo    │            │
+│     │       │                         │ Onochi, So Takahashi,   │            │
+│     │       │                         │ Tatsuki Yoshida, Yosuke │            │
+│     │       │                         │ Shimodaira, and         │            │
+│     │       │                         │ Katsunori Iijima (2026) │            │
+│     │       │                         │ Five‐Year Unified Risk  │            │
+│     │       │                         │ Prediction Model for    │            │
+│     │       │                         │ Gastric and Esophageal  │            │
+│     │       │                         │ Cancer Based on         │            │
+│     │       │                         │ Nationwide Health       │            │
+│     │       │                         │ Check‐Up Data in Japan: │            │
+│     │       │                         │ J‐GESS Score            │            │
+│     │       │                         │ Journal of              │            │
+│     │       │                         │ Gastroenterology and    │            │
+│     │       │                         │ Hepatology | [openalex] │            │
+│     │       │                         │ (sim: 99%)              │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m08s

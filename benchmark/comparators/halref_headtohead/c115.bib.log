@@ -1,0 +1,96 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c115.bib.out
+
+  c115.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (1m10s)
+Wrote halref_headtohead/c115.bib.out/report.json
+Wrote halref_headtohead/c115.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c115.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   3 │ 0.58  │ Priya Chatterjee, Marco │ Haoqin Tu and Yitong Li │ 1st        │
+│     │       │ Bianchi, and Soo-Yeon   │ (2022)                  │ author:    │
+│     │       │ Choi (2022)             │ An Overview on          │ Priya      │
+│     │       │ Conditional Enhanced    │ Controllable Text       │ Chatterjee │
+│     │       │ Generation by           │ Generation via          │ vs Haoqin  │
+│     │       │ Conditioning            │ Variational             │ Tu         │
+│     │       │ Variational             │ Auto-Encoders           │ Title:     │
+│     │       │ Auto-Encoders           │ arXiv | [openalex]      │ partial    │
+│     │       │ ICLR                    │ (sim: 73%)              │ (73%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.26  │ J. Leos-Urbel, A. E.    │ Meryle Weinstein, Amy   │ Year: 2013 │
+│     │       │ Schwartz, M. Weinstein, │ Ellen Schwartz, Jacob   │ vs 2011    │
+│     │       │ and S. Corcoran (2013)  │ Leos-Urbel, and Sean P. │ 1st        │
+│     │       │ Not just for poor kids: │ Corcoran (2011)         │ author: J. │
+│     │       │ The impact of universal │ Not Just for Poor Kids: │ Leos-Urbel │
+│     │       │ free school breakfast   │ The Impact of Universal │ vs Meryle  │
+│     │       │ on meal participation   │ Free School Breakfast   │ Weinstein  │
+│     │       │ and student outcomes    │ on Meal Participation   │            │
+│     │       │ Economics of Education  │ and Student Outcomes    │            │
+│     │       │ Review                  │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.25  │ Long Ma, Tengyu Ma,     │ Long Ma, Teng-Yu Ma,    │ Year: 2030 │
+│     │       │ Risheng Liu, Xin Fan,   │ Risheng Liu, Xin Fan,   │ vs 2022    │
+│     │       │ and Zhongxuan Luo       │ and Zhong-Xuan Luo      │            │
+│     │       │ (2030)                  │ (2022)                  │            │
+│     │       │ Toward Fast, Flexible,  │ Supplemental Materials: │            │
+│     │       │ and Robust Low-Light    │ Toward Fast, Flexible,  │            │
+│     │       │ Image Enhancement       │ and Robust Low-Light    │            │
+│     │       │ CVPR                    │ Image Enhancement       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.06  │ Q. Dai, J. C. Kelly,    │ Qiang Dai, Jarod C.     │ OK         │
+│     │       │ and L. Gaines (2019)    │ Kelly, Linda Gaines,    │            │
+│     │       │ Life cycle analysis of  │ and Michael Wang (2019) │            │
+│     │       │ lithium-ion batteries   │ Life Cycle Analysis of  │            │
+│     │       │ for automotive          │ Lithium-Ion Batteries   │            │
+│     │       │ applications            │ for Automotive          │            │
+│     │       │ Batteries               │ Applications            │            │
+│     │       │                         │ Batteries | [crossref]  │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ M. Allira, K. Dyer, B.  │ Meagan Allira, Kristin  │ OK         │
+│     │       │ Demory, M. Hightower,   │ E. Dyer, Bret Demory,   │            │
+│     │       │ B. Olbrys, K. Norman,   │ Mackenzie G. Hightower, │            │
+│     │       │ M. Lang, and D. Becker  │ Beckett L. Olbrys,      │            │
+│     │       │ (2026)                  │ Kaylee M. Norman, Mark  │            │
+│     │       │ Adapting flow cytometry │ L. Lang, and D. Becker  │            │
+│     │       │ for studying immune     │ (2026)                  │            │
+│     │       │ cell seasonality in     │ Adapting flow cytometry │            │
+│     │       │ wild migratory bats     │ for studying immune     │            │
+│     │       │ biorxiv                 │ cell seasonality in     │            │
+│     │       │                         │ wild migratory bats     │            │
+│     │       │                         │ bioRxiv |               │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m10s

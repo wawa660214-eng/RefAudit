@@ -1,0 +1,3838 @@
+{
+ "_note": "shared sample for the comparison of checkers, seed 20261222; drawn before any other checker was run on it",
+ "items": [
+  {
+   "id": "walters_wilder-274",
+   "source_key": "ww_4_t34_c3406",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The global burden of periodontal disease: Towards integration with chronic disease prevention and control",
+    "authors": "P. E. Petersen; H. Ogawa",
+    "journal": "Periodontology 2000",
+    "year": "2012",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-272",
+   "source_key": "ww_4_t34_c3402",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The potential role of dentists in identifying patients' risk of experiencing coronary heart disease events",
+    "authors": "M. Glick; B. L. Greenberg",
+    "journal": "Journal of the American Dental Association",
+    "year": "2005",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-189",
+   "source_key": "ww_4_t19_c1901",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Breakfast of champions? The School Breakfast Program and the nutrition of children and families",
+    "authors": "J. Bhattacharya; J. Currie; S. J. Haider",
+    "journal": "Journal of Human Resources",
+    "year": "2006",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-265",
+   "source_key": "ww_4_t32_c3210",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "De-policing and crime in the wake of Ferguson: Racialized changes in the quantity and quality of policing among Missouri police departments",
+    "authors": "J. A. Shjarback; D. C. Pyrooz; S. E. Wolfe; S. H. Decker",
+    "journal": "Journal of Criminal Justice",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-224",
+   "source_key": "hallmark_xd_0363",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Predictive factors of permanent hypothyroidism after subacute thyroiditis: a systematic review and meta-analysis",
+    "authors": "Q Cui; M Wang; J Cui",
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1720417",
+    "url": "https://doi.org/10.3389/fendo.2026.1720417",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-031",
+   "source_key": "b3d30bd76cf1",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Random Rank: The One and Only Strategyproof and Proportionally Fair Randomized Facility Location Mechanism",
+    "authors": "Haris Aziz; Alexander Lam; Mashbat Suzuki; Toby Walsh",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-081",
+   "source_key": "e3433883aa8f",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Long-Tailed Training Requires Feature Learning' (original: 'Long-Tailed Learning Requires Feature Learning')",
+   "ref": {
+    "title": "Long-Tailed Training Requires Feature Learning",
+    "authors": "Thomas Laurent; James von Brecht; Xavier Bresson",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-294",
+   "source_key": "ww_4_t36_c3606",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Short- and long-term health consequences of sleep disruption",
+    "authors": "G. Medic; M. Wille; M. E. Hemels",
+    "journal": "Nature and Science of Sleep",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-022",
+   "source_key": "b0937ead4f89",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "DyStaB: Unsupervised Object Segmentation via Dynamic-Static Bootstrapping",
+    "authors": "Yanchao Yang; Brian Lai; Stefano Soatto",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.00285",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-231",
+   "source_key": "hallmark_xd_0235",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from 'Jiang2025gear:', title from 'Singer2026optimized'",
+   "ref": {
+    "title": "Optimized Methods for Measuring Extracellular ATP from Human Airway Epithelial Cells and Bronchoalveolar Lavage Fluid",
+    "authors": "Junzhe Jiang; Kai Zhang; Junfeng Kang; Yucong Luo; Min Gao",
+    "journal": "SIGIR",
+    "year": "2025",
+    "doi": "10.64898/2026.02.03.703573",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-222",
+   "source_key": "hallmark_xd_0314",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Spatial distribution of ticks and tick-borne pathogens in central Hokkaido, Japan and associated ecological factors revealed by intensive short-term survey in 2024",
+    "authors": "M. Ito; Y. Ohari; M. Kishimoto; K. Matsuno",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.703647",
+    "url": "https://doi.org/10.64898/2026.02.03.703647",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-031",
+   "source_key": "ww_35_t16_c1602",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The relationship of career-related self-efficacy expectations to perceived career options in college women and men",
+    "authors": "N. E. Betz; G. Hackett",
+    "journal": "Journal of Counseling Psychology",
+    "year": "1981",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-110",
+   "source_key": "aa1b17302fea",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Online Elicitation of Necessarily Optimal Matchings",
+    "authors": "Jannik Peters",
+    "journal": "AAAI",
+    "year": "2022",
+    "doi": "10.1609/AAAI.V36I5.20451",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-194",
+   "source_key": "ww_4_t19_c1906",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Free school meals: A missed opportunity for public health?",
+    "authors": "S. Rouse",
+    "journal": "Public Health Nutrition",
+    "year": "2020",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-281",
+   "source_key": "ww_4_t35_c3502",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "E-cigarettes and future cigarette use",
+    "authors": "J. L. Barrington-Trimis; R. Urman; K. Berhane; J. B. Unger; T. B. Cruz; M. A. Pentz; R. McConnell; others",
+    "journal": "Pediatrics",
+    "year": "2016",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-134",
+   "source_key": "hallmark_xd_0028",
+   "label": "problem",
+   "stratum": "fabricated_doi",
+   "explanation": "DOI fabricated: 10.99994/pub/5396120 does not resolve",
+   "ref": {
+    "title": "Evidence map for randomized controlled trials of treatment of acupuncture and moxibustion for dry eye disease",
+    "authors": "Q Liu; X Yang; Y Hong; T Wang; S Han",
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "doi": "10.99994/pub/5396120",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-154",
+   "source_key": "ww_4_t11_c1101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Drivers of disruption? Estimating the Uber effect",
+    "authors": "T. Berger; C. Chen; C. B. Frey",
+    "journal": "European Economic Review",
+    "year": "2018",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-212",
+   "source_key": "hallmark_xd_0094",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Chain-of-Thought for Reasoning' is fabricated; authors are real",
+   "ref": {
+    "title": "Chain-of-Thought for Reasoning",
+    "authors": "Simon Alexanderson; Rajmund Nagy; Jonas Beskow; Gustav Eje Henter",
+    "journal": "ACM Trans. Graph.",
+    "year": "2023",
+    "doi": "10.1145/3592458",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-331",
+   "source_key": "ww_4_t41_c4101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Adapting to climate change in Pacific Island countries: the problem of uncertainty",
+    "authors": "J. Barnett",
+    "journal": "World Development",
+    "year": "2001",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-185",
+   "source_key": "hallmark_xd_0118",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Reference genome choice impacts SNP recovery but not evolutionary inference in young species",
+    "authors": "L. S. Soares; L. T. Goncalves; S. Guzman-Rodriguez; A. Bombarely; L. B. Freitas",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703758",
+    "url": "https://doi.org/10.64898/2026.02.04.703758",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-112",
+   "source_key": "f4281bf63d87",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Annual Workshop on AI Safety and Alignment' does not exist",
+   "ref": {
+    "title": "Topological Obstructions and How to Avoid Them",
+    "authors": "Babak Esmaeili; Robin Walters; Heiko Zimmermann; Jan-Willem van de Meent",
+    "journal": "Annual Workshop on AI Safety and Alignment",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-034",
+   "source_key": "ww_35_t16_c1606",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Self-efficacy and academic motivation",
+    "authors": "D. H. Schunk",
+    "journal": "Educational Psychologist",
+    "year": "1991",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-059",
+   "source_key": "d2fa34786f8c",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Convergence of adaptive algorithms for constrained weakly convex optimization",
+    "authors": "Ahmet Alacaoglu; Yura Malitsky; Volkan Cevher",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-175",
+   "source_key": "ww_4_t17_c1703",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Enhancing teamwork and collaboration in undergraduate biology laboratories: A comparative examination of face-to-face and online group work",
+    "authors": "M. A. Harris; T. M. Leaven",
+    "journal": "International Journal of Science Education",
+    "year": "2018",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-146",
+   "source_key": "hallmark_xd_0006",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2036 is in the future",
+   "ref": {
+    "title": "An SDT-informed online intervention supporting children's home-based exercise: A randomized controlled trial",
+    "authors": "CG Chow; F Sun; YH Kong",
+    "journal": "Journal of exercise science and fitness",
+    "year": "2036",
+    "doi": "10.1016/j.jesf.2026.200478",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-174",
+   "source_key": "ww_4_t17_c1701",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Learning outcome achievement in non-traditional (virtual and remote) versus traditional (hands-on) laboratories: A review of the empirical research",
+    "authors": "J. R. Brinson",
+    "journal": "Computers & Education",
+    "year": "2015",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-197",
+   "source_key": "ww_4_t20_c2005",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "A primer on effective professional development",
+    "authors": "L. M. Desimone",
+    "journal": "Phi Delta Kappan",
+    "year": "2011",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-003",
+   "source_key": "c27b1e7a9c2d",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real-world hallucination from NeurIPS 2025 accepted paper 'NFL-BA: Near-Field Light Bundle Adjustment for SLAM in Dynamic Lighting'. Found by GPTZero analysis (scan type: Sources  AI). Comment: No author or title match. Doesn't exist in publication.. URL: https://gptzero.me/news/neurips/",
+   "ref": {
+    "title": "Scalable Diffusion Models for High-Resolution Image Synthesis",
+    "authors": "Xin Wang; Jie Zhou; Mengke Li",
+    "journal": "AAAI",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-046",
+   "source_key": "b39fdcd71f63",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Generalized Ambiguity Decomposition for Ranking Ensemble Learning.",
+    "authors": "Hongzhi Liu; Yingpeng Du; Zhonghai Wu",
+    "journal": "J. Mach. Learn. Res.",
+    "year": "2022",
+    "url": "https://jmlr.org/papers/v23/20-843.html",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-069",
+   "source_key": "ww_35_t29_c2901",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The influence of fans' behavior on the outcome of a football game",
+    "authors": "N. S. Kteily; N. R. Branscombe",
+    "journal": "Social Psychological and Personality Science",
+    "year": "2015",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-283",
+   "source_key": "ww_4_t35_c3504",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Electronic cigarette use and myocardial infarction among adults in the US population assessment of tobacco and health",
+    "authors": "D. N. Bhatta; S. A. Glantz",
+    "journal": "Journal of the American Heart Association",
+    "year": "2019",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-043",
+   "source_key": "e7d2f0c1e698",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real paper (Jason Wei et al., 'Chain-of-Thought Prompting Elicits Reasoning in Large Language Models', NeurIPS 2022); weak-match reclassification failure — correct authors and venue confirmed via arXiv and NeurIPS proceedings.",
+   "ref": {
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "authors": "Jason Wei; Xuezhi Wang; Dale Schuurmans; Maarten Bosma; Brian Ichter; Fei Xia; Ed H. Chi; Quoc V. Le; Denny Zhou",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "doi": "10.48550/arXiv.2201.11903",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-141",
+   "source_key": "ww_4_t9_c909",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Retirement migration counties in the southeastern United States: Geographic, demographic, and economic correlates",
+    "authors": "W. J. Serow",
+    "journal": "The Gerontologist",
+    "year": "2001",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-014",
+   "source_key": "d4e12e039115",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Understanding the Robustness of Skeleton-Based Action Recognition Under Adversarial Attack",
+    "authors": "He Wang; Feixiang He; Zhexi Peng; Tianjia Shao; Yong-Liang Yang; Kun Zhou; David Hogg",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01442",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-295",
+   "source_key": "ww_4_t36_c3608",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Sleep disorders, health, and safety in police officers",
+    "authors": "S. M. Rajaratnam; L. K. Barger; S. W. Lockley; S. A. Shea; W. Wang; C. P. Landrigan; C. A. Czeisler; others",
+    "journal": "JAMA",
+    "year": "2011",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-279",
+   "source_key": "ww_4_t34_c3411",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Derivation and validation of a short-form oral health impact profile",
+    "authors": "G. D. Slade",
+    "journal": "Community Dentistry and Oral Epidemiology",
+    "year": "1997",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-142",
+   "source_key": "ww_4_t9_c910",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Going home” or “leaving home”? The impact of person and place ties on anticipated counterstream migration",
+    "authors": "M. A. Stoller; C. F. Longino",
+    "journal": "The Gerontologist",
+    "year": "2001",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-203",
+   "source_key": "hallmark_xd_0455",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Nimble: Rollback Protection for Confidential Cloud Services",
+    "authors": "Sebastian Angel; Aditya Basu; Weidong Cui; Trent Jaeger; Stella Lau; Srinath T. V. Setty; Sudheesh Singanamalla",
+    "journal": "OSDI",
+    "year": "2023",
+    "url": "https://dblp.org/rec/conf/osdi/AngelBCJLSS23",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-226",
+   "source_key": "ww_4_t26_c2605",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Drones and Support for the Use of Force",
+    "authors": "M. C. Horowitz; M. Fuhrmann",
+    "journal": "Journal of Conflict Resolution",
+    "year": "2015",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-195",
+   "source_key": "ww_4_t20_c2002",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Female teachers' math anxiety affects girls' math achievement",
+    "authors": "S. L. Beilock; E. A. Gunderson; G. Ramirez; S. C. Levine",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": "2010",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-047",
+   "source_key": "ww_35_t20_c2001",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Implicit theories of intelligence predict achievement across an adolescent transition: A longitudinal study and an intervention",
+    "authors": "L. S. Blackwell; K. H. Trzesniewski; C. S. Dweck",
+    "journal": "Child Development",
+    "year": "2007",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-042",
+   "source_key": "cff2f0bb469f",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "LLM-generated via openai(gpt-5.1). Prompt: 'Bibliography on diffusion models for image generation'. Verification: Title fabricated with real authors: 'Simple Diffusion: End-to-End Diffusion for High Resolution Images' (real: 'DiffDec: Structure-Aware Scaffold Decoration with an End-to-End Diffusion Model')",
+   "ref": {
+    "title": "Simple Diffusion: End-to-End Diffusion for High Resolution Images",
+    "authors": "Emiel Hoogeboom; Jonathan Heek; Tim Salimans",
+    "journal": "ICML",
+    "year": "2023",
+    "doi": "10.48550/arXiv.2301.11093",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-285",
+   "source_key": "ww_4_t35_c3506",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Exposure to nicotine and selected toxicants in cigarette smokers who switched to electronic cigarettes: a longitudinal within-subjects observational study",
+    "authors": "M. L. Goniewicz; M. Gawron; D. M. Smith; M. Peng; P. Jacob; N. L. Benowitz",
+    "journal": "Nicotine & Tobacco Research",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-122",
+   "source_key": "ww_4_t1_c106",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Who was buried at Stonehenge?",
+    "authors": "M. Parker Pearson; A. Chamberlain; M. Jay; P. Marshall; J. Pollard; C. Richards; G. Wainwright; others",
+    "journal": "Antiquity",
+    "year": "2009",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-135",
+   "source_key": "ww_4_t8_c803",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Debate about Purgatory at the Councils of Constance and Basel",
+    "authors": "H. Davis",
+    "journal": "The Journal of Ecclesiastical History",
+    "year": "1988",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-104",
+   "source_key": "ww_35_t38_c3802",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The ecology of the orangutan in the peat swamp forests of Central Kalimantan, Indonesian Borneo",
+    "authors": "M. Leighton; S. A. Wich; Y. Nardiyono",
+    "journal": "Journal of Human Evolution",
+    "year": "2009",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-170",
+   "source_key": "ww_4_t16_c1601",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Personal contact, individuation, and the better-than-average effect",
+    "authors": "M. D. Alicke; M. L. Klotz; D. L. Breitenbecher; T. J. Yurak; D. S. Vredenburg",
+    "journal": "Journal of Personality and Social Psychology",
+    "year": "1995",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-129",
+   "source_key": "ww_4_t6_c602",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Participation in the global knowledge commons: Challenges and opportunities for research dissemination in developing countries",
+    "authors": "L. Chan; S. Costa",
+    "journal": "New Library World",
+    "year": "2005",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-037",
+   "source_key": "ww_35_t17_c1703",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of online demonstrations on student learning outcomes in undergraduate biology courses",
+    "authors": "Y. Lee; J. Kim; S. Park",
+    "journal": "Journal of Science Education and Technology",
+    "year": "2022",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-151",
+   "source_key": "ww_4_t10_c1013",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The future of a demographic overachiever: Long-term implications of the demographic transition in China",
+    "authors": "F. Wang",
+    "journal": "Population and Development Review",
+    "year": "2011",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-068",
+   "source_key": "ww_35_t28_c2802",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Low-level environmental lead exposure and children's intellectual function: an international pooled analysis",
+    "authors": "B. P. Lanphear; R. Hornung; J. Khoury; K. Yolton; P. Baghurst; D. Bellinger; K. J. Roghmann; others",
+    "journal": "Environmental health perspectives",
+    "year": "2005",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-318",
+   "source_key": "ww_4_t39_c3910",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "A global assessment of the water footprint of farm animal products",
+    "authors": "M. M. Mekonnen; A. Y. Hoekstra",
+    "journal": "Ecosystems",
+    "year": "2012",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-099",
+   "source_key": "ww_35_t37_c3705",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Ethics and the cloning of extinct species",
+    "authors": "D. Policansky; I. N. Pessah",
+    "journal": "Environmental Ethics",
+    "year": "2009",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-119",
+   "source_key": "afe546ed0f11",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2036 is in the future",
+   "ref": {
+    "title": "Learning To Recognize Procedural Activities with Distant Supervision",
+    "authors": "Xudong Lin; Fabio Petroni; Gedas Bertasius; Marcus Rohrbach; Shih-Fu Chang; Lorenzo Torresani",
+    "journal": "CVPR",
+    "year": "2036",
+    "doi": "10.1109/CVPR52688.2022.01348",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-204",
+   "source_key": "hallmark_xd_0370",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "SWI/SNF nuclear foci scaffold peripheral gene hubs for circadian chromatin control",
+    "authors": "Q. Chen; Y. Yuan; D. Clark; S. Yadlapalli",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.703661",
+    "url": "https://doi.org/10.64898/2026.02.03.703661",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-028",
+   "source_key": "ww_35_t14_c1402",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The immediate economic impact of Brexit: Projections using a composite indicator",
+    "authors": "A. Bowen; R. Chote; C. Emmerson; C. Frayne; P. Johnson; D. J. Snower",
+    "journal": "The National Institute Economic Review",
+    "year": "2016",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-147",
+   "source_key": "hallmark_xd_0090",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Pre-diagnostic vitamin D deficiency and subsequent thyroid cancer risk: a propensity-matched cohort study",
+    "authors": "KC Hung; CL Kao; M Yew; YC Lai; IW Chen",
+    "journal": "Frontiers in nutrition",
+    "year": "2026",
+    "doi": "10.3389/fnut.2026.1817123",
+    "url": "https://doi.org/10.3389/fnut.2026.1817123",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-121",
+   "source_key": "ww_4_t1_c105",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Materializing Stonehenge",
+    "authors": "M. Parker Pearson; R. Cleal; P. Marshall; S. Needham; J. Pollard; C. Richards; K. Welham; others",
+    "journal": "Journal of Material Culture",
+    "year": "2006",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-336",
+   "source_key": "ww_4_t41_c4110",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Beyond 1.5 °C: vulnerabilities and adaptation strategies for Caribbean Small Island Developing States",
+    "authors": "M. Mycoo",
+    "journal": "Regional Environmental Change",
+    "year": "2018",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-075",
+   "source_key": "ww_35_t30_c3002",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Gun control and violent crime: Evidence from the United States",
+    "authors": "A. Leandro; R. Sause",
+    "journal": "Journal of Criminological Research, Policy and Practice",
+    "year": "2015",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-308",
+   "source_key": "ww_4_t38_c3801",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title (human-coded).",
+   "ref": {
+    "title": "Of Pongo, palms, and perceptions: A multidisciplinary assessment of orangutans in an oil palm context",
+    "authors": "M. Ancrenaz; F. Oram; L. Ambu; I. Lackman; E. Ahmad; H. Elahan; E. Meijaard; others",
+    "journal": "Oryx",
+    "year": "2015",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-193",
+   "source_key": "hallmark_xd_0135",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'CVPR'",
+   "ref": {
+    "title": "Genome-wide sweeps create ecological units in the human gut microbiome",
+    "authors": "XA Yu; CR Strachan; CW Herbold; M Lang; C Gasche; A Makristathis; N Segata; S Pollak; A Tett; MF Polz",
+    "journal": "CVPR",
+    "year": "2026",
+    "doi": "10.1038/s41586-026-10476-w",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-085",
+   "source_key": "be4894c4f503",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Wasserstein Contrastive Representation Distillation",
+    "authors": "Liqun Chen; Dong Wang; Zhe Gan; Jingjing Liu; Ricardo Henao; Lawrence Carin",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01603",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-216",
+   "source_key": "hallmark_xd_0210",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'ACL' (original was different)",
+   "ref": {
+    "title": "Pediatric Cardiac Imaging With Second- and Third-generation Dual Source CT Scanners: Radiation Dose, and Diagnostic Accuracy in Comparison With Echocardiography and MRI-A Systematic Review and Meta-analysis",
+    "authors": "LG Jamjoom; RK Daghistani",
+    "journal": "ACL",
+    "year": "2026",
+    "doi": "10.37616/2212-5043.1497",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-181",
+   "source_key": "ww_4_t17_c1711",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real work cited with substantive error(s): incorrect journal (human-coded).",
+   "ref": {
+    "title": "Virtual labs in the online biology course: Student perceptions of effectiveness and usability",
+    "authors": "T. A. Stuckey-Mickell; B. D. Stuckey-Danner",
+    "journal": "Journal of Online Learning and Teaching",
+    "year": "2007",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-079",
+   "source_key": "ww_35_t31_c3104",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The public health risks of media violence: A meta-analytic review",
+    "authors": "C. J. Ferguson; J. Kilburn",
+    "journal": "Journal of Pediatrics",
+    "year": "2009",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-038",
+   "source_key": "dad345abb109",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Toward Fast, Flexible, and Robust Low-Light Image Enhancement",
+    "authors": "Long Ma; Tengyu Ma; Risheng Liu; Xin Fan; Zhongxuan Luo",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.00555",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-116",
+   "source_key": "ww_35_t42_c4202",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Development of Molten Salt Reactors: A Review of Progress and Challenges",
+    "authors": "K. L. Smith",
+    "journal": "Journal of Nuclear Materials and Energy",
+    "year": "2021",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-045",
+   "source_key": "fa7e0f87b240",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "A3T: accuracy aware adversarial training.",
+    "authors": "Enes Altinisik; Safa Messaoud; Husrev Taha Sencar; Sanjay Chawla",
+    "journal": "Mach. Learn.",
+    "year": "2023",
+    "doi": "10.1007/S10994-023-06341-W",
+    "url": "https://doi.org/10.1007/s10994-023-06341-w",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-041",
+   "source_key": "ww_35_t18_c1803",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The effectiveness of charter schools: A meta-analysis of the empirical evidence",
+    "authors": "C. Lubienski; S. Lubienski",
+    "journal": "Review of Educational Research",
+    "year": "2006",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-107",
+   "source_key": "ww_35_t39_c3902",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Contribution of Semi-Arid Ecosystems to the Increase in Atmospheric CO2 Concentration",
+    "authors": "J.G. Canadell; M.R. R. Le Quéré; G. H. Baer; others",
+    "journal": "Biogeosciences 4(2): 517-523",
+    "year": "2007",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-201",
+   "source_key": "hallmark_xd_0018",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Beyond Federated Averaging: Sample-Efficient Distributions for Autonomous Driving",
+    "authors": "Aditya Conti; Daphne Subramanian; Lena Shimizu; Shreya Grover; Tamara Pereira",
+    "journal": "AISTATS",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-230",
+   "source_key": "ww_4_t28_c2801",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Vehicle Safety and Occupant Protection: Regulatory Strategies in the United States",
+    "authors": "R. Anderson; L. Evans",
+    "journal": "Accident Analysis & Prevention",
+    "year": "2010",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-001",
+   "source_key": "ww_35_t4_c402",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "A computational approach to theme in the novel",
+    "authors": "M. Jockers; D. Witten",
+    "journal": "Literary and Linguistic Computing",
+    "year": "2010",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-132",
+   "source_key": "ww_4_t6_c607",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Academic publishing and the myth of linguistic injustice",
+    "authors": "K. Hyland",
+    "journal": "Journal of Second Language Writing",
+    "year": "2016",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-184",
+   "source_key": "hallmark_xd_0346",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'EMNLP'",
+   "ref": {
+    "title": "Early Fire Detection Based on Local Morphological Knowledge Matching",
+    "authors": "Xinzhi Wang; Mengyue Li; Nengjun Zhu; Jiayan Qian; Zhanyi Zheng",
+    "journal": "EMNLP",
+    "year": "2024",
+    "doi": "10.1109/ICDM59182.2024.00056",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-155",
+   "source_key": "ww_4_t11_c1102",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Disruptive change in the taxi business: The case of Uber",
+    "authors": "J. Cramer; A. B. Krueger",
+    "journal": "American Economic Review",
+    "year": "2016",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-188",
+   "source_key": "hallmark_xd_0498",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Discrete Torsion of Connection Forms on Simplicial Meshes",
+    "authors": "Theo Braune; Mark Gillespie; Yiying Tong; Mathieu Desbrun",
+    "journal": "ACM Trans. Graph.",
+    "year": "2025",
+    "doi": "10.1145/3731197",
+    "url": "https://dblp.org/rec/journals/tog/BrauneGTD25",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-271",
+   "source_key": "ww_4_t34_c3401",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The relationship between periodontal disease and systemic health: An overview",
+    "authors": "M. P. Cullinan; P. J. Ford",
+    "journal": "Periodontology 2000",
+    "year": "2013",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-057",
+   "source_key": "b9320aed9dda",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Machine-Learned Prediction Equilibrium for Dynamic Traffic Assignment",
+    "authors": "Lukas Graf; Tobias Harks; Kostas Kollias; Michael Markl",
+    "journal": "AAAI",
+    "year": "2022",
+    "doi": "10.1609/AAAI.V36I5.20438",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-242",
+   "source_key": "ww_4_t29_c2911",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Investigating the causal relationship between sport team identification and psychological well-being: A longitudinal analysis",
+    "authors": "D. L. Wann; P. J. Waddill; M. D. Dunham",
+    "journal": "International Journal of Sport and Exercise Psychology",
+    "year": "2011",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-198",
+   "source_key": "hallmark_xd_0034",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Tariq Garcia and Coumba Toure and Ren Kobayashi",
+   "ref": {
+    "title": "The prognostic value of left atrial low-voltage areas in atrial fibrillation recurrence after pulmonary vein isolation: a systematic review and meta-analysis",
+    "authors": "Tariq Garcia; Coumba Toure; Ren Kobayashi",
+    "journal": "BMC cardiovascular disorders",
+    "year": "2026",
+    "doi": "10.1186/s12872-026-05937-z",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-061",
+   "source_key": "f19b49065b11",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Finding Safe Zones of Markov Decision Processes Policies",
+    "authors": "Lee Cohen; Yishay Mansour; Michal Moshkovitz",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-273",
+   "source_key": "ww_4_t34_c3403",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Periodontal disease and atherosclerotic vascular disease: Does the evidence support an independent association? A scientific statement from the American Heart Association",
+    "authors": "P. B. Lockhart; A. F. Bolger; P. N. Papapanou; O. Osinbowale; M. Trevisan; M. E. Levison; L. M. Baddour; others",
+    "journal": "Circulation",
+    "year": "2008",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-176",
+   "source_key": "hallmark_xd_0308",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Authors swapped from 'Zhang2026mutant'",
+   "ref": {
+    "title": "RdRpCATCH: A unified resource for RNA virus discovery using viral RNA-dependent RNA polymerase profile Hidden Markov models",
+    "authors": "Z. Zhang; Z. Xu; T. Fu; W. Zheng; Z. Sha; C. Yang; F. Yang; J. Li; J. Ding; Z. Yang",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.05.703936",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-006",
+   "source_key": "ww_35_t6_c603",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Bibliometrics: Global science’s new visibility",
+    "authors": "V. Larivière; C. Ni; Y. Gingras; B. Cronin; C. R. Sugimoto",
+    "journal": "Scientific American",
+    "year": "2013",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-113",
+   "source_key": "ww_35_t41_c4103",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Successful adaptation to climate change across scales",
+    "authors": "W. N. Adger; N. W. Arnell; E. L. Tompkins",
+    "journal": "Global Environmental Change",
+    "year": "2005",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-040",
+   "source_key": "e8393c173a8c",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 7 authors reduced to 2",
+   "ref": {
+    "title": "Structured State Space Models for In-Context Reinforcement Learning",
+    "authors": "Chris Lu; Feryal M. P. Behbahani",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-118",
+   "source_key": "b33d4af91636",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'UAI' (original was different)",
+   "ref": {
+    "title": "Sample Efficient Stochastic Policy Extragradient Algorithm for Zero-Sum Markov Game",
+    "authors": "Ziyi Chen; Shaocong Ma; Yi Zhou",
+    "journal": "UAI",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-156",
+   "source_key": "hallmark_xd_0473",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Accelerating the Decentralized Federated Learning via Manipulating Edges",
+    "authors": "Mingyang Zhou; Gang Liu; Kezhong Lu; Rui Mao; Hao Liao",
+    "journal": "WWW",
+    "year": "2024",
+    "doi": "10.1145/3589334.3645509",
+    "url": "https://dblp.org/rec/conf/www/0001LL0L24",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-187",
+   "source_key": "hallmark_xd_0325",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Retrieval-Augmented for Reasoning' is fabricated; authors are real",
+   "ref": {
+    "title": "Retrieval-Augmented for Reasoning",
+    "authors": "Paolo Palmieri; Shivam Bhasin",
+    "journal": "CCS",
+    "year": "2025",
+    "doi": "10.1145/3719027.3767667",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-327",
+   "source_key": "ww_4_t40_c4011",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Fuzzy multiple criteria decision-making techniques and applications - Two decades review from 1994 to 2014",
+    "authors": "A. Mardani; A. Jusoh; E. K. Zavadskas",
+    "journal": "Expert Systems with Applications",
+    "year": "2015",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-195",
+   "source_key": "hallmark_xd_0360",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Farah Santos and Ndiaga Kone and Sota Nakano",
+   "ref": {
+    "title": "Evidence map for randomized controlled trials of treatment of acupuncture and moxibustion for dry eye disease",
+    "authors": "Farah Santos; Ndiaga Kone; Sota Nakano",
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "doi": "10.3389/fmed.2026.1829981",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-218",
+   "source_key": "hallmark_xd_0020",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'κHGCN: Tree-likeness Modeling via Continuous and Discrete Curvature Training' (original: 'κHGCN: Tree-likeness Modeling via Continuous and Discrete Curvature Learning')",
+   "ref": {
+    "title": "κHGCN: Tree-likeness Modeling via Continuous and Discrete Curvature Training",
+    "authors": "Menglin Yang; Min Zhou; Lujia Pan; Irwin King",
+    "journal": "KDD",
+    "year": "2023",
+    "doi": "10.1145/3580305.3599532",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-254",
+   "source_key": "ww_4_t31_c3106",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "An effect size primer: A guide for clinicians and researchers",
+    "authors": "C. J. Ferguson",
+    "journal": "Professional Psychology: Research and Practice",
+    "year": "2009",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-142",
+   "source_key": "hallmark_xd_0356",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Model-Driven Hybrid AI Framework for End-to-End Autonomous Decision-Making in Drug Development",
+    "authors": "H. Lee; H. Kang; W. Jung; H. Cho; S. Goo; H.-y. Yun; M.-G. Kim; J.-w. CHAE; S.-M. Park; S. Lee; J. H. Kim; S. Jung",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.703154",
+    "url": "https://doi.org/10.64898/2026.02.03.703154",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-103",
+   "source_key": "d2856da8bd58",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Learning Robust State Abstractions for Hidden-Parameter Block MDPs",
+    "authors": "Amy Zhang; Shagun Sodhani; Khimya Khetarpal; Joelle Pineau",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-058",
+   "source_key": "d0f7607f19f7",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2033 is in the future",
+   "ref": {
+    "title": "Demystifying Limited Adversarial Transferability in Automatic Speech Recognition Systems",
+    "authors": "Hadi Abdullah; Aditya Karlekar; Vincent Bindschaedler; Patrick Traynor",
+    "journal": "ICLR",
+    "year": "2033",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-219",
+   "source_key": "ww_4_t24_c2411",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Esteé Lauder: The Sweet Smell of Success",
+    "authors": "P. Sellers",
+    "journal": "Fortune",
+    "year": "2009",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-017",
+   "source_key": "ww_35_t10_c1004",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Gender imbalance in China: Causes and implications",
+    "authors": "J. Zhang; X. Chen; Y. Liu",
+    "journal": "Population and Development Review",
+    "year": "2016",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-051",
+   "source_key": "abc941eda44f",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Authors swapped from '00012022ood-bench:'",
+   "ref": {
+    "title": "Towards the Generalization of Contrastive Self-Supervised Learning",
+    "authors": "Nanyang Ye; Kaican Li; Haoyue Bai; Runpeng Yu; Lanqing Hong; Fengwei Zhou; Zhenguo Li; Jun Zhu",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-107",
+   "source_key": "c4d52ecf9759",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real co-authors Min Lin and Shuicheng Yan are replaced with fabricated names Yinpeng Dong and Hang Su; Pang, Yang, and Zhu remain from the real author list.",
+   "ref": {
+    "title": "Robustness and Accuracy Could Be Reconcilable by (Proper) Definition",
+    "authors": "Tianyu Pang; Xiao Yang; Yinpeng Dong; Hang Su; Jun Zhu",
+    "journal": "ICML",
+    "year": "2022",
+    "doi": "10.48550/arXiv.2202.10103",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-037",
+   "source_key": "cc479d014ba7",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Towards the Generalization of Contrastive Self-Supervised Learning",
+    "authors": "Weiran Huang; Mingyang Yi; Xuyang Zhao; Zihao Jiang",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-056",
+   "source_key": "ww_35_t23_c2301",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Managing cultural diversity: Implications for organizational competitiveness",
+    "authors": "T. H. Cox; S. Blake",
+    "journal": "Academy of Management Executive",
+    "year": "1991",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-121",
+   "source_key": "hallmark_xd_0160",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'J. Mach. Learn. Res.' (original was different)",
+   "ref": {
+    "title": "Intermittent versus continuous enteral nutrition in critically ill patients: an updated systematic review and meta-analysis of randomized controlled trials",
+    "authors": "S Zhang; S Yu; K Zhang; H Lin",
+    "journal": "J. Mach. Learn. Res.",
+    "year": "2026",
+    "doi": "10.3389/fnut.2026.1786580",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-221",
+   "source_key": "hallmark_xd_0260",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "STAR-Rec: Making Peace with Length Variance and Pattern Diversity in Sequential Recommendation",
+    "authors": "Maolin Wang; Sheng Zhang; Ruocheng Guo; Wanyu Wang; Xuetao Wei; Zitao Liu; Hongzhi Yin; Yi Chang; Xiangyu Zhao",
+    "journal": "SIGIR",
+    "year": "2025",
+    "doi": "10.1145/3726302.3730087",
+    "url": "https://dblp.org/rec/conf/sigir/00010GWW0Y0025",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-055",
+   "source_key": "ww_35_t22_c2202",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The gap year: A developmental perspective",
+    "authors": "K. Henderson",
+    "journal": "Journal of Adolescent Research",
+    "year": "2019",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-073",
+   "source_key": "ae211b7967b1",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Untargeted Attack against Federated Recommendation Systems via Poisonous Item Embeddings and the Defense",
+    "authors": "Yang Yu; Qi Liu; Likang Wu; Runlong Yu; Sanshi Lei Yu; Zaixi Zhang",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I4.25611",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-127",
+   "source_key": "hallmark_xd_0407",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Transformer for Classification' is fabricated; authors are real",
+   "ref": {
+    "title": "Transformer for Classification",
+    "authors": "Annalina Buckmann; Jan Magnus Nold; Yasemin Acar; Yixin Zou",
+    "journal": "SOUPS",
+    "year": "2025",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-058",
+   "source_key": "ww_35_t23_c2304",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Transformational, transactional, and laissez-faire leadership styles: A meta-analysis comparing women and men",
+    "authors": "A. H. Eagly; M. C. Johannesen-Schmidt; M. L. Engen",
+    "journal": "Psychological Bulletin",
+    "year": "2003",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-084",
+   "source_key": "ww_35_t32_c3201",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Police use of force: An examination of contemporary issues and tactics",
+    "authors": "M. Hoffman",
+    "journal": "Journal of Criminal Justice",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-036",
+   "source_key": "85b2f1c9672e",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "LLM-fabricated paper with plausible 2026 metadata",
+   "ref": {
+    "title": "Towards Mechanistic Interpretability in Reinforcement Learning Systems",
+    "authors": "Hiroshi Tanaka, Lisa Johnson, Ahmed Khan",
+    "journal": "ICLR",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-127",
+   "source_key": "ww_4_t5_c508",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Unicorn and the Lamb: A Study of the Imagery of Purity in Some Middle English and Old French Literature",
+    "authors": "A. Lavers",
+    "journal": "Mediaeval Studies",
+    "year": "1983",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-123",
+   "source_key": "ww_4_t4_c402",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Testing Burrows's Delta",
+    "authors": "D. L. Hoover",
+    "journal": "Literary and Linguistic Computing",
+    "year": "2004",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-067",
+   "source_key": "ww_35_t27_c2702",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The Future of Employment: How Susceptible are Jobs to Computerisation?",
+    "authors": "C. B. Frey; M. A. Osborne",
+    "journal": "Technological Forecasting and Social Change",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-192",
+   "source_key": "ww_4_t19_c1904",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Not just for poor kids: The impact of universal free school breakfast on meal participation and student outcomes",
+    "authors": "J. Leos-Urbel; A. E. Schwartz; M. Weinstein; S. Corcoran",
+    "journal": "Economics of Education Review",
+    "year": "2013",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-220",
+   "source_key": "hallmark_xd_0391",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Adapting flow cytometry for studying immune cell seasonality in wild migratory bats",
+    "authors": "M. Allira; K. Dyer; B. Demory; M. Hightower; B. Olbrys; K. Norman; M. Lang; D. Becker",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.702504",
+    "url": "https://doi.org/10.64898/2026.02.03.702504",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-109",
+   "source_key": "e9ab56260956",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Conditional Enhanced Generation by Conditioning Variational Auto-Encoders",
+    "authors": "Priya Chatterjee; Marco Bianchi; Soo-Yeon Choi",
+    "journal": "ICLR",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-099",
+   "source_key": "bb1f96f75b28",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2030 is in the future",
+   "ref": {
+    "title": "Toward Fast, Flexible, and Robust Low-Light Image Enhancement",
+    "authors": "Long Ma; Tengyu Ma; Risheng Liu; Xin Fan; Zhongxuan Luo",
+    "journal": "CVPR",
+    "year": "2030",
+    "doi": "10.1109/CVPR52688.2022.00555",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-321",
+   "source_key": "ww_4_t40_c4002",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Life cycle analysis of lithium-ion batteries for automotive applications",
+    "authors": "Q. Dai; J. C. Kelly; L. Gaines",
+    "journal": "Batteries",
+    "year": "2019",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-013",
+   "source_key": "e13917573537",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Byzantine-Resilient Non-Convex Stochastic Gradient Descent",
+    "authors": "Zeyuan Allen-Zhu; Faeze Ebrahimianghazani; Jerry Li; Dan Alistarh",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-076",
+   "source_key": "ww_35_t31_c3101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Video games and aggressive thoughts, feelings, and behavior in the laboratory and in life",
+    "authors": "C. A. Anderson; K. E. Dill",
+    "journal": "Journal of Personality and Social Psychology",
+    "year": "2000",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-034",
+   "source_key": "e2498d516df5",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Amir Sokolov and Ina Diallo and Saki Sato",
+   "ref": {
+    "title": "Enforcing Hard Constraints with Soft Barriers: Safe Reinforcement Learning in Unknown Stochastic Environments",
+    "authors": "Amir Sokolov; Ina Diallo; Saki Sato",
+    "journal": "ICML",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-130",
+   "source_key": "hallmark_xd_0144",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Enhanced independent discriminative performance of elevated lipoprotein(a) for cardiovascular outcomes in patients with diabetes: a comparative analysis of optimal cutoff values",
+    "authors": "S Wen; Y He; X Li; Z Xu; D Liu; J Li; L Zhou",
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1795181",
+    "url": "https://doi.org/10.3389/fendo.2026.1795181",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-021",
+   "source_key": "df376c85a6e0",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'ECCV'",
+   "ref": {
+    "title": "Lookahead Diffusion Probabilistic Models for Refining Mean Estimation",
+    "authors": "Guoqiang Zhang; Kenta Niwa; W. Bastiaan Kleijn",
+    "journal": "ECCV",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.00143",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-139",
+   "source_key": "ww_4_t9_c906",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Rural ageing in the United States: Trends and contexts",
+    "authors": "N. Glasgow; D. L. Brown",
+    "journal": "Journal of Rural Studies",
+    "year": "2012",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-125",
+   "source_key": "hallmark_xd_0459",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Conference on Structured Prediction Methods' does not exist",
+   "ref": {
+    "title": "Immunotherapy combined with chemotherapy as first-line treatment for HER2-negative advanced gastric or gastroesophageal junction cancer: systematic review and Bayesian network meta-analysis based on specific PD-L1 expression levels",
+    "authors": "W Yi; K Muhetaer; L Chen; X Ma; Y Wei; L Cao; Y Gao; C Qu; M Hairoula; L Zhang",
+    "journal": "Conference on Structured Prediction Methods",
+    "year": "2026",
+    "doi": "10.1186/s12885-026-16084-1",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-073",
+   "source_key": "ww_35_t29_c2905",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of fans' behavior on the performance of the players in a football game",
+    "authors": "D. L. Wann; E. J. Dolan",
+    "journal": "Journal of Sport and Exercise Psychology",
+    "year": "2010",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-197",
+   "source_key": "hallmark_xd_0059",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper cited with wrong venue 'CVPR' and year shifted to 2025; metadata mixes preprint and publication versions",
+   "ref": {
+    "title": "Successful hemodialysis treatment of suspected acorn toxicosis in a Bedlington terrier",
+    "authors": "S Jung; W Ahn; T Lee; A Nam",
+    "journal": "CVPR",
+    "year": "2025",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-156",
+   "source_key": "ww_4_t11_c1103",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "An analysis of the labor market for Uber’s driver-partners in the United States",
+    "authors": "J. V. Hall; A. B. Krueger",
+    "journal": "ILR Review",
+    "year": "2018",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-029",
+   "source_key": "fb9452bc6071",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "RUMs from Head-to-Head Contests",
+    "authors": "Matteo Almanza; Flavio Chierichetti; Ravi Kumar; Alessandro Panconesi; Andrew Tomkins",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-106",
+   "source_key": "deed0abd99ff",
+   "label": "problem",
+   "stratum": "fabricated_doi",
+   "explanation": "DOI fabricated: 10.82004/593a22sis3 does not resolve",
+   "ref": {
+    "title": "Learning MLPs on Graphs: A Unified View of Effectiveness, Robustness, and Efficiency",
+    "authors": "Yijun Tian; Chuxu Zhang; Zhichun Guo; Xiangliang Zhang; Nitesh V. Chawla",
+    "journal": "ICLR",
+    "year": "2023",
+    "doi": "10.82004/593a22sis3",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-304",
+   "source_key": "ww_4_t37_c3709",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The ethics of reviving long extinct species",
+    "authors": "R. Sandler",
+    "journal": "Conservation Biology",
+    "year": "2014",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-177",
+   "source_key": "hallmark_xd_0120",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Project Silica: Towards Sustainable Cloud Archival Storage in Glass",
+    "authors": "Patrick Anderson; Erika Blancada Aranas; Youssef Assaf; Raphael Behrendt; Richard Black; Marco Caballero; Pashmina Cameron; Burcu Canakci; Thales De Carvalho; Andromachi Chatzieleftheriou; Rebekah Storan Clarke; James Clegg; Daniel Cletheroe; Bridgette Cooper; Tim Deegan; Austin Donnelly; Rokas Drevinskas; Alexander L. Gaunt; Christos Gkantsidis; Ariel Gomez Diaz; István Haller; Freddie Hong; Teodora Ilieva; Shashidhar Joshi; Russell Joyce; Mint Kunkel; David Lara; Sergey Legtchenko; Fanglin Linda Liu; Bruno Magalhães; Alana Marzoev; Marvin McNett; Jayashree Mohan; Michael Myrah; Truong Nguyen; Sebastian Nowozin; Aaron Ogus; Hiske Overweg; Antony I. T. Rowstron; Maneesh Sah; Masaaki Sakakura; Peter Scholtz; Nina Schreiner; Omer Sella; Adam Smith; Ioan A. Stefanovici; David Sweeney; Benn Thomsen; Govert Verkes; Phil Wainman; Jonathan Westcott; Luke Weston; Charles Whittaker; Pablo Wilke Berenguer; Hugh Williams; Thomas Winkler; Stefan Winzeck",
+    "journal": "SOSP",
+    "year": "2023",
+    "doi": "10.1145/3600006.3613208",
+    "url": "https://dblp.org/rec/conf/sosp/0001AABBCCCCCCC23",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-033",
+   "source_key": "e4ab84d0a880",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Sample and Communication-Efficient Decentralized Actor-Critic Algorithms with Finite-Time Analysis",
+    "authors": "Ziyi Chen; Yi Zhou; Rong-Rong Chen; Shaofeng Zou",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-003",
+   "source_key": "ww_35_t4_c404",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Quantifying the Characteristics of Gothic Literature",
+    "authors": "F. Moretti; J. Streeck",
+    "journal": "Digital Humanities Quarterly",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-276",
+   "source_key": "ww_4_t34_c3408",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The relationship of dental and oral health to general health",
+    "authors": "S. T. Reisine; P. Miller",
+    "journal": "Health Services Research",
+    "year": "1985",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-212",
+   "source_key": "ww_4_t23_c2305",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The female leadership advantage: An evaluation of the evidence",
+    "authors": "A. H. Eagly; L. L. Carli",
+    "journal": "The Leadership Quarterly",
+    "year": "2003",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-087",
+   "source_key": "db5de72856b0",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "When All We Need is a Piece of the Pie: A Generic Framework for Optimizing Two-way Partial AUC",
+    "authors": "Zhiyong Yang; Qianqian Xu; Shilong Bao; Yuan He; Xiaochun Cao; Qingming Huang",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-010",
+   "source_key": "fd8711ccdcbb",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper cited with wrong venue 'NeurIPS' and year shifted to 2023; metadata mixes preprint and publication versions",
+   "ref": {
+    "title": "Verification of Neural-Network Control Systems by Integrating Taylor Models and Zonotopes",
+    "authors": "Christian Schilling; Marcelo Forets; Sebastián Guadalupe",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V36I7.20790",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-137",
+   "source_key": "ww_4_t9_c901",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Migration and the search for a better way of life: A critical exploration of lifestyle migration",
+    "authors": "M. Benson; K. O'Reilly",
+    "journal": "The Sociological Review",
+    "year": "2009",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-218",
+   "source_key": "ww_4_t24_c2403",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Female Entrepreneurship and Economic Development: An International Perspective",
+    "authors": "C. G. Brush; S. Y. Cooper",
+    "journal": "Entrepreneurship & Regional Development",
+    "year": "2012",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-097",
+   "source_key": "ww_35_t37_c3703",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "De-extinction, species revival and the conservation of biodiversity",
+    "authors": "P. Houde; S. F. McCracken; P. J. Seddon",
+    "journal": "Trends in Ecology & Evolution",
+    "year": "2003",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-207",
+   "source_key": "ww_4_t22_c2201",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "The characteristics of gap year students and their tertiary academic outcomes",
+    "authors": "E. R. Birch; P. W. Miller",
+    "journal": "Economics of Education Review",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-306",
+   "source_key": "ww_4_t37_c3711",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Mammoth 2.0: will genome editing resurrect extinct species?",
+    "authors": "B. Shapiro",
+    "journal": "Genome Biology",
+    "year": "2015",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-160",
+   "source_key": "hallmark_xd_0327",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "CHI2023 Course on How to Peer Review for CHI (and Beyond)",
+    "authors": "Max L. Wilson",
+    "journal": "CHI Extended Abstracts",
+    "year": "2023",
+    "doi": "10.1145/3544549.3574183",
+    "url": "https://dblp.org/rec/conf/chi/000123",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-173",
+   "source_key": "hallmark_xd_0015",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "RdRpCATCH: A unified resource for RNA virus discovery using viral RNA-dependent RNA polymerase profile Hidden Markov models",
+    "authors": "D. Karapliafis; U. Neri; I. Olendraite; J. Charon; S. Sakaguchi; X. Hou; D. de Ridder; M. P. Zwart; A. Kupczok",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.05.703936",
+    "url": "https://doi.org/10.64898/2026.02.05.703936",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-176",
+   "source_key": "ww_4_t17_c1704",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Impact of an online virtual laboratory on student academic performance and engagement in undergraduate introductory anatomy and physiology courses",
+    "authors": "L. A. Jones; V. Wall; B. F. Quinn; N. Woodard",
+    "journal": "Journal of College Science Teaching",
+    "year": "2018",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-134",
+   "source_key": "ww_4_t7_c706",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "From Music Publishing to MP3: Music and Industry in the Twentieth Century",
+    "authors": "R. Garofalo",
+    "journal": "American Music",
+    "year": "1999",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-024",
+   "source_key": "ww_35_t13_c1303",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The environmental and social impacts of critical minerals: A review",
+    "authors": "Y. Boucher; A. Simms",
+    "journal": "Journal of Cleaner Production",
+    "year": "2020",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-171",
+   "source_key": "hallmark_xd_0257",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 6 authors reduced to 2",
+   "ref": {
+    "title": "Beyond Discrete Selection: Continuous Embedding Space Optimization for Generative Feature Selection",
+    "authors": "Meng Xiao; Yanjie Fu",
+    "journal": "ICDM",
+    "year": "2023",
+    "doi": "10.1109/ICDM58522.2023.00078",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-168",
+   "source_key": "hallmark_xd_0292",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Machine learning screening of risk factors for diabetic microvascular complications and construction of a gradient boosting decision tree predictive model",
+    "authors": "M Xiao; Y Fu; Y Li; Q Liu; X Qiao; H Zhang; X Zhu; J Wang",
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1784699",
+    "url": "https://doi.org/10.3389/fendo.2026.1784699",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-074",
+   "source_key": "dec958334277",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "StatEcoNet: Statistical Ecology Neural Networks for Species Distribution Modeling",
+    "authors": "Eugene Seo; Rebecca A. Hutchinson; Xiao Fu; Chelsea Li; Tyler A. Hallman; John Kilbride; W. Douglas Robinson",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I1.16129",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-316",
+   "source_key": "ww_4_t39_c3907",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Global monthly water scarcity: blue water footprints versus blue water availability",
+    "authors": "A. Y. Hoekstra; M. M. Mekonnen; A. K. Chapagain; R. E. Mathews; B. D. Richter",
+    "journal": "PLoS One",
+    "year": "2012",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-040",
+   "source_key": "ww_35_t17_c1706",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of online demonstrations on student engagement in undergraduate biology courses",
+    "authors": "Q. Wang; W. Chen; Y. Liang",
+    "journal": "Journal of Technology and Science Education",
+    "year": "2020",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-149",
+   "source_key": "hallmark_xd_0386",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Seizure recruitment properties are dependent upon dynamotype: A modeling study",
+    "authors": "D. M. Karosas; M. Saggio; W. C. Stacey",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703690",
+    "url": "https://doi.org/10.64898/2026.02.04.703690",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-030",
+   "source_key": "ww_35_t16_c1601",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Self-efficacy: toward a unifying theory of behavioral change",
+    "authors": "A. Bandura",
+    "journal": "Psychological Review",
+    "year": "1977",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-183",
+   "source_key": "hallmark_xd_0010",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'EMNLP'",
+   "ref": {
+    "title": "Reducing Energy Bloat in Large Model Training",
+    "authors": "Jae-Won Chung; Yile Gu; Insu Jang; Luoxi Meng; Nikhil Bansal; Mosharaf Chowdhury",
+    "journal": "EMNLP",
+    "year": "2024",
+    "doi": "10.1145/3694715.3695970",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-004",
+   "source_key": "ww_35_t4_c405",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Quantifying the Evolution of the English Novel",
+    "authors": "F. Jannidis; T. Knoop",
+    "journal": "Digital Humanities Quarterly",
+    "year": "2018",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-178",
+   "source_key": "hallmark_xd_0427",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Putting Rigid Bodies to Rest",
+    "authors": "Hossein Baktash; Nicholas Sharp; Qingnan Zhou; Alec Jacobson; Keenan Crane",
+    "journal": "ACM Trans. Graph.",
+    "year": "2025",
+    "doi": "10.1145/3731203",
+    "url": "https://dblp.org/rec/journals/tog/BaktashSZJC25",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-253",
+   "source_key": "ww_4_t31_c3105",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Evidence for publication bias in video game violence effects literature: A meta-analytic review",
+    "authors": "C. J. Ferguson",
+    "journal": "Aggression and Violent Behavior",
+    "year": "2007",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-151",
+   "source_key": "hallmark_xd_0340",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Federated Averaging in Out-of-Distribution Detection: Applications to Large Language Models",
+    "authors": "Kaito Ricci; Sota Goh; Sungwon Choi; Rafael Inoue; Sara Sucholutsky",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-075",
+   "source_key": "0e9d5f62fd31",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Laura Martinez and Hassan Ahmed and Rina Taniguchi",
+   "ref": {
+    "title": "Agentic Test-Time Scaling for WebAgents",
+    "authors": "Laura Martinez; Hassan Ahmed; Rina Taniguchi",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2602.12276",
+    "type": "article"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-047",
+   "source_key": "e484413c3320",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Learning Fine-Grained Segmentation of 3D Shapes Without Part Labels",
+    "authors": "Xiaogang Wang; Xun Sun; Xinyu Cao; Kai Xu; Bin Zhou",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01014",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-159",
+   "source_key": "ww_4_t12_c1207",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Income Creation or Income Shifting? Behavioral Responses to the Tax Reform Act of 1986",
+    "authors": "J. Slemrod",
+    "journal": "American Economic Review",
+    "year": "1995",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-080",
+   "source_key": "b1f4377941de",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'NeurIPS' (original was different)",
+   "ref": {
+    "title": "DEPTS: Deep Expansion Learning for Periodic Time Series Forecasting",
+    "authors": "Wei Fan; Shun Zheng; Xiaohan Yi; Wei Cao; Yanjie Fu; Jiang Bian; Tie-Yan Liu",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-161",
+   "source_key": "ww_4_t13_c1304",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The global critical mineral challenge: Geopolitics, risks and mitigation",
+    "authors": "S. Ghosh",
+    "journal": "Resources Policy",
+    "year": "2021",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-182",
+   "source_key": "ww_4_t18_c1802",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Explaining charter school effectiveness",
+    "authors": "J. D. Angrist; P. A. Pathak; C. R. Walters",
+    "journal": "American Economic Journal: Applied Economics",
+    "year": "2013",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-175",
+   "source_key": "hallmark_xd_0228",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "An Extensible Orchestration and Protection Framework for Confidential Cloud Computing",
+    "authors": "Adil Ahmad; Alex Schultz; Byoungyoung Lee; Pedro Fonseca",
+    "journal": "OSDI",
+    "year": "2023",
+    "url": "https://dblp.org/rec/conf/osdi/AhmadSL023",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-222",
+   "source_key": "ww_4_t25_c2507",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "The Golden Thread at the Heart of Tort Law: Protection from the Risk of Harm",
+    "authors": "J. Stapleton",
+    "journal": "Oxford Journal of Legal Studies",
+    "year": "1998",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-227",
+   "source_key": "hallmark_xd_0176",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Adversarial Style Augmentation via Large Language Model for Robust Fake News Detection",
+    "authors": "Sungwon Park; Sungwon Han; Xing Xie; Jae-Gil Lee; Meeyoung Cha",
+    "journal": "WWW",
+    "year": "2025",
+    "doi": "10.1145/3696410.3714569",
+    "url": "https://dblp.org/rec/conf/www/000100LC25",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-090",
+   "source_key": "d0e8f6c5bb51",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Co-author name altered: listed as 'Kumar Avinava Dubey' where the real byline reads 'Avinava Dubey'.",
+   "ref": {
+    "title": "Big Bird: Transformers for Longer Sequences",
+    "authors": "Manzil Zaheer; Guru Guruganesh; Kumar Avinava Dubey; Joshua Ainslie; Chris Alberti; Santiago Ontanon; Philip Pham; Anirudh Ravula; Qifan Wang; Li Yang; Amr Ahmed",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "doi": "10.48550/arXiv.2007.14062",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-111",
+   "source_key": "d270aabcd6d0",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Time-aware tensor decomposition for sparse tensors.",
+    "authors": "Dawon Ahn; Jun-Gi Jang; U Kang",
+    "journal": "Mach. Learn.",
+    "year": "2022",
+    "doi": "10.1007/S10994-021-06059-7",
+    "url": "https://doi.org/10.1007/s10994-021-06059-7",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-210",
+   "source_key": "ww_4_t22_c2205",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real work cited with substantive error(s): incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Delaying the academy: A gap year education",
+    "authors": "J. O'Shea",
+    "journal": "Studies in Higher Education",
+    "year": "2014",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-157",
+   "source_key": "hallmark_xd_0432",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'AISTATS' (original was different)",
+   "ref": {
+    "title": "A Population Coupling Model Identifies Reduced Propagation from V1 to Higher Visual Areas During Locomotion",
+    "authors": "Q. Xin; K. N. Urban; J. H. Siegle; R. E. Kass",
+    "journal": "AISTATS",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703681",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-017",
+   "source_key": "bdc63c177d15",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Black-Box Batch Active Learning for Regression.",
+    "authors": "Andreas Kirsch",
+    "journal": "Trans. Mach. Learn. Res.",
+    "year": "2023",
+    "url": "https://openreview.net/forum?id=fvEvDlKko6",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-334",
+   "source_key": "ww_4_t41_c4108",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Assessing the vulnerability to climate change in coastal Bangladesh: Development and application of an analytical framework",
+    "authors": "R. Kumari; A. Choudhary; A. P. Dimri",
+    "journal": "Science of the Total Environment",
+    "year": "2018",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-224",
+   "source_key": "ww_4_t26_c2601",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The labor of surveillance and bureaucratized killing: New subjectivities of military drone operators",
+    "authors": "P. Asaro",
+    "journal": "Social Semiotics",
+    "year": "2013",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-261",
+   "source_key": "ww_4_t32_c3204",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Does de-escalation training work? A systematic review and call for evidence in police use-of-force reform",
+    "authors": "R. S. Engel; H. D. McManus; T. D. Herold",
+    "journal": "Criminology & Public Policy",
+    "year": "2020",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-237",
+   "source_key": "ww_4_t29_c2905",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Game location effects in professional soccer: A case for emphasis on psychological factors",
+    "authors": "M. V. Jones; S. R. Bray; S. Olivier",
+    "journal": "Journal of Sports Sciences",
+    "year": "2005",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-286",
+   "source_key": "ww_4_t35_c3507",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Electronic cigarettes: review of use, content, safety, effects on smokers and potential for harm and benefit",
+    "authors": "P. Hajek; J. F. Etter; N. Benowitz; T. Eissenberg; H. McRobbie",
+    "journal": "Addiction",
+    "year": "2014",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-268",
+   "source_key": "ww_4_t33_c3301",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Why Split the Difference? Determining the Impact of Successful and Failed Assassination Attempts on Targeted Leaders",
+    "authors": "V. Asal; M. A. Brown; A. L. Dalton",
+    "journal": "Foreign Policy Analysis",
+    "year": "2012",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-115",
+   "source_key": "cb3c903e17db",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 7 authors reduced to 3",
+   "ref": {
+    "title": "Diffusion Alignment Beyond KL: Variance Minimisation as Effective Policy Optimiser",
+    "authors": "Zijing Ou; Junyi Zhu; Yingzhen Li",
+    "year": "2021",
+    "doi": "10.48550/arXiv.2602.12229",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-223",
+   "source_key": "hallmark_xd_0311",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "eBPF Misbehavior Detection: Fuzzing with a Specification-Based Oracle",
+    "authors": "Tao Lyu; Kumar Kartikeya Dwivedi; Thomas Bourgeat; Mathias Payer; Meng Xu; Sanidhya Kashyap",
+    "journal": "SOSP",
+    "year": "2025",
+    "doi": "10.1145/3731569.3764797",
+    "url": "https://dblp.org/rec/conf/sosp/0004DBP0K25",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-289",
+   "source_key": "ww_4_t36_c3601",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Sleep disorders, work productivity, and healthcare resource utilization: A comparative analysis",
+    "authors": "M. Alattar; J. J. Harrington; C. M. Mitchell; P. Sloane",
+    "journal": "Journal of Occupational and Environmental Medicine",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-148",
+   "source_key": "hallmark_xd_0035",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'NeurIPS'",
+   "ref": {
+    "title": "Postoperative antibiotics do not reduce surgical site infections after clean thyroid and breast surgery: A randomised controlled trial from a resource-constrained setting",
+    "authors": "MM Imran; J Chavda; S Shekhar; SK Yadav; P Agarwal; D Sharma",
+    "journal": "NeurIPS",
+    "year": "2026",
+    "doi": "10.1177/00494755261448966",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-179",
+   "source_key": "hallmark_xd_0315",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Unravelling genome-wide mosaic microsatellite mutations at single-cell resolution",
+    "authors": "C. Wang; W. Fan; W. Wang; Y. Xia; J. Lu; X. Ma; J. Yu; Y. Zheng; Y. Luo; W. Li; Q. Yang; M. Lin; H. Liu; Y. Lan; C. Li; X. Liu; D. HE; S. Cai; X. Yu; D. Zhou; M. Kellis; X. Xiong; Q. Xie; Y. Dou",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703915",
+    "url": "https://doi.org/10.64898/2026.02.04.703915",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-166",
+   "source_key": "ww_4_t14_c1407",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Brexit: The Economics of International Disintegration",
+    "authors": "T. Sampson",
+    "journal": "Journal of Economic Perspectives",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-053",
+   "source_key": "ww_35_t21_c2105",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Overcoming the bias in student evaluations of instructors: A review of effective strategies",
+    "authors": "M. Taylor",
+    "journal": "Journal of Teaching and Learning",
+    "year": "2021",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-338",
+   "source_key": "ww_4_t42_c4201",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Overview of Nuclear Power Reactor Types",
+    "authors": "Y. Kim; Y. Kim",
+    "journal": "Nuclear Engineering and Technology",
+    "year": "2016",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-054",
+   "source_key": "ww_35_t22_c2201",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Taking time for development in adolescence",
+    "authors": "J. S. Eccles; B. L. Barber",
+    "journal": "Annual Review of Psychology",
+    "year": "1999",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-244",
+   "source_key": "ww_4_t30_c3002",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The accessibility of firearms and risk for suicide and homicide victimization among household members: A systematic review and meta-analysis",
+    "authors": "A. Anglemyer; T. Horvath; G. Rutherford",
+    "journal": "Annals of Internal Medicine",
+    "year": "2014",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-255",
+   "source_key": "ww_4_t31_c3107",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The effects of prosocial video games on prosocial behaviors: International evidence from correlational, longitudinal, and experimental studies",
+    "authors": "D. A. Gentile; C. A. Anderson; S. Yukawa; N. Ihori; M. Saleem; L. K. Ming; A. Sakamoto; others",
+    "journal": "Personality and Social Psychology Bulletin",
+    "year": "2009",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-106",
+   "source_key": "ww_35_t39_c3901",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Reducing Greenhouse Gas Emissions from US Agriculture: Practical Strategies and Economic Costs",
+    "authors": "D.G. Baer",
+    "journal": "Environmental Science & Technology 45(7): 2596-2602",
+    "year": "2011",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-002",
+   "source_key": "d7acea30cac0",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Temporal Graph Networks for Dynamic Interaction Modeling' is fabricated; authors are real",
+   "ref": {
+    "title": "Temporal Graph Networks for Dynamic Interaction Modeling",
+    "authors": "Wenxiao Wang; Alexander Levine; Soheil Feizi",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-108",
+   "source_key": "eb20b67e3f3c",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Multimodal Propaganda Processing",
+    "authors": "Vincent Ng; Shengjie Li",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I13.26792",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-062",
+   "source_key": "f04dd8b0af7b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Stability Based Generalization Bounds for Exponential Family Langevin Dynamics",
+    "authors": "Arindam Banerjee; Tiancong Chen; Xinyan Li; Yingxue Zhou",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-209",
+   "source_key": "hallmark_xd_0364",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Data Acquisition for Improving Model Confidence",
+    "authors": "Yifan Li; Xiaohui Yu; Nick Koudas",
+    "journal": "Proc. ACM Manag. Data",
+    "year": "2024",
+    "doi": "10.1145/3654934",
+    "url": "https://dblp.org/rec/journals/pacmmod/00060K24",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-174",
+   "source_key": "hallmark_xd_0293",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 5 authors reduced to 2",
+   "ref": {
+    "title": "Comparative effectiveness of non-pharmacological interventions for social anxiety disorder in adults: a systematic review and meta-analysis",
+    "authors": "Y Xiong; H Luo",
+    "journal": "Frontiers in psychology",
+    "year": "2026",
+    "doi": "10.3389/fpsyg.2026.1787151",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-124",
+   "source_key": "hallmark_xd_0333",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Early Fire Detection Based on Local Morphological Knowledge Enhanced",
+    "authors": "Thomas Anderson; Sophia Kumar; Daniel Park",
+    "journal": "ICDM",
+    "year": "2024",
+    "doi": "10.1109/ICDM59182.2024.00056",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-061",
+   "source_key": "ww_35_t25_c2505",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Atiyah's The Damages Lottery: A Critical Assessment",
+    "authors": "R.S. Summers",
+    "journal": "Cambridge Law Journal",
+    "year": "1994",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-056",
+   "source_key": "a132a5fe8cac",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Workshop on Neural Differential Equations' does not exist",
+   "ref": {
+    "title": "Intrinsic-Energy Joint Embedding Predictive Architectures Induce Quasimetric Spaces",
+    "authors": "Anthony Kobanda; Waris Radji",
+    "journal": "Workshop on Neural Differential Equations",
+    "year": "2022",
+    "doi": "10.48550/arXiv.2602.12245",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-032",
+   "source_key": "caa5cf453f05",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Batch Multivalid Conformal Prediction",
+    "authors": "Christopher Jung; Georgy Noarov; Ramya Ramalingam; Aaron Roth",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-209",
+   "source_key": "ww_4_t22_c2204",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Gap year experiences among Australian high school students: Benefits, risks, and future policy implications",
+    "authors": "A. J. Martin",
+    "journal": "Australian Educational Researcher",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-012",
+   "source_key": "a5ce9b3b8868",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Overcoming Catastrophic Forgetting in Graph Neural Networks with Experience Replay",
+    "authors": "Fan Zhou; Chengtai Cao",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I5.16602",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-217",
+   "source_key": "hallmark_xd_0237",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper cited with wrong venue 'ICLR' and year shifted to 2027; metadata mixes preprint and publication versions",
+   "ref": {
+    "title": "Five-Year Unified Risk Prediction Model for Gastric and Esophageal Cancer Based on Nationwide Health Check-Up Data in Japan: J-GESS Score",
+    "authors": "K Watanabe; S Fukuda; D Kubota; N Yamamichi; Y Takahashi; Y Watanabe; K Adachi; N Ishimura; T Koike; H Sugawara; K Asanuma; Y Abe; T Kon; E Ihara; K Haraguchi; Y Otsuka; R Yoshimura; Y Iwaya; T Okamura; N Manabe; A Horiuchi; M Matsumoto; K Onochi; S Takahashi; T Yoshida; Y Shimodaira; K Iijima",
+    "journal": "ICLR",
+    "year": "2027",
+    "doi": "10.1111/jgh.70409",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-079",
+   "source_key": "a337fdfac36c",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Towards Rigorous Interpretations: a Formalisation of Feature Attribution",
+    "authors": "Darius Afchar; Vincent Guigue; Romain Hennequin",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-144",
+   "source_key": "hallmark_xd_0230",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Adaptive Phase-Field-FLIP for Very Large Scale Two-Phase Fluid Simulation",
+    "authors": "Bernhard Braun; Jan Bender; Nils Thuerey",
+    "journal": "ACM Trans. Graph.",
+    "year": "2025",
+    "doi": "10.1145/3730854",
+    "url": "https://dblp.org/rec/journals/tog/BraunBT25",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-042",
+   "source_key": "ww_35_t18_c1804",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Charter school performance in Ohio",
+    "authors": "G. Miron; J. L. Urschel",
+    "journal": "Journal of School Choice",
+    "year": "2011",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-139",
+   "source_key": "hallmark_xd_0142",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Internet-delivered cognitive behavioral therapy and FODMAP diet for adults with irritable bowel syndrome: A four-arm randomized controlled trial",
+    "authors": "C Thuen; RMF Kenter; J Assmus; EK Steinsvik; LAS Vikøren; GA Lied; B Berentsen",
+    "journal": "Internet interventions",
+    "year": "2026",
+    "doi": "10.1016/j.invent.2026.100949",
+    "url": "https://doi.org/10.1016/j.invent.2026.100949",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-133",
+   "source_key": "ww_4_t6_c608",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Is there science beyond English? Initiatives to increase the quality and visibility of non-English publications might help to break down language barriers in scientific communication",
+    "authors": "R. Meneghini; A. L. Packer",
+    "journal": "EMBO Reports",
+    "year": "2007",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-210",
+   "source_key": "hallmark_xd_0166",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Multi-intent-aware Session-based Recommendation",
+    "authors": "Minjin Choi; Hye-young Kim; Hyunsouk Cho; Jongwuk Lee",
+    "journal": "SIGIR",
+    "year": "2024",
+    "doi": "10.1145/3626772.3657928",
+    "url": "https://dblp.org/rec/conf/sigir/0001KCL24",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-015",
+   "source_key": "e3cdefdb2dd4",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Dataset Diffusion: Diffusion-based Synthetic Data Generation for Pixel-Level Semantic Segmentation",
+    "authors": "Quang Nguyen; Truong Vu; Anh Tran; Khoi Nguyen",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-188",
+   "source_key": "ww_4_t18_c1811",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Charter school policy, implementation, and diffusion across the United States",
+    "authors": "L. A. Renzulli; V. J. Roscigno",
+    "journal": "Sociology of Education",
+    "year": "2005",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-154",
+   "source_key": "hallmark_xd_0399",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Mid-term Outcomes of Four-Fenestrated Endovascular Aneurysm Repair Without Stenting of Celiac Artery (The UNCAP Study): Insights From a Multicentric European Experience' (original: 'Mid-term Outcomes of Four-Fenestrated Endovascular Aneurysm Repair Without Stenting of the Celiac Artery (The UNCAP Study): Insights From a Multicentric European Experience')",
+   "ref": {
+    "title": "Mid-term Outcomes of Four-Fenestrated Endovascular Aneurysm Repair Without Stenting of Celiac Artery (The UNCAP Study): Insights From a Multicentric European Experience",
+    "authors": "de Marino P Marques; M D'Oria; A Katsargyris; S Zacà; Jiries M Abu; N Hasemaki; D Angiletta; S Lepidi; EL Verhoeven",
+    "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
+    "year": "2026",
+    "doi": "10.1177/15266028261441232",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-170",
+   "source_key": "hallmark_xd_0087",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2036 is in the future",
+   "ref": {
+    "title": "Putting Rigid Bodies to Rest",
+    "authors": "Hossein Baktash; Nicholas Sharp; Qingnan Zhou; Alec Jacobson; Keenan Crane",
+    "journal": "ACM Trans. Graph.",
+    "year": "2036",
+    "doi": "10.1145/3731203",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-104",
+   "source_key": "b3699cb42c69",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from '00022021verifiability', title from '00032023unisim:'",
+   "ref": {
+    "title": "UniSim: A Neural Closed-Loop Sensor Simulator",
+    "authors": "Wen Shen; Zhihua Wei; Shikun Huang; Binbin Zhang; Panyue Chen; Ping Zhao; Quanshi Zhang",
+    "journal": "ICML",
+    "year": "2022",
+    "doi": "10.1109/CVPR52729.2023.00140",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-143",
+   "source_key": "hallmark_xd_0051",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'PTMOverlay: A Proteomic Tool to Visualize Post-Translational Modifications Over Evolution' (original: 'PTMOverlay: A Proteomic Tool to Visualize Post-Translational Modifications Across Evolution')",
+   "ref": {
+    "title": "PTMOverlay: A Proteomic Tool to Visualize Post-Translational Modifications Over Evolution",
+    "authors": "C. Krieger; Z. Everton; Y. You; B. Lewis; T. Bank; M. C. Burnet; S. Williams; H. Walukiewicz; C. Rao; A. Wolfe; S. H. Payne; E. S. Nakayasu",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.703592",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-011",
+   "source_key": "ww_35_t9_c904",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The role of social networks in the migration patterns of retirees",
+    "authors": "B. Brown",
+    "journal": "Demography",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-020",
+   "source_key": "d4f02d8deaaa",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Kareem Petrov and Safiatou Traore and Hiro Takahashi",
+   "ref": {
+    "title": "The Skellam Mechanism for Differentially Private Federated Learning",
+    "authors": "Kareem Petrov; Safiatou Traore; Hiro Takahashi",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-098",
+   "source_key": "f0737d2b1844",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Non-reversible Parallel Tempering for Deep Posterior Approximation",
+    "authors": "Wei Deng; Qian Zhang; Qi Feng; Faming Liang; Guang Lin",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I6.25893",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-186",
+   "source_key": "hallmark_xd_0126",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Improved Shielded by the dead: how killed bacteria shape the dynamics and evolution of innate immunity",
+    "authors": "Olga Sokolova; James Wright; Mei Lin",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.05.704043",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-063",
+   "source_key": "f572cf95732d",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Monocular Reconstruction of Neural Face Reflectance Fields",
+    "authors": "Mallikarjun B. R.; Ayush Tewari; Tae-Hyun Oh; Tim Weyrich; Bernd Bickel; Hans-Peter Seidel; Hanspeter Pfister; Wojciech Matusik; Mohamed Elgharib; Christian Theobalt",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.00476",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "confirm-238",
+   "source_key": "hallmark_xd_0369",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Jasmin Novotny and Saliou Ndiaye and Rina Taniguchi",
+   "ref": {
+    "title": "Five-Year Unified Risk Prediction Model for Gastric and Esophageal Cancer Based on Nationwide Health Check-Up Data in Japan: J-GESS Score",
+    "authors": "Jasmin Novotny; Saliou Ndiaye; Rina Taniguchi",
+    "journal": "Journal of gastroenterology and hepatology",
+    "year": "2026",
+    "doi": "10.1111/jgh.70409",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-119",
+   "source_key": "ww_35_t42_c4205",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "A Study of the Technical and Regulatory Challenges Facing the Deployment of Molten Salt Reactors",
+    "authors": "J. Park; S. Lee",
+    "journal": "Energy Policy",
+    "year": "2022",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-070",
+   "source_key": "ww_35_t29_c2902",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of fans' behavior on the outcome of a football game: A regression analysis",
+    "authors": "J. Lee; J. Park",
+    "journal": "Journal of Sports Economics",
+    "year": "2019",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-050",
+   "source_key": "ww_35_t21_c2102",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of course difficulty and student motivation on student evaluations of instructors",
+    "authors": "H. Chang; Y. Lee",
+    "journal": "Journal of Educational Research",
+    "year": "2019",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-089",
+   "source_key": "aa4f869fcde2",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Fabricated paper: no publication with this title exists; the arXiv ID (2002.04074) belongs to an unrelated photonics paper.",
+   "ref": {
+    "title": "Real-world Counterfactuals for Machine Learning",
+    "authors": "Ioana Bica; Daniel Jarrett; Mihaela van der Schaar",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "doi": "10.48550/arXiv.2002.04074",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-023",
+   "source_key": "ww_35_t13_c1302",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The economic importance of critical minerals: Evidence from the US economy",
+    "authors": "G. A. Blengini; J. Barrat; Y. Boucher; A. Simms",
+    "journal": "Resources Policy",
+    "year": "2018",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-214",
+   "source_key": "hallmark_xd_0128",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Topography of distance-modulated multisensory object location encoding in mouse area RL",
+    "authors": "Y. Zhang; U. Lewin; A. La Chioma; T. Bonhoeffer; M. Huebener",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.701688",
+    "url": "https://doi.org/10.64898/2026.02.04.701688",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-228",
+   "source_key": "hallmark_xd_0475",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from 'Yao2026circadian-modulated', title from 'Migda2026magnetic'",
+   "ref": {
+    "title": "Magnetic resonance imaging volumetry in atypical parkinsonism: current evidence and neuroradiological perspectives",
+    "authors": "C. Yao; J. Jiang; C. Gu; J. Shuai; D. Yang",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.3389/fnagi.2026.1816084",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-167",
+   "source_key": "hallmark_xd_0121",
+   "label": "problem",
+   "stratum": "fabricated_doi",
+   "explanation": "DOI fabricated: 10.99995/2022.07909 does not resolve",
+   "ref": {
+    "title": "Learning a Continuous Progression Trajectory of Amyloid in Alzheimer's disease",
+    "authors": "M. Tong; F. Mehfooz; S. Zhang; Y. Wang; S. Fang; A. J. Saykin; X. Wang; J. Yan; Alzheimer's Disease Neuroimaging Initiative",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.99995/2022.07909",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "confirm-226",
+   "source_key": "hallmark_xd_0398",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Clinical and electrical outcomes of conduction system pacing versus right ventricular pacing in atrioventricular block: a systematic review and meta-analysis",
+    "authors": "F Ahmed; A Zulfiqar; R Ali; HAA Raja; O Ayatullah; O Kamel; A Ahmed; HB Tahir; F Haider; MF Akram; MA Malik; R Ali; S Altaf; HH Shah; M Shafqat; D Aziz; F Alenezi; ES Zacks",
+    "journal": "BMC cardiovascular disorders",
+    "year": "2026",
+    "doi": "10.1186/s12872-026-05930-6",
+    "url": "https://doi.org/10.1186/s12872-026-05930-6",
+    "type": "article"
+   },
+   "part": "test_crossdomain",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-117",
+   "source_key": "ww_35_t42_c4203",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "An Analysis of the Economic Feasibility of Molten Salt Reactors",
+    "authors": "J. Johnson",
+    "journal": "Energy Policy",
+    "year": "2022",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-077",
+   "source_key": "b9d2d572bc5f",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Multi-Agent Reinforcement Learning in Cooperative Settings' is fabricated; authors are real",
+   "ref": {
+    "title": "Multi-Agent Reinforcement Learning in Cooperative Settings",
+    "authors": "Zhen Qin; Le Yan; Honglei Zhuang; Yi Tay; Rama Kumar Pasumarthi; Xuanhui Wang; Michael Bendersky; Marc Najork",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-160",
+   "source_key": "ww_4_t13_c1301",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Mineral supply for sustainable development requires resource governance",
+    "authors": "S. H. Ali; D. Giurco; N. Arndt; E. Nickless; G. Brown; A. Demetriades; I. Lambert; others",
+    "journal": "Nature",
+    "year": "2017",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-088",
+   "source_key": "cb518c15992d",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'NeurIPS' (original was different)",
+   "ref": {
+    "title": "SCoRe: Pre-Training for Context Representation in Conversational Semantic Parsing",
+    "authors": "Tao Yu; Rui Zhang; Alex Polozov; Christopher Meek; Ahmed Hassan Awadallah",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  },
+  {
+   "id": "walters_wilder-180",
+   "source_key": "ww_4_t17_c1710",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Blended learning and sense of community: A comparative analysis with traditional and fully online graduate courses",
+    "authors": "A. P. Rovai; H. M. Jordan",
+    "journal": "The International Review of Research in Open and Distributed Learning",
+    "year": "2004",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "walters_wilder-241",
+   "source_key": "ww_4_t29_c2910",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Crowd noise as a cue in referee decisions contributes to the home advantage",
+    "authors": "C. Unkelbach; D. Memmert",
+    "journal": "Journal of Sport & Exercise Psychology",
+    "year": "2010",
+    "type": "article"
+   },
+   "set": "A"
+  },
+  {
+   "id": "confirm-120",
+   "source_key": "af1c96c64853",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper cited with wrong venue 'IJCAI' and year shifted to 2022; metadata mixes preprint and publication versions",
+   "ref": {
+    "title": "GREAD: Graph Neural Reaction-Diffusion Networks",
+    "authors": "Jeongwhan Choi; Seoyoung Hong; Noseong Park; Sung-Bae Cho",
+    "journal": "IJCAI",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public",
+   "set": "F"
+  }
+ ]
+}

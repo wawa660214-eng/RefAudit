@@ -1,0 +1,115 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c060.bib.out
+
+  c060.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (1m44s)
+Wrote halref_headtohead/c060.bib.out/report.json
+Wrote halref_headtohead/c060.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c060.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   5 │ 0.45  │ T. A. Stuckey-Mickell   │ Tracey A. Stuckey and   │ 1st        │
+│     │       │ and B. D.               │ Bridget D. Stuckey      │ author: T. │
+│     │       │ Stuckey-Danner (2007)   │ (2007)                  │ A.         │
+│     │       │ Virtual labs in the     │ Virtual Labs in the     │ Stuckey-M… │
+│     │       │ online biology course:  │ Online Biology Course:  │ vs Tracey  │
+│     │       │ Student perceptions of  │ Student Perceptions of  │ A. Stuckey │
+│     │       │ effectiveness and       │ Effectiveness and       │            │
+│     │       │ usability               │ Usability               │            │
+│     │       │ Journal of Online       │ [openalex] (sim: 100%)  │            │
+│     │       │ Learning and Teaching   │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.11  │ XA Yu, CR Strachan, CW  │ Xiaoqian Annie Yu,      │ Year: 2026 │
+│     │       │ Herbold, M Lang, C      │ Cameron R. Strachan,    │ vs 2024    │
+│     │       │ Gasche, A Makristathis, │ Craig W. Herbold,       │            │
+│     │       │ N Segata, S Pollak, A   │ Michaela Lang,          │            │
+│     │       │ Tett, and MF Polz       │ Christoph Gasche,       │            │
+│     │       │ (2026)                  │ Athanasios              │            │
+│     │       │ Genome-wide sweeps      │ Makristathis, Nicola    │            │
+│     │       │ create ecological units │ Segata, Shaul Pollak,   │            │
+│     │       │ in the human gut        │ Adrian Tett, and Martin │            │
+│     │       │ microbiome              │ F. Polz (2024)          │            │
+│     │       │ CVPR                    │ Genome-wide sweeps      │            │
+│     │       │                         │ create fundamental      │            │
+│     │       │                         │ ecological units in the │            │
+│     │       │                         │ human gut microbiome    │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.10  │ M. Ancrenaz, F. Oram,   │ M. Ancrenaz, Felicity   │ Year: 2015 │
+│     │       │ L. Ambu, I. Lackman, E. │ Oram, L. Ambu, I.       │ vs 2014    │
+│     │       │ Ahmad, H. Elahan, and   │ Lackman, Eddie Ahmad,   │            │
+│     │       │ E. Meijaard (2015)      │ Hamisah Elahan,         │            │
+│     │       │ Of Pongo, palms, and    │ Harjinder Kler, N.      │            │
+│     │       │ perceptions: A          │ Abram, and E. Meijaard  │            │
+│     │       │ multidisciplinary       │ (2014)                  │            │
+│     │       │ assessment of           │ Of Pongo, palms and     │            │
+│     │       │ orangutans in an oil    │ perceptions: a          │            │
+│     │       │ palm context            │ multidisciplinary       │            │
+│     │       │ Oryx                    │ assessment of Bornean   │            │
+│     │       │                         │ orang-utans Pongo       │            │
+│     │       │                         │ pygmaeus in an oil palm │            │
+│     │       │                         │ context                 │            │
+│     │       │                         │ Oryx |                  │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 94%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Liqun Chen, Dong Wang,  │ Li-Qun Chen, Zhe Gan,   │ Year: 2021 │
+│     │       │ Zhe Gan, Jingjing Liu,  │ Dong Wang, Jing-Jing    │ vs 2020    │
+│     │       │ Ricardo Henao, and      │ Liu, Ricardo Henao, and │ Author     │
+│     │       │ Lawrence Carin (2021)   │ L. Carin (2020)         │ order:     │
+│     │       │ Wasserstein Contrastive │ Wasserstein Contrastive │ reordered  │
+│     │       │ Representation          │ Representation          │            │
+│     │       │ Distillation            │ Distillation            │            │
+│     │       │ CVPR                    │ Computer Vision and     │            │
+│     │       │                         │ Pattern Recognition |   │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ LG Jamjoom and RK       │ Lamia Jamjoom and R.    │ OK         │
+│     │       │ Daghistani (2026)       │ Daghistani (2026)       │            │
+│     │       │ Pediatric Cardiac       │ Pediatric Cardiac       │            │
+│     │       │ Imaging With Second-    │ Imaging With Second-    │            │
+│     │       │ and Third-generation    │ and Third-generation    │            │
+│     │       │ Dual Source CT          │ Dual Source CT          │            │
+│     │       │ Scanners: Radiation     │ Scanners: Radiation     │            │
+│     │       │ Dose, and Diagnostic    │ Dose, and Diagnostic    │            │
+│     │       │ Accuracy in Comparison  │ Accuracy in Comparison  │            │
+│     │       │ With Echocardiography   │ With Echocardiography   │            │
+│     │       │ and MRI-A Systematic    │ and MRI—A Systematic    │            │
+│     │       │ Review and              │ Review and              │            │
+│     │       │ Meta-analysis           │ Meta-analysis           │            │
+│     │       │ ACL                     │ Journal of the Saudi    │            │
+│     │       │                         │ Heart Association |     │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m44s

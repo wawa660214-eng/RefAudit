@@ -1,0 +1,96 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c175.bib.out
+
+  c175.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (3m03s)
+Wrote halref_headtohead/c175.bib.out/report.json
+Wrote halref_headtohead/c175.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c175.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   2 │ 0.57  │ R. Kumari, A.           │ L. Rocchi, A. Rizzo, L. │ Year: 2018 │
+│     │       │ Choudhary, and A. P.    │ Paolotti, A. Boggia,    │ vs 2024    │
+│     │       │ Dimri (2018)            │ and M. Attard (2024)    │ 1st        │
+│     │       │ Assessing the           │ Assessing climate       │ author: R. │
+│     │       │ vulnerability to        │ change vulnerability of │ Kumari     │
+│     │       │ climate change in       │ coastal roads           │ vs L.      │
+│     │       │ coastal Bangladesh:     │ Mitigation and          │ Rocchi     │
+│     │       │ Development and         │ Adaptation Strategies   │            │
+│     │       │ application of an       │ for Global Change |     │            │
+│     │       │ analytical framework    │ [semantic_scholar]      │            │
+│     │       │ Science of the Total    │ (sim: 94%)              │            │
+│     │       │ Environment             │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.42  │ M. V. Jones, S. R.      │ Wayne Tucker, D. S.     │ 1st        │
+│     │       │ Bray, and S. Olivier    │ Mellalieu, Nic James,   │ author: M. │
+│     │       │ (2005)                  │ and B. Taylor (2005)    │ V. Jones   │
+│     │       │ Game location effects   │ Game Location Effects   │ vs Wayne   │
+│     │       │ in professional soccer: │ in Professional Soccer: │ Tucker     │
+│     │       │ A case for emphasis on  │ A Case Study            │            │
+│     │       │ psychological factors   │ [semantic_scholar]      │            │
+│     │       │ Journal of Sports       │ (sim: 94%)              │            │
+│     │       │ Sciences                │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.17  │ P. Asaro (2013)         │ Peter Asaro (2017)      │ Year: 2013 │
+│     │       │ The labor of            │ The Labor of            │ vs 2017    │
+│     │       │ surveillance and        │ Surveillance and        │            │
+│     │       │ bureaucratized killing: │ Bureaucratized Killing  │            │
+│     │       │ New subjectivities of   │ Life in the Age of      │            │
+│     │       │ military drone          │ Drone Warfare |         │            │
+│     │       │ operators               │ [crossref] (sim: 100%)  │            │
+│     │       │ Social Semiotics        │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ R. S. Engel, H. D.      │ Robin Shepard Engel,    │ OK         │
+│     │       │ McManus, and T. D.      │ Hannah D. McManus, and  │            │
+│     │       │ Herold (2020)           │ Tamara D. Herold (2020) │            │
+│     │       │ Does de-escalation      │ Does de‐escalation      │            │
+│     │       │ training work? A        │ training work? A        │            │
+│     │       │ systematic review and   │ systematic review and   │            │
+│     │       │ call for evidence in    │ call for evidence in    │            │
+│     │       │ police use-of-force     │ police use‐of‐force     │            │
+│     │       │ reform                  │ reform                  │            │
+│     │       │ Criminology \& Public   │ Criminology & Public    │            │
+│     │       │ Policy                  │ Policy | [openalex]     │            │
+│     │       │                         │ (sim: 99%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.00  │ Andreas Kirsch (2023)   │ Andreas Kirsch (2023)   │ OK         │
+│     │       │ Black-Box Batch Active  │ Black-Box Batch Active  │            │
+│     │       │ Learning for            │ Learning for Regression │            │
+│     │       │ Regression.             │ Transactions on machine │            │
+│     │       │ Trans. Mach. Learn.     │ learning research |     │            │
+│     │       │ Res.                    │ [openalex] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 3m03s

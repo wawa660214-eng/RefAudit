@@ -1,0 +1,221 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c020.bib
+   Local File: c020.bib
+   file://refchecker_headtohead/c020.bib
+2026-12-21 23:51:57,277 - INFO - Processing BibTeX file: refchecker_headtohead/c020.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Topological Obstructions and How to Avoid Them
+       Babak Esmaeili, Robin Walters, Heiko Zimmermann, Jan-Willem van de Meent
+       Annual Workshop on AI Safety and Alignment
+       2023
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/ba3a342180aaec6e0f624b93b5441e00f2bab3a7
+       ArXiv URL: https://arxiv.org/abs/2312.07529
+       DOI URL: https://doi.org/10.48550/arxiv.2312.07529
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Annual Workshop on AI Safety and Alignment
+                      actual: Neural Information Processing Systems
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2312.07529
+[2/20] Self-efficacy and academic motivation
+       D. H. Schunk
+       Educational Psychologist
+       1991
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/d1cb499bd71fe427e9ee5bce16362736971d6570
+       DOI URL: https://doi.org/10.1207/s15326985ep2603
+[3/20] Convergence of adaptive algorithms for constrained weakly convex optimization
+       Ahmet Alacaoglu, Yura Malitsky, Volkan Cevher
+       NeurIPS
+       2021
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2006.06650
+       ArXiv URL: https://arxiv.org/abs/2006.06650
+      ⚠️  Warning: Year mismatch:
+                      cited:  2021
+                      actual: 2020
+[4/20] Enhancing teamwork and collaboration in undergraduate biology laboratories: A comparative examination of face-to-face and online group work
+       M. A. Harris, T. M. Leaven
+       International Journal of Science Education
+       2018
+
+      ❓ Could not verify: Enhancing teamwork and collaboration in undergraduate biology laboratories: A comparative examination of face-to-face and online group work
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[5/20] An SDT-informed online intervention supporting children's home-based exercise: A randomized controlled trial
+       CG Chow, F Sun, YH Kong
+       Journal of exercise science and fitness
+       2036
+       10.1016/j.jesf.2026.200478
+       https://doi.org/10.1016/j.jesf.2026.200478
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1016/j.jesf.2026.200478
+      ⚠️  Warning: Year mismatch:
+                      cited:  2036
+                      actual: 2026
+[6/20] Learning outcome achievement in non-traditional (virtual and remote) versus traditional (hands-on) laboratories: A review of the empirical research
+       J. R. Brinson
+       Computers \& Education
+       2015
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/fe4d4994188dd14cddd35c52c211432d0901b57b
+       DOI URL: https://doi.org/10.1016/j.compedu.2015.07.003
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Computers \& Education
+                      actual: Comput. Educ.
+[7/20] A primer on effective professional development
+       L. M. Desimone
+       Phi Delta Kappan
+       2011
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/c7b00ef4ad96ec3ed85914b5f0a64f6a73d36e04
+       DOI URL: https://doi.org/10.1177/003172171109200616
+[8/20] Scalable Diffusion Models for High-Resolution Image Synthesis
+       Xin Wang, Jie Zhou, Mengke Li
+       AAAI
+       2023
+
+      ❓ Could not verify: Scalable Diffusion Models for High-Resolution Image Synthesis
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, OpenReview, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[9/20] Generalized Ambiguity Decomposition for Ranking Ensemble Learning
+       Hongzhi Liu, Yingpeng Du, Zhonghai Wu
+       J. Mach. Learn. Res.
+       2022
+
+       Matched Database: OpenAlex
+       Verified URL: https://zbmath.org/7891967
+[10/20] The influence of fans' behavior on the outcome of a football game
+       N. S. Kteily, N. R. Branscombe
+       Social Psychological and Personality Science
+       2015
+
+      ❓ Could not verify: The influence of fans' behavior on the outcome of a football game
+         Subreason: Paper not found by any checker; no match in Semantic Scholar, CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: DBLP API request failed
+[11/20] Electronic cigarette use and myocardial infarction among adults in the US population assessment of tobacco and health
+       D. N. Bhatta, S. A. Glantz
+       Journal of the American Heart Association
+       2019
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/37d739f9833c04c72efbbcf01bdae0e11972cdd4
+       DOI URL: https://doi.org/10.1161/jaha.119.012317
+[12/20] Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
+       Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, Denny Zhou
+       NeurIPS
+       2022
+       10.48550/arXiv.2201.11903
+       https://doi.org/10.48550/arxiv.2201.11903
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2201.11903
+       ArXiv URL: https://arxiv.org/abs/2201.11903
+[13/20] Retirement migration counties in the southeastern United States: Geographic, demographic, and economic correlates
+       W. J. Serow
+       The Gerontologist
+       2001
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/be2e9504e1c20d620f683da90e5e5e1daed62389
+       DOI URL: https://doi.org/10.1093/geront/41.2.220
+[14/20] Understanding the Robustness of Skeleton-Based Action Recognition Under Adversarial Attack
+       He Wang, Feixiang He, Zhexi Peng, Tianjia Shao, Yong-Liang Yang, Kun Zhou, David Hogg
+       CVPR
+       2021
+       10.1109/CVPR46437.2021.01442
+       https://doi.org/10.1109/cvpr46437.2021.01442
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr46437.2021.01442
+[15/20] Sleep disorders, health, and safety in police officers
+       S. M. Rajaratnam, L. K. Barger, S. W. Lockley, S. A. Shea, W. Wang, C. P. Landrigan, C. A. Czeisler, et al
+       JAMA
+       2011
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1001/jama.2011.1851
+[16/20] Derivation and validation of a short-form oral health impact profile
+       G. D. Slade
+       Community Dentistry and Oral Epidemiology
+       1997
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1111/j.1600-0528.1997.tb00941.x
+[17/20] Going home” or “leaving home”? The impact of person and place ties on anticipated counterstream migration
+       M. A. Stoller, C. F. Longino
+       The Gerontologist
+       2001
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1093/geront/41.1.96
+      ❌ Error: First author mismatch:
+                      cited:  M. A. Stoller
+                      actual: Eleanor Palo Stoller
+[18/20] Nimble: Rollback Protection for Confidential Cloud Services
+       Sebastian Angel, Aditya Basu, Weidong Cui, Trent Jaeger, Stella Lau, Srinath T. V. Setty, Sudheesh Singanamalla
+       OSDI
+       2023
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/064db496efb6b77d3d8f7a4a5415da7f305459ad
+      ⚠️  Warning: Venue mismatch:
+                      cited:  OSDI
+                      actual: IACR Cryptology ePrint Archive
+[19/20] Drones and Support for the Use of Force
+       M. C. Horowitz, M. Fuhrmann
+       Journal of Conflict Resolution
+       2015
+
+      ❓ Could not verify: Drones and Support for the Use of Force
+         Subreason: Paper not found by any checker; no match in Semantic Scholar, CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: DBLP API request failed
+[20/20] Female teachers' math anxiety affects girls' math achievement
+       S. L. Beilock, E. A. Gunderson, G. Ramirez, S. C. Levine
+       Proceedings of the National Academy of Sciences
+       2010
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/f6eefdda8d3476fa75d688129fa335eab0744b13
+       DOI URL: https://doi.org/10.1073/pnas.0910967107
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 1
+⚠️  Total warnings: 5
+ℹ️  Total information: 1
+❓ Total unverified: 4
+🏅 Citation health: Poor — errors need correction

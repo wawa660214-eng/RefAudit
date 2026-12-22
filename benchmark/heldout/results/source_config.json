@@ -1,0 +1,607 @@
+{
+ "devbench": {
+  "n_real": 65,
+  "n_invented": 69,
+  "found_only_by": {
+   "crossref": 2,
+   "openalex": 2,
+   "pubmed": 0
+  },
+  "found_by": {
+   "crossref": 62,
+   "openalex": 63,
+   "pubmed": 24
+  },
+  "configurations": [
+   {
+    "sources": "crossref",
+    "real": {
+     "matched": 62,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 3
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 1,
+     "warned": 68
+    }
+   },
+   {
+    "sources": "openalex",
+    "real": {
+     "matched": 63,
+     "other_doi": 2,
+     "flagged": 0,
+     "warned": 2
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 22,
+     "warned": 47
+    }
+   },
+   {
+    "sources": "pubmed",
+    "real": {
+     "matched": 24,
+     "other_doi": 0,
+     "flagged": 1,
+     "warned": 40
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 11,
+     "warned": 58
+    }
+   },
+   {
+    "sources": "crossref+openalex",
+    "real": {
+     "matched": 65,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 69,
+     "warned": 0
+    }
+   },
+   {
+    "sources": "crossref+pubmed",
+    "real": {
+     "matched": 63,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 2
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 12,
+     "warned": 57
+    }
+   },
+   {
+    "sources": "openalex+pubmed",
+    "real": {
+     "matched": 63,
+     "other_doi": 2,
+     "flagged": 0,
+     "warned": 2
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 23,
+     "warned": 46
+    }
+   },
+   {
+    "sources": "crossref+openalex+pubmed",
+    "real": {
+     "matched": 65,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 69,
+     "warned": 0
+    }
+   }
+  ]
+ },
+ "walters_wilder": {
+  "n_real": 172,
+  "n_invented": 139,
+  "found_only_by": {
+   "crossref": 3,
+   "openalex": 5,
+   "pubmed": 0
+  },
+  "found_by": {
+   "crossref": 164,
+   "openalex": 165,
+   "pubmed": 73
+  },
+  "configurations": [
+   {
+    "sources": "crossref",
+    "real": {
+     "matched": 164,
+     "other_doi": 0,
+     "flagged": 2,
+     "warned": 6
+    },
+    "invented": {
+     "matched": 5,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 134
+    }
+   },
+   {
+    "sources": "openalex",
+    "real": {
+     "matched": 165,
+     "other_doi": 3,
+     "flagged": 0,
+     "warned": 7
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 9,
+     "warned": 130
+    }
+   },
+   {
+    "sources": "pubmed",
+    "real": {
+     "matched": 73,
+     "other_doi": 3,
+     "flagged": 4,
+     "warned": 95
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 4,
+     "warned": 135
+    }
+   },
+   {
+    "sources": "crossref+openalex",
+    "real": {
+     "matched": 171,
+     "other_doi": 0,
+     "flagged": 1,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 5,
+     "other_doi": 0,
+     "flagged": 134,
+     "warned": 0
+    }
+   },
+   {
+    "sources": "crossref+pubmed",
+    "real": {
+     "matched": 166,
+     "other_doi": 1,
+     "flagged": 2,
+     "warned": 4
+    },
+    "invented": {
+     "matched": 5,
+     "other_doi": 0,
+     "flagged": 3,
+     "warned": 131
+    }
+   },
+   {
+    "sources": "openalex+pubmed",
+    "real": {
+     "matched": 168,
+     "other_doi": 3,
+     "flagged": 0,
+     "warned": 4
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 9,
+     "warned": 130
+    }
+   },
+   {
+    "sources": "crossref+openalex+pubmed",
+    "real": {
+     "matched": 171,
+     "other_doi": 0,
+     "flagged": 1,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 5,
+     "other_doi": 0,
+     "flagged": 134,
+     "warned": 0
+    }
+   }
+  ]
+ },
+ "crossdomain": {
+  "n_real": 9,
+  "n_invented": 9,
+  "found_only_by": {
+   "crossref": 0,
+   "openalex": 2,
+   "pubmed": 0
+  },
+  "found_by": {
+   "crossref": 1,
+   "openalex": 3,
+   "pubmed": 0
+  },
+  "configurations": [
+   {
+    "sources": "crossref",
+    "real": {
+     "matched": 1,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 8
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 9
+    }
+   },
+   {
+    "sources": "openalex",
+    "real": {
+     "matched": 3,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 6
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 2,
+     "warned": 7
+    }
+   },
+   {
+    "sources": "pubmed",
+    "real": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 9
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 9
+    }
+   },
+   {
+    "sources": "crossref+openalex",
+    "real": {
+     "matched": 3,
+     "other_doi": 0,
+     "flagged": 6,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 9,
+     "warned": 0
+    }
+   },
+   {
+    "sources": "crossref+pubmed",
+    "real": {
+     "matched": 1,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 8
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 9
+    }
+   },
+   {
+    "sources": "openalex+pubmed",
+    "real": {
+     "matched": 3,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 6
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 2,
+     "warned": 7
+    }
+   },
+   {
+    "sources": "crossref+openalex+pubmed",
+    "real": {
+     "matched": 3,
+     "other_doi": 0,
+     "flagged": 6,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 9,
+     "warned": 0
+    }
+   }
+  ]
+ },
+ "confirm": {
+  "n_real": 31,
+  "n_invented": 18,
+  "found_only_by": {
+   "crossref": 0,
+   "openalex": 23,
+   "pubmed": 0
+  },
+  "found_by": {
+   "crossref": 4,
+   "openalex": 27,
+   "pubmed": 0
+  },
+  "configurations": [
+   {
+    "sources": "crossref",
+    "real": {
+     "matched": 4,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 27
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 18
+    }
+   },
+   {
+    "sources": "openalex",
+    "real": {
+     "matched": 27,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 4
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 5,
+     "warned": 13
+    }
+   },
+   {
+    "sources": "pubmed",
+    "real": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 31
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 18
+    }
+   },
+   {
+    "sources": "crossref+openalex",
+    "real": {
+     "matched": 27,
+     "other_doi": 0,
+     "flagged": 4,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 18,
+     "warned": 0
+    }
+   },
+   {
+    "sources": "crossref+pubmed",
+    "real": {
+     "matched": 4,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 27
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 18
+    }
+   },
+   {
+    "sources": "openalex+pubmed",
+    "real": {
+     "matched": 27,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 4
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 5,
+     "warned": 13
+    }
+   },
+   {
+    "sources": "crossref+openalex+pubmed",
+    "real": {
+     "matched": 27,
+     "other_doi": 0,
+     "flagged": 4,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 18,
+     "warned": 0
+    }
+   }
+  ]
+ },
+ "confirm2": {
+  "n_real": 42,
+  "n_invented": 28,
+  "found_only_by": {
+   "crossref": 0,
+   "openalex": 31,
+   "pubmed": 0
+  },
+  "found_by": {
+   "crossref": 3,
+   "openalex": 34,
+   "pubmed": 0
+  },
+  "configurations": [
+   {
+    "sources": "crossref",
+    "real": {
+     "matched": 3,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 39
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 28
+    }
+   },
+   {
+    "sources": "openalex",
+    "real": {
+     "matched": 34,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 8
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 3,
+     "warned": 25
+    }
+   },
+   {
+    "sources": "pubmed",
+    "real": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 42
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 28
+    }
+   },
+   {
+    "sources": "crossref+openalex",
+    "real": {
+     "matched": 34,
+     "other_doi": 0,
+     "flagged": 8,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 28,
+     "warned": 0
+    }
+   },
+   {
+    "sources": "crossref+pubmed",
+    "real": {
+     "matched": 3,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 39
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 28
+    }
+   },
+   {
+    "sources": "openalex+pubmed",
+    "real": {
+     "matched": 34,
+     "other_doi": 0,
+     "flagged": 0,
+     "warned": 8
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 3,
+     "warned": 25
+    }
+   },
+   {
+    "sources": "crossref+openalex+pubmed",
+    "real": {
+     "matched": 34,
+     "other_doi": 0,
+     "flagged": 8,
+     "warned": 0
+    },
+    "invented": {
+     "matched": 0,
+     "other_doi": 0,
+     "flagged": 28,
+     "warned": 0
+    }
+   }
+  ]
+ }
+}

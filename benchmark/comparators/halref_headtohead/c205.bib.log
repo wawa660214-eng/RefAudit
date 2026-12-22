@@ -1,0 +1,132 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c205.bib.out
+
+  c205.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (1m28s)
+Wrote halref_headtohead/c205.bib.out/report.json
+Wrote halref_headtohead/c205.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c205.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.56  │ G. Miron and J. L.      │ Brent Johnson (2011)    │ 1st        │
+│     │       │ Urschel (2011)          │ Comparing Achievement   │ author: G. │
+│     │       │ Charter school          │ between Traditional     │ Miron      │
+│     │       │ performance in Ohio     │ Public Schools and      │ vs Brent   │
+│     │       │ Journal of School       │ Charter Schools within  │ Johnson    │
+│     │       │ Choice                  │ the Big Eight Urban     │ Title:     │
+│     │       │                         │ School Districts in     │ partial    │
+│     │       │                         │ Ohio                    │ (79%)      │
+│     │       │                         │ OhioLink ETD Center     │            │
+│     │       │                         │ (Ohio Library and       │            │
+│     │       │                         │ Information Network) |  │            │
+│     │       │                         │ [openalex] (sim: 79%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.21  │ Darius Afchar, Vincent  │ Darius Afchar, Romain   │ Author     │
+│     │       │ Guigue, and Romain      │ Hennequin, and Vincent  │ order:     │
+│     │       │ Hennequin (2021)        │ Guigue (2021)           │ reordered  │
+│     │       │ Towards Rigorous        │ Towards Rigorous        │            │
+│     │       │ Interpretations: a      │ Interpretations: a      │            │
+│     │       │ Formalisation of        │ Formalisation of        │            │
+│     │       │ Feature Attribution     │ Feature Attribution     │            │
+│     │       │ ICML                    │ International           │            │
+│     │       │                         │ Conference on Machine   │            │
+│     │       │                         │ Learning | [openalex]   │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ K Watanabe, S Fukuda, D │ Kenta Watanabe, Sho     │ Year: 2027 │
+│     │       │ Kubota, N Yamamichi, Y  │ Fukuda, Dai Kubota,     │ vs 2026    │
+│     │       │ Takahashi, Y Watanabe,  │ Nobutake Yamamichi, Yu  │            │
+│     │       │ K Adachi, N Ishimura, T │ Takahashi, Yoshitaka    │            │
+│     │       │ Koike, H Sugawara, K    │ Watanabe, Kyoichi       │            │
+│     │       │ Asanuma, Y Abe, T Kon,  │ Adachi, Norihisa        │            │
+│     │       │ E Ihara, K Haraguchi, Y │ Ishimura, Tomoyuki      │            │
+│     │       │ Otsuka, R Yoshimura, Y  │ Koike, Hideyuki         │            │
+│     │       │ Iwaya, T Okamura, N     │ Sugawara, Kiyotaka      │            │
+│     │       │ Manabe, A Horiuchi, M   │ Asanuma, Yasuhiko Abe,  │            │
+│     │       │ Matsumoto, K Onochi, S  │ Takashi Kon, Eikichi    │            │
+│     │       │ Takahashi, T Yoshida, Y │ Ihara, Kazuhiro         │            │
+│     │       │ Shimodaira, and K       │ Haraguchi, Yoshihiro    │            │
+│     │       │ Iijima (2027)           │ Otsuka, Rie Yoshimura,  │            │
+│     │       │ Five-Year Unified Risk  │ Yugo Iwaya, Takuma      │            │
+│     │       │ Prediction Model for    │ Okamura, Noriaki        │            │
+│     │       │ Gastric and Esophageal  │ Manabe, Akira Horiuchi, │            │
+│     │       │ Cancer Based on         │ Mio Matsumoto, Kengo    │            │
+│     │       │ Nationwide Health       │ Onochi, So Takahashi,   │            │
+│     │       │ Check-Up Data in Japan: │ Tatsuki Yoshida, Yosuke │            │
+│     │       │ J-GESS Score            │ Shimodaira, and         │            │
+│     │       │ ICLR                    │ Katsunori Iijima (2026) │            │
+│     │       │                         │ Five‐Year Unified Risk  │            │
+│     │       │                         │ Prediction Model for    │            │
+│     │       │                         │ Gastric and Esophageal  │            │
+│     │       │                         │ Cancer Based on         │            │
+│     │       │                         │ Nationwide Health       │            │
+│     │       │                         │ Check‐Up Data in Japan: │            │
+│     │       │                         │ J‐GESS Score            │            │
+│     │       │                         │ Journal of              │            │
+│     │       │                         │ Gastroenterology and    │            │
+│     │       │                         │ Hepatology | [crossref] │            │
+│     │       │                         │ (sim: 99%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Bernhard Braun, Jan     │ Bernhard Braun, J.      │ OK         │
+│     │       │ Bender, and Nils        │ Bender, and N. Thuerey  │            │
+│     │       │ Thuerey (2025)          │ (2025)                  │            │
+│     │       │ Adaptive                │ Adaptive                │            │
+│     │       │ Phase-Field-FLIP for    │ Phase-Field-FLIP for    │            │
+│     │       │ Very Large Scale        │ Very Large Scale        │            │
+│     │       │ Two-Phase Fluid         │ Two-Phase Fluid         │            │
+│     │       │ Simulation              │ Simulation              │            │
+│     │       │ ACM Trans. Graph.       │ ACM Transactions on     │            │
+│     │       │                         │ Graphics |              │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ C Thuen, RMF Kenter, J  │ Camilla Thuen, Robin    │ OK         │
+│     │       │ Assmus, EK Steinsvik,   │ Maria Francisca Kenter, │            │
+│     │       │ LAS Vikøren, GA Lied,   │ Jörg Assmus, Elisabeth  │            │
+│     │       │ and B Berentsen (2026)  │ Kjelsvik Steinsvik,     │            │
+│     │       │ Internet-delivered      │ Linn Anja Slåke         │            │
+│     │       │ cognitive behavioral    │ Vikøren, Gülen Arslan   │            │
+│     │       │ therapy and FODMAP diet │ Lied, and Birgitte      │            │
+│     │       │ for adults with         │ Berentsen (2026)        │            │
+│     │       │ irritable bowel         │ Internet-delivered      │            │
+│     │       │ syndrome: A four-arm    │ cognitive behavioral    │            │
+│     │       │ randomized controlled   │ therapy and FODMAP diet │            │
+│     │       │ trial                   │ for adults with         │            │
+│     │       │ Internet interventions  │ irritable bowel         │            │
+│     │       │                         │ syndrome: A four-arm    │            │
+│     │       │                         │ randomized controlled   │            │
+│     │       │                         │ trial                   │            │
+│     │       │                         │ Internet Interventions  │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m28s

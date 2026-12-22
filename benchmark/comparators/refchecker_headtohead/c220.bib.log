@@ -1,0 +1,239 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c220.bib
+   Local File: c220.bib
+   file://refchecker_headtohead/c220.bib
+2026-12-22 00:19:48,664 - INFO - Processing BibTeX file: refchecker_headtohead/c220.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Non-reversible Parallel Tempering for Deep Posterior Approximation
+       Wei Deng, Qian Zhang, Qi Feng, Faming Liang, Guang Lin
+       AAAI
+       2023
+       10.1609/AAAI.V37I6.25893
+       https://doi.org/10.1609/aaai.v37i6.25893
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1609/aaai.v37i6.25893
+[2/20] Improved Shielded by the dead: how killed bacteria shape the dynamics and evolution of innate immunity
+       Olga Sokolova, James Wright, Mei Lin
+       biorxiv
+       2026
+       10.64898/2026.02.05.704043
+       https://doi.org/10.64898/2026.02.05.704043
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.05.704043
+      ❌ Error: no matching authors:
+                      cited:  Olga Sokolova, James Wright, Mei Lin
+                      actual: Stephen P. Ellner, Nicolas Buchon, Tobias Dörr, Misha I. Kazi, Brian P. Lazzaro, Alexander Vladimirsky
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[3/20] Monocular Reconstruction of Neural Face Reflectance Fields
+       Mallikarjun B. R., Ayush Tewari, Tae-Hyun Oh, Tim Weyrich, Bernd Bickel, Hans-Peter Seidel, Hanspeter Pfister, Wojciech Matusik, Mohamed Elgharib, Christian Theobalt
+       CVPR
+       2021
+       10.1109/CVPR46437.2021.00476
+       https://doi.org/10.1109/cvpr46437.2021.00476
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr46437.2021.00476
+[4/20] Five-Year Unified Risk Prediction Model for Gastric and Esophageal Cancer Based on Nationwide Health Check-Up Data in Japan: J-GESS Score
+       Jasmin Novotny, Saliou Ndiaye, Rina Taniguchi
+       Journal of gastroenterology and hepatology
+       2026
+       10.1111/jgh.70409
+       https://doi.org/10.1111/jgh.70409
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1111/jgh.70409
+      ❌ Error: no matching authors:
+                      cited:  Jasmin Novotny, Saliou Ndiaye, Rina Taniguchi
+                      actual: Kenta Watanabe, Sho Fukuda, Dai Kubota, Nobutake Yamamichi, Yu Takahashi, Yoshitaka Watanabe, Kyoichi Adachi, Norihisa Ishimura, Tomoyuki Koike, Hideyuki Sugawara, Kiyotaka Asanuma, Yasuhiko Abe, Takashi Kon, Eikichi Ihara, Kazuhiro Haraguchi, Yoshihiro Otsuka, Rie Yoshimura, Yugo Iwaya, Takuma Okamura, Noriaki Manabe, Akira Horiuchi, Mio Matsumoto, Kengo Onochi, So Takahashi, Tatsuki Yoshida, Yosuke Shimodaira, Katsunori Iijima
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[5/20] A Study of the Technical and Regulatory Challenges Facing the Deployment of Molten Salt Reactors
+       J. Park, S. Lee
+       Energy Policy
+       2022
+
+      ❓ Could not verify: A Study of the Technical and Regulatory Challenges Facing the Deployment of Molten Salt Reactors
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[6/20] The impact of fans' behavior on the outcome of a football game: A regression analysis
+       J. Lee, J. Park
+       Journal of Sports Economics
+       2019
+
+      ❓ Could not verify: The impact of fans' behavior on the outcome of a football game: A regression analysis
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[7/20] The impact of course difficulty and student motivation on student evaluations of instructors
+       H. Chang, Y. Lee
+       Journal of Educational Research
+       2019
+
+      ❓ Could not verify: The impact of course difficulty and student motivation on student evaluations of instructors
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[8/20] Real-world Counterfactuals for Machine Learning
+       Ioana Bica, Daniel Jarrett, Mihaela van der Schaar
+       NeurIPS
+       2021
+       10.48550/arXiv.2002.04074
+       https://doi.org/10.48550/arxiv.2002.04074
+
+      ❓ Could not verify: Real-world Counterfactuals for Machine Learning
+         Subreason: Cited URL does not reference this paper: https://doi.org/10.48550/arxiv.2002.04074
+      ❌ Error: Cited URL does not reference this paper: https://doi.org/10.48550/arxiv.2002.04074
+[9/20] The economic importance of critical minerals: Evidence from the US economy
+       G. A. Blengini, J. Barrat, Y. Boucher, A. Simms
+       Resources Policy
+       2018
+
+      ❓ Could not verify: The economic importance of critical minerals: Evidence from the US economy
+         Subreason: Paper not found by any checker; no match in Semantic Scholar, CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: DBLP API request failed
+[10/20] Topography of distance-modulated multisensory object location encoding in mouse area RL
+       Y. Zhang, U. Lewin, A. La Chioma, T. Bonhoeffer, M. Huebener
+       biorxiv
+       2026
+       10.64898/2026.02.04.701688
+       https://doi.org/10.64898/2026.02.04.701688
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.04.701688
+[11/20] Magnetic resonance imaging volumetry in atypical parkinsonism: current evidence and neuroradiological perspectives
+       C. Yao, J. Jiang, C. Gu, J. Shuai, D. Yang
+       biorxiv
+       2026
+       10.3389/fnagi.2026.1816084
+       https://doi.org/10.3389/fnagi.2026.1816084
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3389/fnagi.2026.1816084
+      ⚠️  Warning: Venue mismatch:
+                      cited:  biorxiv
+                      actual: Frontiers in Aging Neuroscience
+      ❌ Error: no matching authors:
+                      cited:  C. Yao, J. Jiang, C. Gu, J. Shuai, D. Yang
+                      actual: Bartosz Migda, Natalia Madetko-Alster, Anna Migda, Michał Kutyłowski, Piotr Alster
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[12/20] Learning a Continuous Progression Trajectory of Amyloid in Alzheimer's disease
+       M. Tong, F. Mehfooz, S. Zhang, Y. Wang, S. Fang, A. J. Saykin, X. Wang, J. Yan, Alzheimer's Disease Neuroimaging Initiative
+       biorxiv
+       2026
+       10.99995/2022.07909
+       https://doi.org/10.99995/2022.07909
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1002/dad2.70309
+      ⚠️  Warning: Venue mismatch:
+                      cited:  biorxiv
+                      actual: Alzheimer's &amp; Dementia: Diagnosis, Assessment &amp; Disease Monitoring
+      ❌ Error: DOI mismatch:
+                      cited:  10.99995/2022.07909
+                      actual: 10.1002/dad2.70309
+[13/20] Clinical and electrical outcomes of conduction system pacing versus right ventricular pacing in atrioventricular block: a systematic review and meta-analysis
+       F Ahmed, A Zulfiqar, R Ali, HAA Raja, O Ayatullah, O Kamel, A Ahmed, HB Tahir, F Haider, MF Akram, MA Malik, R Ali, S Altaf, HH Shah, M Shafqat, D Aziz, F Alenezi, ES Zacks
+       BMC cardiovascular disorders
+       2026
+       10.1186/s12872-026-05930-6
+       https://doi.org/10.1186/s12872-026-05930-6
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1186/s12872-026-05930-6
+[14/20] An Analysis of the Economic Feasibility of Molten Salt Reactors
+       J. Johnson
+       Energy Policy
+       2022
+
+      ❓ Could not verify: An Analysis of the Economic Feasibility of Molten Salt Reactors
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[15/20] Multi-Agent Reinforcement Learning in Cooperative Settings
+       Zhen Qin, Le Yan, Honglei Zhuang, Yi Tay, Rama Kumar Pasumarthi, Xuanhui Wang, Michael Bendersky, Marc Najork
+       ICLR
+       2021
+
+      ❓ Could not verify: Multi-Agent Reinforcement Learning in Cooperative Settings
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, OpenReview, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[16/20] Mineral supply for sustainable development requires resource governance
+       S. H. Ali, D. Giurco, N. Arndt, E. Nickless, G. Brown, A. Demetriades, I. Lambert, et al
+       Nature
+       2017
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/0154d752d972c6c07f28391526462cbd333b94d2
+       DOI URL: https://doi.org/10.1038/nature21359
+      ❌ Error: Author 7 mismatch:
+                      cited:  I. Lambert (not found in author list - et al case)
+                      actual: Saleem H Ali, D. Giurco, N. Arndt, E. Nickless, Graham V. Brown, A. Demetriades, R. Durrheim, Maria Amélia Enríquez, J. Kinnaird, A. Littleboy, L. Meinert, R. Oberhänsli, Janet Salem, R. Schodde, G. Schneider, O. Vidal, N. Yakovleva
+[17/20] SCoRe: Pre-Training for Context Representation in Conversational Semantic Parsing
+       Tao Yu, Rui Zhang, Alex Polozov, Christopher Meek, Ahmed Hassan Awadallah
+       NeurIPS
+       2021
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/ff1d3698b8d5f942e6a0775e173720210429b8ae
+      ⚠️  Warning: Venue mismatch:
+                      cited:  NeurIPS
+                      actual: International Conference on Learning Representations
+      ❌ Error: Author 3 mismatch:
+                      cited:  Alex Polozov
+                      actual: Oleksandr Polozov
+[18/20] Blended learning and sense of community: A comparative analysis with traditional and fully online graduate courses
+       A. P. Rovai, H. M. Jordan
+       The International Review of Research in Open and Distributed Learning
+       2004
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/09f0c08126c2aed1a217ebcba25870eab3972a88
+       DOI URL: https://doi.org/10.19173/irrodl.v5i2.192
+[19/20] Crowd noise as a cue in referee decisions contributes to the home advantage
+       C. Unkelbach, D. Memmert
+       Journal of Sport \& Exercise Psychology
+       2010
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/31a812826de4a3b4b752b83da59c4bf1eaf0c495
+       DOI URL: https://doi.org/10.1123/jsep.32.4.483
+[20/20] GREAD: Graph Neural Reaction-Diffusion Networks
+       Jeongwhan Choi, Seoyoung Hong, Noseong Park, Sung-Bae Cho
+       IJCAI
+       2022
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2211.14208
+       ArXiv URL: https://arxiv.org/abs/2211.14208
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 7
+⚠️  Total warnings: 3
+❓ Total unverified: 7
+🚩 Total likely hallucinated: 3
+🏅 Citation health: Critical — likely hallucinations present

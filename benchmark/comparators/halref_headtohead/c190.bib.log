@@ -1,0 +1,114 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c190.bib.out
+
+  c190.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 2 flagged of 5 (2m39s)
+Wrote halref_headtohead/c190.bib.out/report.json
+Wrote halref_headtohead/c190.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c190.bib                                       │
+│ References: 5 | Flagged (>=0.5): 2 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   1 │ 0.59  │ J. S. Eccles and B. L.  │ Terrance J. Wade and    │ 1st        │
+│     │       │ Barber (1999)           │ Evelyn R. Vingilis      │ author: J. │
+│     │       │ Taking time for         │ (1999)                  │ S. Eccles  │
+│     │       │ development in          │ The Development of      │ vs         │
+│     │       │ adolescence             │ Self-rated Health       │ Terrance   │
+│     │       │ Annual Review of        │ During Adolescence: An  │ J. Wade    │
+│     │       │ Psychology              │ Exploration of Inter-   │ Title:     │
+│     │       │                         │ and Intracohort Effects │ partial    │
+│     │       │                         │ Canadian Journal of     │ (71%)      │
+│     │       │                         │ Public Health |         │            │
+│     │       │                         │ [openalex] (sim: 71%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.50  │ D.G. Baer (2011)        │ CP Baillie and Guanyu   │ 1st        │
+│     │       │ Reducing Greenhouse Gas │ Chen (2011)             │ author:    │
+│     │       │ Emissions from US       │ Energy, greenhouse gas  │ D.G. Baer  │
+│     │       │ Agriculture: Practical  │ emissions and irrigated │ vs CP      │
+│     │       │ Strategies and Economic │ agriculture             │ Baillie    │
+│     │       │ Costs                   │ University of Southern  │ Title:     │
+│     │       │ Environmental Science   │ Queensland ePrints      │ partial    │
+│     │       │ \& Technology 45(7):    │ (University of Southern │ (82%)      │
+│     │       │ 2596-2602               │ Queensland) |           │            │
+│     │       │                         │ [openalex] (sim: 82%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.49  │ Wenxiao Wang, Alexander │ Joanne Taery Kim,       │ Year: 2022 │
+│     │       │ Levine, and Soheil      │ Archit Naik, Isuru      │ vs 2024    │
+│     │       │ Feizi (2022)            │ Jayarathne, Sehoon Ha,  │ 1st        │
+│     │       │ Temporal Graph Networks │ and J. Chew (2024)      │ author:    │
+│     │       │ for Dynamic Interaction │ Modeling social         │ Wenxiao    │
+│     │       │ Modeling                │ interaction dynamics    │ Wang       │
+│     │       │ ICML                    │ using temporal graph    │ vs Joanne  │
+│     │       │                         │ networks                │ Taery Kim  │
+│     │       │                         │ 2024 33rd IEEE          │ Title:     │
+│     │       │                         │ International           │ partial    │
+│     │       │                         │ Conference on Robot and │ (89%)      │
+│     │       │                         │ Human Interactive       │            │
+│     │       │                         │ Communication (ROMAN) | │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 89%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.18  │ D. A. Gentile, C. A.    │ D. Gentile, C.          │ Author     │
+│     │       │ Anderson, S. Yukawa, N. │ Anderson, S. Yukawa,    │ count: 7   │
+│     │       │ Ihori, M. Saleem, L. K. │ Nobuko Ihori, Muniba    │ vs 12      │
+│     │       │ Ming, and A. Sakamoto   │ Saleem, K. Lim, Akiko   │            │
+│     │       │ (2009)                  │ Shibuya, A. Liau, A.    │            │
+│     │       │ The effects of          │ Khoo, B. Bushman, L. R. │            │
+│     │       │ prosocial video games   │ Huesmann, and A.        │            │
+│     │       │ on prosocial behaviors: │ Sakamoto (2009)         │            │
+│     │       │ International evidence  │ The Effects of          │            │
+│     │       │ from correlational,     │ Prosocial Video Games   │            │
+│     │       │ longitudinal, and       │ on Prosocial Behaviors: │            │
+│     │       │ experimental studies    │ International Evidence  │            │
+│     │       │ Personality and Social  │ from Correlational,     │            │
+│     │       │ Psychology Bulletin     │ Longitudinal, and       │            │
+│     │       │                         │ Experimental Studies    │            │
+│     │       │                         │ Personality and Social  │            │
+│     │       │                         │ Psychology Bulletin |   │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ A. Anglemyer, T.        │ Andrew Anglemyer, Tara  │ OK         │
+│     │       │ Horvath, and G.         │ Horvath, and George     │            │
+│     │       │ Rutherford (2014)       │ Rutherford (2014)       │            │
+│     │       │ The accessibility of    │ The Accessibility of    │            │
+│     │       │ firearms and risk for   │ Firearms and Risk for   │            │
+│     │       │ suicide and homicide    │ Suicide and Homicide    │            │
+│     │       │ victimization among     │ Victimization Among     │            │
+│     │       │ household members: A    │ Household Members       │            │
+│     │       │ systematic review and   │ Annals of Internal      │            │
+│     │       │ meta-analysis           │ Medicine | [crossref]   │            │
+│     │       │ Annals of Internal      │ (sim: 100%)             │            │
+│     │       │ Medicine                │                         │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m39s

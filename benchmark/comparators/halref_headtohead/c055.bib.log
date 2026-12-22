@@ -1,0 +1,109 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c055.bib.out
+
+  c055.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (2m40s)
+Wrote halref_headtohead/c055.bib.out/report.json
+Wrote halref_headtohead/c055.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c055.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   1 │ 0.66  │ A. Bowen, R. Chote, C.  │ Iain Begg and Fabian    │ 1st        │
+│     │       │ Emmerson, C. Frayne, P. │ Mushövel (2016)         │ author: A. │
+│     │       │ Johnson, and D. J.      │ The economic impact of  │ Bowen      │
+│     │       │ Snower (2016)           │ brexit: jobs, growth    │ vs Iain    │
+│     │       │ The immediate economic  │ and the public finances │ Begg       │
+│     │       │ impact of Brexit:       │ London School of        │ Author     │
+│     │       │ Projections using a     │ Economics and Political │ count: 6   │
+│     │       │ composite indicator     │ Science Research Online │ vs 2       │
+│     │       │ The National Institute  │ (London School of       │ Title: low │
+│     │       │ Economic Review         │ Economics and Political │ match      │
+│     │       │                         │ Science) | [openalex]   │ (64%)      │
+│     │       │                         │ (sim: 64%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.46  │ A. Leandro and R. Sause │ David Hamilton and      │ 1st        │
+│     │       │ (2015)                  │ Augustine J. Kposowa    │ author: A. │
+│     │       │ Gun control and violent │ (2015)                  │ Leandro    │
+│     │       │ crime: Evidence from    │ Firearms and Violent    │ vs David   │
+│     │       │ the United States       │ Death in the United     │ Hamilton   │
+│     │       │ Journal of              │ States: Gun Ownership,  │ Title:     │
+│     │       │ Criminological          │ Gun Control and         │ partial    │
+│     │       │ Research, Policy and    │ Mortality Rates in 16   │ (80%)      │
+│     │       │ Practice                │ States, 2005-2009       │            │
+│     │       │                         │ Journal of Education    │            │
+│     │       │                         │ Society and Behavioural │            │
+│     │       │                         │ Science | [openalex]    │            │
+│     │       │                         │ (sim: 80%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.25  │ M. Parker Pearson, R.   │ Mike Parker Pearson,    │ OK         │
+│     │       │ Cleal, P. Marshall, S.  │ Josh Pollard, Colin     │            │
+│     │       │ Needham, J. Pollard, C. │ Richards, Julian        │            │
+│     │       │ Richards, and K. Welham │ Thomas, Christopher     │            │
+│     │       │ (2006)                  │ Tilley, Kate Welham,    │            │
+│     │       │ Materializing           │ and Umberto Albarella   │            │
+│     │       │ Stonehenge              │ (2006)                  │            │
+│     │       │ Journal of Material     │ Materializing           │            │
+│     │       │ Culture                 │ Stonehenge              │            │
+│     │       │                         │ Journal of Material     │            │
+│     │       │                         │ Culture | [crossref]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ M. Mycoo (2018)         │ M. Mycoo (2018)         │ OK         │
+│     │       │ Beyond 1.5 °C:          │ Beyond 1.5 °C:          │            │
+│     │       │ vulnerabilities and     │ vulnerabilities and     │            │
+│     │       │ adaptation strategies   │ adaptation strategies   │            │
+│     │       │ for Caribbean Small     │ for Caribbean Small     │            │
+│     │       │ Island Developing       │ Island Developing       │            │
+│     │       │ States                  │ States                  │            │
+│     │       │ Regional Environmental  │ Regional Environmental  │            │
+│     │       │ Change                  │ Change |                │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ KC Hung, CL Kao, M Yew, │ K.-C. Hung, C.-L. Kao,  │ OK         │
+│     │       │ YC Lai, and IW Chen     │ Ming Yew, Yi-Chen Lai,  │            │
+│     │       │ (2026)                  │ and I.-W. Chen (2026)   │            │
+│     │       │ Pre-diagnostic vitamin  │ Pre-diagnostic vitamin  │            │
+│     │       │ D deficiency and        │ D deficiency and        │            │
+│     │       │ subsequent thyroid      │ subsequent thyroid      │            │
+│     │       │ cancer risk: a          │ cancer risk: a          │            │
+│     │       │ propensity-matched      │ propensity-matched      │            │
+│     │       │ cohort study            │ cohort study            │            │
+│     │       │ Frontiers in nutrition  │ Frontiers in Nutrition  │            │
+│     │       │                         │ | [semantic_scholar]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m40s

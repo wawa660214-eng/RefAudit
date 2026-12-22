@@ -1,0 +1,113 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c150.bib.out
+
+  c150.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (1m14s)
+Wrote halref_headtohead/c150.bib.out/report.json
+Wrote halref_headtohead/c150.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c150.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   5 │ 0.59  │ Q. Wang, W. Chen, and   │ Kelly M. Schmid (2020)  │ 1st        │
+│     │       │ Y. Liang (2020)         │ Undergraduate research  │ author: Q. │
+│     │       │ The impact of online    │ experiences in biology: │ Wang       │
+│     │       │ demonstrations on       │ Roles of mentors and    │ vs Kelly   │
+│     │       │ student engagement in   │ impacts of early        │ M. Schmid  │
+│     │       │ undergraduate biology   │ exposure and types of   │ Title:     │
+│     │       │ courses                 │ engagement on student   │ partial    │
+│     │       │ Journal of Technology   │ outcomes                │ (71%)      │
+│     │       │ and Science Education   │ Syracuse University     │            │
+│     │       │                         │ Libraries (Syracuse     │            │
+│     │       │                         │ University) |           │            │
+│     │       │                         │ [openalex] (sim: 71%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.10  │ Eugene Seo, Rebecca A.  │ Eugene Seo, R.          │ OK         │
+│     │       │ Hutchinson, Xiao Fu,    │ Hutchinson, Xiao Fu,    │            │
+│     │       │ Chelsea Li, Tyler A.    │ Chelsea Li, Tyler A.    │            │
+│     │       │ Hallman, John Kilbride, │ Hallman, J. Kilbride,   │            │
+│     │       │ and W. Douglas Robinson │ and W. D. Robinson      │            │
+│     │       │ (2021)                  │ (2021)                  │            │
+│     │       │ StatEcoNet: Statistical │ StatEcoNet: Statistical │            │
+│     │       │ Ecology Neural Networks │ Ecology Neural Networks │            │
+│     │       │ for Species             │ for Species             │            │
+│     │       │ Distribution Modeling   │ Distribution Modeling   │            │
+│     │       │ AAAI                    │ AAAI Conference on      │            │
+│     │       │                         │ Artificial Intelligence │            │
+│     │       │                         │ | [semantic_scholar]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ A. Y. Hoekstra, M. M.   │ Arjen Y. Hoekstra,      │ OK         │
+│     │       │ Mekonnen, A. K.         │ Mesfin M. Mekonnen,     │            │
+│     │       │ Chapagain, R. E.        │ Ashok K. Chapagain,     │            │
+│     │       │ Mathews, and B. D.      │ Ruth E. Mathews, and    │            │
+│     │       │ Richter (2012)          │ Brian D. Richter (2012) │            │
+│     │       │ Global monthly water    │ Global Monthly Water    │            │
+│     │       │ scarcity: blue water    │ Scarcity: Blue Water    │            │
+│     │       │ footprints versus blue  │ Footprints versus Blue  │            │
+│     │       │ water availability      │ Water Availability      │            │
+│     │       │ PLoS One                │ PLoS ONE | [crossref]   │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ Meng Xiao and Yanjie Fu │ Meng Xiao, Dongjie      │ Author     │
+│     │       │ (2023)                  │ Wang, Min Wu, Pengfei   │ count: 2   │
+│     │       │ Beyond Discrete         │ Wang, Yuanchun Zhou,    │ vs 6       │
+│     │       │ Selection: Continuous   │ and Yanjie Fu (2023)    │            │
+│     │       │ Embedding Space         │ Beyond Discrete         │            │
+│     │       │ Optimization for        │ Selection: Continuous   │            │
+│     │       │ Generative Feature      │ Embedding Space         │            │
+│     │       │ Selection               │ Optimization for        │            │
+│     │       │ ICDM                    │ Generative Feature      │            │
+│     │       │                         │ Selection               │            │
+│     │       │                         │ 2023 IEEE International │            │
+│     │       │                         │ Conference on Data      │            │
+│     │       │                         │ Mining (ICDM) |         │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ M Xiao, Y Fu, Y Li, Q   │ Min Xiao, Yu-Hao Fu,    │ OK         │
+│     │       │ Liu, X Qiao, H Zhang, X │ Yan Li, Qian Liu,       │            │
+│     │       │ Zhu, and J Wang (2026)  │ Xianyi Qiao, Hongjin    │            │
+│     │       │ Machine learning        │ Zhang, Xingxing Zhu,    │            │
+│     │       │ screening of risk       │ and Jia-Jia Wang (2026) │            │
+│     │       │ factors for diabetic    │ Machine learning        │            │
+│     │       │ microvascular           │ screening of risk       │            │
+│     │       │ complications and       │ factors for diabetic    │            │
+│     │       │ construction of a       │ microvascular           │            │
+│     │       │ gradient boosting       │ complications and       │            │
+│     │       │ decision tree           │ construction of a       │            │
+│     │       │ predictive model        │ gradient boosting       │            │
+│     │       │ Frontiers in            │ decision tree           │            │
+│     │       │ endocrinology           │ predictive model        │            │
+│     │       │                         │ Frontiers in            │            │
+│     │       │                         │ Endocrinology |         │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m14s

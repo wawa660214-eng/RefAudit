@@ -1,0 +1,108 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c105.bib.out
+
+  c105.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (55.0s)
+Wrote halref_headtohead/c105.bib.out/report.json
+Wrote halref_headtohead/c105.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c105.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.50  │ Annalina Buckmann, Jan  │ Karthick Mookkandi, M.  │ 1st        │
+│     │       │ Magnus Nold, Yasemin    │ Nath, Sanghamitra       │ author:    │
+│     │       │ Acar, and Yixin Zou     │ Subhadarsini Dash,      │ Annalina   │
+│     │       │ (2025)                  │ Madhusudhan Mishra, and │ Buckmann   │
+│     │       │ Transformer for         │ Radak Blange (2025)     │ vs         │
+│     │       │ Classification          │ A Robust Lightweight    │ Karthick   │
+│     │       │ SOUPS                   │ Vision Transformer for  │ Mookkandi  │
+│     │       │                         │ Classification of Crop  │            │
+│     │       │                         │ Diseases                │            │
+│     │       │                         │ AgriEngineering |       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.17  │ A. H. Eagly, M. C.      │ Alice H. Eagly, Mary C. │ OK         │
+│     │       │ Johannesen-Schmidt, and │ Johannesen-Schmidt, and │            │
+│     │       │ M. L. Engen (2003)      │ Marloes L. van Engen    │            │
+│     │       │ Transformational,       │ (2003)                  │            │
+│     │       │ transactional, and      │ Transformational,       │            │
+│     │       │ laissez-faire           │ transactional, and      │            │
+│     │       │ leadership styles: A    │ laissez-faire           │            │
+│     │       │ meta-analysis comparing │ leadership styles: A    │            │
+│     │       │ women and men           │ meta-analysis comparing │            │
+│     │       │ Psychological Bulletin  │ women and men.          │            │
+│     │       │                         │ Psychological Bulletin  │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.10  │ Maolin Wang, Sheng      │ Mao-Lin Wang, Sheng     │ OK         │
+│     │       │ Zhang, Ruocheng Guo,    │ Zhang, Ruo-Cheng Guo,   │            │
+│     │       │ Wanyu Wang, Xuetao Wei, │ Wan-Yu Wang, Xuetao     │            │
+│     │       │ Zitao Liu, Hongzhi Yin, │ Wei, Zi-Tao Liu,        │            │
+│     │       │ Yi Chang, and Xiangyu   │ Hongzhi Yin, Yi Chang,  │            │
+│     │       │ Zhao (2025)             │ and Xiang-Yu Zhao       │            │
+│     │       │ STAR-Rec: Making Peace  │ (2025)                  │            │
+│     │       │ with Length Variance    │ STAR-Rec: Making Peace  │            │
+│     │       │ and Pattern Diversity   │ with Length Variance    │            │
+│     │       │ in Sequential           │ and Pattern Diversity   │            │
+│     │       │ Recommendation          │ in Sequential           │            │
+│     │       │ SIGIR                   │ Recommendation          │            │
+│     │       │                         │ Annual International    │            │
+│     │       │                         │ ACM SIGIR Conference on │            │
+│     │       │                         │ Research and            │            │
+│     │       │                         │ Development in          │            │
+│     │       │                         │ Information Retrieval | │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.06  │ K. Henderson (2019)     │ John Henderson (2017)   │ Year: 2019 │
+│     │       │ The gap year: A         │ The “Gap”               │ vs 2017    │
+│     │       │ developmental           │ The Facility Manager’s  │            │
+│     │       │ perspective             │ Guide to Safety and     │            │
+│     │       │ Journal of Adolescent   │ Security | [crossref]   │            │
+│     │       │ Research                │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Yang Yu, Qi Liu, Likang │ Yang Yu, Qi Liu, Likang │ OK         │
+│     │       │ Wu, Runlong Yu, Sanshi  │ Wu, Runlong Yu, Sanshi  │            │
+│     │       │ Lei Yu, and Zaixi Zhang │ Lei Yu, and Zaixi Zhang │            │
+│     │       │ (2023)                  │ (2023)                  │            │
+│     │       │ Untargeted Attack       │ Untargeted Attack       │            │
+│     │       │ against Federated       │ against Federated       │            │
+│     │       │ Recommendation Systems  │ Recommendation Systems  │            │
+│     │       │ via Poisonous Item      │ via Poisonous Item      │            │
+│     │       │ Embeddings and the      │ Embeddings and the      │            │
+│     │       │ Defense                 │ Defense                 │            │
+│     │       │ AAAI                    │ Proceedings of the AAAI │            │
+│     │       │                         │ Conference on           │            │
+│     │       │                         │ Artificial Intelligence │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 55.1s

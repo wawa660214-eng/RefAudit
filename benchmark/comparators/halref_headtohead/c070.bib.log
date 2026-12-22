@@ -1,0 +1,104 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c070.bib.out
+
+  c070.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 3 flagged of 5 (3m11s)
+Wrote halref_headtohead/c070.bib.out/report.json
+Wrote halref_headtohead/c070.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c070.bib                                       │
+│ References: 5 | Flagged (>=0.5): 3 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   1 │ 0.77  │ J.G. Canadell, M.R. R.  │ Benjamin Poulter, David │ Year: 2007 │
+│     │       │ Le Quéré, and G. H.     │ Frank, Philippe Ciais,  │ vs 2014    │
+│     │       │ Baer (2007)             │ Ranga B. Myneni, Niels  │ 1st        │
+│     │       │ Contribution of         │ Andela, Jian Bi,        │ author:    │
+│     │       │ Semi-Arid Ecosystems to │ Gregoire Broquet, Josep │ J.G.       │
+│     │       │ the Increase in         │ G. Canadell, Frederic   │ Canadell   │
+│     │       │ Atmospheric CO2         │ Chevallier, Yi Y. Liu,  │ vs         │
+│     │       │ Concentration           │ Steven W. Running,      │ Benjamin   │
+│     │       │ Biogeosciences 4(2):    │ Stephen Sitch, and      │ Poulter    │
+│     │       │ 517-523                 │ Guido R. van der Werf   │ Author     │
+│     │       │                         │ (2014)                  │ count: 3   │
+│     │       │                         │ Contribution of         │ vs 13      │
+│     │       │                         │ semi-arid ecosystems to │ Title: low │
+│     │       │                         │ interannual variability │ match      │
+│     │       │                         │ of the global carbon    │ (70%)      │
+│     │       │                         │ cycle                   │            │
+│     │       │                         │ Nature | [crossref]     │            │
+│     │       │                         │ (sim: 70%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.67  │ Aditya Conti, Daphne    │ M. A. Gan, Li Liu,      │ 1st        │
+│     │       │ Subramanian, Lena       │ Samiul Alam, Jiancheng  │ author:    │
+│     │       │ Shimizu, Shreya Grover, │ Liu, Mi Zhang, Huacheng │ Aditya     │
+│     │       │ and Tamara Pereira      │ Zeng, and Zhichao Cao   │ Conti      │
+│     │       │ (2026)                  │ (2026)                  │ vs M. A.   │
+│     │       │ Beyond Federated        │ 3D-FAD:                 │ Gan        │
+│     │       │ Averaging:              │ Informativeness-guided  │ Title: low │
+│     │       │ Sample-Efficient        │ Multimodal 3D Object    │ match      │
+│     │       │ Distributions for       │ Detection for Federated │ (60%)      │
+│     │       │ Autonomous Driving      │ Autonomous Driving      │            │
+│     │       │ AISTATS                 │ ACM Transactions on     │            │
+│     │       │                         │ Sensor Networks |       │            │
+│     │       │                         │ [openalex] (sim: 60%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.55  │ R. Anderson and L.      │ Gavin Song and Chin An  │ 1st        │
+│     │       │ Evans (2010)            │ Tan (2010)              │ author: R. │
+│     │       │ Vehicle Safety and      │ Vehicle and Occupant    │ Anderson   │
+│     │       │ Occupant Protection:    │ Safety Protection CAE   │ vs Gavin   │
+│     │       │ Regulatory Strategies   │ Simulation              │ Song       │
+│     │       │ in the United States    │ SAE International       │ Title:     │
+│     │       │ Accident Analysis \&    │ Journal of Materials    │ partial    │
+│     │       │ Prevention              │ and Manufacturing |     │ (84%)      │
+│     │       │                         │ [openalex] (sim: 84%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.38  │ M. Jockers and D.       │ Matthew L. Jockers      │ Year: 2010 │
+│     │       │ Witten (2010)           │ (2017)                  │ vs 2017    │
+│     │       │ A computational         │ Theme                   │            │
+│     │       │ approach to theme in    │ University of Illinois  │            │
+│     │       │ the novel               │ Press | [crossref]      │            │
+│     │       │ Literary and Linguistic │ (sim: 100%)             │            │
+│     │       │ Computing               │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.10  │ K. Hyland (2016)        │ K. Hyland (2016)        │ OK         │
+│     │       │ Academic publishing and │ Academic publishing and │            │
+│     │       │ the myth of linguistic  │ the myth of linguistic  │            │
+│     │       │ injustice               │ injustice               │            │
+│     │       │ Journal of Second       │ [semantic_scholar]      │            │
+│     │       │ Language Writing        │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 3m11s

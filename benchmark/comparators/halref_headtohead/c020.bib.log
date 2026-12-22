@@ -1,0 +1,286 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c020.bib.out
+
+  c020.bib: 20 references
+
+Loaded 20 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 4 flagged of 20 (4m17s)
+Wrote halref_headtohead/c020.bib.out/report.json
+Wrote halref_headtohead/c020.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c020.bib                                       │
+│ References: 20 | Flagged (>=0.5): 4 | APIs: semantic_scholar, crossref,      │
+│ dblp, openalex                                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│  10 │ 0.67  │ N. S. Kteily and N. R.  │ Brendan Richardson      │ 1st        │
+│     │       │ Branscombe (2015)       │ (2015)                  │ author: N. │
+│     │       │ The influence of fans'  │ Football fan loyalty    │ S. Kteily  │
+│     │       │ behavior on the outcome │ and the fan conversion  │ vs Brendan │
+│     │       │ of a football game      │ experience              │ Richardson │
+│     │       │ Social Psychological    │ Cork Open Research      │ Title: low │
+│     │       │ and Personality Science │ Archive (University     │ match      │
+│     │       │                         │ College Cork, Ireland)  │ (60%)      │
+│     │       │                         │ | [openalex] (sim: 60%) │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  19 │ 0.67  │ M. C. Horowitz and M.   │ David Cortright, Rachel │ 1st        │
+│     │       │ Fuhrmann (2015)         │ Fairhurst, and Kristen  │ author: M. │
+│     │       │ Drones and Support for  │ Wall (2015)             │ C.         │
+│     │       │ the Use of Force        │ Drones and the Future   │ Horowitz   │
+│     │       │ Journal of Conflict     │ of Armed Conflict:      │ vs David   │
+│     │       │ Resolution              │ Ethical, Legal, and     │ Cortright  │
+│     │       │                         │ Strategic Implications  │ Title: low │
+│     │       │                         │ University of Chicago   │ match      │
+│     │       │                         │ Press eBooks |          │ (61%)      │
+│     │       │                         │ [openalex] (sim: 61%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   8 │ 0.61  │ Xin Wang, Jie Zhou, and │ Zhao Rui-ni, Wang       │ Year: 2023 │
+│     │       │ Mengke Li (2023)        │ Xing-feng, and Lv Tao   │ vs 2026    │
+│     │       │ Scalable Diffusion      │ (2026)                  │ 1st        │
+│     │       │ Models for              │ High-Resolution Galaxy  │ author:    │
+│     │       │ High-Resolution Image   │ Image Generation Based  │ Xin Wang   │
+│     │       │ Synthesis               │ on Diffusion Models     │ vs Zhao    │
+│     │       │ AAAI                    │ Chinese Astronomy and   │ Rui-ni     │
+│     │       │                         │ Astrophysics |          │ Title:     │
+│     │       │                         │ [crossref] (sim: 77%)   │ partial    │
+│     │       │                         │                         │ (77%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.59  │ M. A. Harris and T. M.  │ Georgia L Harris and    │ Year: 2018 │
+│     │       │ Leaven (2018)           │ Georgia L Harris (1994) │ vs 1994    │
+│     │       │ Enhancing teamwork and  │ State weights and       │ Title: low │
+│     │       │ collaboration in        │ measures laboratories   │ match      │
+│     │       │ undergraduate biology   │ [crossref] (sim: 58%)   │ (58%)      │
+│     │       │ laboratories: A         │                         │            │
+│     │       │ comparative examination │                         │            │
+│     │       │ of face-to-face and     │                         │            │
+│     │       │ online group work       │                         │            │
+│     │       │ International Journal   │                         │            │
+│     │       │ of Science Education    │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  15 │ 0.23  │ S. M. Rajaratnam, L. K. │ S. Rajaratnam, L.       │ Author     │
+│     │       │ Barger, S. W. Lockley,  │ Barger, S. Lockley, S.  │ count: 7   │
+│     │       │ S. A. Shea, W. Wang, C. │ Shea, Wei Wang, C.      │ vs 14      │
+│     │       │ P. Landrigan, and C. A. │ Landrigan, Conor S.     │            │
+│     │       │ Czeisler (2011)         │ O'Brien, Ba, S. Qadri,  │            │
+│     │       │ Sleep disorders,        │ J. Sullivan, B. Cade,   │            │
+│     │       │ health, and safety in   │ L. Epstein, D. White,   │            │
+│     │       │ police officers         │ and C. Czeisler (2011)  │            │
+│     │       │ JAMA                    │ Sleep Disorders ,       │            │
+│     │       │                         │ Health , and Safety in  │            │
+│     │       │                         │ Police Officers         │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.10  │ Babak Esmaeili, Robin   │ Babak Esmaeili, Robin   │ OK         │
+│     │       │ Walters, Heiko          │ Walters, Heiko          │            │
+│     │       │ Zimmermann, and         │ Zimmermann, and J. van  │            │
+│     │       │ Jan-Willem van de Meent │ de Meent (2023)         │            │
+│     │       │ (2023)                  │ Topological             │            │
+│     │       │ Topological             │ Obstructions and How to │            │
+│     │       │ Obstructions and How to │ Avoid Them              │            │
+│     │       │ Avoid Them              │ Neural Information      │            │
+│     │       │ Annual Workshop on AI   │ Processing Systems |    │            │
+│     │       │ Safety and Alignment    │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.10  │ Ahmet Alacaoglu, Yura   │ Ahmet Alacaoglu, Yura   │ OK         │
+│     │       │ Malitsky, and Volkan    │ Malitsky, and V. Cevher │            │
+│     │       │ Cevher (2021)           │ (2021)                  │            │
+│     │       │ Convergence of adaptive │ Convergence of adaptive │            │
+│     │       │ algorithms for          │ algorithms for          │            │
+│     │       │ constrained weakly      │ constrained weakly      │            │
+│     │       │ convex optimization     │ convex optimization     │            │
+│     │       │ NeurIPS                 │ Neural Information      │            │
+│     │       │                         │ Processing Systems |    │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   7 │ 0.10  │ L. M. Desimone (2011)   │ L. Desimone (2011)      │ OK         │
+│     │       │ A primer on effective   │ A Primer on Effective   │            │
+│     │       │ professional            │ Professional            │            │
+│     │       │ development             │ Development             │            │
+│     │       │ Phi Delta Kappan        │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  11 │ 0.10  │ D. N. Bhatta and S. A.  │ Dharma N. Bhatta and    │ OK         │
+│     │       │ Glantz (2019)           │ Stanton A. Glantz       │            │
+│     │       │ Electronic cigarette    │ (2019)                  │            │
+│     │       │ use and myocardial      │ Electronic Cigarette    │            │
+│     │       │ infarction among adults │ Use and Myocardial      │            │
+│     │       │ in the US population    │ Infarction Among Adults │            │
+│     │       │ assessment of tobacco   │ in the US Population    │            │
+│     │       │ and health              │ Assessment of Tobacco   │            │
+│     │       │ Journal of the American │ and Health              │            │
+│     │       │ Heart Association       │ Journal of the American │            │
+│     │       │                         │ Heart Association |     │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  13 │ 0.10  │ W. J. Serow (2001)      │ W. Serow (2001)         │ OK         │
+│     │       │ Retirement migration    │ Retirement migration    │            │
+│     │       │ counties in the         │ counties in the         │            │
+│     │       │ southeastern United     │ southeastern United     │            │
+│     │       │ States: Geographic,     │ States: geographic,     │            │
+│     │       │ demographic, and        │ demographic, and        │            │
+│     │       │ economic correlates     │ economic correlates.    │            │
+│     │       │ The Gerontologist       │ The gerontologist |     │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  17 │ 0.10  │ M. A. Stoller and C. F. │ Eleanor Palo Stoller    │ OK         │
+│     │       │ Longino (2001)          │ and Charles F. Longino  │            │
+│     │       │ Going home” or “leaving │ (2001)                  │            │
+│     │       │ home”? The impact of    │ "Going Home" or         │            │
+│     │       │ person and place ties   │ "Leaving Home"? The     │            │
+│     │       │ on anticipated          │ Impact of Person and    │            │
+│     │       │ counterstream migration │ Place Ties on           │            │
+│     │       │ The Gerontologist       │ Anticipated             │            │
+│     │       │                         │ Counterstream Migration │            │
+│     │       │                         │ The Gerontologist |     │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  18 │ 0.10  │ Sebastian Angel, Aditya │ Sebastian Angel, Aditya │ OK         │
+│     │       │ Basu, Weidong Cui,      │ Basu, Weidong Cui, T.   │            │
+│     │       │ Trent Jaeger, Stella    │ Jaeger, S. Lau, Srinath │            │
+│     │       │ Lau, Srinath T. V.      │ T. V. Setty, and S.     │            │
+│     │       │ Setty, and Sudheesh     │ Singanamalla (2023)     │            │
+│     │       │ Singanamalla (2023)     │ Nimble: Rollback        │            │
+│     │       │ Nimble: Rollback        │ Protection for          │            │
+│     │       │ Protection for          │ Confidential Cloud      │            │
+│     │       │ Confidential Cloud      │ Services (extended      │            │
+│     │       │ Services                │ version)                │            │
+│     │       │ OSDI                    │ IACR Cryptology ePrint  │            │
+│     │       │                         │ Archive |               │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  20 │ 0.10  │ S. L. Beilock, E. A.    │ Sian L. Beilock,        │ OK         │
+│     │       │ Gunderson, G. Ramirez,  │ Elizabeth A. Gunderson, │            │
+│     │       │ and S. C. Levine (2010) │ Gerardo Ramirez, and    │            │
+│     │       │ Female teachers' math   │ Susan C. Levine (2010)  │            │
+│     │       │ anxiety affects girls'  │ Female teachers’ math   │            │
+│     │       │ math achievement        │ anxiety affects girls’  │            │
+│     │       │ Proceedings of the      │ math achievement        │            │
+│     │       │ National Academy of     │ Proceedings of the      │            │
+│     │       │ Sciences                │ National Academy of     │            │
+│     │       │                         │ Sciences of the United  │            │
+│     │       │                         │ States of America |     │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  16 │ 0.05  │ G. D. Slade (1997)      │ Gary D. Slade (1997)    │ OK         │
+│     │       │ Derivation and          │ Derivation and          │            │
+│     │       │ validation of a         │ validation of a         │            │
+│     │       │ short-form oral health  │ short‐form oral health  │            │
+│     │       │ impact profile          │ impact profile          │            │
+│     │       │ Community Dentistry and │ Community Dentistry and │            │
+│     │       │ Oral Epidemiology       │ Oral Epidemiology |     │            │
+│     │       │                         │ [crossref] (sim: 99%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ CG Chow, F Sun, and YH  │ C. Chow, F. Sun, and    │ Year: 2036 │
+│     │       │ Kong (2036)             │ Yu-Hin Kong (2026)      │ vs 2026    │
+│     │       │ An SDT-informed online  │ An SDT-informed online  │            │
+│     │       │ intervention supporting │ intervention supporting │            │
+│     │       │ children's home-based   │ children's home-based   │            │
+│     │       │ exercise: A randomized  │ exercise: A randomized  │            │
+│     │       │ controlled trial        │ controlled trial        │            │
+│     │       │ Journal of exercise     │ Journal of Exercise     │            │
+│     │       │ science and fitness     │ Science & Fitness |     │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   6 │ 0.05  │ J. R. Brinson (2015)    │ James R. Brinson (2015) │ OK         │
+│     │       │ Learning outcome        │ Learning outcome        │            │
+│     │       │ achievement in          │ achievement in          │            │
+│     │       │ non-traditional         │ non-traditional         │            │
+│     │       │ (virtual and remote)    │ (virtual and remote)    │            │
+│     │       │ versus traditional      │ versus traditional      │            │
+│     │       │ (hands-on)              │ (hands-on)              │            │
+│     │       │ laboratories: A review  │ laboratories: A review  │            │
+│     │       │ of the empirical        │ of the empirical        │            │
+│     │       │ research                │ research                │            │
+│     │       │ Computers \& Education  │ Computers &amp;         │            │
+│     │       │                         │ Education | [crossref]  │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   9 │ 0.05  │ Hongzhi Liu, Yingpeng   │ Hongzhi Liu, Yingpeng   │ OK         │
+│     │       │ Du, and Zhonghai Wu     │ Du, and Zhonghai Wu     │            │
+│     │       │ (2022)                  │ (2022)                  │            │
+│     │       │ Generalized Ambiguity   │ Generalized ambiguity   │            │
+│     │       │ Decomposition for       │ decomposition for       │            │
+│     │       │ Ranking Ensemble        │ ranking ensemble        │            │
+│     │       │ Learning.               │ learning                │            │
+│     │       │ J. Mach. Learn. Res.    │ zbMATH Open |           │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  12 │ 0.05  │ Jason Wei, Xuezhi Wang, │ Jason Wei, Xue-Zhi      │ Author     │
+│     │       │ Dale Schuurmans,        │ Wang, Dale Schuurmans,  │ order:     │
+│     │       │ Maarten Bosma, Brian    │ Maarten Bosma, Ed H.    │ reordered  │
+│     │       │ Ichter, Fei Xia, Ed H.  │ Chi, F. Xia, Quoc V.    │            │
+│     │       │ Chi, Quoc V. Le, and    │ Le, and Denny Zhou      │            │
+│     │       │ Denny Zhou (2022)       │ (2022)                  │            │
+│     │       │ Chain-of-Thought        │ Chain of Thought        │            │
+│     │       │ Prompting Elicits       │ Prompting Elicits       │            │
+│     │       │ Reasoning in Large      │ Reasoning in Large      │            │
+│     │       │ Language Models         │ Language Models         │            │
+│     │       │ NeurIPS                 │ Neural Information      │            │
+│     │       │                         │ Processing Systems |    │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 97%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  14 │ 0.05  │ He Wang, Feixiang He,   │ He Wang, Fei-Xiang He,  │ OK         │
+│     │       │ Zhexi Peng, Tianjia     │ Zhe-Xi Peng, Tian-Jia   │            │
+│     │       │ Shao, Yong-Liang Yang,  │ Shao, Yong-Liang Yang,  │            │
+│     │       │ Kun Zhou, and David     │ Kun Zhou, and David C.  │            │
+│     │       │ Hogg (2021)             │ Hogg (2021)             │            │
+│     │       │ Understanding the       │ Understanding the       │            │
+│     │       │ Robustness of           │ Robustness of           │            │
+│     │       │ Skeleton-Based Action   │ Skeleton-based Action   │            │
+│     │       │ Recognition Under       │ Recognition under       │            │
+│     │       │ Adversarial Attack      │ Adversarial Attack      │            │
+│     │       │ CVPR                    │ Computer Vision and     │            │
+│     │       │                         │ Pattern Recognition |   │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.00  │ D. H. Schunk (1991)     │ Dale Schunk (1991)      │ OK         │
+│     │       │ Self-efficacy and       │ Self-Efficacy and       │            │
+│     │       │ academic motivation     │ Academic Motivation     │            │
+│     │       │ Educational             │ Educational             │            │
+│     │       │ Psychologist            │ Psychologist |          │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 4m17s

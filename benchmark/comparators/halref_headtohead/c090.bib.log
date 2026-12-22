@@ -1,0 +1,107 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c090.bib.out
+
+  c090.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (1m29s)
+Wrote halref_headtohead/c090.bib.out/report.json
+Wrote halref_headtohead/c090.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c090.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   1 │ 0.42  │ Paolo Palmieri and      │ Kaishuai Xu, Wenjun     │ 1st        │
+│     │       │ Shivam Bhasin (2025)    │ Hou, Yi Cheng, and      │ author:    │
+│     │       │ Retrieval-Augmented for │ Wenjie Li (2025)        │ Paolo      │
+│     │       │ Reasoning               │ RAR2:                   │ Palmieri   │
+│     │       │ CCS                     │ Retrieval-Augmented     │ vs         │
+│     │       │                         │ Medical Reasoning via   │ Kaishuai   │
+│     │       │                         │ Thought-Driven          │ Xu         │
+│     │       │                         │ Retrieval               │            │
+│     │       │                         │ Findings of the         │            │
+│     │       │                         │ Association for         │            │
+│     │       │                         │ Computational           │            │
+│     │       │                         │ Linguistics: EMNLP      │            │
+│     │       │                         │ (Findings of EMNLP) |   │            │
+│     │       │                         │ [openalex] (sim: 94%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.20  │ C. J. Ferguson (2009)   │ Christopher J. Ferguson │ Year: 2009 │
+│     │       │ An effect size primer:  │ (2015)                  │ vs 2015    │
+│     │       │ A guide for clinicians  │ An effect size primer:  │            │
+│     │       │ and researchers         │ A guide for clinicians  │            │
+│     │       │ Professional            │ and researchers.        │            │
+│     │       │ Psychology: Research    │ Methodological issues   │            │
+│     │       │ and Practice            │ and strategies in       │            │
+│     │       │                         │ clinical research (4th  │            │
+│     │       │                         │ ed.). | [crossref]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Farah Santos, Ndiaga    │ LIU Qidi, Yang          │ 1st        │
+│     │       │ Kone, and Sota Nakano   │ Xiaobing, Hong Yanyan,  │ author:    │
+│     │       │ (2026)                  │ Tingting Wang, and      │ Farah      │
+│     │       │ Evidence map for        │ Sixuan Han (2026)       │ Santos     │
+│     │       │ randomized controlled   │ Evidence map for        │ vs LIU     │
+│     │       │ trials of treatment of  │ randomized controlled   │ Qidi       │
+│     │       │ acupuncture and         │ trials of treatment of  │            │
+│     │       │ moxibustion for dry eye │ acupuncture and         │            │
+│     │       │ disease                 │ moxibustion for dry eye │            │
+│     │       │ Frontiers in medicine   │ disease                 │            │
+│     │       │                         │ Frontiers in Medicine | │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ Menglin Yang, Min Zhou, │ Menglin Yang, Min Zhou, │ OK         │
+│     │       │ Lujia Pan, and Irwin    │ Lujia Pan, and Irwin    │            │
+│     │       │ King (2023)             │ King (2023)             │            │
+│     │       │ κHGCN: Tree-likeness    │ κHGCN: Tree-likeness    │            │
+│     │       │ Modeling via Continuous │ Modeling via Continuous │            │
+│     │       │ and Discrete Curvature  │ and Discrete Curvature  │            │
+│     │       │ Training                │ Learning                │            │
+│     │       │ KDD                     │ Proceedings of the 29th │            │
+│     │       │                         │ ACM SIGKDD Conference   │            │
+│     │       │                         │ on Knowledge Discovery  │            │
+│     │       │                         │ and Data Mining |       │            │
+│     │       │                         │ [crossref] (sim: 96%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.00  │ A. Mardani, A. Jusoh,   │ Abbas Mardani, Ahmad    │ OK         │
+│     │       │ and E. K. Zavadskas     │ Jusoh, and Edmundas     │            │
+│     │       │ (2015)                  │ Kazimieras Zavadskas    │            │
+│     │       │ Fuzzy multiple criteria │ (2015)                  │            │
+│     │       │ decision-making         │ Fuzzy multiple criteria │            │
+│     │       │ techniques and          │ decision-making         │            │
+│     │       │ applications - Two      │ techniques and          │            │
+│     │       │ decades review from     │ applications – Two      │            │
+│     │       │ 1994 to 2014            │ decades review from     │            │
+│     │       │ Expert Systems with     │ 1994 to 2014            │            │
+│     │       │ Applications            │ Expert Systems with     │            │
+│     │       │                         │ Applications |          │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m30s

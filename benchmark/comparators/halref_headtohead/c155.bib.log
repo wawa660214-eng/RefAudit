@@ -1,0 +1,95 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c155.bib.out
+
+  c155.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (1m24s)
+Wrote halref_headtohead/c155.bib.out/report.json
+Wrote halref_headtohead/c155.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c155.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.53  │ F. Jannidis and T.      │ Heather Burnett, Hilda  │ 1st        │
+│     │       │ Knoop (2018)            │ J Koopman, and Sali A.  │ author: F. │
+│     │       │ Quantifying the         │ Tagliamonte (2018)      │ Jannidis   │
+│     │       │ Evolution of the        │ Structural explanations │ vs Heather │
+│     │       │ English Novel           │ in syntactic variation: │ Burnett    │
+│     │       │ Digital Humanities      │ The evolution of        │ Title:     │
+│     │       │ Quarterly               │ English negative and    │ partial    │
+│     │       │                         │ polarity indefinites    │ (73%)      │
+│     │       │                         │ Language Variation and  │            │
+│     │       │                         │ Change | [openalex]     │            │
+│     │       │                         │ (sim: 73%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ D. M. Karosas, M.       │ Diana M. Karosas,       │ OK         │
+│     │       │ Saggio, and W. C.       │ Marisa Saggio, and      │            │
+│     │       │ Stacey (2026)           │ William C. Stacey       │            │
+│     │       │ Seizure recruitment     │ (2026)                  │            │
+│     │       │ properties are          │ Seizure recruitment     │            │
+│     │       │ dependent upon          │ properties are          │            │
+│     │       │ dynamotype: A modeling  │ dependent upon          │            │
+│     │       │ study                   │ dynamotype: a modeling  │            │
+│     │       │ biorxiv                 │ study                   │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Jae-Won Chung, Yile Gu, │ Jae-Won Chung, Yile Gu, │ OK         │
+│     │       │ Insu Jang, Luoxi Meng,  │ Insu Jang, Luoxi Meng,  │            │
+│     │       │ Nikhil Bansal, and      │ Nikhil Bansal, and      │            │
+│     │       │ Mosharaf Chowdhury      │ Mosharaf Chowdhury      │            │
+│     │       │ (2024)                  │ (2024)                  │            │
+│     │       │ Reducing Energy Bloat   │ Reducing Energy Bloat   │            │
+│     │       │ in Large Model Training │ in Large Model Training │            │
+│     │       │ EMNLP                   │ Proceedings of the ACM  │            │
+│     │       │                         │ SIGOPS 30th Symposium   │            │
+│     │       │                         │ on Operating Systems    │            │
+│     │       │                         │ Principles | [crossref] │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ Hossein Baktash,        │ Hossein Baktash,        │ OK         │
+│     │       │ Nicholas Sharp, Qingnan │ Nicholas Sharp,         │            │
+│     │       │ Zhou, Alec Jacobson,    │ Qing-Nan Zhou, A.       │            │
+│     │       │ and Keenan Crane (2025) │ Jacobson, and Keenan    │            │
+│     │       │ Putting Rigid Bodies to │ Crane (2025)            │            │
+│     │       │ Rest                    │ Putting Rigid Bodies to │            │
+│     │       │ ACM Trans. Graph.       │ Rest                    │            │
+│     │       │                         │ ACM Transactions on     │            │
+│     │       │                         │ Graphics |              │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.00  │ A. Bandura (1977)       │ Albert Bandura (1977)   │ OK         │
+│     │       │ Self-efficacy: toward a │ Self-efficacy: Toward a │            │
+│     │       │ unifying theory of      │ unifying theory of      │            │
+│     │       │ behavioral change       │ behavioral change.      │            │
+│     │       │ Psychological Review    │ Psychological Review |  │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m24s

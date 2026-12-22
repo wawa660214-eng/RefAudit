@@ -1,0 +1,255 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c200.bib
+   Local File: c200.bib
+   file://refchecker_headtohead/c200.bib
+2026-12-22 00:17:42,984 - INFO - Processing BibTeX file: refchecker_headtohead/c200.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Atiyah's The Damages Lottery: A Critical Assessment
+       R.S. Summers
+       Cambridge Law Journal
+       1994
+
+      ❓ Could not verify: Atiyah's The Damages Lottery: A Critical Assessment
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[2/20] Intrinsic-Energy Joint Embedding Predictive Architectures Induce Quasimetric Spaces
+       Anthony Kobanda, Waris Radji
+       Workshop on Neural Differential Equations
+       2022
+       10.48550/arXiv.2602.12245
+       https://doi.org/10.48550/arxiv.2602.12245
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2602.12245
+       ArXiv URL: https://arxiv.org/abs/2602.12245
+      ⚠️  Warning: Year mismatch:
+                      cited:  2022
+                      actual: 2026
+[3/20] Batch Multivalid Conformal Prediction
+       Christopher Jung, Georgy Noarov, Ramya Ramalingam, Aaron Roth
+       ICLR
+       2023
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/cbf016f8da4a5c30531af2d3f584de03e8dfd0bf
+       ArXiv URL: https://arxiv.org/abs/2209.15145
+       DOI URL: https://doi.org/10.48550/arxiv.2209.15145
+      ⚠️  Warning: Year mismatch:
+                      cited:  2023
+                      actual: 2022
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2209.15145
+[4/20] Gap year experiences among Australian high school students: Benefits, risks, and future policy implications
+       A. J. Martin
+       Australian Educational Researcher
+       2017
+
+      ❓ Could not verify: Gap year experiences among Australian high school students: Benefits, risks, and future policy implications
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[5/20] Overcoming Catastrophic Forgetting in Graph Neural Networks with Experience Replay
+       Fan Zhou, Chengtai Cao
+       AAAI
+       2021
+       10.1609/AAAI.V35I5.16602
+       https://doi.org/10.1609/aaai.v35i5.16602
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1609/aaai.v35i5.16602
+[6/20] Five-Year Unified Risk Prediction Model for Gastric and Esophageal Cancer Based on Nationwide Health Check-Up Data in Japan: J-GESS Score
+       K Watanabe, S Fukuda, D Kubota, N Yamamichi, Y Takahashi, Y Watanabe, K Adachi, N Ishimura, T Koike, H Sugawara, K Asanuma, Y Abe, T Kon, E Ihara, K Haraguchi, Y Otsuka, R Yoshimura, Y Iwaya, T Okamura, N Manabe, A Horiuchi, M Matsumoto, K Onochi, S Takahashi, T Yoshida, Y Shimodaira, K Iijima
+       ICLR
+       2027
+       10.1111/jgh.70409
+       https://doi.org/10.1111/jgh.70409
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1111/jgh.70409
+      ⚠️  Warning: Venue mismatch:
+                      cited:  ICLR
+                      actual: Journal of Gastroenterology and Hepatology
+      ⚠️  Warning: Year mismatch:
+                      cited:  2027
+                      actual: 2026
+[7/20] Towards Rigorous Interpretations: a Formalisation of Feature Attribution
+       Darius Afchar, Vincent Guigue, Romain Hennequin
+       ICML
+       2021
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2104.12437
+       ArXiv URL: https://arxiv.org/abs/2104.12437
+      ❌ Error: Author 2 mismatch:
+                      cited:  Vincent Guigue
+                      actual: Romain Hennequin
+[8/20] Adaptive Phase-Field-FLIP for Very Large Scale Two-Phase Fluid Simulation
+       Bernhard Braun, Jan Bender, Nils Thuerey
+       ACM Trans. Graph.
+       2025
+       10.1145/3730854
+       https://doi.org/10.1145/3730854
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3730854
+[9/20] Charter school performance in Ohio
+       G. Miron, J. L. Urschel
+       Journal of School Choice
+       2011
+
+      ❓ Could not verify: Charter school performance in Ohio
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[10/20] Internet-delivered cognitive behavioral therapy and FODMAP diet for adults with irritable bowel syndrome: A four-arm randomized controlled trial
+       C Thuen, RMF Kenter, J Assmus, EK Steinsvik, LAS Vikøren, GA Lied, B Berentsen
+       Internet interventions
+       2026
+       10.1016/j.invent.2026.100949
+       https://doi.org/10.1016/j.invent.2026.100949
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1016/j.invent.2026.100949
+[11/20] Is there science beyond English? Initiatives to increase the quality and visibility of non-English publications might help to break down language barriers in scientific communication
+       R. Meneghini, A. L. Packer
+       EMBO Reports
+       2007
+
+      ❓ Could not verify: Is there science beyond English? Initiatives to increase the quality and visibility of non-English publications might help to break down language barriers in scientific communication
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[12/20] Multi-intent-aware Session-based Recommendation
+       Minjin Choi, Hye-young Kim, Hyunsouk Cho, Jongwuk Lee
+       SIGIR
+       2024
+       10.1145/3626772.3657928
+       https://doi.org/10.1145/3626772.3657928
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3626772.3657928
+[13/20] Dataset Diffusion: Diffusion-based Synthetic Data Generation for Pixel-Level Semantic Segmentation
+       Quang Nguyen, Truong Vu, Anh Tran, Khoi Nguyen
+       NeurIPS
+       2023
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/a6a13dd87672560b9e66e5cfeb25e353f3936848
+       ArXiv URL: https://arxiv.org/abs/2309.14303
+       DOI URL: https://doi.org/10.48550/arxiv.2309.14303
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2309.14303
+[14/20] Charter school policy, implementation, and diffusion across the United States
+       L. A. Renzulli, V. J. Roscigno
+       Sociology of Education
+       2005
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/5358c8e8629b4fce833fea7d13d4739b5e201735
+       DOI URL: https://doi.org/10.1177/003804070507800404
+[15/20] Mid-term Outcomes of Four-Fenestrated Endovascular Aneurysm Repair Without Stenting of Celiac Artery (The UNCAP Study): Insights From a Multicentric European Experience
+       de Marino P Marques, M D'Oria, A Katsargyris, S Zacà, Jiries M Abu, N Hasemaki, D Angiletta, S Lepidi, EL Verhoeven
+       Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists
+       2026
+       10.1177/15266028261441232
+       https://doi.org/10.1177/15266028261441232
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1177/15266028261441232
+      ❌ Error: Author count mismatch: 9 cited vs 10 correct:
+                      cited:  de Marino P Marques, M D'Oria, A Katsargyris, S Zacà, Jiries M Abu, N Hasemaki, D Angiletta, S Lepidi, EL Verhoeven
+                      actual: Pablo Marques de Marino, Mario D’Oria, Athanasios Katsargyris, Sergio Zacà, Melad Abu Jiries, Natasha Hasemaki, Domenico Angiletta, Sandro Lepidi, Eric L Verhoeven, Collaborators of the UNCAP Study*
+[16/20] Putting Rigid Bodies to Rest
+       Hossein Baktash, Nicholas Sharp, Qingnan Zhou, Alec Jacobson, Keenan Crane
+       ACM Trans. Graph.
+       2036
+       10.1145/3731203
+       https://doi.org/10.1145/3731203
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3731203
+      ⚠️  Warning: Year mismatch:
+                      cited:  2036
+                      actual: 2025
+[17/20] UniSim: A Neural Closed-Loop Sensor Simulator
+       Wen Shen, Zhihua Wei, Shikun Huang, Binbin Zhang, Panyue Chen, Ping Zhao, Quanshi Zhang
+       ICML
+       2022
+       10.1109/CVPR52729.2023.00140
+       https://doi.org/10.1109/cvpr52729.2023.00140
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr52729.2023.00140
+      ⚠️  Warning: Venue mismatch:
+                      cited:  ICML
+                      actual: Conference on Computer Vision and Pattern Recognition
+      ⚠️  Warning: Year mismatch:
+                      cited:  2022
+                      actual: 2023
+      ❌ Error: no matching authors:
+                      cited:  Wen Shen, Zhihua Wei, Shikun Huang, Binbin Zhang, Panyue Chen, Ping Zhao, Quanshi Zhang
+                      actual: Ze Yang, Yun Chen, Jingkang Wang, Sivabalan Manivasagam, Wei-Chiu Ma, Anqi Joyce Yang, Raquel Urtasun
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[18/20] PTMOverlay: A Proteomic Tool to Visualize Post-Translational Modifications Over Evolution
+       C. Krieger, Z. Everton, Y. You, B. Lewis, T. Bank, M. C. Burnet, S. Williams, H. Walukiewicz, C. Rao, A. Wolfe, S. H. Payne, E. S. Nakayasu
+       biorxiv
+       2026
+       10.64898/2026.02.03.703592
+       https://doi.org/10.64898/2026.02.03.703592
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.03.703592
+      ❌ Error: Title mismatch:
+                      cited:  PTMOverlay: A Proteomic Tool to Visualize Post-Translational Modifications Over Evolution
+                      actual: PTMOverlay: A Proteomic Tool to Visualize Post-Translational Modifications Across Evolution
+[19/20] The role of social networks in the migration patterns of retirees
+       B. Brown
+       Demography
+       2017
+
+      ❓ Could not verify: The role of social networks in the migration patterns of retirees
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[20/20] The Skellam Mechanism for Differentially Private Federated Learning
+       Kareem Petrov, Safiatou Traore, Hiro Takahashi
+       NeurIPS
+       2021
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2110.04995
+       ArXiv URL: https://arxiv.org/abs/2110.04995
+      ❌ Error: no matching authors:
+                      cited:  Kareem Petrov, Safiatou Traore, Hiro Takahashi
+                      actual: Naman Agarwal, Peter Kairouz, Ziyu Liu
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 5
+⚠️  Total warnings: 7
+ℹ️  Total information: 2
+❓ Total unverified: 5
+🚩 Total likely hallucinated: 2
+🏅 Citation health: Critical — likely hallucinations present

@@ -1,0 +1,214 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c040.bib
+   Local File: c040.bib
+   file://refchecker_headtohead/c040.bib
+2026-12-21 23:54:08,443 - INFO - Processing BibTeX file: refchecker_headtohead/c040.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Implicit theories of intelligence predict achievement across an adolescent transition: A longitudinal study and an intervention
+       L. S. Blackwell, K. H. Trzesniewski, C. S. Dweck
+       Child Development
+       2007
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/c1a517b4a05a8fe466969b4505430365a8417462
+       DOI URL: https://doi.org/10.1111/j.1467-8624.2007.00995.x
+[2/20] Simple Diffusion: End-to-End Diffusion for High Resolution Images
+       Emiel Hoogeboom, Jonathan Heek, Tim Salimans
+       ICML
+       2023
+       10.48550/arXiv.2301.11093
+       https://doi.org/10.48550/arxiv.2301.11093
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2301.11093
+       ArXiv URL: https://arxiv.org/abs/2301.11093
+[3/20] Exposure to nicotine and selected toxicants in cigarette smokers who switched to electronic cigarettes: a longitudinal within-subjects observational study
+       M. L. Goniewicz, M. Gawron, D. M. Smith, M. Peng, P. Jacob, N. L. Benowitz
+       Nicotine \& Tobacco Research
+       2017
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/a8a3958744a4e63c23560d9d01a61c1c7e8734ac
+       DOI URL: https://doi.org/10.1093/ntr/ntw160
+[4/20] Who was buried at Stonehenge?
+       M. Parker Pearson, A. Chamberlain, M. Jay, P. Marshall, J. Pollard, C. Richards, G. Wainwright, et al
+       Antiquity
+       2009
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/6138efcab5041d1856f1e5922801de3424820e53
+       DOI URL: https://doi.org/10.1017/s0003598x00098069
+      ❌ Error: Author 7 mismatch:
+                      cited:  G. Wainwright (not found in author list - et al case)
+                      actual: M. Pearson, A. Chamberlain, M. Jay, P. Marshall, J. Pollard, C. Richards, Julian Thomas, C. Tilley, K. Welham
+[5/20] The Debate about Purgatory at the Councils of Constance and Basel
+       H. Davis
+       The Journal of Ecclesiastical History
+       1988
+
+      ❓ Could not verify: The Debate about Purgatory at the Councils of Constance and Basel
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[6/20] The ecology of the orangutan in the peat swamp forests of Central Kalimantan, Indonesian Borneo
+       M. Leighton, S. A. Wich, Y. Nardiyono
+       Journal of Human Evolution
+       2009
+
+      ❓ Could not verify: The ecology of the orangutan in the peat swamp forests of Central Kalimantan, Indonesian Borneo
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[7/20] Personal contact, individuation, and the better-than-average effect
+       M. D. Alicke, M. L. Klotz, D. L. Breitenbecher, T. J. Yurak, D. S. Vredenburg
+       Journal of Personality and Social Psychology
+       1995
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1037/0022-3514.68.5.804
+[8/20] Participation in the global knowledge commons: Challenges and opportunities for research dissemination in developing countries
+       L. Chan, S. Costa
+       New Library World
+       2005
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/f29b72fb64d970f6e3bdb2a6f77df56689f7d6c3
+       DOI URL: https://doi.org/10.1108/03074800510587354
+[9/20] The impact of online demonstrations on student learning outcomes in undergraduate biology courses
+       Y. Lee, J. Kim, S. Park
+       Journal of Science Education and Technology
+       2022
+
+      ❓ Could not verify: The impact of online demonstrations on student learning outcomes in undergraduate biology courses
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[10/20] The future of a demographic overachiever: Long-term implications of the demographic transition in China
+       F. Wang
+       Population and Development Review
+       2011
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/3b49d65ff3ed74357fab24481b328c6f83ff8f86
+       DOI URL: https://doi.org/10.1111/j.1728-4457.2011.00383.x
+[11/20] Low-level environmental lead exposure and children's intellectual function: an international pooled analysis
+       B. P. Lanphear, R. Hornung, J. Khoury, K. Yolton, P. Baghurst, D. Bellinger, K. J. Roghmann, et al
+       Environmental health perspectives
+       2005
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1289/ehp.7688
+      ❌ Error: Author 7 mismatch:
+                      cited:  K. J. Roghmann (not found in author list - et al case)
+                      actual: Bruce P. Lanphear, Richard Hornung, Jane Khoury, Kimberly Yolton, Peter Baghurst, David C. Bellinger, Richard L. Canfield, Kim N. Dietrich, Robert Bornschein, Tom Greene, Stephen J. Rothenberg, Herbert L. Needleman, Lourdes Schnaas, Gail Wasserman, Joseph Graziano, Russell Roberts
+[12/20] A global assessment of the water footprint of farm animal products
+       M. M. Mekonnen, A. Y. Hoekstra
+       Ecosystems
+       2012
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/6bd4b2e41ba9076ec23de02b0f1d88593d78e1d4
+       DOI URL: https://doi.org/10.1007/s10021-011-9517-8
+[13/20] Ethics and the cloning of extinct species
+       D. Policansky, I. N. Pessah
+       Environmental Ethics
+       2009
+
+      ❓ Could not verify: Ethics and the cloning of extinct species
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[14/20] Learning To Recognize Procedural Activities with Distant Supervision
+       Xudong Lin, Fabio Petroni, Gedas Bertasius, Marcus Rohrbach, Shih-Fu Chang, Lorenzo Torresani
+       CVPR
+       2036
+       10.1109/CVPR52688.2022.01348
+       https://doi.org/10.1109/cvpr52688.2022.01348
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr52688.2022.01348
+      ⚠️  Warning: Year mismatch:
+                      cited:  2036
+                      actual: 2022
+[15/20] SWI/SNF nuclear foci scaffold peripheral gene hubs for circadian chromatin control
+       Q. Chen, Y. Yuan, D. Clark, S. Yadlapalli
+       biorxiv
+       2026
+       10.64898/2026.02.03.703661
+       https://doi.org/10.64898/2026.02.03.703661
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.03.703661
+[16/20] The immediate economic impact of Brexit: Projections using a composite indicator
+       A. Bowen, R. Chote, C. Emmerson, C. Frayne, P. Johnson, D. J. Snower
+       The National Institute Economic Review
+       2016
+
+      ❓ Could not verify: The immediate economic impact of Brexit: Projections using a composite indicator
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[17/20] Pre-diagnostic vitamin D deficiency and subsequent thyroid cancer risk: a propensity-matched cohort study
+       KC Hung, CL Kao, M Yew, YC Lai, IW Chen
+       Frontiers in nutrition
+       2026
+       10.3389/fnut.2026.1817123
+       https://doi.org/10.3389/fnut.2026.1817123
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3389/fnut.2026.1817123
+[18/20] Materializing Stonehenge
+       M. Parker Pearson, R. Cleal, P. Marshall, S. Needham, J. Pollard, C. Richards, K. Welham, et al
+       Journal of Material Culture
+       2006
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/62490afd94c65b1e2d615b80f0732e26b32dca07
+       DOI URL: https://doi.org/10.1177/1359183506063024
+      ❌ Error: Author 2 mismatch:
+                      cited:  R. Cleal (not found in author list - et al case)
+                      actual: M. Pearson, J. Pollard, C. Richards, Julian Thomas, C. Tilley, K. Welham, U. Albarella
+[19/20] Beyond 1.5 °C: vulnerabilities and adaptation strategies for Caribbean Small Island Developing States
+       M. Mycoo
+       Regional Environmental Change
+       2018
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/5e9847d8e8c0b9a1d81180a6b49cb0fade98c423
+       DOI URL: https://doi.org/10.1007/s10113-017-1248-8
+[20/20] Gun control and violent crime: Evidence from the United States
+       A. Leandro, R. Sause
+       Journal of Criminological Research, Policy and Practice
+       2015
+
+      ❓ Could not verify: Gun control and violent crime: Evidence from the United States
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 3
+⚠️  Total warnings: 1
+❓ Total unverified: 6
+🏅 Citation health: Poor — errors need correction

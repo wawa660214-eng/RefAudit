@@ -1,0 +1,98 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c135.bib.out
+
+  c135.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (2m11s)
+Wrote halref_headtohead/c135.bib.out/report.json
+Wrote halref_headtohead/c135.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c135.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   2 │ 0.53  │ S. T. Reisine and P.    │ Susan Reisine (1993)    │ Year: 1985 │
+│     │       │ Miller (1985)           │ The role of the         │ vs 1993    │
+│     │       │ The relationship of     │ decision maker in oral  │ Title: low │
+│     │       │ dental and oral health  │ health promotion        │ match      │
+│     │       │ to general health       │ Oral Health Promotion | │ (65%)      │
+│     │       │ Health Services         │ [crossref] (sim: 65%)   │            │
+│     │       │ Research                │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.43  │ F. Moretti and J.       │ Franco Moretti (2015)   │ Year: 2017 │
+│     │       │ Streeck (2017)          │ The Slaughterhouse of   │ vs 2015    │
+│     │       │ Quantifying the         │ Literature              │ Title: low │
+│     │       │ Characteristics of      │ Reading for Form |      │ match      │
+│     │       │ Gothic Literature       │ [crossref] (sim: 69%)   │ (69%)      │
+│     │       │ Digital Humanities      │                         │            │
+│     │       │ Quarterly               │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ Zhiyong Yang, Qianqian  │ Zhi-Yong Yang,          │ OK         │
+│     │       │ Xu, Shilong Bao, Yuan   │ Qian-Qian Xu, Shi-Long  │            │
+│     │       │ He, Xiaochun Cao, and   │ Bao, Yuan He, Xiao-Chun │            │
+│     │       │ Qingming Huang (2021)   │ Cao, and Qingming Huang │            │
+│     │       │ When All We Need is a   │ (2021)                  │            │
+│     │       │ Piece of the Pie: A     │ When All We Need is a   │            │
+│     │       │ Generic Framework for   │ Piece of the Pie: A     │            │
+│     │       │ Optimizing Two-way      │ Generic Framework for   │            │
+│     │       │ Partial AUC             │ Optimizing Two-way      │            │
+│     │       │ ICML                    │ Partial AUC             │            │
+│     │       │                         │ International           │            │
+│     │       │                         │ Conference on Machine   │            │
+│     │       │                         │ Learning |              │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ Christian Schilling,    │ Christian Schilling,    │ Year: 2023 │
+│     │       │ Marcelo Forets, and     │ Marcelo Forets, and     │ vs 2022    │
+│     │       │ Sebastián Guadalupe     │ Sebastián Guadalupe     │            │
+│     │       │ (2023)                  │ (2022)                  │            │
+│     │       │ Verification of         │ Verification of         │            │
+│     │       │ Neural-Network Control  │ Neural-Network Control  │            │
+│     │       │ Systems by Integrating  │ Systems by Integrating  │            │
+│     │       │ Taylor Models and       │ Taylor Models and       │            │
+│     │       │ Zonotopes               │ Zonotopes               │            │
+│     │       │ NeurIPS                 │ Proceedings of the AAAI │            │
+│     │       │                         │ Conference on           │            │
+│     │       │                         │ Artificial Intelligence │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.00  │ A. H. Eagly and L. L.   │ Alice H Eagly and Linda │ OK         │
+│     │       │ Carli (2003)            │ L Carli (2003)          │            │
+│     │       │ The female leadership   │ The female leadership   │            │
+│     │       │ advantage: An           │ advantage: An           │            │
+│     │       │ evaluation of the       │ evaluation of the       │            │
+│     │       │ evidence                │ evidence                │            │
+│     │       │ The Leadership          │ The Leadership          │            │
+│     │       │ Quarterly               │ Quarterly | [crossref]  │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m11s

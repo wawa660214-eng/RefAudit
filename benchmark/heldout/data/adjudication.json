@@ -1,0 +1,19 @@
+{
+ "_note": "Proposals judged to be a different work or another record than the one cited, on first contact with the set. Read after each run, with the verdict known. Later versions are not adjudicated: analyze_heldout.py applies this file to the first-contact results only.",
+ "wrong_work": {
+  "walters_wilder-178": "a different paper by other authors",
+  "walters_wilder-215": "record of a later reprint, not of the article cited",
+  "reallife-005": "review or summary of the report cited",
+  "reallife-105": "review of the volume that contains the chapter cited",
+  "reallife-106": "correction note of 1963 filed under the title of the 1962 article",
+  "reallife-202": "review of the book cited",
+  "reallife2-048": "journal review of the book cited",
+  "reallife2-081": "article of 1990, not the book of 1998 cited",
+  "reallife3-100": "one chapter of the book cited",
+  "reallife3-139": "another article on the same citation index",
+  "reallife4-025": "another standard of the same institute",
+  "reallife4-167": "later notice adding collaborator names to the article cited",
+  "reallife5-232": "another chapter with the same first author",
+  "reallife5-233": "journal review of the first edition of the book cited"
+ }
+}

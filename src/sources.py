@@ -63,6 +63,8 @@ def _family_from_display(name):
     if not name:
         return ""
     s = vr.strip_accents(str(name)).strip()
+    if re.search(r"[\u3040-\u9fff\uac00-\ud7af]", s):        # a Chinese, Japanese or Korean name in its own script
+        return re.sub(r"[\s,]", "", s).lower()
     if "," in s:
         s = s.split(",")[0]
         toks = re.findall(r"[A-Za-z][A-Za-z'\-]+", s)
@@ -155,6 +157,9 @@ def openalex_extract(w):
         "publisher": src.get("host_organization_name") or "",
         "authors_full": full,
         "source": "openalex",
+        "romanized": any(vr._NON_LATIN_RE.search(str((a.get("author") or {}).get("display_name") or "") + str(a.get("raw_author_name") or ""))
+                         for a in w.get("authorships") or []),
+        "source_type": src.get("type") or "",
         "openalex_id": w.get("id") or "",
     }
 
@@ -169,11 +174,30 @@ def openalex_get_doi(doi):
     return "error", None
 
 
+# Words PubMed does not index (NLM stopword list).  Joined by AND with a [ti] tag they make
+# the whole query return nothing; until v3.0.3 that hid most works whose title contains
+# "with", "their", "from" and the like.
+PUBMED_STOPWORDS = set("""a about again all almost also although always among an and another any are as at be
+because been before being between both but by can could did do does done due during each either enough especially
+etc for found from further had has have having here how however i if in into is it its itself just kg km made
+mainly make may mg might ml mm most mostly must nearly neither no nor obtained of often on our overall perhaps
+pmid quite rather really regarding seem seen several should show showed shown shows significantly since so some
+such than that the their theirs them then there therefore these they this those through thus to upon use used
+using various very was we were what when which while with within without would""".split())
+
+
+def _key_words(norm_title, n=4):
+    """The n longest content words of a title, in title order ([] if fewer than three)."""
+    ws = [w for w in dict.fromkeys(norm_title.split()) if len(w) > 3 and w not in PUBMED_STOPWORDS]
+    top = set(sorted(ws, key=len, reverse=True)[:n])
+    return [w for w in ws if w in top] if len(ws) >= 3 else []
+
+
 def openalex_search(title, first_author=None, rows=5):
     """Title search through the `title.search` filter (a list request)."""
     vr = _vr()
-    t = vr.norm_text(title)[:200]
-    if len(t) < 8:
+    t = vr.query_text(title)[:200]
+    if vr.text_length(title) < 8:
         return "ok", []
     flt = "title.search:" + _q(t)
     url = _oa_url("/works?per-page=%d&filter=%s&select=%s" % (rows, flt, _OA_SELECT))
@@ -181,6 +205,17 @@ def openalex_search(title, first_author=None, rows=5):
     if st != 200 or data is None:
         return "error", []
     items = [openalex_extract(w) for w in (data.get("results") or [])]
+    if not items and first_author:
+        # v3.1.0: the filter needs every word, so one misprint in the citation hides the work;
+        # ask again with four long title words and the first author
+        few = _key_words(t)
+        if few:
+            url = _oa_url("/works?per-page=%d&filter=title.search:%s,raw_author_name.search:%s&select=%s"
+                          % (rows, _q(" ".join(few)), _q(vr.norm_text(first_author)), _OA_SELECT))
+            st, data = _get(url)
+            if st != 200 or data is None:
+                return "error", []
+            items = [openalex_extract(w) for w in (data.get("results") or [])]
     return "ok", items
 
 
@@ -206,12 +241,12 @@ def pubmed_extract(rec):
         if aid.get("idtype") == "doi":
             doi = vr.norm_doi(aid.get("value"))
     year = vr.extract_year(rec.get("pubdate") or rec.get("epubdate") or "")
-    full = rec.get("fulljournalname") or ""
+    journal_full = rec.get("fulljournalname") or ""
     abbr = rec.get("source") or ""
     return {
         "title": re.sub(r"\.$", "", rec.get("title") or ""),
-        "container": full or abbr,
-        "containers": [c for c in (full, abbr) if c],
+        "container": journal_full or abbr,
+        "containers": [c for c in (journal_full, abbr) if c],
         "short_container": [abbr] if abbr else [],
         "year": year,
         "families": fams,
@@ -231,7 +266,7 @@ def pubmed_extract(rec):
 def pubmed_search(title, first_author=None, rows=5):
     vr = _vr()
     t = vr.norm_text(title)
-    words = [w for w in t.split() if len(w) > 2 and w not in vr.STOPWORDS][:14]
+    words = [w for w in t.split() if len(w) > 2 and w not in PUBMED_STOPWORDS and w not in vr.STOPWORDS][:14]
     if len(words) < 2:
         return "ok", []
     term = " AND ".join(w + "[ti]" for w in words)
@@ -239,6 +274,13 @@ def pubmed_search(title, first_author=None, rows=5):
     if st != 200 or data is None:
         return "error", []
     ids = ((data.get("esearchresult") or {}).get("idlist")) or []
+    few = _key_words(t)
+    if not ids and first_author and few:       # second, shorter query, as for OpenAlex (v3.1.0)
+        term = " AND ".join([w + "[ti]" for w in few] + [vr.norm_text(first_author) + "[au]"])
+        st, data = _get(_eu_url("/esearch.fcgi?db=pubmed&retmax=%d&term=%s" % (rows, _q(term))))
+        if st != 200 or data is None:
+            return "error", []
+        ids = ((data.get("esearchresult") or {}).get("idlist")) or []
     if not ids:
         return "ok", []
     st, data = _get(_eu_url("/esummary.fcgi?db=pubmed&id=" + ",".join(ids)))
@@ -268,6 +310,44 @@ def crossref_search(title, first_author=None, rows=5):
         m["source"] = "crossref"
         items.append(m)
     return "ok", items
+
+
+# --------------------------------------------------------------------------
+# OpenReview: asked only before an accusation (v3.3.0)
+# --------------------------------------------------------------------------
+# ICLR, ICML, NeurIPS and similar meetings give many papers no DOI, so neither Crossref nor OpenAlex
+# holds all of them.  OpenReview carries their submissions and a mirror of DBLP.  Like PubMed it can
+# confirm a work; its silence proves nothing beyond what the general indexes have said.
+OPENREVIEW = ("https://api.openreview.net", "https://api2.openreview.net")      # papers up to 2023; since 2023
+
+
+def openreview_extract(note):
+    vr = _vr()
+    c = {k: (v.get("value") if isinstance(v, dict) else v) for k, v in (note.get("content") or {}).items()}
+    names = [str(a.get("fullname") or "") if isinstance(a, dict) else str(a) for a in c.get("authors") or [] if a]
+    names = [n for n in names if n and n.lower() != "anonymous"]
+    ms = note.get("pdate") or note.get("cdate") or note.get("tcdate")
+    year = vr.extract_year(str(c.get("venue") or "")) or (1970 + int(ms / 31556952000) if isinstance(ms, (int, float)) else None)
+    # 'ICLR 2022 Poster' names a venue; 'CoRR 2021' and 'Submitted to ICLR 2022' say nothing about publication
+    venue = str(c.get("venue") or "")
+    named = [] if re.search(r"corr\b|arxiv|submitted|submission|withdrawn|reject|under review", venue, re.I) else \
+        [re.sub(r"\s*\b((19|20)\d\d|poster|oral|spotlight|notable.*|conference paper|accept\w*|regular|main|track|datasets and benchmarks.*)\b\W*", " ", venue, flags=re.I).strip()]
+    return {"title": str(c.get("title") or ""), "container": venue, "containers": [n for n in named if n],
+            "short_container": [], "year": year, "families": [f for f in map(_family_from_display, names) if f], "doi": "",
+            "type": "proceedings-article", "issn": "", "volume": None, "issue": None, "page": "", "publisher": "",
+            "authors_full": [_apa_from_display(n) for n in names], "source": "openreview",
+            "url": "https://openreview.net/forum?id=" + str(note.get("forum") or note.get("id") or "")}
+
+
+def openreview_search(title, rows=5):
+    vr = _vr()
+    out = []
+    for base in OPENREVIEW:
+        st, data = _get("%s/notes/search?term=%s&content=all&group=all&source=forum&limit=%d" % (base, _q(vr.query_text(title)[:200]), rows))
+        if st != 200 or data is None:
+            return "error", out
+        out += [openreview_extract(n) for n in data.get("notes") or []]
+    return "ok", out
 
 
 SEARCHERS = {

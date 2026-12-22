@@ -1,0 +1,230 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c000.bib
+   Local File: c000.bib
+   file://refchecker_headtohead/c000.bib
+2026-12-21 23:50:09,190 - INFO - Processing BibTeX file: refchecker_headtohead/c000.bib
+   Bibliography extraction: .bib bibliography
+[1/20] The global burden of periodontal disease: Towards integration with chronic disease prevention and control
+       P. E. Petersen, H. Ogawa
+       Periodontology 2000
+       2012
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/b88dbb48ea225bfa471d34ee4e6a46cf27caaee6
+       DOI URL: https://doi.org/10.1111/j.1600-0757.2011.00425.x
+[2/20] The potential role of dentists in identifying patients' risk of experiencing coronary heart disease events
+       M. Glick, B. L. Greenberg
+       Journal of the American Dental Association
+       2005
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/db0e9a9a3dc7cc6de88d3b785218991ebb540448
+       DOI URL: https://doi.org/10.14219/jada.archive.2005.0084
+[3/20] Breakfast of champions? The School Breakfast Program and the nutrition of children and families
+       J. Bhattacharya, J. Currie, S. J. Haider
+       Journal of Human Resources
+       2006
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/4caf5826cf774d11956875b8a8ac0179847cf560
+      ⚠️  Warning: Year mismatch:
+                      cited:  2006
+                      actual: 2004
+[4/20] De-policing and crime in the wake of Ferguson: Racialized changes in the quantity and quality of policing among Missouri police departments
+       J. A. Shjarback, D. C. Pyrooz, S. E. Wolfe, S. H. Decker
+       Journal of Criminal Justice
+       2017
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/78ee6b20204db1d3215235871bc1f3184cd1be8c
+       DOI URL: https://doi.org/10.1016/j.jcrimjus.2017.04.003
+[5/20] Predictive factors of permanent hypothyroidism after subacute thyroiditis: a systematic review and meta-analysis
+       Q Cui, M Wang, J Cui
+       Frontiers in endocrinology
+       2026
+       10.3389/fendo.2026.1720417
+       https://doi.org/10.3389/fendo.2026.1720417
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3389/fendo.2026.1720417
+[6/20] Random Rank: The One and Only Strategyproof and Proportionally Fair Randomized Facility Location Mechanism
+       Haris Aziz, Alexander Lam, Mashbat Suzuki, Toby Walsh
+       NeurIPS
+       2022
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/c0ca4e365bfe774b3c905c001761f27a0cbcfeee
+       ArXiv URL: https://arxiv.org/abs/2205.14798
+       DOI URL: https://doi.org/10.48550/arxiv.2205.14798
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2205.14798
+2026-12-21 23:50:49,951 - WARNING - OpenReview browser verification prevented metadata lookup for https://openreview.net/forum?id=S-h1oFv-mq
+[7/20] Long-Tailed Training Requires Feature Learning
+       Thomas Laurent, James von Brecht, Xavier Bresson
+       ICLR
+       2023
+
+      ❓ Could not verify: Long-Tailed Training Requires Feature Learning
+         Subreason: Paper not found on OpenReview
+[8/20] Shortand long-term health consequences of sleep disruption
+       G. Medic, M. Wille, M. E. Hemels
+       Nature and Science of Sleep
+       2017
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.2147/nss.s134864
+[9/20] DyStaB: Unsupervised Object Segmentation via Dynamic-Static Bootstrapping
+       Yanchao Yang, Brian Lai, Stefano Soatto
+       CVPR
+       2021
+       10.1109/CVPR46437.2021.00285
+       https://doi.org/10.1109/cvpr46437.2021.00285
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr46437.2021.00285
+[10/20] Optimized Methods for Measuring Extracellular ATP from Human Airway Epithelial Cells and Bronchoalveolar Lavage Fluid
+       Junzhe Jiang, Kai Zhang, Junfeng Kang, Yucong Luo, Min Gao
+       SIGIR
+       2025
+       10.64898/2026.02.03.703573
+       https://doi.org/10.64898/2026.02.03.703573
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.03.703573
+      ⚠️  Warning: Year mismatch:
+                      cited:  2025
+                      actual: 2026
+      ❌ Error: no matching authors:
+                      cited:  Junzhe Jiang, Kai Zhang, Junfeng Kang, Yucong Luo, Min Gao
+                      actual: Ryan Singer, Elena Kum, Quynh Cao, Jenny P. Nguyen, Wafa Hassan, Suzanne Beaudin, Imran Satia, Jeremy A. Hirota
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[11/20] Spatial distribution of ticks and tick-borne pathogens in central Hokkaido, Japan and associated ecological factors revealed by intensive short-term survey in
+       M. Ito, Y. Ohari, M. Kishimoto, K. Matsuno
+       biorxiv
+       2026
+       10.64898/2026.02.03.703647
+       https://doi.org/10.64898/2026.02.03.703647
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.03.703647
+[12/20] The relationship of career-related self-efficacy expectations to perceived career options in college women and men
+       N. E. Betz, G. Hackett
+       Journal of Counseling Psychology
+       1981
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/964ca3c318784206f3598bdd0dd349ab690167d8
+       DOI URL: https://doi.org/10.1037/0022-0167.28.5.399
+[13/20] Online Elicitation of Necessarily Optimal Matchings
+       Jannik Peters
+       AAAI
+       2022
+       10.1609/AAAI.V36I5.20451
+       https://doi.org/10.1609/aaai.v36i5.20451
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1609/aaai.v36i5.20451
+[14/20] Free school meals: A missed opportunity for public health?
+       S. Rouse
+       Public Health Nutrition
+       2020
+
+      ❓ Could not verify: Free school meals: A missed opportunity for public health?
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[15/20] E-cigarettes and future cigarette use
+       J. L. Barrington-Trimis, R. Urman, K. Berhane, J. B. Unger, T. B. Cruz, M. A. Pentz, R. McConnell, et al
+       Pediatrics
+       2016
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1542/peds.2016-0379
+[16/20] Evidence map for randomized controlled trials of treatment of acupuncture and moxibustion for dry eye disease
+       Q Liu, X Yang, Y Hong, T Wang, S Han
+       Frontiers in medicine
+       2026
+       10.99994/pub/5396120
+       https://doi.org/10.99994/pub/5396120
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/22395ffe68b573f95ef3a64386863cc0b7ecde31
+       DOI URL: https://doi.org/10.3389/fmed.2026.1829981
+      ❌ Error: DOI mismatch:
+                      cited:  10.99994/pub/5396120
+                      actual: 10.3389/fmed.2026.1829981
+[17/20] Drivers of disruption? Estimating the Uber effect
+       T. Berger, C. Chen, C. B. Frey
+       European Economic Review
+       2018
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/14694c9029f8d306e5930f74f36cbc9e099f96ea
+       DOI URL: https://doi.org/10.1016/j.euroecorev.2018.05.006
+[18/20] Chain-of-Thought for Reasoning
+       Simon Alexanderson, Rajmund Nagy, Jonas Beskow, Gustav Eje Henter
+       ACM Trans. Graph.
+       2023
+       10.1145/3592458
+       https://doi.org/10.1145/3592458
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3592458
+      ❌ Error: Title mismatch:
+                      cited:  Chain-of-Thought for Reasoning
+                      actual: Listen, Denoise, Action! Audio-Driven Motion Synthesis with Diffusion Models
+[19/20] Adapting to climate change in Pacific Island countries: the problem of uncertainty
+       J. Barnett
+       World Development
+       2001
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/3f9bba5def9572374441f3a7b905abab0822e9f0
+       DOI URL: https://doi.org/10.1016/s0305-750x(01)00022-5
+[20/20] Reference genome choice impacts SNP recovery but not evolutionary inference in young species
+       L. S. Soares, L. T. Goncalves, S. Guzman-Rodriguez, A. Bombarely, L. B. Freitas
+       biorxiv
+       2026
+       10.64898/2026.02.04.703758
+       https://doi.org/10.64898/2026.02.04.703758
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.04.703758
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 3
+⚠️  Total warnings: 2
+ℹ️  Total information: 1
+❓ Total unverified: 2
+🚩 Total likely hallucinated: 1
+🏅 Citation health: Critical — likely hallucinations present

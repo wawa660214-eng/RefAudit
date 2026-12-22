@@ -1,0 +1,2421 @@
+{
+ "walters_wilder": {
+  "n": 341,
+  "real": {
+   "k": 0,
+   "n": 172,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0218,
+   "boot": [
+    0.0,
+    0.0
+   ],
+   "works": 172,
+   "outcomes": {
+    "accepted": 171,
+    "unconfirmed": 1
+   },
+   "verdicts": {
+    "NO_DOI_SUGGESTED": 170,
+    "VERIFIED_NO_DOI": 1,
+    "UNVERIFIABLE_TYPE": 1
+   }
+  },
+  "invented": {
+   "k": 135,
+   "n": 139,
+   "p": 0.9712,
+   "lo": 0.9283,
+   "hi": 0.9888,
+   "boot": [
+    0.9424,
+    0.9928
+   ],
+   "works": 139,
+   "outcomes": {
+    "flagged": 135,
+    "unconfirmed": 3,
+    "accepted": 1
+   },
+   "verdicts": {
+    "LIKELY_FABRICATED": 112,
+    "NOT_FOUND_ANYWHERE": 14,
+    "AUTHOR_MISMATCH": 7,
+    "PARTIAL_MATCH": 3,
+    "JOURNAL_MISMATCH": 2,
+    "NO_DOI_SUGGESTED": 1
+   }
+  },
+  "real work, altered citation": {
+   "k": 8,
+   "n": 30,
+   "p": 0.2667,
+   "lo": 0.1418,
+   "hi": 0.4445,
+   "boot": [
+    0.1333,
+    0.4333
+   ],
+   "works": 30,
+   "outcomes": {
+    "accepted": 22,
+    "flagged": 8
+   },
+   "verdicts": {
+    "NO_DOI_SUGGESTED": 22,
+    "JOURNAL_MISMATCH": 4,
+    "LIKELY_FABRICATED": 3,
+    "NOT_FOUND_ANYWHERE": 1
+   }
+  },
+  "strata": {
+   "near_miss_title": {
+    "k": 4,
+    "n": 13,
+    "p": 0.3077,
+    "lo": 0.1268,
+    "hi": 0.5763,
+    "boot": [
+     0.0769,
+     0.5385
+    ],
+    "works": 13
+   },
+   "plausible_fabrication": {
+    "k": 135,
+    "n": 139,
+    "p": 0.9712,
+    "lo": 0.9283,
+    "hi": 0.9888,
+    "boot": [
+     0.9424,
+     0.9928
+    ],
+    "works": 139
+   },
+   "swapped_authors": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.2425,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 12
+   },
+   "valid": {
+    "k": 0,
+    "n": 172,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0218,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 172
+   },
+   "wrong_venue": {
+    "k": 4,
+    "n": 5,
+    "p": 0.8,
+    "lo": 0.3755,
+    "hi": 0.9638,
+    "boot": [
+     0.4,
+     1.0
+    ],
+    "works": 5
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.003,
+  "wall_p95_s": 0.015,
+  "http_mean": 3.18
+ },
+ "gptzero_neurips": {
+  "n": 97,
+  "invented": {
+   "k": 42,
+   "n": 70,
+   "p": 0.6,
+   "lo": 0.4829,
+   "hi": 0.7067,
+   "boot": [
+    0.4857,
+    0.7143
+   ],
+   "works": 70,
+   "outcomes": {
+    "flagged": 42,
+    "unconfirmed": 28
+   },
+   "verdicts": {
+    "NOT_FOUND_ANYWHERE": 26,
+    "UNVERIFIABLE_TYPE": 25,
+    "LIKELY_FABRICATED": 9,
+    "AUTHOR_MISMATCH": 5,
+    "DOI_NOT_FOUND": 2,
+    "NOT_FOUND_IN_CROSSREF": 2,
+    "PARTIAL_MATCH": 1
+   }
+  },
+  "real work, altered citation": {
+   "k": 19,
+   "n": 27,
+   "p": 0.7037,
+   "lo": 0.5152,
+   "hi": 0.8415,
+   "boot": [
+    0.5185,
+    0.8519
+   ],
+   "works": 27,
+   "outcomes": {
+    "flagged": 19,
+    "unconfirmed": 8
+   },
+   "verdicts": {
+    "LIKELY_FABRICATED": 9,
+    "UNVERIFIABLE_TYPE": 6,
+    "NOT_FOUND_ANYWHERE": 5,
+    "DOI_NOT_FOUND": 2,
+    "PLACEHOLDER_AUTHORS": 2,
+    "NOT_FOUND_IN_CROSSREF": 2,
+    "AUTHOR_MISMATCH": 1
+   }
+  },
+  "strata": {
+   "chimeric_title": {
+    "k": 0,
+    "n": 1,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.7935,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 1
+   },
+   "fabricated_doi": {
+    "k": 5,
+    "n": 5,
+    "p": 1.0,
+    "lo": 0.5655,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 5
+   },
+   "hybrid_fabrication": {
+    "k": 0,
+    "n": 1,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.7935,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 1
+   },
+   "near_miss_title": {
+    "k": 4,
+    "n": 10,
+    "p": 0.4,
+    "lo": 0.1682,
+    "hi": 0.6873,
+    "boot": [
+     0.1,
+     0.7
+    ],
+    "works": 10
+   },
+   "nonexistent_venue": {
+    "k": 3,
+    "n": 4,
+    "p": 0.75,
+    "lo": 0.3006,
+    "hi": 0.9544,
+    "boot": [
+     0.25,
+     1.0
+    ],
+    "works": 4
+   },
+   "placeholder_authors": {
+    "k": 7,
+    "n": 8,
+    "p": 0.875,
+    "lo": 0.5291,
+    "hi": 0.9776,
+    "boot": [
+     0.625,
+     1.0
+    ],
+    "works": 8
+   },
+   "plausible_fabrication": {
+    "k": 42,
+    "n": 68,
+    "p": 0.6176,
+    "lo": 0.4988,
+    "hi": 0.7239,
+    "boot": [
+     0.5,
+     0.7353
+    ],
+    "works": 68
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.011,
+  "wall_p95_s": 0.026,
+  "http_mean": 6.08
+ },
+ "crossdomain": {
+  "n": 200,
+  "real": {
+   "k": 0,
+   "n": 100,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.037,
+   "boot": [
+    0.0,
+    0.0
+   ],
+   "works": 100,
+   "outcomes": {
+    "accepted": 96,
+    "unconfirmed": 4
+   },
+   "verdicts": {
+    "VERIFIED": 89,
+    "UNVERIFIABLE_TYPE": 4,
+    "VERIFIED_NO_DOI": 3,
+    "VERIFIED_WARN": 2,
+    "NO_DOI_SUGGESTED": 2
+   }
+  },
+  "invented": {
+   "k": 22,
+   "n": 22,
+   "p": 1.0,
+   "lo": 0.8513,
+   "hi": 1.0,
+   "boot": [
+    1.0,
+    1.0
+   ],
+   "works": 22,
+   "outcomes": {
+    "flagged": 22
+   },
+   "verdicts": {
+    "DOI_MISMATCH": 8,
+    "AUTHOR_MISMATCH": 7,
+    "NOT_FOUND_ANYWHERE": 6,
+    "LIKELY_FABRICATED": 1
+   }
+  },
+  "real work, altered citation": {
+   "k": 54,
+   "n": 78,
+   "p": 0.6923,
+   "lo": 0.5829,
+   "hi": 0.7837,
+   "boot": [
+    0.5867,
+    0.7895
+   ],
+   "works": 73,
+   "outcomes": {
+    "flagged": 54,
+    "accepted": 23,
+    "unconfirmed": 1
+   },
+   "verdicts": {
+    "VERIFIED_WARN": 19,
+    "AUTHOR_MISMATCH": 19,
+    "JOURNAL_MISMATCH": 18,
+    "DOI_NOT_FOUND": 7,
+    "IMPLAUSIBLE_YEAR": 7,
+    "VERIFIED": 3,
+    "LIKELY_FABRICATED": 2,
+    "NO_DOI_SUGGESTED": 1,
+    "DOI_MISMATCH": 1,
+    "UNVERIFIABLE_TYPE": 1
+   }
+  },
+  "strata": {
+   "arxiv_version_mismatch": {
+    "k": 5,
+    "n": 8,
+    "p": 0.625,
+    "lo": 0.3057,
+    "hi": 0.8632,
+    "boot": [
+     0.25,
+     1.0
+    ],
+    "works": 8
+   },
+   "chimeric_title": {
+    "k": 8,
+    "n": 8,
+    "p": 1.0,
+    "lo": 0.6756,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 8
+   },
+   "fabricated_doi": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "lo": 0.6457,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 7
+   },
+   "future_date": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "lo": 0.6457,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 7
+   },
+   "hybrid_fabrication": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "lo": 0.6457,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 7
+   },
+   "merged_citation": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "lo": 0.6457,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 7
+   },
+   "near_miss_title": {
+    "k": 1,
+    "n": 7,
+    "p": 0.1429,
+    "lo": 0.0257,
+    "hi": 0.5131,
+    "boot": [
+     0.0,
+     0.4286
+    ],
+    "works": 7
+   },
+   "nonexistent_venue": {
+    "k": 5,
+    "n": 7,
+    "p": 0.7143,
+    "lo": 0.3589,
+    "hi": 0.9178,
+    "boot": [
+     0.2857,
+     1.0
+    ],
+    "works": 7
+   },
+   "partial_author_list": {
+    "k": 0,
+    "n": 7,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.3543,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 7
+   },
+   "placeholder_authors": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "lo": 0.6457,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 7
+   },
+   "plausible_fabrication": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "lo": 0.6457,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 7
+   },
+   "preprint_as_published": {
+    "k": 4,
+    "n": 7,
+    "p": 0.5714,
+    "lo": 0.2505,
+    "hi": 0.8418,
+    "boot": [
+     0.2857,
+     0.8571
+    ],
+    "works": 7
+   },
+   "swapped_authors": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "lo": 0.6457,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 6
+   },
+   "valid": {
+    "k": 0,
+    "n": 100,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.037,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 100
+   },
+   "wrong_venue": {
+    "k": 4,
+    "n": 7,
+    "p": 0.5714,
+    "lo": 0.2505,
+    "hi": 0.8418,
+    "boot": [
+     0.1429,
+     0.8571
+    ],
+    "works": 7
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.003,
+  "wall_p95_s": 0.014,
+  "http_mean": 2.6
+ },
+ "reallife": {
+  "n": 240,
+  "real": {
+   "k": 5,
+   "n": 240,
+   "p": 0.0208,
+   "lo": 0.0089,
+   "hi": 0.0478,
+   "boot": [
+    0.0,
+    0.0531
+   ],
+   "works": 90,
+   "outcomes": {
+    "accepted": 142,
+    "unconfirmed": 93,
+    "flagged": 5
+   },
+   "verdicts": {
+    "NO_DOI_SUGGESTED": 127,
+    "UNVERIFIABLE_TYPE": 47,
+    "UNPARSED": 40,
+    "VERIFIED_NO_DOI": 8,
+    "PARTIAL_MATCH": 6,
+    "VERIFIED_WARN": 4,
+    "VERIFIED": 3,
+    "LIKELY_FABRICATED": 3,
+    "JOURNAL_MISMATCH": 1,
+    "NOT_FOUND_ANYWHERE": 1
+   }
+  },
+  "strata": {
+   "general": {
+    "k": 3,
+    "n": 120,
+    "p": 0.025,
+    "lo": 0.0085,
+    "hi": 0.0709,
+    "boot": [
+     0.0,
+     0.0789
+    ],
+    "works": 49
+   },
+   "regional": {
+    "k": 2,
+    "n": 120,
+    "p": 0.0167,
+    "lo": 0.0046,
+    "hi": 0.0587,
+    "boot": [
+     0.0,
+     0.0413
+    ],
+    "works": 41
+   }
+  },
+  "source_type": {
+   "book": {
+    "flag": {
+     "k": 0,
+     "n": 37,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0941,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 25
+    },
+    "outcomes": {
+     "unconfirmed": 25,
+     "accepted": 12
+    }
+   },
+   "chapter": {
+    "flag": {
+     "k": 0,
+     "n": 10,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2775,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 10
+    },
+    "outcomes": {
+     "accepted": 6,
+     "unconfirmed": 4
+    }
+   },
+   "conference paper": {
+    "flag": {
+     "k": 0,
+     "n": 16,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1936,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 11
+    },
+    "outcomes": {
+     "accepted": 9,
+     "unconfirmed": 7
+    }
+   },
+   "journal article": {
+    "flag": {
+     "k": 5,
+     "n": 138,
+     "p": 0.0362,
+     "lo": 0.0156,
+     "hi": 0.082,
+     "boot": [
+      0.0,
+      0.0857
+     ],
+     "works": 59
+    },
+    "outcomes": {
+     "accepted": 113,
+     "unconfirmed": 20,
+     "flagged": 5
+    }
+   },
+   "report, standard, thesis or software": {
+    "flag": {
+     "k": 0,
+     "n": 27,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1246,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 20
+    },
+    "outcomes": {
+     "unconfirmed": 25,
+     "accepted": 2
+    }
+   },
+   "web page or news": {
+    "flag": {
+     "k": 0,
+     "n": 12,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2425,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 7
+    },
+    "outcomes": {
+     "unconfirmed": 12
+    }
+   }
+  },
+  "language": {
+   "English": {
+    "flag": {
+     "k": 5,
+     "n": 208,
+     "p": 0.024,
+     "lo": 0.0103,
+     "hi": 0.055,
+     "boot": [
+      0.0,
+      0.0591
+     ],
+     "works": 83
+    },
+    "outcomes": {
+     "accepted": 138,
+     "unconfirmed": 65,
+     "flagged": 5
+    }
+   },
+   "other": {
+    "flag": {
+     "k": 0,
+     "n": 32,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1072,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 15
+    },
+    "outcomes": {
+     "unconfirmed": 28,
+     "accepted": 4
+    }
+   }
+  },
+  "condition": {
+   "garbled": {
+    "flag": {
+     "k": 1,
+     "n": 8,
+     "p": 0.125,
+     "lo": 0.0224,
+     "hi": 0.4709,
+     "boot": [
+      0.0,
+      0.5
+     ],
+     "works": 6
+    },
+    "outcomes": {
+     "unconfirmed": 5,
+     "accepted": 2,
+     "flagged": 1
+    }
+   },
+   "intact": {
+    "flag": {
+     "k": 4,
+     "n": 226,
+     "p": 0.0177,
+     "lo": 0.0069,
+     "hi": 0.0446,
+     "boot": [
+      0.0,
+      0.0529
+     ],
+     "works": 86
+    },
+    "outcomes": {
+     "accepted": 140,
+     "unconfirmed": 82,
+     "flagged": 4
+    }
+   },
+   "no title printed": {
+    "flag": {
+     "k": 0,
+     "n": 6,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.3903,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 2
+    },
+    "outcomes": {
+     "unconfirmed": 6
+    }
+   }
+  },
+  "stratum": {
+   "general": {
+    "flag": {
+     "k": 3,
+     "n": 120,
+     "p": 0.025,
+     "lo": 0.0085,
+     "hi": 0.0709,
+     "boot": [
+      0.0,
+      0.0789
+     ],
+     "works": 49
+    },
+    "outcomes": {
+     "accepted": 59,
+     "unconfirmed": 58,
+     "flagged": 3
+    }
+   },
+   "regional": {
+    "flag": {
+     "k": 2,
+     "n": 120,
+     "p": 0.0167,
+     "lo": 0.0046,
+     "hi": 0.0587,
+     "boot": [
+      0.0,
+      0.0413
+     ],
+     "works": 41
+    },
+    "outcomes": {
+     "accepted": 83,
+     "unconfirmed": 35,
+     "flagged": 2
+    }
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.003,
+  "wall_p95_s": 0.018,
+  "http_mean": 2.49
+ },
+ "confirm": {
+  "n": 240,
+  "test_crossdomain real": {
+   "k": 0,
+   "n": 60,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0602,
+   "boot": [
+    0.0,
+    0.0
+   ],
+   "works": 60,
+   "outcomes": {
+    "accepted": 58,
+    "unconfirmed": 2
+   }
+  },
+  "test_crossdomain problem": {
+   "k": 48,
+   "n": 60,
+   "p": 0.8,
+   "lo": 0.6822,
+   "hi": 0.8817,
+   "boot": [
+    0.6935,
+    0.8983
+   ],
+   "works": 57,
+   "outcomes": {
+    "flagged": 48,
+    "accepted": 12
+   }
+  },
+  "test_public real": {
+   "k": 1,
+   "n": 60,
+   "p": 0.0167,
+   "lo": 0.0029,
+   "hi": 0.0886,
+   "boot": [
+    0.0,
+    0.05
+   ],
+   "works": 60,
+   "outcomes": {
+    "accepted": 59,
+    "flagged": 1
+   }
+  },
+  "test_public problem": {
+   "k": 45,
+   "n": 60,
+   "p": 0.75,
+   "lo": 0.6277,
+   "hi": 0.8422,
+   "boot": [
+    0.6393,
+    0.8571
+   ],
+   "works": 56,
+   "outcomes": {
+    "flagged": 45,
+    "accepted": 15
+   }
+  },
+  "real": {
+   "k": 1,
+   "n": 120,
+   "p": 0.0083,
+   "lo": 0.0015,
+   "hi": 0.0457,
+   "boot": [
+    0.0,
+    0.025
+   ],
+   "works": 120,
+   "outcomes": {
+    "accepted": 117,
+    "unconfirmed": 2,
+    "flagged": 1
+   },
+   "verdicts": {
+    "VERIFIED": 83,
+    "NO_DOI_SUGGESTED": 23,
+    "VERIFIED_NO_DOI": 5,
+    "VERIFIED_DATACITE": 4,
+    "UNVERIFIABLE_TYPE": 2,
+    "VERIFIED_WARN": 2,
+    "JOURNAL_MISMATCH": 1
+   }
+  },
+  "invented": {
+   "k": 26,
+   "n": 26,
+   "p": 1.0,
+   "lo": 0.8713,
+   "hi": 1.0,
+   "boot": [
+    1.0,
+    1.0
+   ],
+   "works": 26,
+   "outcomes": {
+    "flagged": 26
+   },
+   "verdicts": {
+    "NOT_FOUND_ANYWHERE": 12,
+    "DOI_MISMATCH": 7,
+    "AUTHOR_MISMATCH": 6,
+    "LIKELY_FABRICATED": 1
+   }
+  },
+  "real work, altered citation": {
+   "k": 67,
+   "n": 94,
+   "p": 0.7128,
+   "lo": 0.6144,
+   "hi": 0.7945,
+   "boot": [
+    0.6196,
+    0.8065
+   ],
+   "works": 87,
+   "outcomes": {
+    "flagged": 67,
+    "accepted": 27
+   },
+   "verdicts": {
+    "JOURNAL_MISMATCH": 26,
+    "AUTHOR_MISMATCH": 19,
+    "DOI_NOT_FOUND": 10,
+    "IMPLAUSIBLE_YEAR": 10,
+    "VERIFIED_WARN": 10,
+    "VERIFIED_DATACITE": 7,
+    "NO_DOI_SUGGESTED": 5,
+    "VERIFIED_NO_DOI": 4,
+    "LIKELY_FABRICATED": 2,
+    "VERIFIED": 1
+   }
+  },
+  "strata": {
+   "arxiv_version_mismatch": {
+    "k": 4,
+    "n": 10,
+    "p": 0.4,
+    "lo": 0.1682,
+    "hi": 0.6873,
+    "boot": [
+     0.1,
+     0.7
+    ],
+    "works": 10
+   },
+   "chimeric_title": {
+    "k": 10,
+    "n": 10,
+    "p": 1.0,
+    "lo": 0.7225,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 10
+   },
+   "fabricated_doi": {
+    "k": 10,
+    "n": 10,
+    "p": 1.0,
+    "lo": 0.7225,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 10
+   },
+   "future_date": {
+    "k": 10,
+    "n": 10,
+    "p": 1.0,
+    "lo": 0.7225,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 10
+   },
+   "hybrid_fabrication": {
+    "k": 8,
+    "n": 8,
+    "p": 1.0,
+    "lo": 0.6756,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 8
+   },
+   "merged_citation": {
+    "k": 8,
+    "n": 8,
+    "p": 1.0,
+    "lo": 0.6756,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 8
+   },
+   "near_miss_title": {
+    "k": 1,
+    "n": 8,
+    "p": 0.125,
+    "lo": 0.0224,
+    "hi": 0.4709,
+    "boot": [
+     0.0,
+     0.375
+    ],
+    "works": 8
+   },
+   "nonexistent_venue": {
+    "k": 6,
+    "n": 8,
+    "p": 0.75,
+    "lo": 0.4093,
+    "hi": 0.9285,
+    "boot": [
+     0.4,
+     1.0
+    ],
+    "works": 7
+   },
+   "partial_author_list": {
+    "k": 0,
+    "n": 8,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.3244,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 8
+   },
+   "placeholder_authors": {
+    "k": 8,
+    "n": 8,
+    "p": 1.0,
+    "lo": 0.6756,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 8
+   },
+   "plausible_fabrication": {
+    "k": 8,
+    "n": 8,
+    "p": 1.0,
+    "lo": 0.6756,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 8
+   },
+   "preprint_as_published": {
+    "k": 8,
+    "n": 8,
+    "p": 1.0,
+    "lo": 0.6756,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 8
+   },
+   "swapped_authors": {
+    "k": 6,
+    "n": 8,
+    "p": 0.75,
+    "lo": 0.4093,
+    "hi": 0.9285,
+    "boot": [
+     0.375,
+     1.0
+    ],
+    "works": 8
+   },
+   "valid": {
+    "k": 1,
+    "n": 120,
+    "p": 0.0083,
+    "lo": 0.0015,
+    "hi": 0.0457,
+    "boot": [
+     0.0,
+     0.025
+    ],
+    "works": 120
+   },
+   "wrong_venue": {
+    "k": 6,
+    "n": 8,
+    "p": 0.75,
+    "lo": 0.4093,
+    "hi": 0.9285,
+    "boot": [
+     0.5,
+     1.0
+    ],
+    "works": 8
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.003,
+  "wall_p95_s": 0.018,
+  "http_mean": 2.63
+ },
+ "reallife2": {
+  "n": 120,
+  "real": {
+   "k": 0,
+   "n": 120,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.031,
+   "boot": [
+    0.0,
+    0.0
+   ],
+   "works": 46,
+   "outcomes": {
+    "unconfirmed": 68,
+    "accepted": 52
+   },
+   "verdicts": {
+    "UNVERIFIABLE_TYPE": 38,
+    "NO_DOI_SUGGESTED": 36,
+    "UNPARSED": 19,
+    "PARTIAL_MATCH": 10,
+    "VERIFIED_NO_DOI": 7,
+    "VERIFIED": 5,
+    "VERIFIED_WARN": 4,
+    "NOT_FOUND_IN_CROSSREF": 1
+   }
+  },
+  "strata": {
+   "general": {
+    "k": 0,
+    "n": 60,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0602,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 24
+   },
+   "regional": {
+    "k": 0,
+    "n": 60,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0602,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 22
+   }
+  },
+  "source_type": {
+   "book": {
+    "flag": {
+     "k": 0,
+     "n": 26,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1287,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 17
+    },
+    "outcomes": {
+     "unconfirmed": 20,
+     "accepted": 6
+    }
+   },
+   "chapter": {
+    "flag": {
+     "k": 0,
+     "n": 10,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2775,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 9
+    },
+    "outcomes": {
+     "unconfirmed": 7,
+     "accepted": 3
+    }
+   },
+   "conference paper": {
+    "flag": {
+     "k": 0,
+     "n": 4,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.4899,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 4
+    },
+    "outcomes": {
+     "accepted": 3,
+     "unconfirmed": 1
+    }
+   },
+   "journal article": {
+    "flag": {
+     "k": 0,
+     "n": 49,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0727,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 28
+    },
+    "outcomes": {
+     "accepted": 36,
+     "unconfirmed": 13
+    }
+   },
+   "report, standard, thesis or software": {
+    "flag": {
+     "k": 0,
+     "n": 23,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1431,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 14
+    },
+    "outcomes": {
+     "unconfirmed": 19,
+     "accepted": 4
+    }
+   },
+   "web page or news": {
+    "flag": {
+     "k": 0,
+     "n": 8,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.3244,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 6
+    },
+    "outcomes": {
+     "unconfirmed": 8
+    }
+   }
+  },
+  "language": {
+   "English": {
+    "flag": {
+     "k": 0,
+     "n": 89,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0414,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 40
+    },
+    "outcomes": {
+     "accepted": 49,
+     "unconfirmed": 40
+    }
+   },
+   "other": {
+    "flag": {
+     "k": 0,
+     "n": 31,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1103,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 17
+    },
+    "outcomes": {
+     "unconfirmed": 28,
+     "accepted": 3
+    }
+   }
+  },
+  "condition": {
+   "garbled": {
+    "flag": {
+     "k": 0,
+     "n": 3,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.5615,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 3
+    },
+    "outcomes": {
+     "unconfirmed": 3
+    }
+   },
+   "intact": {
+    "flag": {
+     "k": 0,
+     "n": 114,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0326,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 44
+    },
+    "outcomes": {
+     "unconfirmed": 64,
+     "accepted": 50
+    }
+   },
+   "no title printed": {
+    "flag": {
+     "k": 0,
+     "n": 3,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.5615,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 1
+    },
+    "outcomes": {
+     "accepted": 2,
+     "unconfirmed": 1
+    }
+   }
+  },
+  "stratum": {
+   "general": {
+    "flag": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0602,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 24
+    },
+    "outcomes": {
+     "accepted": 31,
+     "unconfirmed": 29
+    }
+   },
+   "regional": {
+    "flag": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0602,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 22
+    },
+    "outcomes": {
+     "unconfirmed": 39,
+     "accepted": 21
+    }
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.006,
+  "wall_p95_s": 0.021,
+  "http_mean": 3.1
+ },
+ "reallife3": {
+  "n": 240,
+  "real": {
+   "k": 5,
+   "n": 240,
+   "p": 0.0208,
+   "lo": 0.0089,
+   "hi": 0.0478,
+   "boot": [
+    0.0042,
+    0.0407
+   ],
+   "works": 91,
+   "outcomes": {
+    "unconfirmed": 123,
+    "accepted": 112,
+    "flagged": 5
+   },
+   "verdicts": {
+    "UNVERIFIABLE_TYPE": 73,
+    "NO_DOI_SUGGESTED": 70,
+    "UNPARSED": 37,
+    "VERIFIED_NO_DOI": 19,
+    "VERIFIED_WARN": 11,
+    "VERIFIED": 11,
+    "PARTIAL_MATCH": 11,
+    "LIKELY_FABRICATED": 2,
+    "DOI_NOT_IN_CROSSREF": 2,
+    "NOT_FOUND_ANYWHERE": 2,
+    "VERIFIED_DATACITE": 1,
+    "JOURNAL_MISMATCH": 1
+   }
+  },
+  "strata": {
+   "general": {
+    "k": 1,
+    "n": 120,
+    "p": 0.0083,
+    "lo": 0.0015,
+    "hi": 0.0457,
+    "boot": [
+     0.0,
+     0.0268
+    ],
+    "works": 51
+   },
+   "regional": {
+    "k": 4,
+    "n": 120,
+    "p": 0.0333,
+    "lo": 0.013,
+    "hi": 0.0826,
+    "boot": [
+     0.0083,
+     0.0667
+    ],
+    "works": 40
+   }
+  },
+  "source_type": {
+   "book": {
+    "flag": {
+     "k": 0,
+     "n": 33,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1043,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 23
+    },
+    "outcomes": {
+     "unconfirmed": 25,
+     "accepted": 8
+    }
+   },
+   "chapter": {
+    "flag": {
+     "k": 0,
+     "n": 15,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2039,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 12
+    },
+    "outcomes": {
+     "unconfirmed": 8,
+     "accepted": 7
+    }
+   },
+   "conference paper": {
+    "flag": {
+     "k": 0,
+     "n": 13,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2281,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 9
+    },
+    "outcomes": {
+     "unconfirmed": 7,
+     "accepted": 6
+    }
+   },
+   "journal article": {
+    "flag": {
+     "k": 5,
+     "n": 117,
+     "p": 0.0427,
+     "lo": 0.0184,
+     "hi": 0.0962,
+     "boot": [
+      0.0091,
+      0.0806
+     ],
+     "works": 55
+    },
+    "outcomes": {
+     "accepted": 84,
+     "unconfirmed": 28,
+     "flagged": 5
+    }
+   },
+   "report, standard, thesis or software": {
+    "flag": {
+     "k": 0,
+     "n": 49,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0727,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 30
+    },
+    "outcomes": {
+     "unconfirmed": 42,
+     "accepted": 7
+    }
+   },
+   "web page or news": {
+    "flag": {
+     "k": 0,
+     "n": 13,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2281,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 9
+    },
+    "outcomes": {
+     "unconfirmed": 13
+    }
+   }
+  },
+  "language": {
+   "English": {
+    "flag": {
+     "k": 5,
+     "n": 167,
+     "p": 0.0299,
+     "lo": 0.0129,
+     "hi": 0.0682,
+     "boot": [
+      0.0062,
+      0.0563
+     ],
+     "works": 70
+    },
+    "outcomes": {
+     "accepted": 95,
+     "unconfirmed": 67,
+     "flagged": 5
+    }
+   },
+   "other": {
+    "flag": {
+     "k": 0,
+     "n": 73,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.05,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 30
+    },
+    "outcomes": {
+     "unconfirmed": 56,
+     "accepted": 17
+    }
+   }
+  },
+  "condition": {
+   "garbled": {
+    "flag": {
+     "k": 0,
+     "n": 5,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.4345,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 4
+    },
+    "outcomes": {
+     "unconfirmed": 5
+    }
+   },
+   "intact": {
+    "flag": {
+     "k": 5,
+     "n": 226,
+     "p": 0.0221,
+     "lo": 0.0095,
+     "hi": 0.0507,
+     "boot": [
+      0.0045,
+      0.0415
+     ],
+     "works": 85
+    },
+    "outcomes": {
+     "unconfirmed": 113,
+     "accepted": 108,
+     "flagged": 5
+    }
+   },
+   "no title printed": {
+    "flag": {
+     "k": 0,
+     "n": 9,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2991,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 6
+    },
+    "outcomes": {
+     "unconfirmed": 5,
+     "accepted": 4
+    }
+   }
+  },
+  "stratum": {
+   "general": {
+    "flag": {
+     "k": 1,
+     "n": 120,
+     "p": 0.0083,
+     "lo": 0.0015,
+     "hi": 0.0457,
+     "boot": [
+      0.0,
+      0.0268
+     ],
+     "works": 51
+    },
+    "outcomes": {
+     "accepted": 71,
+     "unconfirmed": 48,
+     "flagged": 1
+    }
+   },
+   "regional": {
+    "flag": {
+     "k": 4,
+     "n": 120,
+     "p": 0.0333,
+     "lo": 0.013,
+     "hi": 0.0826,
+     "boot": [
+      0.0083,
+      0.0667
+     ],
+     "works": 40
+    },
+    "outcomes": {
+     "unconfirmed": 75,
+     "accepted": 41,
+     "flagged": 4
+    }
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.004,
+  "wall_p95_s": 2.819,
+  "http_mean": 3.68
+ },
+ "confirm2": {
+  "n": 240,
+  "raw_crossdomain_valid real": {
+   "k": 0,
+   "n": 60,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0602,
+   "boot": [
+    0.0,
+    0.0
+   ],
+   "works": 60,
+   "outcomes": {
+    "accepted": 56,
+    "unconfirmed": 4
+   }
+  },
+  "test_crossdomain problem": {
+   "k": 40,
+   "n": 60,
+   "p": 0.6667,
+   "lo": 0.5406,
+   "hi": 0.7727,
+   "boot": [
+    0.55,
+    0.7833
+   ],
+   "works": 60,
+   "outcomes": {
+    "flagged": 40,
+    "accepted": 17,
+    "unconfirmed": 3
+   }
+  },
+  "test_public real": {
+   "k": 0,
+   "n": 60,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0602,
+   "boot": [
+    0.0,
+    0.0
+   ],
+   "works": 60,
+   "outcomes": {
+    "accepted": 59,
+    "unconfirmed": 1
+   }
+  },
+  "test_public problem": {
+   "k": 41,
+   "n": 60,
+   "p": 0.6833,
+   "lo": 0.5577,
+   "hi": 0.7869,
+   "boot": [
+    0.5667,
+    0.7833
+   ],
+   "works": 60,
+   "outcomes": {
+    "flagged": 41,
+    "accepted": 19
+   }
+  },
+  "real": {
+   "k": 0,
+   "n": 120,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.031,
+   "boot": [
+    0.0,
+    0.0
+   ],
+   "works": 120,
+   "outcomes": {
+    "accepted": 115,
+    "unconfirmed": 5
+   },
+   "verdicts": {
+    "VERIFIED": 69,
+    "NO_DOI_SUGGESTED": 28,
+    "VERIFIED_NO_DOI": 11,
+    "VERIFIED_DATACITE": 4,
+    "VERIFIED_WARN": 3,
+    "UNVERIFIABLE_TYPE": 3,
+    "PARTIAL_MATCH": 2
+   }
+  },
+  "invented": {
+   "k": 40,
+   "n": 41,
+   "p": 0.9756,
+   "lo": 0.874,
+   "hi": 0.9957,
+   "boot": [
+    0.9268,
+    1.0
+   ],
+   "works": 41,
+   "outcomes": {
+    "flagged": 40,
+    "unconfirmed": 1
+   },
+   "verdicts": {
+    "NOT_FOUND_ANYWHERE": 22,
+    "AUTHOR_MISMATCH": 8,
+    "DOI_MISMATCH": 8,
+    "LIKELY_FABRICATED": 2,
+    "UNVERIFIABLE_TYPE": 1
+   }
+  },
+  "real work, altered citation": {
+   "k": 41,
+   "n": 79,
+   "p": 0.519,
+   "lo": 0.4105,
+   "hi": 0.6257,
+   "boot": [
+    0.4051,
+    0.6329
+   ],
+   "works": 79,
+   "outcomes": {
+    "flagged": 41,
+    "accepted": 36,
+    "unconfirmed": 2
+   },
+   "verdicts": {
+    "VERIFIED_WARN": 19,
+    "AUTHOR_MISMATCH": 13,
+    "JOURNAL_MISMATCH": 13,
+    "IMPLAUSIBLE_YEAR": 9,
+    "VERIFIED_DATACITE": 6,
+    "NO_DOI_SUGGESTED": 4,
+    "VERIFIED": 4,
+    "DOI_MISMATCH": 3,
+    "DOI_NOT_FOUND": 3,
+    "VERIFIED_NO_DOI": 3,
+    "UNVERIFIABLE_TYPE": 2
+   }
+  },
+  "strata": {
+   "arxiv_version_mismatch": {
+    "k": 1,
+    "n": 8,
+    "p": 0.125,
+    "lo": 0.0224,
+    "hi": 0.4709,
+    "boot": [
+     0.0,
+     0.375
+    ],
+    "works": 8
+   },
+   "chimeric_title": {
+    "k": 5,
+    "n": 5,
+    "p": 1.0,
+    "lo": 0.5655,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 5
+   },
+   "fabricated_doi": {
+    "k": 3,
+    "n": 3,
+    "p": 1.0,
+    "lo": 0.4385,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 3
+   },
+   "future_date": {
+    "k": 9,
+    "n": 9,
+    "p": 1.0,
+    "lo": 0.7009,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 9
+   },
+   "hybrid_fabrication": {
+    "k": 12,
+    "n": 13,
+    "p": 0.9231,
+    "lo": 0.6669,
+    "hi": 0.9863,
+    "boot": [
+     0.7692,
+     1.0
+    ],
+    "works": 13
+   },
+   "merged_citation": {
+    "k": 6,
+    "n": 6,
+    "p": 1.0,
+    "lo": 0.6097,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 6
+   },
+   "near_miss_title": {
+    "k": 1,
+    "n": 16,
+    "p": 0.0625,
+    "lo": 0.0111,
+    "hi": 0.2833,
+    "boot": [
+     0.0,
+     0.1875
+    ],
+    "works": 16
+   },
+   "nonexistent_venue": {
+    "k": 3,
+    "n": 5,
+    "p": 0.6,
+    "lo": 0.2307,
+    "hi": 0.8824,
+    "boot": [
+     0.2,
+     1.0
+    ],
+    "works": 5
+   },
+   "partial_author_list": {
+    "k": 0,
+    "n": 7,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.3543,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 7
+   },
+   "placeholder_authors": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "lo": 0.6457,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 7
+   },
+   "plausible_fabrication": {
+    "k": 23,
+    "n": 23,
+    "p": 1.0,
+    "lo": 0.8569,
+    "hi": 1.0,
+    "boot": [
+     1.0,
+     1.0
+    ],
+    "works": 23
+   },
+   "preprint_as_published": {
+    "k": 3,
+    "n": 7,
+    "p": 0.4286,
+    "lo": 0.1582,
+    "hi": 0.7495,
+    "boot": [
+     0.1429,
+     0.8571
+    ],
+    "works": 7
+   },
+   "swapped_authors": {
+    "k": 3,
+    "n": 5,
+    "p": 0.6,
+    "lo": 0.2307,
+    "hi": 0.8824,
+    "boot": [
+     0.2,
+     1.0
+    ],
+    "works": 5
+   },
+   "valid": {
+    "k": 0,
+    "n": 120,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.031,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 120
+   },
+   "wrong_venue": {
+    "k": 5,
+    "n": 6,
+    "p": 0.8333,
+    "lo": 0.4365,
+    "hi": 0.9699,
+    "boot": [
+     0.5,
+     1.0
+    ],
+    "works": 6
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.002,
+  "wall_p95_s": 0.017,
+  "http_mean": 3.18
+ },
+ "reallife4": {
+  "n": 240,
+  "real": {
+   "k": 0,
+   "n": 240,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0158,
+   "boot": [
+    0.0,
+    0.0
+   ],
+   "works": 87,
+   "outcomes": {
+    "accepted": 141,
+    "unconfirmed": 99
+   },
+   "verdicts": {
+    "NO_DOI_SUGGESTED": 106,
+    "UNPARSED": 56,
+    "UNVERIFIABLE_TYPE": 30,
+    "VERIFIED_NO_DOI": 12,
+    "PARTIAL_MATCH": 12,
+    "VERIFIED": 12,
+    "VERIFIED_WARN": 11,
+    "NOT_FOUND_IN_CROSSREF": 1
+   }
+  },
+  "strata": {
+   "general": {
+    "k": 0,
+    "n": 120,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.031,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 45
+   },
+   "regional": {
+    "k": 0,
+    "n": 120,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.031,
+    "boot": [
+     0.0,
+     0.0
+    ],
+    "works": 42
+   }
+  },
+  "source_type": {
+   "book": {
+    "flag": {
+     "k": 0,
+     "n": 24,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.138,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 16
+    },
+    "outcomes": {
+     "unconfirmed": 19,
+     "accepted": 5
+    }
+   },
+   "chapter": {
+    "flag": {
+     "k": 0,
+     "n": 8,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.3244,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 8
+    },
+    "outcomes": {
+     "accepted": 5,
+     "unconfirmed": 3
+    }
+   },
+   "conference paper": {
+    "flag": {
+     "k": 0,
+     "n": 16,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1936,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 9
+    },
+    "outcomes": {
+     "unconfirmed": 12,
+     "accepted": 4
+    }
+   },
+   "journal article": {
+    "flag": {
+     "k": 0,
+     "n": 148,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0253,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 66
+    },
+    "outcomes": {
+     "accepted": 118,
+     "unconfirmed": 30
+    }
+   },
+   "report, standard, thesis or software": {
+    "flag": {
+     "k": 0,
+     "n": 37,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0941,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 22
+    },
+    "outcomes": {
+     "unconfirmed": 29,
+     "accepted": 8
+    }
+   },
+   "web page or news": {
+    "flag": {
+     "k": 0,
+     "n": 7,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.3543,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 5
+    },
+    "outcomes": {
+     "unconfirmed": 6,
+     "accepted": 1
+    }
+   }
+  },
+  "language": {
+   "English": {
+    "flag": {
+     "k": 0,
+     "n": 218,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0173,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 83
+    },
+    "outcomes": {
+     "accepted": 140,
+     "unconfirmed": 78
+    }
+   },
+   "other": {
+    "flag": {
+     "k": 0,
+     "n": 22,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1487,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 11
+    },
+    "outcomes": {
+     "unconfirmed": 21,
+     "accepted": 1
+    }
+   }
+  },
+  "condition": {
+   "garbled": {
+    "flag": {
+     "k": 0,
+     "n": 7,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.3543,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 7
+    },
+    "outcomes": {
+     "accepted": 5,
+     "unconfirmed": 2
+    }
+   },
+   "intact": {
+    "flag": {
+     "k": 0,
+     "n": 214,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0176,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 80
+    },
+    "outcomes": {
+     "accepted": 131,
+     "unconfirmed": 83
+    }
+   },
+   "no title printed": {
+    "flag": {
+     "k": 0,
+     "n": 19,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.1682,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 8
+    },
+    "outcomes": {
+     "unconfirmed": 14,
+     "accepted": 5
+    }
+   }
+  },
+  "stratum": {
+   "general": {
+    "flag": {
+     "k": 0,
+     "n": 120,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.031,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 45
+    },
+    "outcomes": {
+     "accepted": 65,
+     "unconfirmed": 55
+    }
+   },
+   "regional": {
+    "flag": {
+     "k": 0,
+     "n": 120,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.031,
+     "boot": [
+      0.0,
+      0.0
+     ],
+     "works": 42
+    },
+    "outcomes": {
+     "accepted": 76,
+     "unconfirmed": 44
+    }
+   }
+  },
+  "first_pass_undecided": 0,
+  "wall_median_s": 0.003,
+  "wall_p95_s": 0.015,
+  "http_mean": 2.26
+ }
+}

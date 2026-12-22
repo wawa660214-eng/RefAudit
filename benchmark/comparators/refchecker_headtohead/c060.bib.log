@@ -1,0 +1,222 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c060.bib
+   Local File: c060.bib
+   file://refchecker_headtohead/c060.bib
+2026-12-21 23:56:59,933 - INFO - Processing BibTeX file: refchecker_headtohead/c060.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Of Pongo, palms, and perceptions: A multidisciplinary assessment of orangutans in an oil palm context
+       M. Ancrenaz, F. Oram, L. Ambu, I. Lackman, E. Ahmad, H. Elahan, E. Meijaard, et al
+       Oryx
+       2015
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/f2c54d44a953c43420a1bea47580e529bf1053a7
+       DOI URL: https://doi.org/10.1017/s0030605313001270
+      ⚠️  Warning: Year mismatch:
+                      cited:  2015
+                      actual: 2014
+[2/20] Genome-wide sweeps create ecological units in the human gut microbiome
+       XA Yu, CR Strachan, CW Herbold, M Lang, C Gasche, A Makristathis, N Segata, S Pollak, A Tett, MF Polz
+       CVPR
+       2026
+       10.1038/s41586-026-10476-w
+       https://doi.org/10.1038/s41586-026-10476-w
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1038/s41586-026-10476-w
+      ⚠️  Warning: Venue mismatch:
+                      cited:  CVPR
+                      actual: Nature
+[3/20] Wasserstein Contrastive Representation Distillation
+       Liqun Chen, Dong Wang, Zhe Gan, Jingjing Liu, Ricardo Henao, Lawrence Carin
+       CVPR
+       2021
+       10.1109/CVPR46437.2021.01603
+       https://doi.org/10.1109/cvpr46437.2021.01603
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr46437.2021.01603
+[4/20] Pediatric Cardiac Imaging With Secondand Third-generation Dual Source CT Scanners: Radiation Dose, and Diagnostic Accuracy in Comparison With Echocardiography and MRI-A Systematic Review and Meta-analysis
+       LG Jamjoom, RK Daghistani
+       ACL
+       2026
+       10.37616/2212-5043.1497
+       https://doi.org/10.37616/2212-5043.1497
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.37616/2212-5043.1497
+      ⚠️  Warning: Venue mismatch:
+                      cited:  ACL
+                      actual: Journal of the Saudi Heart Association
+[5/20] Virtual labs in the online biology course: Student perceptions of effectiveness and usability
+       T. A. Stuckey-Mickell, B. D. Stuckey-Danner
+       Journal of Online Learning and Teaching
+       2007
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/a95d3c66de0e8df8adc5434beacb1f3c7b96f8f2
+      ❌ Error: First author mismatch:
+                      cited:  T. A. Stuckey-Mickell
+                      actual: Tracey A. Stuckey
+[6/20] The public health risks of media violence: A meta-analytic review
+       C. J. Ferguson, J. Kilburn
+       Journal of Pediatrics
+       2009
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/1ed2f698fe40a689309df8af4b9ccb448440a333
+       DOI URL: https://doi.org/10.1016/j.jpeds.2008.11.033
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Journal of Pediatrics
+                      actual: Jornal de Pediatria
+[7/20] Toward Fast, Flexible, and Robust Low-Light Image Enhancement
+       Long Ma, Tengyu Ma, Risheng Liu, Xin Fan, Zhongxuan Luo
+       CVPR
+       2022
+       10.1109/CVPR52688.2022.00555
+       https://doi.org/10.1109/cvpr52688.2022.00555
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr52688.2022.00555
+[8/20] The Development of Molten Salt Reactors: A Review of Progress and Challenges
+       K. L. Smith
+       Journal of Nuclear Materials and Energy
+       2021
+
+      ❓ Could not verify: The Development of Molten Salt Reactors: A Review of Progress and Challenges
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[9/20] A3T: accuracy aware adversarial training
+       Enes Altinisik, Safa Messaoud, Husrev Taha Sencar, Sanjay Chawla
+       Mach. Learn.
+       2023
+       10.1007/S10994-023-06341-W
+       https://doi.org/10.1007/s10994-023-06341-w
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1007/s10994-023-06341-w
+[10/20] The effectiveness of charter schools: A meta-analysis of the empirical evidence
+       C. Lubienski, S. Lubienski
+       Review of Educational Research
+       2006
+
+      ❓ Could not verify: The effectiveness of charter schools: A meta-analysis of the empirical evidence
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[11/20] Contribution of Semi-Arid Ecosystems to the Increase in Atmospheric CO2 Concentration
+       J.G. Canadell, M.R. R. Le Quéré, G. H. Baer, et al
+       Biogeosciences 4(2): 517-523
+       2007
+
+      ❓ Could not verify: Contribution of Semi-Arid Ecosystems to the Increase in Atmospheric CO2 Concentration
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[12/20] Beyond Federated Averaging: Sample-Efficient Distributions for Autonomous Driving
+       Aditya Conti, Daphne Subramanian, Lena Shimizu, Shreya Grover, Tamara Pereira
+       AISTATS
+       2026
+
+      ❓ Could not verify: Beyond Federated Averaging: Sample-Efficient Distributions for Autonomous Driving
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[13/20] Vehicle Safety and Occupant Protection: Regulatory Strategies in the United States
+       R. Anderson, L. Evans
+       Accident Analysis \& Prevention
+       2010
+
+      ❓ Could not verify: Vehicle Safety and Occupant Protection: Regulatory Strategies in the United States
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[14/20] A computational approach to theme in the novel
+       M. Jockers, D. Witten
+       Literary and Linguistic Computing
+       2010
+
+      ❓ Could not verify: A computational approach to theme in the novel
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[15/20] Academic publishing and the myth of linguistic injustice
+       K. Hyland
+       Journal of Second Language Writing
+       2016
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/ba7f745384d729be423fbf81943eddd6af74e7d6
+       DOI URL: https://doi.org/10.1016/j.jslw.2016.01.005
+[16/20] Early Fire Detection Based on Local Morphological Knowledge Matching
+       Xinzhi Wang, Mengyue Li, Nengjun Zhu, Jiayan Qian, Zhanyi Zheng
+       EMNLP
+       2024
+       10.1109/ICDM59182.2024.00056
+       https://doi.org/10.1109/icdm59182.2024.00056
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/icdm59182.2024.00056
+      ⚠️  Warning: Venue mismatch:
+                      cited:  EMNLP
+                      actual: International Conference on Data Mining
+[17/20] Disruptive change in the taxi business: The case of Uber
+       J. Cramer, A. B. Krueger
+       American Economic Review
+       2016
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3386/w22083
+[18/20] Discrete Torsion of Connection Forms on Simplicial Meshes
+       Theo Braune, Mark Gillespie, Yiying Tong, Mathieu Desbrun
+       ACM Trans. Graph.
+       2025
+       10.1145/3731197
+       https://doi.org/10.1145/3731197
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3731197
+[19/20] The relationship between periodontal disease and systemic health: An overview
+       M. P. Cullinan, P. J. Ford
+       Periodontology 2000
+       2013
+
+      ❓ Could not verify: The relationship between periodontal disease and systemic health: An overview
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[20/20] Machine-Learned Prediction Equilibrium for Dynamic Traffic Assignment
+       Lukas Graf, Tobias Harks, Kostas Kollias, Michael Markl
+       AAAI
+       2022
+       10.1609/AAAI.V36I5.20438
+       https://doi.org/10.1609/aaai.v36i5.20438
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1609/aaai.v36i5.20438
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 1
+⚠️  Total warnings: 5
+❓ Total unverified: 7
+🏅 Citation health: Poor — errors need correction

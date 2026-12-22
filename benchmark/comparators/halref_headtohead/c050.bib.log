@@ -1,0 +1,114 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c050.bib.out
+
+  c050.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (1m33s)
+Wrote halref_headtohead/c050.bib.out/report.json
+Wrote halref_headtohead/c050.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c050.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   3 │ 0.67  │ D. Policansky and I. N. │ Kris A. Murray, Lee     │ 1st        │
+│     │       │ Pessah (2009)           │ Francis Skerratt, Rick  │ author: D. │
+│     │       │ Ethics and the cloning  │ Speare, and Hamish Ian  │ Policansky │
+│     │       │ of extinct species      │ McCallum (2009)         │ vs Kris A. │
+│     │       │ Environmental Ethics    │ Impact and Dynamics of  │ Murray     │
+│     │       │                         │ Disease in Species      │ Title: low │
+│     │       │                         │ Threatened by the       │ match      │
+│     │       │                         │ Amphibian Chytrid       │ (61%)      │
+│     │       │                         │ Fungus,                 │            │
+│     │       │                         │ Batrachochytrium        │            │
+│     │       │                         │ dendrobatidis           │            │
+│     │       │                         │ Conservation Biology |  │            │
+│     │       │                         │ [openalex] (sim: 61%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.36  │ B. P. Lanphear, R.      │ Bruce P. Lanphear,      │ Year: 2005 │
+│     │       │ Hornung, J. Khoury, K.  │ Richard Hornung, Jane   │ vs 2019    │
+│     │       │ Yolton, P. Baghurst, D. │ Khoury, Kimberly        │ Author     │
+│     │       │ Bellinger, and K. J.    │ Yolton, Peter Baghurst, │ count: 7   │
+│     │       │ Roghmann (2005)         │ David C. Bellinger,     │ vs 16      │
+│     │       │ Low-level environmental │ Richard L. Canfield,    │            │
+│     │       │ lead exposure and       │ Kim N. Dietrich, Robert │            │
+│     │       │ children's intellectual │ Bornschein, Tom Greene, │            │
+│     │       │ function: an            │ Stephen J. Rothenberg,  │            │
+│     │       │ international pooled    │ Herbert L. Needleman,   │            │
+│     │       │ analysis                │ Lourdes Schnaas, Gail   │            │
+│     │       │ Environmental health    │ Wasserman, Joseph       │            │
+│     │       │ perspectives            │ Graziano, and Russell   │            │
+│     │       │                         │ Roberts (2019)          │            │
+│     │       │                         │ Erratum: “Low-Level     │            │
+│     │       │                         │ Environmental Lead      │            │
+│     │       │                         │ Exposure and Children’s │            │
+│     │       │                         │ Intellectual Function:  │            │
+│     │       │                         │ An International Pooled │            │
+│     │       │                         │ Analysis”               │            │
+│     │       │                         │ Environmental Health    │            │
+│     │       │                         │ Perspectives |          │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ Xudong Lin, Fabio       │ Xudong Lin, Fabio       │ Year: 2036 │
+│     │       │ Petroni, Gedas          │ Petroni, Gedas          │ vs 2022    │
+│     │       │ Bertasius, Marcus       │ Bertasius, Marcus       │            │
+│     │       │ Rohrbach, Shih-Fu       │ Rohrbach, Shih-Fu       │            │
+│     │       │ Chang, and Lorenzo      │ Chang, and Lorenzo      │            │
+│     │       │ Torresani (2036)        │ Torresani (2022)        │            │
+│     │       │ Learning To Recognize   │ Learning To Recognize   │            │
+│     │       │ Procedural Activities   │ Procedural Activities   │            │
+│     │       │ with Distant            │ with Distant            │            │
+│     │       │ Supervision             │ Supervision             │            │
+│     │       │ CVPR                    │ 2022 IEEE/CVF           │            │
+│     │       │                         │ Conference on Computer  │            │
+│     │       │                         │ Vision and Pattern      │            │
+│     │       │                         │ Recognition (CVPR) |    │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ Q. Chen, Y. Yuan, D.    │ Qianqian Chen, Ye Yuan, │ OK         │
+│     │       │ Clark, and S.           │ Dunham Clark, and       │            │
+│     │       │ Yadlapalli (2026)       │ Swathi Yadlapalli       │            │
+│     │       │ SWI/SNF nuclear foci    │ (2026)                  │            │
+│     │       │ scaffold peripheral     │ SWI/SNF nuclear foci    │            │
+│     │       │ gene hubs for circadian │ scaffold peripheral     │            │
+│     │       │ chromatin control       │ gene hubs for circadian │            │
+│     │       │ biorxiv                 │ chromatin control       │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.00  │ M. M. Mekonnen and A.   │ Mesfin M. Mekonnen and  │ OK         │
+│     │       │ Y. Hoekstra (2012)      │ Arjen Y. Hoekstra       │            │
+│     │       │ A global assessment of  │ (2012)                  │            │
+│     │       │ the water footprint of  │ A Global Assessment of  │            │
+│     │       │ farm animal products    │ the Water Footprint of  │            │
+│     │       │ Ecosystems              │ Farm Animal Products    │            │
+│     │       │                         │ Ecosystems | [crossref] │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m33s

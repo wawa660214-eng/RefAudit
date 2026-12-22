@@ -1,0 +1,140 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c130.bib.out
+
+  c130.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (53.9s)
+Wrote halref_headtohead/c130.bib.out/report.json
+Wrote halref_headtohead/c130.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c130.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.37  │ Patrick Anderson, Erika │ Ioan Stefanovici,       │ Year: 2023 │
+│     │       │ Blancada Aranas,        │ Patrick Anderson, Erika │ vs 2024    │
+│     │       │ Youssef Assaf, Raphael  │ B. Aranas, Richard      │ 1st        │
+│     │       │ Behrendt, Richard       │ Black, Marco Cabellero, │ author:    │
+│     │       │ Black, Marco Caballero, │ Burcu Canakci,          │ Patrick    │
+│     │       │ Pashmina Cameron, Burcu │ Andromachi              │ Anderson   │
+│     │       │ Canakci, Thales De      │ Chatzieleftheriou,      │ vs Ioan    │
+│     │       │ Carvalho, Andromachi    │ James Clegg, Daniel     │ Stefanovi… │
+│     │       │ Chatzieleftheriou,      │ Cletheroe, Bridgette    │ Author     │
+│     │       │ Rebekah Storan Clarke,  │ Cooper, Tim Deegan,     │ count: 57  │
+│     │       │ James Clegg, Daniel     │ Austin Donnelly, Rokas  │ vs 26      │
+│     │       │ Cletheroe, Bridgette    │ Drevinskas, Ariel Gomez │            │
+│     │       │ Cooper, Tim Deegan,     │ Diaz, Teodora Ilieva,   │            │
+│     │       │ Austin Donnelly, Rokas  │ Russell Joyce, Sergey   │            │
+│     │       │ Drevinskas, Alexander   │ Legtchenko, Bruno       │            │
+│     │       │ L. Gaunt, Christos      │ Magalhaes, Antony       │            │
+│     │       │ Gkantsidis, Ariel Gomez │ Rowstron, Masaaki       │            │
+│     │       │ Diaz, István Haller,    │ Sakakura, Nina          │            │
+│     │       │ Freddie Hong, Teodora   │ Schreiner, David        │            │
+│     │       │ Ilieva, Shashidhar      │ Sweeney, Charles        │            │
+│     │       │ Joshi, Russell Joyce,   │ Whittaker, Hugh         │            │
+│     │       │ Mint Kunkel, David      │ Williams, Thomas        │            │
+│     │       │ Lara, Sergey            │ Winkler, and Stefan     │            │
+│     │       │ Legtchenko, Fanglin     │ Winzeck (2024)          │            │
+│     │       │ Linda Liu, Bruno        │ Project Silica:         │            │
+│     │       │ Magalhães, Alana        │ sustainable cloud       │            │
+│     │       │ Marzoev, Marvin McNett, │ archival storage in     │            │
+│     │       │ Jayashree Mohan,        │ glass                   │            │
+│     │       │ Michael Myrah, Truong   │ Frontiers in Ultrafast  │            │
+│     │       │ Nguyen, Sebastian       │ Optics: Biomedical,     │            │
+│     │       │ Nowozin, Aaron Ogus,    │ Scientific, and         │            │
+│     │       │ Hiske Overweg, Antony   │ Industrial Applications │            │
+│     │       │ I. T. Rowstron, Maneesh │ XXIV | [crossref] (sim: │            │
+│     │       │ Sah, Masaaki Sakakura,  │ 100%)                   │            │
+│     │       │ Peter Scholtz, Nina     │                         │            │
+│     │       │ Schreiner, Omer Sella,  │                         │            │
+│     │       │ Adam Smith, Ioan A.     │                         │            │
+│     │       │ Stefanovici, David      │                         │            │
+│     │       │ Sweeney, Benn Thomsen,  │                         │            │
+│     │       │ Govert Verkes, Phil     │                         │            │
+│     │       │ Wainman, Jonathan       │                         │            │
+│     │       │ Westcott, Luke Weston,  │                         │            │
+│     │       │ Charles Whittaker,      │                         │            │
+│     │       │ Pablo Wilke Berenguer,  │                         │            │
+│     │       │ Hugh Williams, Thomas   │                         │            │
+│     │       │ Winkler, and Stefan     │                         │            │
+│     │       │ Winzeck (2023)          │                         │            │
+│     │       │ Project Silica: Towards │                         │            │
+│     │       │ Sustainable Cloud       │                         │            │
+│     │       │ Archival Storage in     │                         │            │
+│     │       │ Glass                   │                         │            │
+│     │       │ SOSP                    │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.13  │ Ziyi Chen, Yi Zhou,     │ Ziyi Chen, Yi Zhou,     │ Year: 2022 │
+│     │       │ Rong-Rong Chen, and     │ Rongrong Chen, and      │ vs 2021    │
+│     │       │ Shaofeng Zou (2022)     │ Shaofeng Zou (2021)     │            │
+│     │       │ Sample and              │ Sample and              │            │
+│     │       │ Communication-Efficient │ Communication-Efficient │            │
+│     │       │ Decentralized           │ Decentralized           │            │
+│     │       │ Actor-Critic Algorithms │ Actor-Critic Algorithms │            │
+│     │       │ with Finite-Time        │ with Finite-Time        │            │
+│     │       │ Analysis                │ Analysis                │            │
+│     │       │ ICML                    │ International           │            │
+│     │       │                         │ Conference on Machine   │            │
+│     │       │                         │ Learning |              │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.10  │ Matteo Almanza, Flavio  │ Matteo Almanza, Flavio  │ OK         │
+│     │       │ Chierichetti, Ravi      │ Chierichetti, Ravi      │            │
+│     │       │ Kumar, Alessandro       │ Kumar, A. Panconesi,    │            │
+│     │       │ Panconesi, and Andrew   │ and Andrew Tomkins      │            │
+│     │       │ Tomkins (2022)          │ (2022)                  │            │
+│     │       │ RUMs from Head-to-Head  │ RUMs from Head-to-Head  │            │
+│     │       │ Contests                │ Contests                │            │
+│     │       │ ICML                    │ International           │            │
+│     │       │                         │ Conference on Machine   │            │
+│     │       │                         │ Learning |              │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.10  │ Yijun Tian, Chuxu       │ Yijun Tian, Chu-Xu      │ OK         │
+│     │       │ Zhang, Zhichun Guo,     │ Zhang, Zhi-Chun Guo,    │            │
+│     │       │ Xiangliang Zhang, and   │ Xiang-Liang Zhang, and  │            │
+│     │       │ Nitesh V. Chawla (2023) │ N. Chawla (2023)        │            │
+│     │       │ Learning MLPs on        │ Learning MLPs on        │            │
+│     │       │ Graphs: A Unified View  │ Graphs: A Unified View  │            │
+│     │       │ of Effectiveness,       │ of Effectiveness,       │            │
+│     │       │ Robustness, and         │ Robustness, and         │            │
+│     │       │ Efficiency              │ Efficiency              │            │
+│     │       │ ICLR                    │ International           │            │
+│     │       │                         │ Conference on Learning  │            │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.10  │ R. Sandler (2014)       │ R. Sandler (2014)       │ OK         │
+│     │       │ The ethics of reviving  │ The Ethics of Reviving  │            │
+│     │       │ long extinct species    │ Long Extinct Species    │            │
+│     │       │ Conservation Biology    │ Conservation Biology |  │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 53.9s

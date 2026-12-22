@@ -1,0 +1,286 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c000.bib.out
+
+  c000.bib: 20 references
+
+Loaded 20 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 2 flagged of 20 (3m30s)
+Wrote halref_headtohead/c000.bib.out/report.json
+Wrote halref_headtohead/c000.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c000.bib                                       │
+│ References: 20 | Flagged (>=0.5): 2 | APIs: semantic_scholar, crossref,      │
+│ dblp, openalex                                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│  14 │ 0.65  │ S. Rouse (2020)         │ South Lanarkshire View  │ 1st        │
+│     │       │ Free school meals: A    │ and James S. Davitt     │ author: S. │
+│     │       │ missed opportunity for  │ (2020)                  │ Rouse      │
+│     │       │ public health?          │ Support for families    │ vs South   │
+│     │       │ Public Health Nutrition │ entitled to free school │ Lanarkshi… │
+│     │       │                         │ meals                   │ View       │
+│     │       │                         │ [openalex] (sim: 66%)   │ Title: low │
+│     │       │                         │                         │ match      │
+│     │       │                         │                         │ (66%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  18 │ 0.56  │ Simon Alexanderson,     │ Zhen-Yu Lu, Liu-Peng    │ Year: 2023 │
+│     │       │ Rajmund Nagy, Jonas     │ Li, Jinpeng Wang, Yan   │ vs 2025    │
+│     │       │ Beskow, and Gustav Eje  │ Feng, Bin Chen, Ke      │ 1st        │
+│     │       │ Henter (2023)           │ Chen, and Yao-Wei Wang  │ author:    │
+│     │       │ Chain-of-Thought for    │ (2025)                  │ Simon      │
+│     │       │ Reasoning               │ CoPRS: Learning         │ Alexander… │
+│     │       │ ACM Trans. Graph.       │ Positional Prior from   │ vs Zhen-Yu │
+│     │       │                         │ Chain-of-Thought for    │ Lu         │
+│     │       │                         │ Reasoning Segmentation  │ Author     │
+│     │       │                         │ International           │ count: 4   │
+│     │       │                         │ Conference on Learning  │ vs 7       │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  10 │ 0.47  │ Junzhe Jiang, Kai       │ Peihe Jiang, Shaoqi Li, │ Title: low │
+│     │       │ Zhang, Junfeng Kang,    │ Yanfen Lu, and Xiaogang │ match      │
+│     │       │ Yucong Luo, and Min Gao │ Song (2025)             │ (65%)      │
+│     │       │ (2025)                  │ An Improved Yolov10n    │            │
+│     │       │ Optimized Methods for   │ for Detection of        │            │
+│     │       │ Measuring Extracellular │ Bronchoalveolar Lavage  │            │
+│     │       │ ATP from Human Airway   │ Cells                   │            │
+│     │       │ Epithelial Cells and    │ IEEE Access |           │            │
+│     │       │ Bronchoalveolar Lavage  │ [crossref] (sim: 65%)   │            │
+│     │       │ Fluid                   │                         │            │
+│     │       │ SIGIR                   │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.16  │ J. Bhattacharya, J.     │ J. Bhattacharya, J.     │ Year: 2006 │
+│     │       │ Currie, and S. J.       │ Currie, and Steven J.   │ vs 2004    │
+│     │       │ Haider (2006)           │ Haider (2004)           │            │
+│     │       │ Breakfast of champions? │ BREAKFAST OF CHAMPIONS? │            │
+│     │       │ The School Breakfast    │ THE SCHOOL BREAKFAST    │            │
+│     │       │ Program and the         │ PROGRAM AND THE         │            │
+│     │       │ nutrition of children   │ NUTRITION OF CHILDREN   │            │
+│     │       │ and families            │ AND FAMILIES            │            │
+│     │       │ Journal of Human        │ [semantic_scholar]      │            │
+│     │       │ Resources               │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  15 │ 0.16  │ J. L.                   │ J. Barrington-Trimis,   │ OK         │
+│     │       │ Barrington-Trimis, R.   │ R. Urman, K. Berhane,   │            │
+│     │       │ Urman, K. Berhane, J.   │ J. Unger, T. Cruz, M.   │            │
+│     │       │ B. Unger, T. B. Cruz,   │ Pentz, J. Samet, A.     │            │
+│     │       │ M. A. Pentz, and R.     │ Leventhal, and R.       │            │
+│     │       │ McConnell (2016)        │ McConnell (2016)        │            │
+│     │       │ E-cigarettes and future │ E-Cigarettes and Future │            │
+│     │       │ cigarette use           │ Cigarette Use           │            │
+│     │       │ Pediatrics              │ Pediatrics |            │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   7 │ 0.13  │ Thomas Laurent, James   │ Thomas Laurent, J. V.   │ Year: 2023 │
+│     │       │ von Brecht, and Xavier  │ von Brecht, and X.      │ vs 2022    │
+│     │       │ Bresson (2023)          │ Bresson (2022)          │            │
+│     │       │ Long-Tailed Training    │ Long-Tailed Learning    │            │
+│     │       │ Requires Feature        │ Requires Feature        │            │
+│     │       │ Learning                │ Learning                │            │
+│     │       │ ICLR                    │ International           │            │
+│     │       │                         │ Conference on Learning  │            │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.11  │ M. Glick and B. L.      │ MICHAEL GLICK and       │ OK         │
+│     │       │ Greenberg (2005)        │ BARBARA L. GREENBERG    │            │
+│     │       │ The potential role of   │ (2005)                  │            │
+│     │       │ dentists in identifying │ The potential role of   │            │
+│     │       │ patients' risk of       │ dentists in identifying │            │
+│     │       │ experiencing coronary   │ patients&amp;apos; risk │            │
+│     │       │ heart disease events    │ of experiencing         │            │
+│     │       │ Journal of the American │ coronary heart disease  │            │
+│     │       │ Dental Association      │ events                  │            │
+│     │       │                         │ The Journal of the      │            │
+│     │       │                         │ American Dental         │            │
+│     │       │                         │ Association |           │            │
+│     │       │                         │ [crossref] (sim: 97%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.10  │ P. E. Petersen and H.   │ P. Petersen and H.      │ OK         │
+│     │       │ Ogawa (2012)            │ Ogawa (2012)            │            │
+│     │       │ The global burden of    │ The global burden of    │            │
+│     │       │ periodontal disease:    │ periodontal disease:    │            │
+│     │       │ Towards integration     │ towards integration     │            │
+│     │       │ with chronic disease    │ with chronic disease    │            │
+│     │       │ prevention and control  │ prevention and control. │            │
+│     │       │ Periodontology 2000     │ Periodontology 2000 |   │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ J. A. Shjarback, D. C.  │ John A. Shjarback,      │ OK         │
+│     │       │ Pyrooz, S. E. Wolfe,    │ David C. Pyrooz, Scott  │            │
+│     │       │ and S. H. Decker (2017) │ E. Wolfe, and Scott H.  │            │
+│     │       │ De-policing and crime   │ Decker (2017)           │            │
+│     │       │ in the wake of          │ De-policing and crime   │            │
+│     │       │ Ferguson: Racialized    │ in the wake of          │            │
+│     │       │ changes in the quantity │ Ferguson: Racialized    │            │
+│     │       │ and quality of policing │ changes in the quantity │            │
+│     │       │ among Missouri police   │ and quality of policing │            │
+│     │       │ departments             │ among Missouri police   │            │
+│     │       │ Journal of Criminal     │ departments             │            │
+│     │       │ Justice                 │ Journal of Criminal     │            │
+│     │       │                         │ Justice | [crossref]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   6 │ 0.10  │ Haris Aziz, Alexander   │ H. Aziz, Alexander Lam, │ OK         │
+│     │       │ Lam, Mashbat Suzuki,    │ Mashbat Suzuki, and T.  │            │
+│     │       │ and Toby Walsh (2022)   │ Walsh (2022)            │            │
+│     │       │ Random Rank: The One    │ Random Rank: The One    │            │
+│     │       │ and Only Strategyproof  │ and Only Strategyproof  │            │
+│     │       │ and Proportionally Fair │ and Proportionally Fair │            │
+│     │       │ Randomized Facility     │ Randomized Facility     │            │
+│     │       │ Location Mechanism      │ Location Mechanism      │            │
+│     │       │ NeurIPS                 │ Neural Information      │            │
+│     │       │                         │ Processing Systems |    │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  11 │ 0.10  │ M. Ito, Y. Ohari, M.    │ Mebuki Ito, Y. Ohari,   │ OK         │
+│     │       │ Kishimoto, and K.       │ Mai Kishimoto, and K.   │            │
+│     │       │ Matsuno (2026)          │ Matsuno (2026)          │            │
+│     │       │ Spatial distribution of │ Spatial distribution of │            │
+│     │       │ ticks and tick-borne    │ ticks and tick-borne    │            │
+│     │       │ pathogens in central    │ pathogens in central    │            │
+│     │       │ Hokkaido, Japan and     │ Hokkaido, Japan and     │            │
+│     │       │ associated ecological   │ associated ecological   │            │
+│     │       │ factors revealed by     │ factors revealed by     │            │
+│     │       │ intensive short-term    │ intensive short-term    │            │
+│     │       │ survey in 2024          │ survey in 2024          │            │
+│     │       │ biorxiv                 │ bioRxiv |               │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  12 │ 0.10  │ N. E. Betz and G.       │ N. Betz and G. Hackett  │ OK         │
+│     │       │ Hackett (1981)          │ (1981)                  │            │
+│     │       │ The relationship of     │ The Relationship of     │            │
+│     │       │ career-related          │ Career-Related          │            │
+│     │       │ self-efficacy           │ Self-Efficacy           │            │
+│     │       │ expectations to         │ Expectations to         │            │
+│     │       │ perceived career        │ Perceived Career        │            │
+│     │       │ options in college      │ Options in College      │            │
+│     │       │ women and men           │ Women and Men.          │            │
+│     │       │ Journal of Counseling   │ [semantic_scholar]      │            │
+│     │       │ Psychology              │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  16 │ 0.10  │ Q Liu, X Yang, Y Hong,  │ Qi-Di Liu, Xiaobin      │ OK         │
+│     │       │ T Wang, and S Han       │ Yang, Yan-Yan Hong,     │            │
+│     │       │ (2026)                  │ Ting-Ting Wang, and     │            │
+│     │       │ Evidence map for        │ Si-Xuan Han (2026)      │            │
+│     │       │ randomized controlled   │ Evidence map for        │            │
+│     │       │ trials of treatment of  │ randomized controlled   │            │
+│     │       │ acupuncture and         │ trials of treatment of  │            │
+│     │       │ moxibustion for dry eye │ acupuncture and         │            │
+│     │       │ disease                 │ moxibustion for dry eye │            │
+│     │       │ Frontiers in medicine   │ disease                 │            │
+│     │       │                         │ Frontiers in Medicine | │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  17 │ 0.10  │ T. Berger, C. Chen, and │ Thor Berger, Chinchih   │ OK         │
+│     │       │ C. B. Frey (2018)       │ Chen, and Carl Benedikt │            │
+│     │       │ Drivers of disruption?  │ Frey (2018)             │            │
+│     │       │ Estimating the Uber     │ Drivers of disruption?  │            │
+│     │       │ effect                  │ Estimating the Uber     │            │
+│     │       │ European Economic       │ effect                  │            │
+│     │       │ Review                  │ European Economic       │            │
+│     │       │                         │ Review | [crossref]     │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  19 │ 0.10  │ J. Barnett (2001)       │ J. Barnett (2001)       │ OK         │
+│     │       │ Adapting to climate     │ Adapting to Climate     │            │
+│     │       │ change in Pacific       │ Change in Pacific       │            │
+│     │       │ Island countries: the   │ Island Countries: The   │            │
+│     │       │ problem of uncertainty  │ Problem of Uncertainty  │            │
+│     │       │ World Development       │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ Q Cui, M Wang, and J    │ Qian Cui, Meng Wang,    │ OK         │
+│     │       │ Cui (2026)              │ and Jing-Qiu Cui (2026) │            │
+│     │       │ Predictive factors of   │ Predictive factors of   │            │
+│     │       │ permanent               │ permanent               │            │
+│     │       │ hypothyroidism after    │ hypothyroidism after    │            │
+│     │       │ subacute thyroiditis: a │ subacute thyroiditis: a │            │
+│     │       │ systematic review and   │ systematic review and   │            │
+│     │       │ meta-analysis           │ meta-analysis           │            │
+│     │       │ Frontiers in            │ Frontiers in            │            │
+│     │       │ endocrinology           │ Endocrinology |         │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   8 │ 0.05  │ G. Medic, M. Wille, and │ G. Medić, M. Wille, and │ OK         │
+│     │       │ M. E. Hemels (2017)     │ M. Hemels (2017)        │            │
+│     │       │ Short- and long-term    │ Short- and long-term    │            │
+│     │       │ health consequences of  │ health consequences of  │            │
+│     │       │ sleep disruption        │ sleep disruption        │            │
+│     │       │ Nature and Science of   │ Nature and Science of   │            │
+│     │       │ Sleep                   │ Sleep |                 │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   9 │ 0.05  │ Yanchao Yang, Brian     │ Yan-Chao Yang, B. Lai,  │ OK         │
+│     │       │ Lai, and Stefano Soatto │ and Stefano Soatto      │            │
+│     │       │ (2021)                  │ (2021)                  │            │
+│     │       │ DyStaB: Unsupervised    │ DyStaB: Unsupervised    │            │
+│     │       │ Object Segmentation via │ Object Segmentation via │            │
+│     │       │ Dynamic-Static          │ Dynamic-Static          │            │
+│     │       │ Bootstrapping           │ Bootstrapping*          │            │
+│     │       │ CVPR                    │ Computer Vision and     │            │
+│     │       │                         │ Pattern Recognition |   │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  13 │ 0.05  │ Jannik Peters (2022)    │ Jannik Peters (2022)    │ OK         │
+│     │       │ Online Elicitation of   │ Online Elicitation of   │            │
+│     │       │ Necessarily Optimal     │ Necessarily Optimal     │            │
+│     │       │ Matchings               │ Matchings               │            │
+│     │       │ AAAI                    │ Proceedings of the AAAI │            │
+│     │       │                         │ Conference on           │            │
+│     │       │                         │ Artificial Intelligence │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│  20 │ 0.05  │ L. S. Soares, L. T.     │ Luana S. Soares, L. T.  │ OK         │
+│     │       │ Goncalves, S.           │ Gonçalves, Sebastián    │            │
+│     │       │ Guzman-Rodriguez, A.    │ Guzmán-Rodriguez, A.    │            │
+│     │       │ Bombarely, and L. B.    │ Bombarely, and L.       │            │
+│     │       │ Freitas (2026)          │ Freitas (2026)          │            │
+│     │       │ Reference genome choice │ Reference genome choice │            │
+│     │       │ impacts SNP recovery    │ impacts SNP recovery    │            │
+│     │       │ but not evolutionary    │ but not evolutionary    │            │
+│     │       │ inference in young      │ inference in young      │            │
+│     │       │ species                 │ species                 │            │
+│     │       │ biorxiv                 │ bioRxiv |               │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 3m30s

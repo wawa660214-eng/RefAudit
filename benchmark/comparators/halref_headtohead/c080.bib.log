@@ -1,0 +1,127 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c080.bib.out
+
+  c080.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (2m28s)
+Wrote halref_headtohead/c080.bib.out/report.json
+Wrote halref_headtohead/c080.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c080.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   5 │ 0.50  │ Z. Zhang, Z. Xu, T. Fu, │ Dimitris Karapliafis,   │ 1st        │
+│     │       │ W. Zheng, Z. Sha, C.    │ Uri Neri, Ingrida       │ author: Z. │
+│     │       │ Yang, F. Yang, J. Li,   │ Olendraitė, Justine     │ Zhang      │
+│     │       │ J. Ding, and Z. Yang    │ Charon, Shoichi         │ vs         │
+│     │       │ (2026)                  │ Sakaguchi, Xin Hou,     │ Dimitris   │
+│     │       │ RdRpCATCH: A unified    │ Dick de Ridder, Mark P. │ Karapliaf… │
+│     │       │ resource for RNA virus  │ Zwart, and Anne Kupczok │            │
+│     │       │ discovery using viral   │ (2026)                  │            │
+│     │       │ RNA-dependent RNA       │ RdRpCATCH: a unified    │            │
+│     │       │ polymerase profile      │ resource for RNA virus  │            │
+│     │       │ Hidden Markov models    │ discovery using viral   │            │
+│     │       │ biorxiv                 │ RNA-dependent RNA       │            │
+│     │       │                         │ polymerase profile      │            │
+│     │       │                         │ Hidden Markov models    │            │
+│     │       │                         │ NAR Genomics and        │            │
+│     │       │                         │ Bioinformatics |        │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.34  │ P. B. Lockhart, A. F.   │ P. Lockhart, A. Bolger, │ Year: 2008 │
+│     │       │ Bolger, P. N.           │ P. Papapanou, Olusegun  │ vs 2012    │
+│     │       │ Papapanou, O.           │ O. Osinbowale, M.       │ Author     │
+│     │       │ Osinbowale, M.          │ Trevisan, M. Levison,   │ count: 7   │
+│     │       │ Trevisan, M. E.         │ K. Taubert, J.          │ vs 13      │
+│     │       │ Levison, and L. M.      │ Newburger, H. Gornik,   │            │
+│     │       │ Baddour (2008)          │ M. Gewitz, W. Wilson,   │            │
+│     │       │ Periodontal disease and │ Sidney C. Smith, and L. │            │
+│     │       │ atherosclerotic         │ Baddour (2012)          │            │
+│     │       │ vascular disease: Does  │ Periodontal disease and │            │
+│     │       │ the evidence support an │ atherosclerotic         │            │
+│     │       │ independent             │ vascular disease: does  │            │
+│     │       │ association? A          │ the evidence support an │            │
+│     │       │ scientific statement    │ independent             │            │
+│     │       │ from the American Heart │ association?: a         │            │
+│     │       │ Association             │ scientific statement    │            │
+│     │       │ Circulation             │ from the American Heart │            │
+│     │       │                         │ Association.            │            │
+│     │       │                         │ Circulation |           │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.33  │ D. L. Wann, P. J.       │ Daniel L. Wann, Emily   │ Year: 2011 │
+│     │       │ Waddill, and M. D.      │ Brame, Mary Clarkson,   │ vs 2008    │
+│     │       │ Dunham (2011)           │ Danielle Brooks, and    │ Title:     │
+│     │       │ Investigating the       │ Paula J. Waddill (2008) │ partial    │
+│     │       │ causal relationship     │ College Student         │ (75%)      │
+│     │       │ between sport team      │ Attendance at Sporting  │            │
+│     │       │ identification and      │ Events and the          │            │
+│     │       │ psychological           │ Relationship between    │            │
+│     │       │ well-being: A           │ Sport Team              │            │
+│     │       │ longitudinal analysis   │ Identification and      │            │
+│     │       │ International Journal   │ Social Psychological    │            │
+│     │       │ of Sport and Exercise   │ Health                  │            │
+│     │       │ Psychology              │ Journal of              │            │
+│     │       │                         │ Intercollegiate Sport | │            │
+│     │       │                         │ [crossref] (sim: 75%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ Tariq Garcia, Coumba    │ Yihui Cao, N. Xiong, W. │ 1st        │
+│     │       │ Toure, and Ren          │ Gao, Wentao Gu,         │ author:    │
+│     │       │ Kobayashi (2026)        │ Mao-Cheng Gu, Jie-Song  │ Tariq      │
+│     │       │ The prognostic value of │ Pan, Xin-Ping Luo,      │ Garcia     │
+│     │       │ left atrial low-voltage │ Yi-Kai Zhao, and Jian   │ vs Yihui   │
+│     │       │ areas in atrial         │ Li (2026)               │ Cao        │
+│     │       │ fibrillation recurrence │ The prognostic value of │ Author     │
+│     │       │ after pulmonary vein    │ left atrial low-voltage │ count: 3   │
+│     │       │ isolation: a systematic │ areas in atrial         │ vs 9       │
+│     │       │ review and              │ fibrillation recurrence │            │
+│     │       │ meta-analysis           │ after pulmonary vein    │            │
+│     │       │ BMC cardiovascular      │ isolation: a systematic │            │
+│     │       │ disorders               │ review and              │            │
+│     │       │                         │ meta-analysis           │            │
+│     │       │                         │ BMC Cardiovascular      │            │
+│     │       │                         │ Disorders |             │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Lee Cohen, Yishay       │ Lee Cohen, Yishay       │ OK         │
+│     │       │ Mansour, and Michal     │ Mansour, and Michal     │            │
+│     │       │ Moshkovitz (2023)       │ Moshkovitz (2023)       │            │
+│     │       │ Finding Safe Zones of   │ Finding Safe Zones of   │            │
+│     │       │ Markov Decision         │ Markov Decision         │            │
+│     │       │ Processes Policies      │ Processes Policies      │            │
+│     │       │ NeurIPS                 │ Advances in Neural      │            │
+│     │       │                         │ Information Processing  │            │
+│     │       │                         │ Systems 36 | [crossref] │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m28s

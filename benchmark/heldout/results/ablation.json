@@ -1,0 +1,519 @@
+{
+ "weights": {
+  "crossref": 3.0757749812275286,
+  "openalex": 3.481240089335692,
+  "pubmed": 0.46081520319132935
+ },
+ "sets": {
+  "devbench": [
+   {
+    "rule": "Crossref alone",
+    "false_accusations": {
+     "k": 3,
+     "n": 65,
+     "p": 0.0462,
+     "lo": 0.0158,
+     "hi": 0.1271
+    },
+    "invented_flagged": {
+     "k": 69,
+     "n": 69,
+     "p": 1.0,
+     "lo": 0.9473,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.0415,
+    "invented_flagged_p0.1": 0.9,
+    "false_accusations_p0.3": 0.0323,
+    "invented_flagged_p0.3": 0.7
+   },
+   {
+    "rule": "OpenAlex alone",
+    "false_accusations": {
+     "k": 2,
+     "n": 65,
+     "p": 0.0308,
+     "lo": 0.0085,
+     "hi": 0.1054
+    },
+    "invented_flagged": {
+     "k": 69,
+     "n": 69,
+     "p": 1.0,
+     "lo": 0.9473,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.0277,
+    "invented_flagged_p0.1": 0.9,
+    "false_accusations_p0.3": 0.0215,
+    "invented_flagged_p0.3": 0.7
+   },
+   {
+    "rule": "PubMed alone",
+    "false_accusations": {
+     "k": 41,
+     "n": 65,
+     "p": 0.6308,
+     "lo": 0.5092,
+     "hi": 0.7377
+    },
+    "invented_flagged": {
+     "k": 69,
+     "n": 69,
+     "p": 1.0,
+     "lo": 0.9473,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.5677,
+    "invented_flagged_p0.1": 0.9,
+    "false_accusations_p0.3": 0.4415,
+    "invented_flagged_p0.3": 0.7
+   },
+   {
+    "rule": "any one silent index",
+    "false_accusations": {
+     "k": 0,
+     "n": 65,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0558
+    },
+    "invented_flagged": {
+     "k": 69,
+     "n": 69,
+     "p": 1.0,
+     "lo": 0.9473,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.0114,
+    "invented_flagged_p0.1": 0.999,
+    "false_accusations_p0.3": 0.0536,
+    "invented_flagged_p0.3": 0.973
+   },
+   {
+    "rule": "any two (v3.0.3)",
+    "false_accusations": {
+     "k": 0,
+     "n": 65,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0558
+    },
+    "invented_flagged": {
+     "k": 69,
+     "n": 69,
+     "p": 1.0,
+     "lo": 0.9473,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.0051,
+    "invented_flagged_p0.1": 0.9764,
+    "false_accusations_p0.3": 0.01,
+    "invented_flagged_p0.3": 0.815
+   },
+   {
+    "rule": "Crossref and OpenAlex (adopted)",
+    "false_accusations": {
+     "k": 0,
+     "n": 65,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0558
+    },
+    "invented_flagged": {
+     "k": 69,
+     "n": 69,
+     "p": 1.0,
+     "lo": 0.9473,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.0001,
+    "invented_flagged_p0.1": 0.8555,
+    "false_accusations_p0.3": 0.001,
+    "invented_flagged_p0.3": 0.5956
+   },
+   {
+    "rule": "all three",
+    "false_accusations": {
+     "k": 0,
+     "n": 65,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0558
+    },
+    "invented_flagged": {
+     "k": 69,
+     "n": 69,
+     "p": 1.0,
+     "lo": 0.9473,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.0001,
+    "invented_flagged_p0.1": 0.8003,
+    "false_accusations_p0.3": 0.001,
+    "invented_flagged_p0.3": 0.4955
+   },
+   {
+    "rule": "coverage-weighted",
+    "false_accusations": {
+     "k": 0,
+     "n": 65,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0558
+    },
+    "invented_flagged": {
+     "k": 69,
+     "n": 69,
+     "p": 1.0,
+     "lo": 0.9473,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.0001,
+    "invented_flagged_p0.1": 0.8555,
+    "false_accusations_p0.3": 0.001,
+    "invented_flagged_p0.3": 0.5956
+   }
+  ],
+  "walters_wilder": [
+   {
+    "rule": "Crossref alone",
+    "false_accusations": {
+     "k": 8,
+     "n": 172,
+     "p": 0.0465,
+     "lo": 0.0238,
+     "hi": 0.0891
+    },
+    "invented_flagged": {
+     "k": 134,
+     "n": 139,
+     "p": 0.964,
+     "lo": 0.9186,
+     "hi": 0.9845
+    },
+    "false_accusations_p0.1": 0.0419,
+    "invented_flagged_p0.1": 0.8676,
+    "false_accusations_p0.3": 0.0326,
+    "invented_flagged_p0.3": 0.6748
+   },
+   {
+    "rule": "OpenAlex alone",
+    "false_accusations": {
+     "k": 7,
+     "n": 172,
+     "p": 0.0407,
+     "lo": 0.0199,
+     "hi": 0.0816
+    },
+    "invented_flagged": {
+     "k": 139,
+     "n": 139,
+     "p": 1.0,
+     "lo": 0.9731,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.0366,
+    "invented_flagged_p0.1": 0.9,
+    "false_accusations_p0.3": 0.0285,
+    "invented_flagged_p0.3": 0.7
+   },
+   {
+    "rule": "PubMed alone",
+    "false_accusations": {
+     "k": 99,
+     "n": 172,
+     "p": 0.5756,
+     "lo": 0.5009,
+     "hi": 0.647
+    },
+    "invented_flagged": {
+     "k": 139,
+     "n": 139,
+     "p": 1.0,
+     "lo": 0.9731,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.518,
+    "invented_flagged_p0.1": 0.9,
+    "false_accusations_p0.3": 0.4029,
+    "invented_flagged_p0.3": 0.7
+   },
+   {
+    "rule": "any one silent index",
+    "false_accusations": {
+     "k": 1,
+     "n": 172,
+     "p": 0.0058,
+     "lo": 0.001,
+     "hi": 0.0322
+    },
+    "invented_flagged": {
+     "k": 134,
+     "n": 139,
+     "p": 0.964,
+     "lo": 0.9186,
+     "hi": 0.9845
+    },
+    "false_accusations_p0.1": 0.0154,
+    "invented_flagged_p0.1": 0.9666,
+    "false_accusations_p0.3": 0.0532,
+    "invented_flagged_p0.3": 0.9478
+   },
+   {
+    "rule": "any two (v3.0.3)",
+    "false_accusations": {
+     "k": 1,
+     "n": 172,
+     "p": 0.0058,
+     "lo": 0.001,
+     "hi": 0.0322
+    },
+    "invented_flagged": {
+     "k": 134,
+     "n": 139,
+     "p": 0.964,
+     "lo": 0.9186,
+     "hi": 0.9845
+    },
+    "false_accusations_p0.1": 0.0097,
+    "invented_flagged_p0.1": 0.9408,
+    "false_accusations_p0.3": 0.0136,
+    "invented_flagged_p0.3": 0.767
+   },
+   {
+    "rule": "Crossref and OpenAlex (adopted)",
+    "false_accusations": {
+     "k": 1,
+     "n": 172,
+     "p": 0.0058,
+     "lo": 0.001,
+     "hi": 0.0322
+    },
+    "invented_flagged": {
+     "k": 134,
+     "n": 139,
+     "p": 0.964,
+     "lo": 0.9186,
+     "hi": 0.9845
+    },
+    "false_accusations_p0.1": 0.006,
+    "invented_flagged_p0.1": 0.7887,
+    "false_accusations_p0.3": 0.0068,
+    "invented_flagged_p0.3": 0.491
+   },
+   {
+    "rule": "all three",
+    "false_accusations": {
+     "k": 1,
+     "n": 172,
+     "p": 0.0058,
+     "lo": 0.001,
+     "hi": 0.0322
+    },
+    "invented_flagged": {
+     "k": 134,
+     "n": 139,
+     "p": 0.964,
+     "lo": 0.9186,
+     "hi": 0.9845
+    },
+    "false_accusations_p0.1": 0.0055,
+    "invented_flagged_p0.1": 0.7153,
+    "false_accusations_p0.3": 0.0059,
+    "invented_flagged_p0.3": 0.3577
+   },
+   {
+    "rule": "coverage-weighted",
+    "false_accusations": {
+     "k": 1,
+     "n": 172,
+     "p": 0.0058,
+     "lo": 0.001,
+     "hi": 0.0322
+    },
+    "invented_flagged": {
+     "k": 134,
+     "n": 139,
+     "p": 0.964,
+     "lo": 0.9186,
+     "hi": 0.9845
+    },
+    "false_accusations_p0.1": 0.006,
+    "invented_flagged_p0.1": 0.7887,
+    "false_accusations_p0.3": 0.0068,
+    "invented_flagged_p0.3": 0.491
+   }
+  ],
+  "crossdomain": [
+   {
+    "rule": "Crossref alone",
+    "false_accusations": {
+     "k": 8,
+     "n": 9,
+     "p": 0.8889,
+     "lo": 0.565,
+     "hi": 0.9801
+    },
+    "invented_flagged": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.8,
+    "invented_flagged_p0.1": 0.9,
+    "false_accusations_p0.3": 0.6222,
+    "invented_flagged_p0.3": 0.7
+   },
+   {
+    "rule": "OpenAlex alone",
+    "false_accusations": {
+     "k": 6,
+     "n": 9,
+     "p": 0.6667,
+     "lo": 0.3542,
+     "hi": 0.8794
+    },
+    "invented_flagged": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.6,
+    "invented_flagged_p0.1": 0.9,
+    "false_accusations_p0.3": 0.4667,
+    "invented_flagged_p0.3": 0.7
+   },
+   {
+    "rule": "PubMed alone",
+    "false_accusations": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "invented_flagged": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.9,
+    "invented_flagged_p0.1": 0.9,
+    "false_accusations_p0.3": 0.7,
+    "invented_flagged_p0.3": 0.7
+   },
+   {
+    "rule": "any one silent index",
+    "false_accusations": {
+     "k": 6,
+     "n": 9,
+     "p": 0.6667,
+     "lo": 0.3542,
+     "hi": 0.8794
+    },
+    "invented_flagged": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.689,
+    "invented_flagged_p0.1": 0.999,
+    "false_accusations_p0.3": 0.7163,
+    "invented_flagged_p0.3": 0.973
+   },
+   {
+    "rule": "any two (v3.0.3)",
+    "false_accusations": {
+     "k": 6,
+     "n": 9,
+     "p": 0.6667,
+     "lo": 0.3542,
+     "hi": 0.8794
+    },
+    "invented_flagged": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.666,
+    "invented_flagged_p0.1": 0.974,
+    "false_accusations_p0.3": 0.5553,
+    "invented_flagged_p0.3": 0.798
+   },
+   {
+    "rule": "Crossref and OpenAlex (adopted)",
+    "false_accusations": {
+     "k": 6,
+     "n": 9,
+     "p": 0.6667,
+     "lo": 0.3542,
+     "hi": 0.8794
+    },
+    "invented_flagged": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.54,
+    "invented_flagged_p0.1": 0.83,
+    "false_accusations_p0.3": 0.3267,
+    "invented_flagged_p0.3": 0.5367
+   },
+   {
+    "rule": "all three",
+    "false_accusations": {
+     "k": 6,
+     "n": 9,
+     "p": 0.6667,
+     "lo": 0.3542,
+     "hi": 0.8794
+    },
+    "invented_flagged": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.486,
+    "invented_flagged_p0.1": 0.767,
+    "false_accusations_p0.3": 0.2287,
+    "invented_flagged_p0.3": 0.4223
+   },
+   {
+    "rule": "coverage-weighted",
+    "false_accusations": {
+     "k": 6,
+     "n": 9,
+     "p": 0.6667,
+     "lo": 0.3542,
+     "hi": 0.8794
+    },
+    "invented_flagged": {
+     "k": 9,
+     "n": 9,
+     "p": 1.0,
+     "lo": 0.7009,
+     "hi": 1.0
+    },
+    "false_accusations_p0.1": 0.54,
+    "invented_flagged_p0.1": 0.83,
+    "false_accusations_p0.3": 0.3267,
+    "invented_flagged_p0.3": 0.5367
+   }
+  ]
+ }
+}

@@ -1,0 +1,3778 @@
+{
+ "_seed": 20261221,
+ "_drawn_utc": "2026-12-21T21:14:58Z",
+ "items": [
+  {
+   "id": "correction-001",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "12472995",
+    "authors": "van Winkelhoff, A. J.; Loos, B. G.; van der Reijden, W. A.; van der Velden, U.",
+    "year": 2002,
+    "title": "Porphyromonas gingivalis, Bacteroides forsythus and other putative periodontal pathogens in subjects with and without periodontal destruction",
+    "journal": "Journal of clinical periodontology",
+    "journal_abbr": "J Clin Periodontol",
+    "volume": "29",
+    "issue": "11",
+    "pages": "1023-1028",
+    "doi": "10.1034/j.1600-051x.2002.291107.x"
+   },
+   "ref": {
+    "authors": "van Winkelhoff, A. J.; Loos, B. G.; van der Reijden, W. A.; van der Velden, U.",
+    "year": 2002,
+    "title": "Porphyromonas gingivalis, Bacteroides forsythus and other putative periodontal pathogens in subjects with and without periodontal destruction",
+    "journal": "Journal of clinical periodontology",
+    "volume": "29",
+    "issue": "11",
+    "pages": "1023-1028",
+    "doi": "10.1034/j.1600-051x.2002.291170.x"
+   }
+  },
+  {
+   "id": "correction-002",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "33646389",
+    "authors": "Aksoy, O. Y.; Bastug, F.; Pac Kisaarslan, A.; Celik, B.",
+    "year": 2021,
+    "title": "An unusual cause of hypertension: Questions",
+    "journal": "Pediatric nephrology (Berlin, Germany)",
+    "journal_abbr": "Pediatr Nephrol",
+    "volume": "36",
+    "issue": "7",
+    "pages": "2113-2114",
+    "doi": "10.1007/s00467-021-04963-7"
+   },
+   "ref": {
+    "authors": "Aksoy, O. Y.; Bastug, F.; Pac Kisaarslan, A.; Celik, B.",
+    "year": 2021,
+    "title": "An occurrence cause of population Questions",
+    "journal": "Pediatric nephrology",
+    "volume": "36",
+    "issue": "7",
+    "pages": "2113-2114",
+    "doi": "10.1007/s00467-021-04963-7"
+   }
+  },
+  {
+   "id": "correction-003",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "18827253",
+    "authors": "Ozbaydar, M.; Elhassan, B.; Esenyel, C.; Atalar, A.; Bozdag, E.; Sunbuloglu, E.; Kopuz, N.; Demirhan, M.",
+    "year": 2008,
+    "title": "A comparison of single-versus double-row suture anchor techniques in a simulated repair of the rotator cuff: an experimental study in rabbits",
+    "journal": "The Journal of bone and joint surgery. British volume",
+    "journal_abbr": "J Bone Joint Surg Br",
+    "volume": "90",
+    "issue": "10",
+    "pages": "1386-1391",
+    "doi": "10.1302/0301-620x.90b10.20862"
+   },
+   "ref": {
+    "authors": "Elmitiny, N.; Elhassan, B.; Esenyel, C.; Atalar, A.; Bozdag, E.; Sunbuloglu, E.; Kopuz, N.; Demirhan, M.",
+    "year": 2008,
+    "title": "A comparison of single-versus double-row suture anchor techniques in a simulated repair of the rotator cuff: an experimental study in rabbits",
+    "journal": "The Journal of bone and joint surgery. British volume",
+    "volume": "90",
+    "issue": "10",
+    "pages": "1386-1391",
+    "doi": "10.1302/0301-620x.90b10.20862"
+   }
+  },
+  {
+   "id": "correction-004",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "15317821",
+    "authors": "Campopiano, D. J.; Clarke, D. J.; Polfer, N. C.; Barran, P. E.; Langley, R. J.; Govan, J. R.; Maxwell, A.; Dorin, J. R.",
+    "year": 2004,
+    "title": "Structure-activity relationships in defensin dimers: a novel link between beta-defensin tertiary structure and antimicrobial activity",
+    "journal": "The Journal of biological chemistry",
+    "journal_abbr": "J Biol Chem",
+    "volume": "279",
+    "issue": "47",
+    "pages": "48671-48679",
+    "doi": "10.1074/jbc.m404690200"
+   },
+   "ref": {
+    "authors": "Campopiano, D. J.; Clarke, D. J.; Polfer, N. C.; Barran, P. E.; Langley, R. J.; Govan, J. R.; Maxwell, A.; Dorin, J. R.",
+    "year": 2004,
+    "title": "Structure-activity relationships in defensin dimers: a novel link between beta-defensin tertiary structure and antimicrobial activity",
+    "journal": "Peptides",
+    "volume": "279",
+    "issue": "47",
+    "pages": "48671-48679",
+    "doi": "10.1074/jbc.m404690200"
+   }
+  },
+  {
+   "id": "correction-005",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "32974939",
+    "authors": "Tefferi, A.; Barbui, T.",
+    "year": 2020,
+    "title": "Polycythemia vera and essential thrombocythemia: 2021 update on diagnosis, risk-stratification and management",
+    "journal": "American journal of hematology",
+    "journal_abbr": "Am J Hematol",
+    "volume": "95",
+    "issue": "12",
+    "pages": "1599-1613",
+    "doi": "10.1002/ajh.26008"
+   },
+   "ref": {
+    "authors": "Tefferi, A.; Barbui, T.",
+    "year": 2017,
+    "title": "Polycythemia vera and essential thrombocythemia: 2021 update on diagnosis, risk-stratification and management",
+    "journal": "American journal of hematology",
+    "volume": "95",
+    "issue": "12",
+    "pages": "1599-1613",
+    "doi": "10.1002/ajh.26008"
+   }
+  },
+  {
+   "id": "correction-006",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "27789410",
+    "authors": "Schröter, F.; Sleegers, K.; Van Cauwenberghe, C.; Bohndorf, M.; Wruck, W.; Van Broeckhoven, C.; Adjaye, J.",
+    "year": 2016,
+    "title": "Lymphoblast-derived integration-free iPSC lines from a female and male Alzheimer's disease patient expressing different copy numbers of a coding CNV in the Alzheimer risk gene CR1",
+    "journal": "Stem cell research",
+    "journal_abbr": "Stem Cell Res",
+    "volume": "17",
+    "issue": "3",
+    "pages": "560-563",
+    "doi": "10.1016/j.scr.2016.10.003"
+   },
+   "ref": {
+    "authors": "Schröter, F.; Sleegers, K.; Van Cauwenberghe, C.; Bohndorf, M.; Wruck, W.; Van Broeckhoven, C.; Adjaye, J.",
+    "year": 2016,
+    "title": "Lymphoblast-derived integration-free iPSC lines from a female and male Alzheimer's disease patient expressing different copy numbers of a coding CNV in the Alzheimer risk gene CR1",
+    "journal": "Stem cell research",
+    "volume": "18",
+    "issue": "3",
+    "pages": "560-563",
+    "doi": "10.1016/j.scr.2016.10.003"
+   }
+  },
+  {
+   "id": "correction-007",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "28404437",
+    "authors": "Kuo, W. C.; Keegan, R. D.",
+    "year": 2003,
+    "title": "Comparative cardiovascular, analgesic, and sedative effects of medetomidine, medetomidine-hydromorphone, and medetomidine-butorphanol in dogs",
+    "journal": "Veterinary anaesthesia and analgesia",
+    "journal_abbr": "Vet Anaesth Analg",
+    "volume": "30",
+    "issue": "2",
+    "pages": "99-100",
+    "doi": "10.1046/j.1467-2995.2003.00133_2.x"
+   },
+   "ref": {
+    "authors": "Kuo, W. C.; Keegan, R. D.",
+    "year": 2003,
+    "title": "Comparative cardiovascular, analgesic, and sedative effects of medetomidine, medetomidine-hydromorphone, and medetomidine-butorphanol in dogs",
+    "journal": "Veterinary anaesthesia and analgesia",
+    "volume": "30",
+    "issue": "2",
+    "pages": "189-190",
+    "doi": "10.1046/j.1467-2995.2003.00133_2.x"
+   }
+  },
+  {
+   "id": "correction-008",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "31564136",
+    "authors": "Hedman, K.; Cauwenberghs, N.; Christle, J. W.; Kuznetsova, T.; Haddad, F.; Myers, J.",
+    "year": 2020,
+    "title": "Workload-indexed blood pressure response is superior to peak systolic blood pressure in predicting all-cause mortality",
+    "journal": "European journal of preventive cardiology",
+    "journal_abbr": "Eur J Prev Cardiol",
+    "volume": "27",
+    "issue": "9",
+    "pages": "978-987",
+    "doi": "10.1177/2047487319877268"
+   },
+   "ref": {
+    "authors": "Hedman, K.; Cauwenberghs, N.; Christle, J. W.; Kuznetsova, T.; Haddad, F.; Myers, J.",
+    "year": 2020,
+    "title": "Workload-indexed blood pressure response is superior to peak systolic blood pressure in predicting all-cause mortality",
+    "journal": "European journal of preventive cardiology",
+    "volume": "27",
+    "issue": "9",
+    "pages": "978-987",
+    "doi": "10.1177/2047487319877286"
+   }
+  },
+  {
+   "id": "correction-009",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "14497811",
+    "authors": "SCARDI, V.; IACCARINO, M.; SCARANO, E.",
+    "year": 1962,
+    "title": "The action of sulphate and phosphate esters of oestrogens on the reconstitution of two pyridoxal 5-phosphate-dependent enzymes",
+    "journal": "The Biochemical journal",
+    "journal_abbr": "Biochem J",
+    "volume": "83",
+    "issue": "2",
+    "pages": "413-416",
+    "doi": "10.1042/bj0830413"
+   },
+   "ref": {
+    "authors": "SCARDI, V.; IACCARINO, M.; SCARANO, E.",
+    "year": 1962,
+    "title": "The action of sulphate and outcomes esters of modeling on the reconstitution of two pyridoxal 5-phosphate-dependent enzymes",
+    "journal": "The Biochemical journal",
+    "volume": "83",
+    "issue": "2",
+    "pages": "413-416",
+    "doi": "10.1042/bj0830413"
+   }
+  },
+  {
+   "id": "correction-010",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "15902667",
+    "authors": "Ulutas, B.; Bayramli, G.; Ulutas, P. A.; Karagenc, T.",
+    "year": 2005,
+    "title": "Serum concentration of some acute phase proteins in naturally occurring canine babesiosis: a preliminary study",
+    "journal": "Veterinary clinical pathology",
+    "journal_abbr": "Vet Clin Pathol",
+    "volume": "34",
+    "issue": "2",
+    "pages": "144-147",
+    "doi": "10.1111/j.1939-165x.2005.tb00028.x"
+   },
+   "ref": {
+    "authors": "Sahin, N.; Bayramli, G.; Ulutas, P. A.; Karagenc, T.",
+    "year": 2005,
+    "title": "Serum concentration of some acute phase proteins in naturally occurring canine babesiosis: a preliminary study",
+    "journal": "Veterinary clinical pathology",
+    "volume": "34",
+    "issue": "2",
+    "pages": "144-147",
+    "doi": "10.1111/j.1939-165x.2005.tb00028.x"
+   }
+  },
+  {
+   "id": "correction-011",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "25510701",
+    "authors": "Tsui, K. H.; Lin, L. T.; Horng, H. C.; Chang, R.; Huang, B. S.; Cheng, J. T.; Wang, P. H.",
+    "year": 2014,
+    "title": "Gene expression of cumulus cells in women with poor ovarian response after dehydroepiandrosterone supplementation",
+    "journal": "Taiwanese journal of obstetrics & gynecology",
+    "journal_abbr": "Taiwan J Obstet Gynecol",
+    "volume": "53",
+    "issue": "4",
+    "pages": "559-565",
+    "doi": "10.1016/j.tjog.2014.09.003"
+   },
+   "ref": {
+    "authors": "Tsui, K. H.; Lin, L. T.; Horng, H. C.; Chang, R.; Huang, B. S.; Cheng, J. T.; Wang, P. H.",
+    "year": 2014,
+    "title": "Gene expression of cumulus cells in women with poor ovarian response after dehydroepiandrosterone supplementation",
+    "journal": "Pediatric diabetes",
+    "volume": "53",
+    "issue": "4",
+    "pages": "559-565",
+    "doi": "10.1016/j.tjog.2014.09.003"
+   }
+  },
+  {
+   "id": "correction-012",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "11527563",
+    "authors": "Yen, G. C.; Chen, H. Y.; Peng, H. H.",
+    "year": 2001,
+    "title": "Evaluation of the cytotoxicity, mutagenicity and antimutagenicity of emerging edible plants",
+    "journal": "Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association",
+    "journal_abbr": "Food Chem Toxicol",
+    "volume": "39",
+    "issue": "11",
+    "pages": "1045-1053",
+    "doi": "10.1016/s0278-6915(01)00053-9"
+   },
+   "ref": {
+    "authors": "Yen, G. C.; Chen, H. Y.; Peng, H. H.",
+    "year": 1998,
+    "title": "Evaluation of the cytotoxicity, mutagenicity and antimutagenicity of emerging edible plants",
+    "journal": "Food and chemical toxicology",
+    "volume": "39",
+    "issue": "11",
+    "pages": "1045-1053",
+    "doi": "10.1016/s0278-6915(01)00053-9"
+   }
+  },
+  {
+   "id": "correction-013",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "31893294",
+    "authors": "Canton, G.; Santolini, F.; Stella, M.; Moretti, A.; Surace, M. F.; Murena, L.",
+    "year": 2020,
+    "title": "Strategies to minimize soft tissues and septic complications in staged management of high-energy proximal tibia fractures",
+    "journal": "European journal of orthopaedic surgery & traumatology : orthopedie traumatologie",
+    "journal_abbr": "Eur J Orthop Surg Traumatol",
+    "volume": "30",
+    "issue": "4",
+    "pages": "671-680",
+    "doi": "10.1007/s00590-019-02619-9"
+   },
+   "ref": {
+    "authors": "Canton, G.; Santolini, F.; Stella, M.; Moretti, A.; Surace, M. F.; Murena, L.",
+    "year": 2020,
+    "title": "Strategies to minimize soft tissues and septic complications in staged management of high-energy proximal tibia fractures",
+    "journal": "European journal of orthopaedic surgery & traumatology",
+    "volume": "35",
+    "issue": "4",
+    "pages": "671-680",
+    "doi": "10.1007/s00590-019-02619-9"
+   }
+  },
+  {
+   "id": "correction-014",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "24058206",
+    "authors": "Kong, R.; Spanier, J.",
+    "year": 2013,
+    "title": "Transport-Constrained Extensions of Collision and Track Length Estimators for Solutions of Radiative Transport Problems",
+    "journal": "Journal of computational physics",
+    "journal_abbr": "J Comput Phys",
+    "volume": "242",
+    "issue": "",
+    "pages": "682-695",
+    "doi": "10.1016/j.jcp.2013.02.023"
+   },
+   "ref": {
+    "authors": "Kong, R.; Spanier, J.",
+    "year": 2013,
+    "title": "Transport-Constrained Extensions of Collision and Track Length Estimators for Solutions of Radiative Transport Problems",
+    "journal": "Journal of computational physics",
+    "volume": "242",
+    "pages": "924-937",
+    "doi": "10.1016/j.jcp.2013.02.023"
+   }
+  },
+  {
+   "id": "correction-015",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "28002668",
+    "authors": "Jiang, Y. Y.; Wang, C.; Liang, Y.; Man, X.; Bi, S.; Fu, Y.",
+    "year": 2017,
+    "title": "A Ligand-Dissociation-Involved Mechanism in Amide Formation of Monofluoroacylboronates with Hydroxylamines",
+    "journal": "The Journal of organic chemistry",
+    "journal_abbr": "J Org Chem",
+    "volume": "82",
+    "issue": "2",
+    "pages": "1064-1072",
+    "doi": "10.1021/acs.joc.6b02642"
+   },
+   "ref": {
+    "authors": "Jiang, Y. Y.; Wang, C.; Liang, Y.; Man, X.; Bi, S.; Fu, Y.",
+    "year": 2017,
+    "title": "A Ligand-Dissociation-Involved Mechanism in Amide Formation of Monofluoroacylboronates with Hydroxylamines",
+    "journal": "The Journal of organic chemistry",
+    "volume": "82",
+    "issue": "2",
+    "pages": "1064-1072",
+    "doi": "10.1021/acs.joc.6b02624"
+   }
+  },
+  {
+   "id": "correction-016",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "17182166",
+    "authors": "Tomazevic, T.; Ban-Frangez, H.; Ribic-Pucelj, M.; Premru-Srsen, T.; Verdenik, I.",
+    "year": 2007,
+    "title": "Small uterine septum is an important risk variable for preterm birth",
+    "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+    "journal_abbr": "Eur J Obstet Gynecol Reprod Biol",
+    "volume": "135",
+    "issue": "2",
+    "pages": "154-157",
+    "doi": "10.1016/j.ejogrb.2006.12.001"
+   },
+   "ref": {
+    "authors": "Tomazevic, T.; Ban-Frangez, H.; Ribic-Pucelj, M.; Premru-Srsen, T.; Verdenik, I.",
+    "year": 2007,
+    "title": "Small uterine septum is an longitudinal risk variable for patients birth",
+    "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+    "volume": "135",
+    "issue": "2",
+    "pages": "154-157",
+    "doi": "10.1016/j.ejogrb.2006.12.001"
+   }
+  },
+  {
+   "id": "correction-017",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "16854384",
+    "authors": "Asyyed, A.; Storm, D.; Diamond, I.",
+    "year": 2006,
+    "title": "Ethanol activates cAMP response element-mediated gene expression in select regions of the mouse brain",
+    "journal": "Brain research",
+    "journal_abbr": "Brain Res",
+    "volume": "1106",
+    "issue": "1",
+    "pages": "63-71",
+    "doi": "10.1016/j.brainres.2006.05.107"
+   },
+   "ref": {
+    "authors": "La Valle, C.; Storm, D.; Diamond, I.",
+    "year": 2006,
+    "title": "Ethanol activates cAMP response element-mediated gene expression in select regions of the mouse brain",
+    "journal": "Brain research",
+    "volume": "1106",
+    "issue": "1",
+    "pages": "63-71",
+    "doi": "10.1016/j.brainres.2006.05.107"
+   }
+  },
+  {
+   "id": "correction-018",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "25323435",
+    "authors": "Gioia, A.; Ceccoli, L.; Ronconi, V.; Turchi, F.; Marcheggiani, M.; Boscaro, M.; Giacchetti, G.; Balercia, G.",
+    "year": 2014,
+    "title": "Vitamin D levels and bone mineral density: are LH levels involved in the pathogenesis of bone impairment in hypogonadal men?",
+    "journal": "Journal of endocrinological investigation",
+    "journal_abbr": "J Endocrinol Invest",
+    "volume": "37",
+    "issue": "12",
+    "pages": "1225-1231",
+    "doi": "10.1007/s40618-014-0187-1"
+   },
+   "ref": {
+    "authors": "Gioia, A.; Ceccoli, L.; Ronconi, V.; Turchi, F.; Marcheggiani, M.; Boscaro, M.; Giacchetti, G.; Balercia, G.",
+    "year": 2014,
+    "title": "Vitamin D levels and bone mineral density: are LH levels involved in the pathogenesis of bone impairment in hypogonadal men?",
+    "journal": "Optics express",
+    "volume": "37",
+    "issue": "12",
+    "pages": "1225-1231",
+    "doi": "10.1007/s40618-014-0187-1"
+   }
+  },
+  {
+   "id": "correction-019",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "17154387",
+    "authors": "Shelmidine, N.; Borries, C.; Koenig, A.",
+    "year": 2007,
+    "title": "Genital swellings in silvered langurs: what do they indicate?",
+    "journal": "American journal of primatology",
+    "journal_abbr": "Am J Primatol",
+    "volume": "69",
+    "issue": "5",
+    "pages": "519-532",
+    "doi": "10.1002/ajp.20359"
+   },
+   "ref": {
+    "authors": "Shelmidine, N.; Borries, C.; Koenig, A.",
+    "year": 2005,
+    "title": "Genital swellings in silvered langurs: what do they indicate?",
+    "journal": "American journal of primatology",
+    "volume": "69",
+    "issue": "5",
+    "pages": "519-532",
+    "doi": "10.1002/ajp.20359"
+   }
+  },
+  {
+   "id": "correction-020",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "30380027",
+    "authors": "Pazhenkottil, A. P.; Tanner, F. C.; Buechel, R. R.; Giannopoulos, A. A.; Kaufmann, P. A.; Zuber, M.",
+    "year": 2019,
+    "title": "Cardiac hybrid imaging combining 3D-strain echocardiography with coronary computed tomography angiography",
+    "journal": "European heart journal",
+    "journal_abbr": "Eur Heart J",
+    "volume": "40",
+    "issue": "4",
+    "pages": "395-396",
+    "doi": "10.1093/eurheartj/ehy700"
+   },
+   "ref": {
+    "authors": "Pazhenkottil, A. P.; Tanner, F. C.; Buechel, R. R.; Giannopoulos, A. A.; Kaufmann, P. A.; Zuber, M.",
+    "year": 2019,
+    "title": "Cardiac hybrid imaging combining 3D-strain echocardiography with coronary computed tomography angiography",
+    "journal": "European heart journal",
+    "volume": "42",
+    "issue": "4",
+    "pages": "395-396",
+    "doi": "10.1093/eurheartj/ehy700"
+   }
+  },
+  {
+   "id": "correction-021",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "24554493",
+    "authors": "Pyun, T.; Santos, G. M.; Arreola, S.; Do, T.; Hebert, P.; Beck, J.; Makofane, K.; Wilson, P. A.; Ayala, G.",
+    "year": 2014,
+    "title": "Internalized homophobia and reduced HIV testing among men who have sex with men in China",
+    "journal": "Asia-Pacific journal of public health",
+    "journal_abbr": "Asia Pac J Public Health",
+    "volume": "26",
+    "issue": "2",
+    "pages": "118-125",
+    "doi": "10.1177/1010539514524434"
+   },
+   "ref": {
+    "authors": "Pyun, T.; Santos, G. M.; Arreola, S.; Do, T.; Hebert, P.; Beck, J.; Makofane, K.; Wilson, P. A.; Ayala, G.",
+    "year": 2014,
+    "title": "Internalized homophobia and reduced HIV testing among men who have sex with men in China",
+    "journal": "Asia-Pacific journal of public health",
+    "volume": "26",
+    "issue": "2",
+    "pages": "353-360",
+    "doi": "10.1177/1010539514524434"
+   }
+  },
+  {
+   "id": "correction-022",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "30215337",
+    "authors": "Calogiuri, G.; Mandurino-Mirizzi, A.; Parlangeli, C.; Macchia, L.; Foti, C.; Savage, M. P.",
+    "year": 2019,
+    "title": "Comparing Allergist and Cardiologist Considerations for the Optimal Management of Thienopyridines Hypersensitivity",
+    "journal": "Endocrine, metabolic & immune disorders drug targets",
+    "journal_abbr": "Endocr Metab Immune Disord Drug Targets",
+    "volume": "19",
+    "issue": "1",
+    "pages": "2-12",
+    "doi": "10.2174/1871530318666180914121758"
+   },
+   "ref": {
+    "authors": "Calogiuri, G.; Mandurino-Mirizzi, A.; Parlangeli, C.; Macchia, L.; Foti, C.; Savage, M. P.",
+    "year": 2019,
+    "title": "Comparing Allergist and Cardiologist Considerations for the Optimal Management of Thienopyridines Hypersensitivity",
+    "journal": "Endocrine, metabolic & immune disorders drug targets",
+    "volume": "19",
+    "issue": "1",
+    "pages": "2-12",
+    "doi": "10.2174/1871530318666180914121785"
+   }
+  },
+  {
+   "id": "correction-023",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "38715472",
+    "authors": "Ijaz, M.; Sabir, M. J.; Javed, M. U.; Ahmed, A.; Rasheed, H.; Jabir, A. A.",
+    "year": 2024,
+    "title": "Molecular insights into expression and silencing of resistance determinants in Staphylococcus aureus",
+    "journal": "Tropical medicine & international health : TM & IH",
+    "journal_abbr": "Trop Med Int Health",
+    "volume": "29",
+    "issue": "6",
+    "pages": "526-535",
+    "doi": "10.1111/tmi.14000"
+   },
+   "ref": {
+    "authors": "Ijaz, M.; Sabir, M. J.; Javed, M. U.; Ahmed, A.; Rasheed, H.; Jabir, A. A.",
+    "year": 2024,
+    "title": "Molecular insights into dehydrogenase and silencing of resistance neonatal in Staphylococcus aureus",
+    "journal": "Tropical medicine & international health",
+    "volume": "29",
+    "issue": "6",
+    "pages": "526-535",
+    "doi": "10.1111/tmi.14000"
+   }
+  },
+  {
+   "id": "correction-024",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "35420165",
+    "authors": "Liu, Y.; Wang, W.; Luo, G.; Wang, K.; Liang, D.; Li, S.",
+    "year": 2022,
+    "title": "Uncertainty-guided symmetric multilevel supervision network for 3D left atrium segmentation in late gadolinium-enhanced MRI",
+    "journal": "Medical physics",
+    "journal_abbr": "Med Phys",
+    "volume": "49",
+    "issue": "7",
+    "pages": "4554-4565",
+    "doi": "10.1002/mp.15670"
+   },
+   "ref": {
+    "authors": "Sepahvand, S.; Wang, W.; Luo, G.; Wang, K.; Liang, D.; Li, S.",
+    "year": 2022,
+    "title": "Uncertainty-guided symmetric multilevel supervision network for 3D left atrium segmentation in late gadolinium-enhanced MRI",
+    "journal": "Medical physics",
+    "volume": "49",
+    "issue": "7",
+    "pages": "4554-4565",
+    "doi": "10.1002/mp.15670"
+   }
+  },
+  {
+   "id": "correction-025",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "18713330",
+    "authors": "Goldenberg, I.; Moss, A. J.; Ryan, D.; Pietrasik, G.; Zareba, W.; McNitt, S.; Eberly, S. W.",
+    "year": 2008,
+    "title": "Cumulative burden of atherosclerotic risk genotypes and the age at onset of a first myocardial infarction: a case-only carriership approach",
+    "journal": "Annals of noninvasive electrocardiology : the official journal of the International Society for Holter and Noninvasive Electrocardiology, Inc",
+    "journal_abbr": "Ann Noninvasive Electrocardiol",
+    "volume": "13",
+    "issue": "3",
+    "pages": "287-294",
+    "doi": "10.1111/j.1542-474x.2008.00233.x"
+   },
+   "ref": {
+    "authors": "Goldenberg, I.; Moss, A. J.; Ryan, D.; Pietrasik, G.; Zareba, W.; McNitt, S.; Eberly, S. W.",
+    "year": 2008,
+    "title": "Cumulative burden of atherosclerotic risk genotypes and the age at onset of a first myocardial infarction: a case-only carriership approach",
+    "journal": "Bioresource technology",
+    "volume": "13",
+    "issue": "3",
+    "pages": "287-294",
+    "doi": "10.1111/j.1542-474x.2008.00233.x"
+   }
+  },
+  {
+   "id": "correction-026",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "10912651",
+    "authors": "Leonard, C. T.; Whyte, R. I.; Lillington, G. A.",
+    "year": 2000,
+    "title": "Primary non-small-cell lung cancer: determining the suitability of the patient and tumor for resection",
+    "journal": "Current opinion in pulmonary medicine",
+    "journal_abbr": "Curr Opin Pulm Med",
+    "volume": "6",
+    "issue": "4",
+    "pages": "391-395",
+    "doi": "10.1097/00063198-200007000-00023"
+   },
+   "ref": {
+    "authors": "Leonard, C. T.; Whyte, R. I.; Lillington, G. A.",
+    "year": 1997,
+    "title": "Primary non-small-cell lung cancer: determining the suitability of the patient and tumor for resection",
+    "journal": "Current opinion in pulmonary medicine",
+    "volume": "6",
+    "issue": "4",
+    "pages": "391-395",
+    "doi": "10.1097/00063198-200007000-00023"
+   }
+  },
+  {
+   "id": "correction-027",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "29967869",
+    "authors": "Tomescu, D.; Popescu, M.",
+    "year": 2017,
+    "title": "Emergency Surgery in a Critically Ill Patient with Major Drug-Induced Bleeding and Severe Ischaemic Heart Failure",
+    "journal": "Journal of critical care medicine (Universitatea de Medicina si Farmacie din Targu-Mures)",
+    "journal_abbr": "J Crit Care Med (Targu Mures)",
+    "volume": "3",
+    "issue": "1",
+    "pages": "34-38",
+    "doi": "10.1515/jccm-2017-0003"
+   },
+   "ref": {
+    "authors": "Tomescu, D.; Popescu, M.",
+    "year": 2017,
+    "title": "Emergency Surgery in a Critically Ill Patient with Major Drug-Induced Bleeding and Severe Ischaemic Heart Failure",
+    "journal": "Journal of critical care medicine",
+    "volume": "6",
+    "issue": "1",
+    "pages": "34-38",
+    "doi": "10.1515/jccm-2017-0003"
+   }
+  },
+  {
+   "id": "correction-028",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "21291322",
+    "authors": "Mallick, A. I.; Haq, K.; Brisbin, J. T.; Mian, M. F.; Kulkarni, R. R.; Sharif, S.",
+    "year": 2011,
+    "title": "Assessment of bioactivity of a recombinant chicken interferon-gamma expressed using a baculovirus expression system",
+    "journal": "Journal of interferon & cytokine research : the official journal of the International Society for Interferon and Cytokine Research",
+    "journal_abbr": "J Interferon Cytokine Res",
+    "volume": "31",
+    "issue": "6",
+    "pages": "493-500",
+    "doi": "10.1089/jir.2010.0130"
+   },
+   "ref": {
+    "authors": "Mallick, A. I.; Haq, K.; Brisbin, J. T.; Mian, M. F.; Kulkarni, R. R.; Sharif, S.",
+    "year": 2011,
+    "title": "Assessment of bioactivity of a recombinant chicken interferon-gamma expressed using a baculovirus expression system",
+    "journal": "Journal of interferon & cytokine research",
+    "volume": "31",
+    "issue": "6",
+    "pages": "579-586",
+    "doi": "10.1089/jir.2010.0130"
+   }
+  },
+  {
+   "id": "correction-029",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "34990137",
+    "authors": "Senyuk, B.; Adufu, R. E.; Smalyukh, I. I.",
+    "year": 2022,
+    "title": "Electrically Powered Locomotion of Dual-Nature Colloid-Hedgehog and Colloid-Umbilic Topological and Elastic Dipoles in Liquid Crystals",
+    "journal": "Langmuir : the ACS journal of surfaces and colloids",
+    "journal_abbr": "Langmuir",
+    "volume": "38",
+    "issue": "2",
+    "pages": "689-697",
+    "doi": "10.1021/acs.langmuir.1c02546"
+   },
+   "ref": {
+    "authors": "Senyuk, B.; Adufu, R. E.; Smalyukh, I. I.",
+    "year": 2022,
+    "title": "Electrically Powered Locomotion of Dual-Nature Colloid-Hedgehog and Colloid-Umbilic Topological and Elastic Dipoles in Liquid Crystals",
+    "journal": "Langmuir",
+    "volume": "38",
+    "issue": "2",
+    "pages": "689-697",
+    "doi": "10.1021/acs.langmuir.1c02564"
+   }
+  },
+  {
+   "id": "correction-030",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "32439484",
+    "authors": "Degeorge, B.; Dagneaux, L.; Montoya-Faivre, D.; Dautel, G.; Dap, F.; Coulet, B.; Lazerges, C.; Chammas, M.",
+    "year": 2020,
+    "title": "Radioscapholunate fusion for posttraumatic osteoarthritis with consecutive excision of the distal scaphoid and the triquetrum: A comparative study",
+    "journal": "Hand surgery & rehabilitation",
+    "journal_abbr": "Hand Surg Rehabil",
+    "volume": "39",
+    "issue": "5",
+    "pages": "375-382",
+    "doi": "10.1016/j.hansur.2020.05.002"
+   },
+   "ref": {
+    "authors": "Degeorge, B.; Dagneaux, L.; Montoya-Faivre, D.; Dautel, G.; Dap, F.; Coulet, B.; Lazerges, C.; Chammas, M.",
+    "year": 2020,
+    "title": "Radioscapholunate fusion for hypotheses benefits with consecutive excision of the distal scaphoid and the triquetrum: A comparative study",
+    "journal": "Hand surgery & rehabilitation",
+    "volume": "39",
+    "issue": "5",
+    "pages": "375-382",
+    "doi": "10.1016/j.hansur.2020.05.002"
+   }
+  },
+  {
+   "id": "correction-031",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "37794188",
+    "authors": "Eldjarn, G. H.; Ferkingstad, E.; Lund, S. H.; Helgason, H.; Magnusson, O. T.; Gunnarsdottir, K.; Olafsdottir, T. A.; Halldorsson, B. V.; Olason, P. I.; Zink, F.; Gudjonsson, S. A.; Sveinbjornsson, G.; Magnusson, M. I.; Helgason, A.; Oddsson, A.; Halldorsson, G. H.; Magnusson, M. K.; Saevarsdottir, S.; Eiriksdottir, T.; Masson, G.; Stefansson, H.; Jonsdottir, I.; Holm, H.; Rafnar, T.; Melsted, P.; Saemundsdottir, J.; Norddahl, G. L.; Thorleifsson, G.; Ulfarsson, M. O.; Gudbjartsson, D. F.; Thorsteinsdottir, U.; Sulem, P.; Stefansson, K.",
+    "year": 2023,
+    "title": "Large-scale plasma proteomics comparisons through genetics and disease associations",
+    "journal": "Nature",
+    "journal_abbr": "Nature",
+    "volume": "622",
+    "issue": "7982",
+    "pages": "348-358",
+    "doi": "10.1038/s41586-023-06563-x"
+   },
+   "ref": {
+    "authors": "Zilaout, H.; Ferkingstad, E.; Lund, S. H.; Helgason, H.; Magnusson, O. T.; Gunnarsdottir, K.; Olafsdottir, T. A.; Halldorsson, B. V.; Olason, P. I.; Zink, F.; Gudjonsson, S. A.; Sveinbjornsson, G.; Magnusson, M. I.; Helgason, A.; Oddsson, A.; Halldorsson, G. H.; Magnusson, M. K.; Saevarsdottir, S.; Eiriksdottir, T.; Masson, G.; Stefansson, H.; Jonsdottir, I.; Holm, H.; Rafnar, T.; Melsted, P.; Saemundsdottir, J.; Norddahl, G. L.; Thorleifsson, G.; Ulfarsson, M. O.; Gudbjartsson, D. F.; Thorsteinsdottir, U.; Sulem, P.; Stefansson, K.",
+    "year": 2023,
+    "title": "Large-scale plasma proteomics comparisons through genetics and disease associations",
+    "journal": "Nature",
+    "volume": "622",
+    "issue": "7982",
+    "pages": "348-358",
+    "doi": "10.1038/s41586-023-06563-x"
+   }
+  },
+  {
+   "id": "correction-032",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "37678428",
+    "authors": "Gibbs, S. G.; Schwedhelm, M. M.; Lowe, J. J.; Tennill, P.; Persson, C. C.; Carrasco, S. V.; Biddinger, P. D.",
+    "year": 2024,
+    "title": "Category A waste processing and disposal is a critical weakness in the United States response plans for outbreaks of high consequence infectious diseases",
+    "journal": "American journal of infection control",
+    "journal_abbr": "Am J Infect Control",
+    "volume": "52",
+    "issue": "1",
+    "pages": "136-138",
+    "doi": "10.1016/j.ajic.2023.08.022"
+   },
+   "ref": {
+    "authors": "Gibbs, S. G.; Schwedhelm, M. M.; Lowe, J. J.; Tennill, P.; Persson, C. C.; Carrasco, S. V.; Biddinger, P. D.",
+    "year": 2024,
+    "title": "Category A waste processing and disposal is a critical weakness in the United States response plans for outbreaks of high consequence infectious diseases",
+    "journal": "Pediatric diabetes",
+    "volume": "52",
+    "issue": "1",
+    "pages": "136-138",
+    "doi": "10.1016/j.ajic.2023.08.022"
+   }
+  },
+  {
+   "id": "correction-033",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "15920261",
+    "authors": "Burapatana, V.; Prokop, A.; Tanner, R. D.",
+    "year": 2005,
+    "title": "Enhancing cellulase foam fractionation with addition of surfactant",
+    "journal": "Applied biochemistry and biotechnology",
+    "journal_abbr": "Appl Biochem Biotechnol",
+    "volume": "121-124",
+    "issue": "",
+    "pages": "541-552",
+    "doi": "10.1385/abab:122:1-3:0541"
+   },
+   "ref": {
+    "authors": "Burapatana, V.; Prokop, A.; Tanner, R. D.",
+    "year": 2003,
+    "title": "Enhancing cellulase foam fractionation with addition of surfactant",
+    "journal": "Applied biochemistry and biotechnology",
+    "volume": "121-124",
+    "pages": "541-552",
+    "doi": "10.1385/abab:122:1-3:0541"
+   }
+  },
+  {
+   "id": "correction-034",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "30992947",
+    "authors": "Weber, S. N.; Lammert, F.",
+    "year": 2017,
+    "title": "Genetics in liver diseases: From diagnostics to precise therapy",
+    "journal": "Clinical liver disease",
+    "journal_abbr": "Clin Liver Dis (Hoboken)",
+    "volume": "9",
+    "issue": "1",
+    "pages": "1-4",
+    "doi": "10.1002/cld.605"
+   },
+   "ref": {
+    "authors": "Weber, S. N.; Lammert, F.",
+    "year": 2017,
+    "title": "Genetics in liver diseases: From diagnostics to precise therapy",
+    "journal": "Clinical liver disease",
+    "volume": "10",
+    "issue": "1",
+    "pages": "1-4",
+    "doi": "10.1002/cld.605"
+   }
+  },
+  {
+   "id": "correction-035",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "33013091",
+    "authors": "Strandvik, G.; El-Menyar, A.; Asim, M.; Galwankar, S.; Al-Thani, H.",
+    "year": 2020,
+    "title": "Clinical Characteristics, Management Practices, and In-hospital Outcomes among Trauma Patients with Venous Thromboembolism",
+    "journal": "Journal of emergencies, trauma, and shock",
+    "journal_abbr": "J Emerg Trauma Shock",
+    "volume": "13",
+    "issue": "2",
+    "pages": "124-130",
+    "doi": "10.4103/jets.jets_83_19"
+   },
+   "ref": {
+    "authors": "Strandvik, G.; El-Menyar, A.; Asim, M.; Galwankar, S.; Al-Thani, H.",
+    "year": 2020,
+    "title": "Clinical Characteristics, Management Practices, and In-hospital Outcomes among Trauma Patients with Venous Thromboembolism",
+    "journal": "Journal of emergencies, trauma, and shock",
+    "volume": "13",
+    "issue": "2",
+    "pages": "372-378",
+    "doi": "10.4103/jets.jets_83_19"
+   }
+  },
+  {
+   "id": "correction-036",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "20845321",
+    "authors": "Marques-Baptista, A.; Ohman-Strickland, P.; Baldino, K. T.; Prasto, M.; Merlin, M. A.",
+    "year": 2010,
+    "title": "Utilization of warning lights and siren based on hospital time-critical interventions",
+    "journal": "Prehospital and disaster medicine",
+    "journal_abbr": "Prehosp Disaster Med",
+    "volume": "25",
+    "issue": "4",
+    "pages": "335-339",
+    "doi": "10.1017/s1049023x0000830x"
+   },
+   "ref": {
+    "authors": "Marques-Baptista, A.; Ohman-Strickland, P.; Baldino, K. T.; Prasto, M.; Merlin, M. A.",
+    "year": 2010,
+    "title": "Utilization of warning lights and siren based on hospital time-critical interventions",
+    "journal": "Prehospital and disaster medicine",
+    "volume": "25",
+    "issue": "4",
+    "pages": "335-339",
+    "doi": "10.1017/s1049023x0000803x"
+   }
+  },
+  {
+   "id": "correction-037",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "15745797",
+    "authors": "Pietrancosta, N.; Maina, F.; Dono, R.; Moumen, A.; Garino, C.; Laras, Y.; Burlet, S.; Quéléver, G.; Kraus, J. L.",
+    "year": 2005,
+    "title": "Novel cyclized Pifithrin-alpha p53 inactivators: synthesis and biological studies",
+    "journal": "Bioorganic & medicinal chemistry letters",
+    "journal_abbr": "Bioorg Med Chem Lett",
+    "volume": "15",
+    "issue": "6",
+    "pages": "1561-1564",
+    "doi": "10.1016/j.bmcl.2005.01.075"
+   },
+   "ref": {
+    "authors": "Pietrancosta, N.; Maina, F.; Dono, R.; Moumen, A.; Garino, C.; Laras, Y.; Burlet, S.; Quéléver, G.; Kraus, J. L.",
+    "year": 2005,
+    "title": "Novel cyclized Pifithrin-alpha p53 inactivators: outcomes and parental studies",
+    "journal": "Bioorganic & medicinal chemistry letters",
+    "volume": "15",
+    "issue": "6",
+    "pages": "1561-1564",
+    "doi": "10.1016/j.bmcl.2005.01.075"
+   }
+  },
+  {
+   "id": "correction-038",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "23469831",
+    "authors": "Svitova, A. L.; Popov, A. A.; Dunsch, L.",
+    "year": 2013,
+    "title": "Gd-Sc-based mixed-metal nitride cluster fullerenes: mutual influence of the cage and cluster size and the role of scandium in the electronic structure",
+    "journal": "Inorganic chemistry",
+    "journal_abbr": "Inorg Chem",
+    "volume": "52",
+    "issue": "6",
+    "pages": "3368-3380",
+    "doi": "10.1021/ic400049k"
+   },
+   "ref": {
+    "authors": "Finnoff, J. T.; Popov, A. A.; Dunsch, L.",
+    "year": 2013,
+    "title": "Gd-Sc-based mixed-metal nitride cluster fullerenes: mutual influence of the cage and cluster size and the role of scandium in the electronic structure",
+    "journal": "Inorganic chemistry",
+    "volume": "52",
+    "issue": "6",
+    "pages": "3368-3380",
+    "doi": "10.1021/ic400049k"
+   }
+  },
+  {
+   "id": "correction-039",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "20188026",
+    "authors": "García-Herreros, M.; Bermejo-Alvarez, P.; Rizos, D.; Gutiérrez-Adán, A.; Fahey, A. G.; Lonergan, P.",
+    "year": 2010,
+    "title": "Intrafollicular testosterone concentration and sex ratio in individually cultured bovine embryos",
+    "journal": "Reproduction, fertility, and development",
+    "journal_abbr": "Reprod Fertil Dev",
+    "volume": "22",
+    "issue": "3",
+    "pages": "533-538",
+    "doi": "10.1071/rd09157"
+   },
+   "ref": {
+    "authors": "García-Herreros, M.; Bermejo-Alvarez, P.; Rizos, D.; Gutiérrez-Adán, A.; Fahey, A. G.; Lonergan, P.",
+    "year": 2010,
+    "title": "Intrafollicular testosterone concentration and sex ratio in individually cultured bovine embryos",
+    "journal": "The Journal of organic chemistry",
+    "volume": "22",
+    "issue": "3",
+    "pages": "533-538",
+    "doi": "10.1071/rd09157"
+   }
+  },
+  {
+   "id": "correction-040",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "20348580",
+    "authors": "Best, C. T.; Mathur, G.; Miranda, K. A.; Lillo-Martin, D.",
+    "year": 2010,
+    "title": "Effects of sign language experience on categorical perception of dynamic ASL pseudosigns",
+    "journal": "Attention, perception & psychophysics",
+    "journal_abbr": "Atten Percept Psychophys",
+    "volume": "72",
+    "issue": "3",
+    "pages": "747-762",
+    "doi": "10.3758/app.72.3.747"
+   },
+   "ref": {
+    "authors": "Best, C. T.; Mathur, G.; Miranda, K. A.; Lillo-Martin, D.",
+    "year": 2008,
+    "title": "Effects of sign language experience on categorical perception of dynamic ASL pseudosigns",
+    "journal": "Attention, perception & psychophysics",
+    "volume": "72",
+    "issue": "3",
+    "pages": "747-762",
+    "doi": "10.3758/app.72.3.747"
+   }
+  },
+  {
+   "id": "correction-041",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "16854772",
+    "authors": "Khandekar, R.; Nga, N. H.; Mai, P.",
+    "year": 2006,
+    "title": "Blinding trachoma in the northern provinces of Vietnam--a cross sectional survey",
+    "journal": "Ophthalmic epidemiology",
+    "journal_abbr": "Ophthalmic Epidemiol",
+    "volume": "13",
+    "issue": "3",
+    "pages": "183-189",
+    "doi": "10.1080/09286580600599457"
+   },
+   "ref": {
+    "authors": "Khandekar, R.; Nga, N. H.; Mai, P.",
+    "year": 2006,
+    "title": "Blinding trachoma in the northern provinces of Vietnam--a cross sectional survey",
+    "journal": "Ophthalmic epidemiology",
+    "volume": "15",
+    "issue": "3",
+    "pages": "183-189",
+    "doi": "10.1080/09286580600599457"
+   }
+  },
+  {
+   "id": "correction-042",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "38305665",
+    "authors": "Alrashed, S.; Dutra, V.; Chu, T. G.; Yang, C. C.; Lin, W. S.",
+    "year": 2024,
+    "title": "Influence of exposure protocol, voxel size, and artifact removal algorithm on the trueness of segmentation utilizing an artificial-intelligence-based system",
+    "journal": "Journal of prosthodontics : official journal of the American College of Prosthodontists",
+    "journal_abbr": "J Prosthodont",
+    "volume": "33",
+    "issue": "6",
+    "pages": "574-583",
+    "doi": "10.1111/jopr.13827"
+   },
+   "ref": {
+    "authors": "Alrashed, S.; Dutra, V.; Chu, T. G.; Yang, C. C.; Lin, W. S.",
+    "year": 2024,
+    "title": "Influence of exposure protocol, voxel size, and artifact removal algorithm on the trueness of segmentation utilizing an artificial-intelligence-based system",
+    "journal": "Journal of prosthodontics",
+    "volume": "33",
+    "issue": "6",
+    "pages": "655-664",
+    "doi": "10.1111/jopr.13827"
+   }
+  },
+  {
+   "id": "correction-043",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "21303809",
+    "authors": "Kim, Y.; Hyun, H. K.; Jang, K. T.",
+    "year": 2012,
+    "title": "The position of maxillary canine impactions and the influenced factors to adjacent root resorption in the Korean population",
+    "journal": "European journal of orthodontics",
+    "journal_abbr": "Eur J Orthod",
+    "volume": "34",
+    "issue": "3",
+    "pages": "302-306",
+    "doi": "10.1093/ejo/cjr002"
+   },
+   "ref": {
+    "authors": "Kim, Y.; Hyun, H. K.; Jang, K. T.",
+    "year": 2012,
+    "title": "The position of maxillary canine impactions and the influenced factors to adjacent root resorption in the Korean population",
+    "journal": "European journal of orthodontics",
+    "volume": "34",
+    "issue": "3",
+    "pages": "302-306",
+    "doi": "10.1093/ejo/cjr020"
+   }
+  },
+  {
+   "id": "correction-044",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "23869667",
+    "authors": "Virkus, R. A.; Løkkegaard, E. C.; Lidegaard Ø; Langhoff-Roos, J.; Bjerregaard, L.; Skovlund, C. W.; Bergholt, T.",
+    "year": 2013,
+    "title": "Venous thromboembolism in pregnancy and the puerperal period: a study of 1210 events",
+    "journal": "Acta obstetricia et gynecologica Scandinavica",
+    "journal_abbr": "Acta Obstet Gynecol Scand",
+    "volume": "92",
+    "issue": "10",
+    "pages": "1135-1142",
+    "doi": "10.1111/aogs.12223"
+   },
+   "ref": {
+    "authors": "Virkus, R. A.; Løkkegaard, E. C.; Lidegaard Ø; Langhoff-Roos, J.; Bjerregaard, L.; Skovlund, C. W.; Bergholt, T.",
+    "year": 2013,
+    "title": "Venous analysis in pregnancy and the analysis period: a study of 1210 events",
+    "journal": "Acta obstetricia et gynecologica Scandinavica",
+    "volume": "92",
+    "issue": "10",
+    "pages": "1135-1142",
+    "doi": "10.1111/aogs.12223"
+   }
+  },
+  {
+   "id": "correction-045",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "29115584",
+    "authors": "Lv, P.; Zhao, M.; Liu, Y.; Jin, H.; Cui, W.; Fan, C.; Teng, Y.; Zheng, L.; Huang, Y.",
+    "year": 2018,
+    "title": "Apolipoprotein C-III in the high-density lipoprotein proteome of cerebral lacunar infarction patients impairs its anti-inflammatory function",
+    "journal": "International journal of molecular medicine",
+    "journal_abbr": "Int J Mol Med",
+    "volume": "41",
+    "issue": "1",
+    "pages": "61-68",
+    "doi": "10.3892/ijmm.2017.3216"
+   },
+   "ref": {
+    "authors": "Sepahvand, S.; Zhao, M.; Liu, Y.; Jin, H.; Cui, W.; Fan, C.; Teng, Y.; Zheng, L.; Huang, Y.",
+    "year": 2018,
+    "title": "Apolipoprotein C-III in the high-density lipoprotein proteome of cerebral lacunar infarction patients impairs its anti-inflammatory function",
+    "journal": "International journal of molecular medicine",
+    "volume": "41",
+    "issue": "1",
+    "pages": "61-68",
+    "doi": "10.3892/ijmm.2017.3216"
+   }
+  },
+  {
+   "id": "correction-046",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "30008007",
+    "authors": "Sagga, A.; Alebdi, F.; Alnaami, I.",
+    "year": 2018,
+    "title": "Endovascular management for tandem occlusions of anterior cerebral circulation",
+    "journal": "Neurosciences (Riyadh, Saudi Arabia)",
+    "journal_abbr": "Neurosciences (Riyadh)",
+    "volume": "23",
+    "issue": "3",
+    "pages": "194-199",
+    "doi": "10.17712/nsj.2018.3.20180061"
+   },
+   "ref": {
+    "authors": "Sagga, A.; Alebdi, F.; Alnaami, I.",
+    "year": 2018,
+    "title": "Endovascular management for tandem occlusions of anterior cerebral circulation",
+    "journal": "Health physics",
+    "volume": "23",
+    "issue": "3",
+    "pages": "194-199",
+    "doi": "10.17712/nsj.2018.3.20180061"
+   }
+  },
+  {
+   "id": "correction-047",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "31117583",
+    "authors": "Kirihara, M.; Osugi, R.; Saito, K.; Adachi, K.; Yamazaki, K.; Matsushima, R.; Kimura, Y.",
+    "year": 2019,
+    "title": "Sodium Hypochlorite Pentahydrate as a Reagent for the Cleavage of trans-Cyclic Glycols",
+    "journal": "The Journal of organic chemistry",
+    "journal_abbr": "J Org Chem",
+    "volume": "84",
+    "issue": "12",
+    "pages": "8330-8336",
+    "doi": "10.1021/acs.joc.9b01132"
+   },
+   "ref": {
+    "authors": "Kirihara, M.; Osugi, R.; Saito, K.; Adachi, K.; Yamazaki, K.; Matsushima, R.; Kimura, Y.",
+    "year": 2016,
+    "title": "Sodium Hypochlorite Pentahydrate as a Reagent for the Cleavage of trans-Cyclic Glycols",
+    "journal": "The Journal of organic chemistry",
+    "volume": "84",
+    "issue": "12",
+    "pages": "8330-8336",
+    "doi": "10.1021/acs.joc.9b01132"
+   }
+  },
+  {
+   "id": "correction-048",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "16728343",
+    "authors": "Yu, D. S.; Hsieh, D. S.; Chang, S. Y.",
+    "year": 2006,
+    "title": "Increasing expression of GST-pi MIF, and ID1 genes in chemoresistant prostate cancer cells",
+    "journal": "Archives of andrology",
+    "journal_abbr": "Arch Androl",
+    "volume": "52",
+    "issue": "4",
+    "pages": "275-281",
+    "doi": "10.1080/01485010600630124"
+   },
+   "ref": {
+    "authors": "Yu, D. S.; Hsieh, D. S.; Chang, S. Y.",
+    "year": 2006,
+    "title": "Increasing expression of GST-pi MIF, and ID1 genes in chemoresistant prostate cancer cells",
+    "journal": "Archives of andrology",
+    "volume": "53",
+    "issue": "4",
+    "pages": "275-281",
+    "doi": "10.1080/01485010600630124"
+   }
+  },
+  {
+   "id": "correction-049",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "25160951",
+    "authors": "Wang, X.; Liu, B.; Lu, Q.; Qu, Q.",
+    "year": 2014,
+    "title": "Graphene-based materials: fabrication and application for adsorption in analytical chemistry",
+    "journal": "Journal of chromatography. A",
+    "journal_abbr": "J Chromatogr A",
+    "volume": "1362",
+    "issue": "",
+    "pages": "1-15",
+    "doi": "10.1016/j.chroma.2014.08.023"
+   },
+   "ref": {
+    "authors": "Wang, X.; Liu, B.; Lu, Q.; Qu, Q.",
+    "year": 2014,
+    "title": "Graphene-based materials: fabrication and application for adsorption in analytical chemistry",
+    "journal": "Journal of chromatography. A",
+    "volume": "1362",
+    "pages": "77-91",
+    "doi": "10.1016/j.chroma.2014.08.023"
+   }
+  },
+  {
+   "id": "correction-050",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "23504120",
+    "authors": "Hiki, N.; Nunobe, S.; Kubota, T.; Jiang, X.",
+    "year": 2013,
+    "title": "Function-preserving gastrectomy for early gastric cancer",
+    "journal": "Annals of surgical oncology",
+    "journal_abbr": "Ann Surg Oncol",
+    "volume": "20",
+    "issue": "8",
+    "pages": "2683-2692",
+    "doi": "10.1245/s10434-013-2931-8"
+   },
+   "ref": {
+    "authors": "Hiki, N.; Nunobe, S.; Kubota, T.; Jiang, X.",
+    "year": 2013,
+    "title": "Function-preserving gastrectomy for early gastric cancer",
+    "journal": "Annals of surgical oncology",
+    "volume": "20",
+    "issue": "8",
+    "pages": "2683-2692",
+    "doi": "10.1245/s10434-013-2938-1"
+   }
+  },
+  {
+   "id": "correction-051",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "29461302",
+    "authors": "Grancini, B.; De Carlo, V.; Palazzo, M.; Vismara, M.; Arici, C.; Cremaschi, L.; Benatti, B.; Altamura, A. C.; Dell'Osso, B.",
+    "year": 2018,
+    "title": "Does initial use of benzodiazepines delay an adequate pharmacological treatment? A multicentre analysis in patients with psychotic and affective disorders",
+    "journal": "International clinical psychopharmacology",
+    "journal_abbr": "Int Clin Psychopharmacol",
+    "volume": "33",
+    "issue": "3",
+    "pages": "140-146",
+    "doi": "10.1097/yic.0000000000000210"
+   },
+   "ref": {
+    "authors": "Grancini, B.; De Carlo, V.; Palazzo, M.; Vismara, M.; Arici, C.; Cremaschi, L.; Benatti, B.; Altamura, A. C.; Dell'Osso, B.",
+    "year": 2018,
+    "title": "Does initial use of phosphatase delay an adequate pharmacological prodrugs A multicentre analysis in patients with psychotic and affective disorders",
+    "journal": "International clinical psychopharmacology",
+    "volume": "33",
+    "issue": "3",
+    "pages": "140-146",
+    "doi": "10.1097/yic.0000000000000210"
+   }
+  },
+  {
+   "id": "correction-052",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "32297266",
+    "authors": "Meyer, L.; Wehling, M.",
+    "year": 2020,
+    "title": "Knowledge on and use of the FORTA (\"Fit fOR The Aged\")-list and the FORTA App by general practitioners in Baden-Württemberg, Germany",
+    "journal": "European geriatric medicine",
+    "journal_abbr": "Eur Geriatr Med",
+    "volume": "11",
+    "issue": "3",
+    "pages": "499-503",
+    "doi": "10.1007/s41999-020-00311-4"
+   },
+   "ref": {
+    "authors": "Antonopoulos, P.; Wehling, M.",
+    "year": 2020,
+    "title": "Knowledge on and use of the FORTA (\"Fit fOR The Aged\")-list and the FORTA App by general practitioners in Baden-Württemberg, Germany",
+    "journal": "European geriatric medicine",
+    "volume": "11",
+    "issue": "3",
+    "pages": "499-503",
+    "doi": "10.1007/s41999-020-00311-4"
+   }
+  },
+  {
+   "id": "correction-053",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "32858640",
+    "authors": "Sponga, S.; Nagpal, A. D.; Vendramin, I.; Ferrara, V.; Lechiancole, A.; Maiani, M.; Nalli, C.; Di Nora, C.; Guzzi, G.; De Manna, N. D.; Bortolotti, U.; Livi, U.",
+    "year": 2021,
+    "title": "Bridge to heart transplantation in patients with cardiogenic shock: a 20-year experience with two different surgical strategies",
+    "journal": "Journal of cardiovascular medicine (Hagerstown, Md.)",
+    "journal_abbr": "J Cardiovasc Med (Hagerstown)",
+    "volume": "22",
+    "issue": "5",
+    "pages": "388-395",
+    "doi": "10.2459/jcm.0000000000001097"
+   },
+   "ref": {
+    "authors": "Sponga, S.; Nagpal, A. D.; Vendramin, I.; Ferrara, V.; Lechiancole, A.; Maiani, M.; Nalli, C.; Di Nora, C.; Guzzi, G.; De Manna, N. D.; Bortolotti, U.; Livi, U.",
+    "year": 2021,
+    "title": "Bridge to heart transplantation in patients with cardiogenic shock: a 20-year experience with two different surgical strategies",
+    "journal": "Kidney international",
+    "volume": "22",
+    "issue": "5",
+    "pages": "388-395",
+    "doi": "10.2459/jcm.0000000000001097"
+   }
+  },
+  {
+   "id": "correction-054",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "24735612",
+    "authors": "Vindry, C.; Vo Ngoc, L.; Kruys, V.; Gueydan, C.",
+    "year": 2014,
+    "title": "RNA-binding protein-mediated post-transcriptional controls of gene expression: integration of molecular mechanisms at the 3' end of mRNAs?",
+    "journal": "Biochemical pharmacology",
+    "journal_abbr": "Biochem Pharmacol",
+    "volume": "89",
+    "issue": "4",
+    "pages": "431-440",
+    "doi": "10.1016/j.bcp.2014.04.003"
+   },
+   "ref": {
+    "authors": "Vindry, C.; Vo Ngoc, L.; Kruys, V.; Gueydan, C.",
+    "year": 2017,
+    "title": "RNA-binding protein-mediated post-transcriptional controls of gene expression: integration of molecular mechanisms at the 3' end of mRNAs?",
+    "journal": "Biochemical pharmacology",
+    "volume": "89",
+    "issue": "4",
+    "pages": "431-440",
+    "doi": "10.1016/j.bcp.2014.04.003"
+   }
+  },
+  {
+   "id": "correction-055",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "20112355",
+    "authors": "Engdahl, C.; Jochems, C.; Windahl, S. H.; Börjesson, A. E.; Ohlsson, C.; Carlsten, H.; Lagerquist, M. K.",
+    "year": 2010,
+    "title": "Amelioration of collagen-induced arthritis and immune-associated bone loss through signaling via estrogen receptor alpha, and not estrogen receptor beta or G protein-coupled receptor 30",
+    "journal": "Arthritis and rheumatism",
+    "journal_abbr": "Arthritis Rheum",
+    "volume": "62",
+    "issue": "2",
+    "pages": "524-533",
+    "doi": "10.1002/art.25055"
+   },
+   "ref": {
+    "authors": "Engdahl, C.; Jochems, C.; Windahl, S. H.; Börjesson, A. E.; Ohlsson, C.; Carlsten, H.; Lagerquist, M. K.",
+    "year": 2010,
+    "title": "Amelioration of collagen-induced arthritis and immune-associated bone loss through signaling via estrogen receptor alpha, and not estrogen receptor beta or G protein-coupled receptor 30",
+    "journal": "Arthritis and rheumatism",
+    "volume": "65",
+    "issue": "2",
+    "pages": "524-533",
+    "doi": "10.1002/art.25055"
+   }
+  },
+  {
+   "id": "correction-056",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "37326841",
+    "authors": "Wu, Y.; Zheng, Y.; Xu, W.; Zhang, Z.; Li, L.; Wang, Y.; Cui, J.; Wang, Q. M.",
+    "year": 2023,
+    "title": "Chimeric deletion mutation of rpoC2 underlies the leaf-patterning of Clivia miniata var. variegata",
+    "journal": "Plant cell reports",
+    "journal_abbr": "Plant Cell Rep",
+    "volume": "42",
+    "issue": "9",
+    "pages": "1419-1431",
+    "doi": "10.1007/s00299-023-03039-0"
+   },
+   "ref": {
+    "authors": "Wu, Y.; Zheng, Y.; Xu, W.; Zhang, Z.; Li, L.; Wang, Y.; Cui, J.; Wang, Q. M.",
+    "year": 2023,
+    "title": "Chimeric deletion mutation of rpoC2 underlies the leaf-patterning of Clivia miniata var. variegata",
+    "journal": "Plant cell reports",
+    "volume": "42",
+    "issue": "9",
+    "pages": "1676-1688",
+    "doi": "10.1007/s00299-023-03039-0"
+   }
+  },
+  {
+   "id": "correction-057",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "30894989",
+    "authors": "Du, L.; Yang, P.; Ge, S.",
+    "year": 2016,
+    "title": "Isolation and characterization of human gingiva-derived mesenchymal stem cells using limiting dilution method",
+    "journal": "Journal of dental sciences",
+    "journal_abbr": "J Dent Sci",
+    "volume": "11",
+    "issue": "3",
+    "pages": "304-314",
+    "doi": "10.1016/j.jds.2016.03.010"
+   },
+   "ref": {
+    "authors": "Du, L.; Yang, P.; Ge, S.",
+    "year": 2016,
+    "title": "Isolation and characterization of human gingiva-derived mesenchymal stem cells using limiting dilution method",
+    "journal": "Journal of dental sciences",
+    "volume": "11",
+    "issue": "3",
+    "pages": "304-314",
+    "doi": "10.1016/j.jds.2016.03.001"
+   }
+  },
+  {
+   "id": "correction-058",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "32099538",
+    "authors": "Flores, D.; Abboud, S.; Barroso, J.",
+    "year": 2019,
+    "title": "Hegemonic Masculinity during Parent-Child Sex Communication with Sexual Minority Male Adolescents",
+    "journal": "American journal of sexuality education",
+    "journal_abbr": "Am J Sex Educ",
+    "volume": "14",
+    "issue": "4",
+    "pages": "417-439",
+    "doi": "10.1080/15546128.2019.1626312"
+   },
+   "ref": {
+    "authors": "Flores, D.; Abboud, S.; Barroso, J.",
+    "year": 2019,
+    "title": "Hegemonic extracorporeal during Parent-Child Sex Communication with Sexual Minority Male circulation",
+    "journal": "American journal of sexuality education",
+    "volume": "14",
+    "issue": "4",
+    "pages": "417-439",
+    "doi": "10.1080/15546128.2019.1626312"
+   }
+  },
+  {
+   "id": "correction-059",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "29478592",
+    "authors": "Tolea, M. I.; Galvin, J. E.",
+    "year": 2018,
+    "title": "The genetics of dementia with Lewy bodies",
+    "journal": "Handbook of clinical neurology",
+    "journal_abbr": "Handb Clin Neurol",
+    "volume": "148",
+    "issue": "",
+    "pages": "431-440",
+    "doi": "10.1016/b978-0-444-64076-5.00028-4"
+   },
+   "ref": {
+    "authors": "Jonescu, E. E.; Galvin, J. E.",
+    "year": 2018,
+    "title": "The genetics of dementia with Lewy bodies",
+    "journal": "Handbook of clinical neurology",
+    "volume": "148",
+    "pages": "431-440",
+    "doi": "10.1016/b978-0-444-64076-5.00028-4"
+   }
+  },
+  {
+   "id": "correction-060",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "29779369",
+    "authors": "Chen, B.; Feng, Y.; Frost, D. C.; Zhong, X.; Buchberger, A. R.; Johnson, J.; Xu, M.; Kim, M.; Puccetti, D.; Diamond, C.; Ikonomidou, C.; Li, L.",
+    "year": 2018,
+    "title": "Quantitative Glycomic Analysis by Mass-Defect-Based Dimethyl Pyrimidinyl Ornithine (DiPyrO) Tags and High-Resolution Mass Spectrometry",
+    "journal": "Analytical chemistry",
+    "journal_abbr": "Anal Chem",
+    "volume": "90",
+    "issue": "13",
+    "pages": "7817-7823",
+    "doi": "10.1021/acs.analchem.8b00548"
+   },
+   "ref": {
+    "authors": "Chen, B.; Feng, Y.; Frost, D. C.; Zhong, X.; Buchberger, A. R.; Johnson, J.; Xu, M.; Kim, M.; Puccetti, D.; Diamond, C.; Ikonomidou, C.; Li, L.",
+    "year": 2018,
+    "title": "Quantitative Glycomic Analysis by Mass-Defect-Based Dimethyl Pyrimidinyl Ornithine (DiPyrO) Tags and High-Resolution Mass Spectrometry",
+    "journal": "Zootaxa",
+    "volume": "90",
+    "issue": "13",
+    "pages": "7817-7823",
+    "doi": "10.1021/acs.analchem.8b00548"
+   }
+  },
+  {
+   "id": "correction-061",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "25921824",
+    "authors": "Schwarz, L.; Schiebel, V.; Hof, M.; Ulm, C.; Watzek, G.; Pommer, B.",
+    "year": 2015,
+    "title": "Risk Factors of Membrane Perforation and Postoperative Complications in Sinus Floor Elevation Surgery: Review of 407 Augmentation Procedures",
+    "journal": "Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons",
+    "journal_abbr": "J Oral Maxillofac Surg",
+    "volume": "73",
+    "issue": "7",
+    "pages": "1275-1282",
+    "doi": "10.1016/j.joms.2015.01.039"
+   },
+   "ref": {
+    "authors": "Schwarz, L.; Schiebel, V.; Hof, M.; Ulm, C.; Watzek, G.; Pommer, B.",
+    "year": 2017,
+    "title": "Risk Factors of Membrane Perforation and Postoperative Complications in Sinus Floor Elevation Surgery: Review of 407 Augmentation Procedures",
+    "journal": "Journal of oral and maxillofacial surgery",
+    "volume": "73",
+    "issue": "7",
+    "pages": "1275-1282",
+    "doi": "10.1016/j.joms.2015.01.039"
+   }
+  },
+  {
+   "id": "correction-062",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "35431479",
+    "authors": "Hutzler, S.; Simmons, M.; Guardiola, J.; Richman, P. B.",
+    "year": 2022,
+    "title": "Accuracy of Emergency Department Chest Pain Patients' Reporting of Coronary Disease History",
+    "journal": "Journal of emergencies, trauma, and shock",
+    "journal_abbr": "J Emerg Trauma Shock",
+    "volume": "15",
+    "issue": "1",
+    "pages": "35-40",
+    "doi": "10.4103/jets.jets_78_20"
+   },
+   "ref": {
+    "authors": "Hutzler, S.; Simmons, M.; Guardiola, J.; Richman, P. B.",
+    "year": 2022,
+    "title": "Accuracy of Emergency Department Chest Pain Patients' Reporting of Coronary Disease History",
+    "journal": "Journal of emergencies, trauma, and shock",
+    "volume": "24",
+    "issue": "1",
+    "pages": "35-40",
+    "doi": "10.4103/jets.jets_78_20"
+   }
+  },
+  {
+   "id": "correction-063",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "35018883",
+    "authors": "Ringrose, T.; Biggs, T. C.; Jones, L.; Yunus, A.; Onderková, A.; Amir-Ghasemi, A.; Osei-Lah, V.; Hilton, J.; Buckland, J.",
+    "year": 2022,
+    "title": "Salvage intratympanic steroid therapy for sudden sensorineural hearing loss: our real-life experience in 32 patients",
+    "journal": "The Journal of laryngology and otology",
+    "journal_abbr": "J Laryngol Otol",
+    "volume": "136",
+    "issue": "9",
+    "pages": "827-830",
+    "doi": "10.1017/s0022215121004254"
+   },
+   "ref": {
+    "authors": "Ringrose, T.; Biggs, T. C.; Jones, L.; Yunus, A.; Onderková, A.; Amir-Ghasemi, A.; Osei-Lah, V.; Hilton, J.; Buckland, J.",
+    "year": 2022,
+    "title": "Salvage intratympanic steroid therapy for sudden sensorineural hearing loss: our real-life experience in 32 patients",
+    "journal": "The Journal of laryngology and otology",
+    "volume": "136",
+    "issue": "9",
+    "pages": "1071-1074",
+    "doi": "10.1017/s0022215121004254"
+   }
+  },
+  {
+   "id": "correction-064",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "25444299",
+    "authors": "Elias, F. T.; Araújo, D. V.",
+    "year": 2014,
+    "title": "How health economic evaluation (HEE) contributes to decision-making in public health care: the case of Brazil",
+    "journal": "Zeitschrift fur Evidenz, Fortbildung und Qualitat im Gesundheitswesen",
+    "journal_abbr": "Z Evid Fortbild Qual Gesundhwes",
+    "volume": "108",
+    "issue": "7",
+    "pages": "405-412",
+    "doi": "10.1016/j.zefq.2014.08.021"
+   },
+   "ref": {
+    "authors": "Elias, F. T.; Araújo, D. V.",
+    "year": 2014,
+    "title": "How health economic evaluation (HEE) contributes to decision-making in public health care: the case of Brazil",
+    "journal": "Zeitschrift fur Evidenz, Fortbildung und Qualitat im Gesundheitswesen",
+    "volume": "108",
+    "issue": "7",
+    "pages": "405-412",
+    "doi": "10.1016/j.zefq.2014.08.012"
+   }
+  },
+  {
+   "id": "correction-065",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "12114566",
+    "authors": "Odanaka, S.; Bennett, A. B.; Kanayama, Y.",
+    "year": 2002,
+    "title": "Distinct physiological roles of fructokinase isozymes revealed by gene-specific suppression of Frk1 and Frk2 expression in tomato",
+    "journal": "Plant physiology",
+    "journal_abbr": "Plant Physiol",
+    "volume": "129",
+    "issue": "3",
+    "pages": "1119-1126",
+    "doi": "10.1104/pp.000703"
+   },
+   "ref": {
+    "authors": "Odanaka, S.; Bennett, A. B.; Kanayama, Y.",
+    "year": 2002,
+    "title": "Distinct results roles of fructokinase isozymes revealed by gene-specific laparoscopic of Frk1 and Frk2 expression in tomato",
+    "journal": "Plant physiology",
+    "volume": "129",
+    "issue": "3",
+    "pages": "1119-1126",
+    "doi": "10.1104/pp.000703"
+   }
+  },
+  {
+   "id": "correction-066",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "12725759",
+    "authors": "Maril, A.; Simons, J. S.; Mitchell, J. P.; Schwartz, B. L.; Schacter, D. L.",
+    "year": 2003,
+    "title": "Feeling-of-knowing in episodic memory: an event-related fMRI study",
+    "journal": "NeuroImage",
+    "journal_abbr": "Neuroimage",
+    "volume": "18",
+    "issue": "4",
+    "pages": "827-836",
+    "doi": "10.1016/s1053-8119(03)00014-4"
+   },
+   "ref": {
+    "authors": "Gutiérrez Junquera, C.; Simons, J. S.; Mitchell, J. P.; Schwartz, B. L.; Schacter, D. L.",
+    "year": 2003,
+    "title": "Feeling-of-knowing in episodic memory: an event-related fMRI study",
+    "journal": "NeuroImage",
+    "volume": "18",
+    "issue": "4",
+    "pages": "827-836",
+    "doi": "10.1016/s1053-8119(03)00014-4"
+   }
+  },
+  {
+   "id": "correction-067",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "18941439",
+    "authors": "Hughes, T. S.; Langer, S. J.; Johnson, K. W.; Chavez, R. A.; Watkins, L. R.; Milligan, E. D.; Leinwand, L. A.",
+    "year": 2009,
+    "title": "Intrathecal injection of naked plasmid DNA provides long-term expression of secreted proteins",
+    "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+    "journal_abbr": "Mol Ther",
+    "volume": "17",
+    "issue": "1",
+    "pages": "88-94",
+    "doi": "10.1038/mt.2008.230"
+   },
+   "ref": {
+    "authors": "Hughes, T. S.; Langer, S. J.; Johnson, K. W.; Chavez, R. A.; Watkins, L. R.; Milligan, E. D.; Leinwand, L. A.",
+    "year": 2009,
+    "title": "Intrathecal injection of naked plasmid DNA provides long-term expression of secreted proteins",
+    "journal": "Neonatal network",
+    "volume": "17",
+    "issue": "1",
+    "pages": "88-94",
+    "doi": "10.1038/mt.2008.230"
+   }
+  },
+  {
+   "id": "correction-068",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "23257574",
+    "authors": "Skeie, I.; Brekke, M.; Clausen, T.; Gossop, M.; Lindbaek, M.; Reinertsen, E.; Thoresen, M.; Waal, H.",
+    "year": 2013,
+    "title": "Increased somatic morbidity in the first year after leaving opioid maintenance treatment: results from a Norwegian cohort study",
+    "journal": "European addiction research",
+    "journal_abbr": "Eur Addict Res",
+    "volume": "19",
+    "issue": "4",
+    "pages": "194-201",
+    "doi": "10.1159/000345229"
+   },
+   "ref": {
+    "authors": "Skeie, I.; Brekke, M.; Clausen, T.; Gossop, M.; Lindbaek, M.; Reinertsen, E.; Thoresen, M.; Waal, H.",
+    "year": 2011,
+    "title": "Increased somatic morbidity in the first year after leaving opioid maintenance treatment: results from a Norwegian cohort study",
+    "journal": "European addiction research",
+    "volume": "19",
+    "issue": "4",
+    "pages": "194-201",
+    "doi": "10.1159/000345229"
+   }
+  },
+  {
+   "id": "correction-069",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "14608420",
+    "authors": "De Freitas, J. R.; Schoenau, J. J.; Boyetchko, S. M.; Cyrenne, S. A.",
+    "year": 2003,
+    "title": "Soil microbial populations, community composition, and activity as affected by repeated applications of hog and cattle manure in eastern Saskatchewan",
+    "journal": "Canadian journal of microbiology",
+    "journal_abbr": "Can J Microbiol",
+    "volume": "49",
+    "issue": "9",
+    "pages": "538-548",
+    "doi": "10.1139/w03-069"
+   },
+   "ref": {
+    "authors": "De Freitas, J. R.; Schoenau, J. J.; Boyetchko, S. M.; Cyrenne, S. A.",
+    "year": 2003,
+    "title": "Soil microbial populations, community composition, and activity as affected by repeated applications of hog and cattle manure in eastern Saskatchewan",
+    "journal": "Canadian journal of microbiology",
+    "volume": "53",
+    "issue": "9",
+    "pages": "538-548",
+    "doi": "10.1139/w03-069"
+   }
+  },
+  {
+   "id": "correction-070",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "11068024",
+    "authors": "Jonkers, N.; Sarre, S.; Ebinger, G.; Michotte, Y.",
+    "year": 2000,
+    "title": "MK801 influences L-DOPA-induced dopamine release in intact and hemi-parkinson rats",
+    "journal": "European journal of pharmacology",
+    "journal_abbr": "Eur J Pharmacol",
+    "volume": "407",
+    "issue": "3",
+    "pages": "281-291",
+    "doi": "10.1016/s0014-2999(00)00753-6"
+   },
+   "ref": {
+    "authors": "Jonkers, N.; Sarre, S.; Ebinger, G.; Michotte, Y.",
+    "year": 2000,
+    "title": "MK801 influences L-DOPA-induced dopamine release in intact and hemi-parkinson rats",
+    "journal": "European journal of pharmacology",
+    "volume": "407",
+    "issue": "3",
+    "pages": "306-316",
+    "doi": "10.1016/s0014-2999(00)00753-6"
+   }
+  },
+  {
+   "id": "correction-071",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "39473381",
+    "authors": "Laios, K.; Lytsikas-Sarlis, P.; Mourellou, E.; Zografos, C. G.; Tsoucalas, G.; Karamanou, M.; Androutsos, G.",
+    "year": 2025,
+    "title": "The Hellenic surgical School for treatment of neuralgias and dystonias as presented in 19th-20th centuries in Greece",
+    "journal": "Acta chirurgica Belgica",
+    "journal_abbr": "Acta Chir Belg",
+    "volume": "125",
+    "issue": "1",
+    "pages": "69-75",
+    "doi": "10.1080/00015458.2024.2424038"
+   },
+   "ref": {
+    "authors": "Laios, K.; Lytsikas-Sarlis, P.; Mourellou, E.; Zografos, C. G.; Tsoucalas, G.; Karamanou, M.; Androutsos, G.",
+    "year": 2025,
+    "title": "The Hellenic surgical School for treatment of neuralgias and dystonias as presented in 19th-20th centuries in Greece",
+    "journal": "Acta chirurgica Belgica",
+    "volume": "125",
+    "issue": "1",
+    "pages": "69-75",
+    "doi": "10.1080/00015458.2024.2424083"
+   }
+  },
+  {
+   "id": "correction-072",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "37222963",
+    "authors": "Matsui, K.; Kawakubo, H.; Matsuda, S.; Hirata, Y.; Irino, T.; Fukuda, K.; Nakamura, R.; Okita, H.; Kitagawa, Y.",
+    "year": 2023,
+    "title": "Clinical predictors of early postoperative recurrence after radical esophagectomy for thoracic esophageal cancer",
+    "journal": "Esophagus : official journal of the Japan Esophageal Society",
+    "journal_abbr": "Esophagus",
+    "volume": "20",
+    "issue": "4",
+    "pages": "679-690",
+    "doi": "10.1007/s10388-023-01014-y"
+   },
+   "ref": {
+    "authors": "Matsui, K.; Kawakubo, H.; Matsuda, S.; Hirata, Y.; Irino, T.; Fukuda, K.; Nakamura, R.; Okita, H.; Kitagawa, Y.",
+    "year": 2023,
+    "title": "Clinical predictors of early population recurrence after radical traditional for thoracic esophageal cancer",
+    "journal": "Esophagus",
+    "volume": "20",
+    "issue": "4",
+    "pages": "679-690",
+    "doi": "10.1007/s10388-023-01014-y"
+   }
+  },
+  {
+   "id": "correction-073",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "16981235",
+    "authors": "Zhang, J.; Zhang, M.; Zhao, Y.; Chen, B.; Sun, C. C.",
+    "year": 2006,
+    "title": "Ab initio studies on isomers of macropolyhedral borane ions [B20H18]n (n = 0, -2, -4)",
+    "journal": "Journal of computational chemistry",
+    "journal_abbr": "J Comput Chem",
+    "volume": "27",
+    "issue": "15",
+    "pages": "1817-1821",
+    "doi": "10.1002/jcc.20511"
+   },
+   "ref": {
+    "authors": "Jonescu, E. E.; Zhang, M.; Zhao, Y.; Chen, B.; Sun, C. C.",
+    "year": 2006,
+    "title": "Ab initio studies on isomers of macropolyhedral borane ions [B20H18]n (n = 0, -2, -4)",
+    "journal": "Journal of computational chemistry",
+    "volume": "27",
+    "issue": "15",
+    "pages": "1817-1821",
+    "doi": "10.1002/jcc.20511"
+   }
+  },
+  {
+   "id": "correction-074",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "15000399",
+    "authors": "Moury, B.; Morel, C.; Johansen, E.; Guilbaud, L.; Souche, S.; Ayme, V.; Caranta, C.; Palloix, A.; Jacquemond, M.",
+    "year": 2004,
+    "title": "Mutations in potato virus Y genome-linked protein determine virulence toward recessive resistances in Capsicum annuum and Lycopersicon hirsutum",
+    "journal": "Molecular plant-microbe interactions : MPMI",
+    "journal_abbr": "Mol Plant Microbe Interact",
+    "volume": "17",
+    "issue": "3",
+    "pages": "322-329",
+    "doi": "10.1094/mpmi.2004.17.3.322"
+   },
+   "ref": {
+    "authors": "Moury, B.; Morel, C.; Johansen, E.; Guilbaud, L.; Souche, S.; Ayme, V.; Caranta, C.; Palloix, A.; Jacquemond, M.",
+    "year": 2004,
+    "title": "Mutations in potato virus Y genome-linked protein determine virulence toward recessive resistances in Capsicum annuum and Lycopersicon hirsutum",
+    "journal": "Acta neurochirurgica",
+    "volume": "17",
+    "issue": "3",
+    "pages": "322-329",
+    "doi": "10.1094/mpmi.2004.17.3.322"
+   }
+  },
+  {
+   "id": "correction-075",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "30604286",
+    "authors": "Martí-Carreras, J.; Maes, P.",
+    "year": 2019,
+    "title": "Human cytomegalovirus genomics and transcriptomics through the lens of next-generation sequencing: revision and future challenges",
+    "journal": "Virus genes",
+    "journal_abbr": "Virus Genes",
+    "volume": "55",
+    "issue": "2",
+    "pages": "138-164",
+    "doi": "10.1007/s11262-018-1627-3"
+   },
+   "ref": {
+    "authors": "Martí-Carreras, J.; Maes, P.",
+    "year": 2022,
+    "title": "Human cytomegalovirus genomics and transcriptomics through the lens of next-generation sequencing: revision and future challenges",
+    "journal": "Virus genes",
+    "volume": "55",
+    "issue": "2",
+    "pages": "138-164",
+    "doi": "10.1007/s11262-018-1627-3"
+   }
+  },
+  {
+   "id": "correction-076",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "38970588",
+    "authors": "Ilonze, O. J.; Ebong, I. A.; Guglin, M.; Nair, A.; Rich, J.; McLaughlin, V.; Tedford, R. J.; Mazimba, S.",
+    "year": 2024,
+    "title": "Considerations in the Diagnosis and Management of Pulmonary Hypertension Associated With Left Heart Disease",
+    "journal": "JACC. Heart failure",
+    "journal_abbr": "JACC Heart Fail",
+    "volume": "12",
+    "issue": "8",
+    "pages": "1328-1342",
+    "doi": "10.1016/j.jchf.2024.04.031"
+   },
+   "ref": {
+    "authors": "Ilonze, O. J.; Ebong, I. A.; Guglin, M.; Nair, A.; Rich, J.; McLaughlin, V.; Tedford, R. J.; Mazimba, S.",
+    "year": 2024,
+    "title": "Considerations in the Diagnosis and Management of Pulmonary Hypertension Associated With Left Heart Disease",
+    "journal": "JACC. Heart failure",
+    "volume": "17",
+    "issue": "8",
+    "pages": "1328-1342",
+    "doi": "10.1016/j.jchf.2024.04.031"
+   }
+  },
+  {
+   "id": "correction-077",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "33390325",
+    "authors": "Duska, L. R.; Krasner, C. N.; O'Malley, D. M.; Hays, J. L.; Modesitt, S. C.; Mathews, C. A.; Moore, K. N.; Thaker, P. H.; Miller, A.; Purdy, C.; Zamboni, W. C.; Lucas, A. T.; Supko, J. G.; Schilder, R. J.",
+    "year": 2021,
+    "title": "A phase Ib/II and pharmacokinetic study of EP0057 (formerly CRLX101) in combination with weekly paclitaxel in patients with recurrent or persistent epithelial ovarian, fallopian tube, or primary peritoneal cancer",
+    "journal": "Gynecologic oncology",
+    "journal_abbr": "Gynecol Oncol",
+    "volume": "160",
+    "issue": "3",
+    "pages": "688-695",
+    "doi": "10.1016/j.ygyno.2020.12.025"
+   },
+   "ref": {
+    "authors": "Duska, L. R.; Krasner, C. N.; O'Malley, D. M.; Hays, J. L.; Modesitt, S. C.; Mathews, C. A.; Moore, K. N.; Thaker, P. H.; Miller, A.; Purdy, C.; Zamboni, W. C.; Lucas, A. T.; Supko, J. G.; Schilder, R. J.",
+    "year": 2021,
+    "title": "A phase Ib/II and pharmacokinetic study of EP0057 (formerly CRLX101) in combination with weekly paclitaxel in patients with recurrent or persistent epithelial ovarian, fallopian tube, or primary peritoneal cancer",
+    "journal": "Gynecologic oncology",
+    "volume": "160",
+    "issue": "3",
+    "pages": "851-858",
+    "doi": "10.1016/j.ygyno.2020.12.025"
+   }
+  },
+  {
+   "id": "correction-078",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "14576949",
+    "authors": "Moerman, M.; Vermeersch, H.; Heylbroeck, P.",
+    "year": 2004,
+    "title": "A simple surgical technique for tracheoesophageal fistula closure",
+    "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+    "journal_abbr": "Eur Arch Otorhinolaryngol",
+    "volume": "261",
+    "issue": "7",
+    "pages": "381-385",
+    "doi": "10.1007/s00405-003-0693-9"
+   },
+   "ref": {
+    "authors": "Moerman, M.; Vermeersch, H.; Heylbroeck, P.",
+    "year": 2004,
+    "title": "A simple surgical technique for tracheoesophageal fistula closure",
+    "journal": "European archives of oto-rhino-laryngology",
+    "volume": "261",
+    "issue": "7",
+    "pages": "381-385",
+    "doi": "10.1007/s00405-003-0699-3"
+   }
+  },
+  {
+   "id": "correction-079",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "17301133",
+    "authors": "Sethi, S.; Kerksiek, K. M.; Brocker, T.; Kretzschmar, H.",
+    "year": 2007,
+    "title": "Role of the CD8+ dendritic cell subset in transmission of prions",
+    "journal": "Journal of virology",
+    "journal_abbr": "J Virol",
+    "volume": "81",
+    "issue": "9",
+    "pages": "4877-4880",
+    "doi": "10.1128/jvi.02345-06"
+   },
+   "ref": {
+    "authors": "Sethi, S.; Kerksiek, K. M.; Brocker, T.; Kretzschmar, H.",
+    "year": 2007,
+    "title": "Role of the CD8+ fragment cell subset in sterkfontein of prions",
+    "journal": "Journal of virology",
+    "volume": "81",
+    "issue": "9",
+    "pages": "4877-4880",
+    "doi": "10.1128/jvi.02345-06"
+   }
+  },
+  {
+   "id": "correction-080",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "14193568",
+    "authors": "CAIN, S. M.; DUNN JE 2nd",
+    "year": 1964,
+    "title": "TRANSIENT ARTERIAL LACTIC ACID CHANGES IN UNANESTHETIZED DOGS AT 21,000 FEET",
+    "journal": "The American journal of physiology",
+    "journal_abbr": "Am J Physiol",
+    "volume": "206",
+    "issue": "",
+    "pages": "1437-1440",
+    "doi": "10.1152/ajplegacy.1964.206.6.1437"
+   },
+   "ref": {
+    "authors": "Baca, B.; DUNN JE 2nd",
+    "year": 1964,
+    "title": "TRANSIENT ARTERIAL LACTIC ACID CHANGES IN UNANESTHETIZED DOGS AT 21,000 FEET",
+    "journal": "The American journal of physiology",
+    "volume": "206",
+    "pages": "1437-1440",
+    "doi": "10.1152/ajplegacy.1964.206.6.1437"
+   }
+  },
+  {
+   "id": "correction-081",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "30012666",
+    "authors": "Wheatley, S.; Hollingsworth, A. C.; Greaves, I.",
+    "year": 2020,
+    "title": "Responding to the marauding terror attack: the police perspective",
+    "journal": "BMJ military health",
+    "journal_abbr": "BMJ Mil Health",
+    "volume": "166",
+    "issue": "2",
+    "pages": "80-83",
+    "doi": "10.1136/jramc-2018-000960"
+   },
+   "ref": {
+    "authors": "Wheatley, S.; Hollingsworth, A. C.; Greaves, I.",
+    "year": 2020,
+    "title": "Responding to the marauding terror attack: the police perspective",
+    "journal": "Cancer chemotherapy and pharmacology",
+    "volume": "166",
+    "issue": "2",
+    "pages": "80-83",
+    "doi": "10.1136/jramc-2018-000960"
+   }
+  },
+  {
+   "id": "correction-082",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "22790900",
+    "authors": "Sakuragi, T.; Ohteki, H.",
+    "year": 2012,
+    "title": "The utility of BiClamp(®) for intraoperative air leakage control in video-assisted thoracic surgery for pulmonary lobectomy",
+    "journal": "General thoracic and cardiovascular surgery",
+    "journal_abbr": "Gen Thorac Cardiovasc Surg",
+    "volume": "60",
+    "issue": "11",
+    "pages": "781-783",
+    "doi": "10.1007/s11748-012-0028-0"
+   },
+   "ref": {
+    "authors": "Sakuragi, T.; Ohteki, H.",
+    "year": 2009,
+    "title": "The utility of BiClamp(®) for intraoperative air leakage control in video-assisted thoracic surgery for pulmonary lobectomy",
+    "journal": "General thoracic and cardiovascular surgery",
+    "volume": "60",
+    "issue": "11",
+    "pages": "781-783",
+    "doi": "10.1007/s11748-012-0028-0"
+   }
+  },
+  {
+   "id": "correction-083",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "30039541",
+    "authors": "Shestopaloff, K.; Escobar, M. D.; Xu, W.",
+    "year": 2018,
+    "title": "Analyzing differences between microbiome communities using mixture distributions",
+    "journal": "Statistics in medicine",
+    "journal_abbr": "Stat Med",
+    "volume": "37",
+    "issue": "27",
+    "pages": "4036-4053",
+    "doi": "10.1002/sim.7896"
+   },
+   "ref": {
+    "authors": "Shestopaloff, K.; Escobar, M. D.; Xu, W.",
+    "year": 2018,
+    "title": "Analyzing differences between microbiome communities using mixture distributions",
+    "journal": "Statistics in medicine",
+    "volume": "42",
+    "issue": "27",
+    "pages": "4036-4053",
+    "doi": "10.1002/sim.7896"
+   }
+  },
+  {
+   "id": "correction-084",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "32374019",
+    "authors": "Lin, K. Y.; Chang, C. Y.; Lin, W. C.; Wan, L.",
+    "year": 2020,
+    "title": "Increased risk of endometriosis in patients with endometritis - a nationwide cohort study involving 84,150 individuals",
+    "journal": "Ginekologia polska",
+    "journal_abbr": "Ginekol Pol",
+    "volume": "91",
+    "issue": "4",
+    "pages": "193-200",
+    "doi": "10.5603/gp.2020.0040"
+   },
+   "ref": {
+    "authors": "Lin, K. Y.; Chang, C. Y.; Lin, W. C.; Wan, L.",
+    "year": 2020,
+    "title": "Increased risk of endometriosis in patients with endometritis - a nationwide cohort study involving 84,150 individuals",
+    "journal": "Ginekologia polska",
+    "volume": "91",
+    "issue": "4",
+    "pages": "303-310",
+    "doi": "10.5603/gp.2020.0040"
+   }
+  },
+  {
+   "id": "correction-085",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "33366834",
+    "authors": "Lee, M. W.; Kim, S. C.; Lee, J. W.; Ahn, J. Y.",
+    "year": 2020,
+    "title": "The complete chloroplast genome of Betula costata (Betulaceae)",
+    "journal": "Mitochondrial DNA. Part B, Resources",
+    "journal_abbr": "Mitochondrial DNA B Resour",
+    "volume": "5",
+    "issue": "1",
+    "pages": "976-977",
+    "doi": "10.1080/23802359.2020.1719928"
+   },
+   "ref": {
+    "authors": "Lee, M. W.; Kim, S. C.; Lee, J. W.; Ahn, J. Y.",
+    "year": 2020,
+    "title": "The complete chloroplast genome of Betula costata (Betulaceae)",
+    "journal": "Mitochondrial DNA. Part B, Resources",
+    "volume": "5",
+    "issue": "1",
+    "pages": "976-977",
+    "doi": "10.1080/23802359.2020.1719982"
+   }
+  },
+  {
+   "id": "correction-086",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "20005557",
+    "authors": "Loos, M.; Ragas, A. M.; Plasmeijer, R.; Schipper, A. M.; Hendriks, A. J.",
+    "year": 2010,
+    "title": "Eco-SpaCE: an object-oriented, spatially explicit model to assess the risk of multiple environmental stressors on terrestrial vertebrate populations",
+    "journal": "The Science of the total environment",
+    "journal_abbr": "Sci Total Environ",
+    "volume": "408",
+    "issue": "18",
+    "pages": "3908-3917",
+    "doi": "10.1016/j.scitotenv.2009.11.045"
+   },
+   "ref": {
+    "authors": "Loos, M.; Ragas, A. M.; Plasmeijer, R.; Schipper, A. M.; Hendriks, A. J.",
+    "year": 2010,
+    "title": "Eco-SpaCE: an object-oriented, spatially explicit model to assess the risk of multiple environmental stressors on activity vertebrate activity",
+    "journal": "The Science of the total environment",
+    "volume": "408",
+    "issue": "18",
+    "pages": "3908-3917",
+    "doi": "10.1016/j.scitotenv.2009.11.045"
+   }
+  },
+  {
+   "id": "correction-087",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "17901160",
+    "authors": "Mallol, J.; Castro-Rodriguez, J. A.; Cortez, E.; Aguirre, V.; Aguilar, P.; Barrueto, L.",
+    "year": 2008,
+    "title": "Heightened bronchial hyperresponsiveness in the absence of heightened atopy in children with current wheezing and low income status",
+    "journal": "Thorax",
+    "journal_abbr": "Thorax",
+    "volume": "63",
+    "issue": "2",
+    "pages": "167-171",
+    "doi": "10.1136/thx.2006.063180"
+   },
+   "ref": {
+    "authors": "CARTER, M. W.; Castro-Rodriguez, J. A.; Cortez, E.; Aguirre, V.; Aguilar, P.; Barrueto, L.",
+    "year": 2008,
+    "title": "Heightened bronchial hyperresponsiveness in the absence of heightened atopy in children with current wheezing and low income status",
+    "journal": "Thorax",
+    "volume": "63",
+    "issue": "2",
+    "pages": "167-171",
+    "doi": "10.1136/thx.2006.063180"
+   }
+  },
+  {
+   "id": "correction-088",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "23153087",
+    "authors": "Gray, T. J.; Trauer, J. M.; Fairley, M.; Krause, V. L.; Markey, P. G.",
+    "year": 2012,
+    "title": "Imported malaria in the Northern Territory, Australia--428 consecutive cases",
+    "journal": "Communicable diseases intelligence quarterly report",
+    "journal_abbr": "Commun Dis Intell Q Rep",
+    "volume": "36",
+    "issue": "1",
+    "pages": "107-113",
+    "doi": "10.33321/cdi.2012.36.6"
+   },
+   "ref": {
+    "authors": "Gray, T. J.; Trauer, J. M.; Fairley, M.; Krause, V. L.; Markey, P. G.",
+    "year": 2012,
+    "title": "Imported malaria in the Northern Territory, Australia--428 consecutive cases",
+    "journal": "Veterinary surgery",
+    "volume": "36",
+    "issue": "1",
+    "pages": "107-113",
+    "doi": "10.33321/cdi.2012.36.6"
+   }
+  },
+  {
+   "id": "correction-089",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "18954128",
+    "authors": "Kim, T. W.; Chung, P. W.; Slowing, I. I.; Tsunoda, M.; Yeung, E. S.; Lin, V. S.",
+    "year": 2008,
+    "title": "Structurally ordered mesoporous carbon nanoparticles as transmembrane delivery vehicle in human cancer cells",
+    "journal": "Nano letters",
+    "journal_abbr": "Nano Lett",
+    "volume": "8",
+    "issue": "11",
+    "pages": "3724-3727",
+    "doi": "10.1021/nl801976m"
+   },
+   "ref": {
+    "authors": "Kim, T. W.; Chung, P. W.; Slowing, I. I.; Tsunoda, M.; Yeung, E. S.; Lin, V. S.",
+    "year": 2010,
+    "title": "Structurally ordered mesoporous carbon nanoparticles as transmembrane delivery vehicle in human cancer cells",
+    "journal": "Nano letters",
+    "volume": "8",
+    "issue": "11",
+    "pages": "3724-3727",
+    "doi": "10.1021/nl801976m"
+   }
+  },
+  {
+   "id": "correction-090",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "17879750",
+    "authors": "Ghayur, M. N.; Khan, H.; Gilani, A. H.",
+    "year": 2007,
+    "title": "Antispasmodic, bronchodilator and vasodilator activities of (+)-catechin, a naturally occurring flavonoid",
+    "journal": "Archives of pharmacal research",
+    "journal_abbr": "Arch Pharm Res",
+    "volume": "30",
+    "issue": "8",
+    "pages": "970-975",
+    "doi": "10.1007/bf02993965"
+   },
+   "ref": {
+    "authors": "Ghayur, M. N.; Khan, H.; Gilani, A. H.",
+    "year": 2007,
+    "title": "Antispasmodic, bronchodilator and vasodilator activities of (+)-catechin, a naturally occurring flavonoid",
+    "journal": "Archives of pharmacal research",
+    "volume": "31",
+    "issue": "8",
+    "pages": "970-975",
+    "doi": "10.1007/bf02993965"
+   }
+  },
+  {
+   "id": "correction-091",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "26024496",
+    "authors": "van der Zwaluw, N. L.; van de Rest, O.; Kessels, R. P.; de Groot, L. C.",
+    "year": 2015,
+    "title": "Effects of glucose load on cognitive functions in elderly people",
+    "journal": "Nutrition reviews",
+    "journal_abbr": "Nutr Rev",
+    "volume": "73",
+    "issue": "2",
+    "pages": "92-105",
+    "doi": "10.1093/nutrit/nuu002"
+   },
+   "ref": {
+    "authors": "van der Zwaluw, N. L.; van de Rest, O.; Kessels, R. P.; de Groot, L. C.",
+    "year": 2015,
+    "title": "Effects of glucose load on cognitive functions in elderly people",
+    "journal": "Nutrition reviews",
+    "volume": "73",
+    "issue": "2",
+    "pages": "310-323",
+    "doi": "10.1093/nutrit/nuu002"
+   }
+  },
+  {
+   "id": "correction-092",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "36793224",
+    "authors": "Canals, P. C.; Aguilar, A. G.; Carter, G. T.; Shields, C. M.; Westerkamp, A.; D'Elia, M.; Aldrich, J.; Moore, R. N.; Moore, A. T.; Piper, B. J.",
+    "year": 2023,
+    "title": "Patient Reported Outcomes Using Medical Cannabis for Managing Pain in Charcot-Marie-Tooth Disease",
+    "journal": "The American journal of hospice & palliative care",
+    "journal_abbr": "Am J Hosp Palliat Care",
+    "volume": "40",
+    "issue": "11",
+    "pages": "1163-1167",
+    "doi": "10.1177/10499091231158388"
+   },
+   "ref": {
+    "authors": "Canals, P. C.; Aguilar, A. G.; Carter, G. T.; Shields, C. M.; Westerkamp, A.; D'Elia, M.; Aldrich, J.; Moore, R. N.; Moore, A. T.; Piper, B. J.",
+    "year": 2023,
+    "title": "Patient Reported Outcomes Using Medical Cannabis for Managing Pain in Charcot-Marie-Tooth Disease",
+    "journal": "The American journal of hospice & palliative care",
+    "volume": "40",
+    "issue": "11",
+    "pages": "1163-1167",
+    "doi": "10.1177/10499091231158382"
+   }
+  },
+  {
+   "id": "correction-093",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "25310263",
+    "authors": "Masoud, M. S.; Kamel, H. M.; Ali, A. E.",
+    "year": 2015,
+    "title": "Solvation and equilibrium studies of some compounds containing azo and nitroso chromophores",
+    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+    "journal_abbr": "Spectrochim Acta A Mol Biomol Spectrosc",
+    "volume": "137",
+    "issue": "",
+    "pages": "1417-1425",
+    "doi": "10.1016/j.saa.2014.09.026"
+   },
+   "ref": {
+    "authors": "Masoud, M. S.; Kamel, H. M.; Ali, A. E.",
+    "year": 2015,
+    "title": "Solvation and equilibrium studies of some compounds central azo and nitroso transmission",
+    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+    "volume": "137",
+    "pages": "1417-1425",
+    "doi": "10.1016/j.saa.2014.09.026"
+   }
+  },
+  {
+   "id": "correction-094",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "36911909",
+    "authors": "Ramya, P. K.; Suresh, C. H.",
+    "year": 2023,
+    "title": "Polycyclic Aromatic Hydrocarbons as Anode Materials in Lithium-Ion Batteries: A DFT Study",
+    "journal": "The journal of physical chemistry. A",
+    "journal_abbr": "J Phys Chem A",
+    "volume": "127",
+    "issue": "11",
+    "pages": "2511-2522",
+    "doi": "10.1021/acs.jpca.3c00337"
+   },
+   "ref": {
+    "authors": "Nomura, S.; Suresh, C. H.",
+    "year": 2023,
+    "title": "Polycyclic Aromatic Hydrocarbons as Anode Materials in Lithium-Ion Batteries: A DFT Study",
+    "journal": "The journal of physical chemistry. A",
+    "volume": "127",
+    "issue": "11",
+    "pages": "2511-2522",
+    "doi": "10.1021/acs.jpca.3c00337"
+   }
+  },
+  {
+   "id": "correction-095",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "20729443",
+    "authors": "Leipsic, J.; Labounty, T. M.; Heilbron, B.; Min, J. K.; Mancini, G. B.; Lin, F. Y.; Taylor, C.; Dunning, A.; Earls, J. P.",
+    "year": 2010,
+    "title": "Estimated radiation dose reduction using adaptive statistical iterative reconstruction in coronary CT angiography: the ERASIR study",
+    "journal": "AJR. American journal of roentgenology",
+    "journal_abbr": "AJR Am J Roentgenol",
+    "volume": "195",
+    "issue": "3",
+    "pages": "655-660",
+    "doi": "10.2214/ajr.10.4288"
+   },
+   "ref": {
+    "authors": "Leipsic, J.; Labounty, T. M.; Heilbron, B.; Min, J. K.; Mancini, G. B.; Lin, F. Y.; Taylor, C.; Dunning, A.; Earls, J. P.",
+    "year": 2010,
+    "title": "Estimated radiation dose reduction using adaptive statistical iterative reconstruction in coronary CT angiography: the ERASIR study",
+    "journal": "World neurosurgery",
+    "volume": "195",
+    "issue": "3",
+    "pages": "655-660",
+    "doi": "10.2214/ajr.10.4288"
+   }
+  },
+  {
+   "id": "correction-096",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "15384047",
+    "authors": "Johansson, A. K.; Sergejeva, S.; Sjöstrand, M.; Lee, J. J.; Lötvall, J.",
+    "year": 2004,
+    "title": "Allergen-induced traffic of bone marrow eosinophils, neutrophils and lymphocytes to airways",
+    "journal": "European journal of immunology",
+    "journal_abbr": "Eur J Immunol",
+    "volume": "34",
+    "issue": "11",
+    "pages": "3135-3145",
+    "doi": "10.1002/eji.200425043"
+   },
+   "ref": {
+    "authors": "Johansson, A. K.; Sergejeva, S.; Sjöstrand, M.; Lee, J. J.; Lötvall, J.",
+    "year": 2007,
+    "title": "Allergen-induced traffic of bone marrow eosinophils, neutrophils and lymphocytes to airways",
+    "journal": "European journal of immunology",
+    "volume": "34",
+    "issue": "11",
+    "pages": "3135-3145",
+    "doi": "10.1002/eji.200425043"
+   }
+  },
+  {
+   "id": "correction-097",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "13668090",
+    "authors": "NELSON, S. W.; CHRISTOFORIDIS, A.; PRATT, P. C.",
+    "year": 1959,
+    "title": "Barium sulfate and bismuth subcarbonate suspensions as bronchographic contrast media",
+    "journal": "Radiology",
+    "journal_abbr": "Radiology",
+    "volume": "72",
+    "issue": "6",
+    "pages": "829-838",
+    "doi": "10.1148/72.6.829"
+   },
+   "ref": {
+    "authors": "NELSON, S. W.; CHRISTOFORIDIS, A.; PRATT, P. C.",
+    "year": 1959,
+    "title": "Barium sulfate and bismuth subcarbonate suspensions as bronchographic contrast media",
+    "journal": "Radiology",
+    "volume": "74",
+    "issue": "6",
+    "pages": "829-838",
+    "doi": "10.1148/72.6.829"
+   }
+  },
+  {
+   "id": "correction-098",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "38867430",
+    "authors": "Shetty, K. D.; Basu, A. R.; Nuckols, T. K.",
+    "year": 2024,
+    "title": "Refining quality measures for electrodiagnostic testing in suspected carpal tunnel syndrome to account for acceptable variations in practice: Expert review process",
+    "journal": "Muscle & nerve",
+    "journal_abbr": "Muscle Nerve",
+    "volume": "70",
+    "issue": "3",
+    "pages": "316-324",
+    "doi": "10.1002/mus.28176"
+   },
+   "ref": {
+    "authors": "Shetty, K. D.; Basu, A. R.; Nuckols, T. K.",
+    "year": 2024,
+    "title": "Refining quality measures for electrodiagnostic testing in suspected carpal tunnel syndrome to account for acceptable variations in practice: Expert review process",
+    "journal": "Muscle & nerve",
+    "volume": "70",
+    "issue": "3",
+    "pages": "525-533",
+    "doi": "10.1002/mus.28176"
+   }
+  },
+  {
+   "id": "correction-099",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "12145613",
+    "authors": "Yao, K.; Oishi, T.; Matsui, T.; Yao, T.; Iwashita, A.",
+    "year": 2002,
+    "title": "Novel magnified endoscopic findings of microvascular architecture in intramucosal gastric cancer",
+    "journal": "Gastrointestinal endoscopy",
+    "journal_abbr": "Gastrointest Endosc",
+    "volume": "56",
+    "issue": "2",
+    "pages": "279-284",
+    "doi": "10.1016/s0016-5107(02)70194-6"
+   },
+   "ref": {
+    "authors": "Yao, K.; Oishi, T.; Matsui, T.; Yao, T.; Iwashita, A.",
+    "year": 2002,
+    "title": "Novel magnified endoscopic findings of microvascular architecture in intramucosal gastric cancer",
+    "journal": "Gastrointestinal endoscopy",
+    "volume": "56",
+    "issue": "2",
+    "pages": "279-284",
+    "doi": "10.1016/s0016-5107(02)70196-4"
+   }
+  },
+  {
+   "id": "correction-100",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "36976664",
+    "authors": "Edinoff, A. N.; Sall, S.; Roberts, T. D.; Tomlinson, H. H.; Soileau LG 3rd; Jackson, E. D.; Murnane, K. S.; Wenger, D. M.; Cornett, E. M.; Toms, J.; Kumbhare, D.; Kaye, A. M.; Kaye, A. D.",
+    "year": 2023,
+    "title": "Transcranial Stimulation for the Treatment of Stimulant Use Disorder",
+    "journal": "Neurology international",
+    "journal_abbr": "Neurol Int",
+    "volume": "15",
+    "issue": "1",
+    "pages": "325-338",
+    "doi": "10.3390/neurolint15010021"
+   },
+   "ref": {
+    "authors": "Edinoff, A. N.; Sall, S.; Roberts, T. D.; Tomlinson, H. H.; Soileau LG 3rd; Jackson, E. D.; Murnane, K. S.; Wenger, D. M.; Cornett, E. M.; Toms, J.; Kumbhare, D.; Kaye, A. M.; Kaye, A. D.",
+    "year": 2023,
+    "title": "marker Stimulation for the Treatment of fibrosis Use Disorder",
+    "journal": "Neurology international",
+    "volume": "15",
+    "issue": "1",
+    "pages": "325-338",
+    "doi": "10.3390/neurolint15010021"
+   }
+  },
+  {
+   "id": "correction-101",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "24293365",
+    "authors": "Nguyen, A.; Tao, H.; Metrione, M.; Hajri, T.",
+    "year": 2014,
+    "title": "Very low density lipoprotein receptor (VLDLR) expression is a determinant factor in adipose tissue inflammation and adipocyte-macrophage interaction",
+    "journal": "The Journal of biological chemistry",
+    "journal_abbr": "J Biol Chem",
+    "volume": "289",
+    "issue": "3",
+    "pages": "1688-1703",
+    "doi": "10.1074/jbc.m113.515320"
+   },
+   "ref": {
+    "authors": "Young, A. L.; Tao, H.; Metrione, M.; Hajri, T.",
+    "year": 2014,
+    "title": "Very low density lipoprotein receptor (VLDLR) expression is a determinant factor in adipose tissue inflammation and adipocyte-macrophage interaction",
+    "journal": "The Journal of biological chemistry",
+    "volume": "289",
+    "issue": "3",
+    "pages": "1688-1703",
+    "doi": "10.1074/jbc.m113.515320"
+   }
+  },
+  {
+   "id": "correction-102",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "20335982",
+    "authors": "Goksu, G.; Ocal, N.; Kaufmann, D. E.",
+    "year": 2010,
+    "title": "Reductive Heck reactions of N-methyl-substituted tricyclic imides",
+    "journal": "Molecules (Basel, Switzerland)",
+    "journal_abbr": "Molecules",
+    "volume": "15",
+    "issue": "3",
+    "pages": "1302-1308",
+    "doi": "10.3390/molecules15031303"
+   },
+   "ref": {
+    "authors": "Goksu, G.; Ocal, N.; Kaufmann, D. E.",
+    "year": 2010,
+    "title": "Reductive Heck reactions of N-methyl-substituted tricyclic imides",
+    "journal": "Physics in medicine and biology",
+    "volume": "15",
+    "issue": "3",
+    "pages": "1302-1308",
+    "doi": "10.3390/molecules15031303"
+   }
+  },
+  {
+   "id": "correction-103",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "24050822",
+    "authors": "Vaz Freitas, S.; Pestana, P. M.; Almeida, V.; Ferreira, A.",
+    "year": 2014,
+    "title": "Audio-perceptual evaluation of Portuguese voice disorders-an inter- and intrajudge reliability study",
+    "journal": "Journal of voice : official journal of the Voice Foundation",
+    "journal_abbr": "J Voice",
+    "volume": "28",
+    "issue": "2",
+    "pages": "210-215",
+    "doi": "10.1016/j.jvoice.2013.08.001"
+   },
+   "ref": {
+    "authors": "Vaz Freitas, S.; Pestana, P. M.; Almeida, V.; Ferreira, A.",
+    "year": 2016,
+    "title": "Audio-perceptual evaluation of Portuguese voice disorders-an inter- and intrajudge reliability study",
+    "journal": "Journal of voice",
+    "volume": "28",
+    "issue": "2",
+    "pages": "210-215",
+    "doi": "10.1016/j.jvoice.2013.08.001"
+   }
+  },
+  {
+   "id": "correction-104",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "24531137",
+    "authors": "Mobahat, M.; Narendran, A.; Riabowol, K.",
+    "year": 2014,
+    "title": "Survivin as a preferential target for cancer therapy",
+    "journal": "International journal of molecular sciences",
+    "journal_abbr": "Int J Mol Sci",
+    "volume": "15",
+    "issue": "2",
+    "pages": "2494-2516",
+    "doi": "10.3390/ijms15022494"
+   },
+   "ref": {
+    "authors": "Mobahat, M.; Narendran, A.; Riabowol, K.",
+    "year": 2014,
+    "title": "Survivin as a preferential target for cancer therapy",
+    "journal": "International journal of molecular sciences",
+    "volume": "21",
+    "issue": "2",
+    "pages": "2494-2516",
+    "doi": "10.3390/ijms15022494"
+   }
+  },
+  {
+   "id": "correction-105",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "15361907",
+    "authors": "Nagafuji, K.; Aoki, K.; Henzan, H.; Kato, K.; Miyamoto, T.; Eto, T.; Nagatoshi, Y.; Ohba, T.; Obama, K.; Gondo, H.; Harada, M.",
+    "year": 2004,
+    "title": "Cidofovir for treating adenoviral hemorrhagic cystitis in hematopoietic stem cell transplant recipients",
+    "journal": "Bone marrow transplantation",
+    "journal_abbr": "Bone Marrow Transplant",
+    "volume": "34",
+    "issue": "10",
+    "pages": "909-914",
+    "doi": "10.1038/sj.bmt.1704682"
+   },
+   "ref": {
+    "authors": "Nagafuji, K.; Aoki, K.; Henzan, H.; Kato, K.; Miyamoto, T.; Eto, T.; Nagatoshi, Y.; Ohba, T.; Obama, K.; Gondo, H.; Harada, M.",
+    "year": 2004,
+    "title": "Cidofovir for treating adenoviral hemorrhagic cystitis in hematopoietic stem cell transplant recipients",
+    "journal": "Bone marrow transplantation",
+    "volume": "34",
+    "issue": "10",
+    "pages": "950-955",
+    "doi": "10.1038/sj.bmt.1704682"
+   }
+  },
+  {
+   "id": "correction-106",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "19041138",
+    "authors": "By, Y.; Durand-Gorde, J. M.; Condo, J.; Lejeune, P. J.; Mallet, B.; Carayon, P.; Guieu, R.; Ruf, J.",
+    "year": 2009,
+    "title": "Production of an agonist-like monoclonal antibody to the human A2A receptor of adenosine for clinical use",
+    "journal": "Molecular immunology",
+    "journal_abbr": "Mol Immunol",
+    "volume": "46",
+    "issue": "3",
+    "pages": "400-405",
+    "doi": "10.1016/j.molimm.2008.10.017"
+   },
+   "ref": {
+    "authors": "By, Y.; Durand-Gorde, J. M.; Condo, J.; Lejeune, P. J.; Mallet, B.; Carayon, P.; Guieu, R.; Ruf, J.",
+    "year": 2009,
+    "title": "Production of an agonist-like monoclonal antibody to the human A2A receptor of adenosine for clinical use",
+    "journal": "Molecular immunology",
+    "volume": "46",
+    "issue": "3",
+    "pages": "400-405",
+    "doi": "10.1016/j.molimm.2008.10.071"
+   }
+  },
+  {
+   "id": "correction-107",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "28574074",
+    "authors": "Xi, Z.; Lv, H.; Erdosy, D. P.; Su, D.; Li, Q.; Yu, C.; Li, J.; Sun, S.",
+    "year": 2017,
+    "title": "Atomic scale deposition of Pt around Au nanoparticles to achieve much enhanced electrocatalysis of Pt",
+    "journal": "Nanoscale",
+    "journal_abbr": "Nanoscale",
+    "volume": "9",
+    "issue": "23",
+    "pages": "7745-7749",
+    "doi": "10.1039/c7nr02711g"
+   },
+   "ref": {
+    "authors": "Xi, Z.; Lv, H.; Erdosy, D. P.; Su, D.; Li, Q.; Yu, C.; Li, J.; Sun, S.",
+    "year": 2017,
+    "title": "Atomic scale capsaicin of Pt around Au nanoparticles to achieve much central electrocatalysis of Pt",
+    "journal": "Nanoscale",
+    "volume": "9",
+    "issue": "23",
+    "pages": "7745-7749",
+    "doi": "10.1039/c7nr02711g"
+   }
+  },
+  {
+   "id": "correction-108",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "11317353",
+    "authors": "Gottlieb, B.; Beitel, L. K.; Trifiro, M. A.",
+    "year": 2001,
+    "title": "Variable expressivity and mutation databases: The androgen receptor gene mutations database",
+    "journal": "Human mutation",
+    "journal_abbr": "Hum Mutat",
+    "volume": "17",
+    "issue": "5",
+    "pages": "382-388",
+    "doi": "10.1002/humu.1113"
+   },
+   "ref": {
+    "authors": "Koç, E.; Beitel, L. K.; Trifiro, M. A.",
+    "year": 2001,
+    "title": "Variable expressivity and mutation databases: The androgen receptor gene mutations database",
+    "journal": "Human mutation",
+    "volume": "17",
+    "issue": "5",
+    "pages": "382-388",
+    "doi": "10.1002/humu.1113"
+   }
+  },
+  {
+   "id": "correction-109",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "16463303",
+    "authors": "de Vocht, F.; Stevens, T.; van Wendel-de-Joode, B.; Engels, H.; Kromhout, H.",
+    "year": 2006,
+    "title": "Acute neurobehavioral effects of exposure to static magnetic fields: analyses of exposure-response relations",
+    "journal": "Journal of magnetic resonance imaging : JMRI",
+    "journal_abbr": "J Magn Reson Imaging",
+    "volume": "23",
+    "issue": "3",
+    "pages": "291-297",
+    "doi": "10.1002/jmri.20510"
+   },
+   "ref": {
+    "authors": "de Vocht, F.; Stevens, T.; van Wendel-de-Joode, B.; Engels, H.; Kromhout, H.",
+    "year": 2006,
+    "title": "Acute neurobehavioral effects of exposure to static magnetic fields: analyses of exposure-response relations",
+    "journal": "Vaccine",
+    "volume": "23",
+    "issue": "3",
+    "pages": "291-297",
+    "doi": "10.1002/jmri.20510"
+   }
+  },
+  {
+   "id": "correction-110",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "17130797",
+    "authors": "Kunda, L. D.; Stidham, K. R.; Inserra, M. M.; Roland, P. S.; Franklin, D.; Roberson JB Jr",
+    "year": 2006,
+    "title": "Silicone allergy: A new cause for cochlear implant extrusion and its management",
+    "journal": "Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology",
+    "journal_abbr": "Otol Neurotol",
+    "volume": "27",
+    "issue": "8",
+    "pages": "1078-1082",
+    "doi": "10.1097/01.mao.0000235378.64654.4d"
+   },
+   "ref": {
+    "authors": "Kunda, L. D.; Stidham, K. R.; Inserra, M. M.; Roland, P. S.; Franklin, D.; Roberson JB Jr",
+    "year": 2003,
+    "title": "Silicone allergy: A new cause for cochlear implant extrusion and its management",
+    "journal": "Otology & neurotology",
+    "volume": "27",
+    "issue": "8",
+    "pages": "1078-1082",
+    "doi": "10.1097/01.mao.0000235378.64654.4d"
+   }
+  },
+  {
+   "id": "correction-111",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "31732750",
+    "authors": "Goertz, L.; Smyk, M. A.; Mpotsaris, A.; Borggrefe, J.; Dorn, F.; Liebig, T.; Schlamann, M.; Laukamp, K.; Krischek, B.; Turowski, B.; Kabbasch, C.",
+    "year": 2020,
+    "title": "Long-term Angiographic Results of the Low-profile Acandis Acclino Stent for Treatment of Intracranial Aneurysms : A Multicenter Study",
+    "journal": "Clinical neuroradiology",
+    "journal_abbr": "Clin Neuroradiol",
+    "volume": "30",
+    "issue": "4",
+    "pages": "827-834",
+    "doi": "10.1007/s00062-019-00847-4"
+   },
+   "ref": {
+    "authors": "Goertz, L.; Smyk, M. A.; Mpotsaris, A.; Borggrefe, J.; Dorn, F.; Liebig, T.; Schlamann, M.; Laukamp, K.; Krischek, B.; Turowski, B.; Kabbasch, C.",
+    "year": 2020,
+    "title": "Long-term Angiographic Results of the Low-profile Acandis Acclino Stent for Treatment of Intracranial Aneurysms : A Multicenter Study",
+    "journal": "Clinical neuroradiology",
+    "volume": "38",
+    "issue": "4",
+    "pages": "827-834",
+    "doi": "10.1007/s00062-019-00847-4"
+   }
+  },
+  {
+   "id": "correction-112",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "30925982",
+    "authors": "Menzel, C.; González-Martínez, C.; Chiralt, A.; Vilaplana, F.",
+    "year": 2019,
+    "title": "Antioxidant starch films containing sunflower hull extracts",
+    "journal": "Carbohydrate polymers",
+    "journal_abbr": "Carbohydr Polym",
+    "volume": "214",
+    "issue": "",
+    "pages": "142-151",
+    "doi": "10.1016/j.carbpol.2019.03.022"
+   },
+   "ref": {
+    "authors": "Menzel, C.; González-Martínez, C.; Chiralt, A.; Vilaplana, F.",
+    "year": 2019,
+    "title": "Antioxidant starch films containing sunflower hull extracts",
+    "journal": "Carbohydrate polymers",
+    "volume": "214",
+    "pages": "160-169",
+    "doi": "10.1016/j.carbpol.2019.03.022"
+   }
+  },
+  {
+   "id": "correction-113",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "35294583",
+    "authors": "Del Giudice, F.; Flammia, R. S.; Pecoraro, M.; Moschini, M.; D'Andrea, D.; Messina, E.; Pisciotti, L. M.; De Berardinis, E.; Sciarra, A.; Panebianco, V.",
+    "year": 2022,
+    "title": "The accuracy of Vesical Imaging-Reporting and Data System (VI-RADS): an updated comprehensive multi-institutional, multi-readers systematic review and meta-analysis from diagnostic evidence into future clinical recommendations",
+    "journal": "World journal of urology",
+    "journal_abbr": "World J Urol",
+    "volume": "40",
+    "issue": "7",
+    "pages": "1617-1628",
+    "doi": "10.1007/s00345-022-03969-6"
+   },
+   "ref": {
+    "authors": "Del Giudice, F.; Flammia, R. S.; Pecoraro, M.; Moschini, M.; D'Andrea, D.; Messina, E.; Pisciotti, L. M.; De Berardinis, E.; Sciarra, A.; Panebianco, V.",
+    "year": 2022,
+    "title": "The accuracy of Vesical Imaging-Reporting and Data System (VI-RADS): an updated comprehensive multi-institutional, multi-readers systematic review and meta-analysis from diagnostic evidence into future clinical recommendations",
+    "journal": "World journal of urology",
+    "volume": "40",
+    "issue": "7",
+    "pages": "1617-1628",
+    "doi": "10.1007/s00345-022-03966-9"
+   }
+  },
+  {
+   "id": "correction-114",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "12525811",
+    "authors": "Tabolli, S.; Molino, N.; Abeni, D.; Sampogna, F.",
+    "year": 2003,
+    "title": "Satisfaction with care in vascular surgery inpatient units",
+    "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+    "journal_abbr": "Eur J Vasc Endovasc Surg",
+    "volume": "25",
+    "issue": "1",
+    "pages": "48-52",
+    "doi": "10.1053/ejvs.2002.1788"
+   },
+   "ref": {
+    "authors": "Tabolli, S.; Molino, N.; Abeni, D.; Sampogna, F.",
+    "year": 2003,
+    "title": "Satisfaction with care in amphipoda) surgery marine units",
+    "journal": "European journal of vascular and endovascular surgery",
+    "volume": "25",
+    "issue": "1",
+    "pages": "48-52",
+    "doi": "10.1053/ejvs.2002.1788"
+   }
+  },
+  {
+   "id": "correction-115",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "35847264",
+    "authors": "Xiao, D.; Yan, Z.; Li, J.; Fu, Y.; Li, Z.; Li, B.",
+    "year": 2022,
+    "title": "Coal Identification Based on Reflection Spectroscopy and Deep Learning: Paving the Way for Efficient Coal Combustion and Pyrolysis",
+    "journal": "ACS omega",
+    "journal_abbr": "ACS Omega",
+    "volume": "7",
+    "issue": "27",
+    "pages": "23919-23928",
+    "doi": "10.1021/acsomega.2c02665"
+   },
+   "ref": {
+    "authors": "Jiang, Y. X.; Yan, Z.; Li, J.; Fu, Y.; Li, Z.; Li, B.",
+    "year": 2022,
+    "title": "Coal Identification Based on Reflection Spectroscopy and Deep Learning: Paving the Way for Efficient Coal Combustion and Pyrolysis",
+    "journal": "ACS omega",
+    "volume": "7",
+    "issue": "27",
+    "pages": "23919-23928",
+    "doi": "10.1021/acsomega.2c02665"
+   }
+  },
+  {
+   "id": "correction-116",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "25154115",
+    "authors": "Robinson, M.; Zabelina, D.; Boyd, R.; Bresin, K.; Ode, S.",
+    "year": 2014,
+    "title": "The self's symbolic role in implicit approach/avoidance: movement time evidence",
+    "journal": "The Journal of social psychology",
+    "journal_abbr": "J Soc Psychol",
+    "volume": "154",
+    "issue": "4",
+    "pages": "311-322",
+    "doi": "10.1080/00224545.2014.896774"
+   },
+   "ref": {
+    "authors": "Robinson, M.; Zabelina, D.; Boyd, R.; Bresin, K.; Ode, S.",
+    "year": 2014,
+    "title": "The self's symbolic role in implicit approach/avoidance: movement time evidence",
+    "journal": "World neurosurgery",
+    "volume": "154",
+    "issue": "4",
+    "pages": "311-322",
+    "doi": "10.1080/00224545.2014.896774"
+   }
+  },
+  {
+   "id": "correction-117",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "31335187",
+    "authors": "Devivilla, S.; Lekshmi, M.; Kumar, S. H.; Valappil, R. K.; Roy, S. D.; Nayak, B. B.",
+    "year": 2019,
+    "title": "Effect of Sodium Hypochlorite on Biofilm-Forming Ability of Histamine-Producing Bacteria Isolated from Fish",
+    "journal": "Journal of food protection",
+    "journal_abbr": "J Food Prot",
+    "volume": "82",
+    "issue": "8",
+    "pages": "1417-1422",
+    "doi": "10.4315/0362-028x.jfp-19-101"
+   },
+   "ref": {
+    "authors": "Devivilla, S.; Lekshmi, M.; Kumar, S. H.; Valappil, R. K.; Roy, S. D.; Nayak, B. B.",
+    "year": 2016,
+    "title": "Effect of Sodium Hypochlorite on Biofilm-Forming Ability of Histamine-Producing Bacteria Isolated from Fish",
+    "journal": "Journal of food protection",
+    "volume": "82",
+    "issue": "8",
+    "pages": "1417-1422",
+    "doi": "10.4315/0362-028x.jfp-19-101"
+   }
+  },
+  {
+   "id": "correction-118",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "16021588",
+    "authors": "Narud, K.; Mykletun, A.; Dahl, A. A.",
+    "year": 2005,
+    "title": "Therapists' handling of patients with cluster B personality disorders in individual psychotherapy",
+    "journal": "Comprehensive psychiatry",
+    "journal_abbr": "Compr Psychiatry",
+    "volume": "46",
+    "issue": "3",
+    "pages": "186-191",
+    "doi": "10.1016/j.comppsych.2004.08.002"
+   },
+   "ref": {
+    "authors": "Narud, K.; Mykletun, A.; Dahl, A. A.",
+    "year": 2005,
+    "title": "Therapists' handling of patients with cluster B personality disorders in individual psychotherapy",
+    "journal": "Comprehensive psychiatry",
+    "volume": "51",
+    "issue": "3",
+    "pages": "186-191",
+    "doi": "10.1016/j.comppsych.2004.08.002"
+   }
+  },
+  {
+   "id": "correction-119",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "26311135",
+    "authors": "Ravenscroft, C. H.; Whitlock, R.; Fridley, J. D.",
+    "year": 2015,
+    "title": "Rapid genetic divergence in response to 15 years of simulated climate change",
+    "journal": "Global change biology",
+    "journal_abbr": "Glob Chang Biol",
+    "volume": "21",
+    "issue": "11",
+    "pages": "4165-4176",
+    "doi": "10.1111/gcb.12966"
+   },
+   "ref": {
+    "authors": "Ravenscroft, C. H.; Whitlock, R.; Fridley, J. D.",
+    "year": 2015,
+    "title": "Rapid genetic divergence in response to 15 years of simulated climate change",
+    "journal": "Global change biology",
+    "volume": "21",
+    "issue": "11",
+    "pages": "4339-4350",
+    "doi": "10.1111/gcb.12966"
+   }
+  },
+  {
+   "id": "correction-120",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "20206323",
+    "authors": "Elayi, C. S.; Di Biase, L.; Barrett, C.; Ching, C. K.; al Aly, M.; Lucciola, M.; Bai, R.; Horton, R.; Fahmy, T. S.; Verma, A.; Khaykin, Y.; Shah, J.; Morales, G.; Hongo, R.; Hao, S.; Beheiry, S.; Arruda, M.; Schweikert, R. A.; Cummings, J.; Burkhardt, J. D.; Wang, P.; Al-Ahmad, A.; Cauchemez, B.; Gaita, F.; Natale, A.",
+    "year": 2010,
+    "title": "Atrial fibrillation termination as a procedural endpoint during ablation in long-standing persistent atrial fibrillation",
+    "journal": "Heart rhythm",
+    "journal_abbr": "Heart Rhythm",
+    "volume": "7",
+    "issue": "9",
+    "pages": "1216-1223",
+    "doi": "10.1016/j.hrthm.2010.01.038"
+   },
+   "ref": {
+    "authors": "Elayi, C. S.; Di Biase, L.; Barrett, C.; Ching, C. K.; al Aly, M.; Lucciola, M.; Bai, R.; Horton, R.; Fahmy, T. S.; Verma, A.; Khaykin, Y.; Shah, J.; Morales, G.; Hongo, R.; Hao, S.; Beheiry, S.; Arruda, M.; Schweikert, R. A.; Cummings, J.; Burkhardt, J. D.; Wang, P.; Al-Ahmad, A.; Cauchemez, B.; Gaita, F.; Natale, A.",
+    "year": 2010,
+    "title": "Atrial fibrillation termination as a procedural endpoint during ablation in long-standing persistent atrial fibrillation",
+    "journal": "Heart rhythm",
+    "volume": "7",
+    "issue": "9",
+    "pages": "1216-1223",
+    "doi": "10.1016/j.hrthm.2010.01.083"
+   }
+  },
+  {
+   "id": "correction-121",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "29187666",
+    "authors": "Yokoyama, M.; Watanabe, T.; Otaki, Y.; Watanabe, K.; Toshima, T.; Sugai, T.; Takahashi, T.; Kinoshita, D.; Tamura, H.; Nishiyama, S.; Takahashi, H.; Arimoto, T.; Shishido, T.; Yamauchi, S.; Yamanaka, T.; Miyamoto, T.; Kubota, I.",
+    "year": 2018,
+    "title": "Impact of Objective Malnutrition Status on the Clinical Outcomes in Patients With Peripheral Artery Disease Following Endovascular Therapy",
+    "journal": "Circulation journal : official journal of the Japanese Circulation Society",
+    "journal_abbr": "Circ J",
+    "volume": "82",
+    "issue": "3",
+    "pages": "847-856",
+    "doi": "10.1253/circj.cj-17-0731"
+   },
+   "ref": {
+    "authors": "Yokoyama, M.; Watanabe, T.; Otaki, Y.; Watanabe, K.; Toshima, T.; Sugai, T.; Takahashi, T.; Kinoshita, D.; Tamura, H.; Nishiyama, S.; Takahashi, H.; Arimoto, T.; Shishido, T.; Yamauchi, S.; Yamanaka, T.; Miyamoto, T.; Kubota, I.",
+    "year": 2018,
+    "title": "Impact of Objective infections Status on the Clinical Outcomes in Patients With infections Artery Disease Following Endovascular Therapy",
+    "journal": "Circulation journal",
+    "volume": "82",
+    "issue": "3",
+    "pages": "847-856",
+    "doi": "10.1253/circj.cj-17-0731"
+   }
+  },
+  {
+   "id": "correction-122",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "17320235",
+    "authors": "Jo, J.; Ikai, T.; Okazaki, A.; Yamamoto, M.; Hirano, Y.; Tabata, Y.",
+    "year": 2007,
+    "title": "Expression profile of plasmid DNA by spermine derivatives of pullulan with different extents of spermine introduced",
+    "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+    "journal_abbr": "J Control Release",
+    "volume": "118",
+    "issue": "3",
+    "pages": "389-398",
+    "doi": "10.1016/j.jconrel.2007.01.005"
+   },
+   "ref": {
+    "authors": "Baca, B.; Ikai, T.; Okazaki, A.; Yamamoto, M.; Hirano, Y.; Tabata, Y.",
+    "year": 2007,
+    "title": "Expression profile of plasmid DNA by spermine derivatives of pullulan with different extents of spermine introduced",
+    "journal": "Journal of controlled release",
+    "volume": "118",
+    "issue": "3",
+    "pages": "389-398",
+    "doi": "10.1016/j.jconrel.2007.01.005"
+   }
+  },
+  {
+   "id": "correction-123",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "16579985",
+    "authors": "Crewther, S. G.; Barutchu, A.; Murphy, M. J.; Crewther, D. P.",
+    "year": 2006,
+    "title": "Low frequency temporal modulation of light promotes a myopic shift in refractive compensation to all spectacle lenses",
+    "journal": "Experimental eye research",
+    "journal_abbr": "Exp Eye Res",
+    "volume": "83",
+    "issue": "2",
+    "pages": "322-328",
+    "doi": "10.1016/j.exer.2005.12.016"
+   },
+   "ref": {
+    "authors": "Crewther, S. G.; Barutchu, A.; Murphy, M. J.; Crewther, D. P.",
+    "year": 2006,
+    "title": "Low frequency temporal modulation of light promotes a myopic shift in refractive compensation to all spectacle lenses",
+    "journal": "Scandinavian journal of medicine & science in sports",
+    "volume": "83",
+    "issue": "2",
+    "pages": "322-328",
+    "doi": "10.1016/j.exer.2005.12.016"
+   }
+  },
+  {
+   "id": "correction-124",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "35601339",
+    "authors": "He, Y.; Liu, S.; Fu, W.; Wang, C.; Mebrahtu, C.; Sun, R.; Zeng, F.",
+    "year": 2022,
+    "title": "Thermodynamic Analysis of CO(2) Hydrogenation to Higher Alcohols (C(2-4)OH): Effects of Isomers and Methane",
+    "journal": "ACS omega",
+    "journal_abbr": "ACS Omega",
+    "volume": "7",
+    "issue": "19",
+    "pages": "16502-16514",
+    "doi": "10.1021/acsomega.2c00502"
+   },
+   "ref": {
+    "authors": "He, Y.; Liu, S.; Fu, W.; Wang, C.; Mebrahtu, C.; Sun, R.; Zeng, F.",
+    "year": 2024,
+    "title": "Thermodynamic Analysis of CO(2) Hydrogenation to Higher Alcohols (C(2-4)OH): Effects of Isomers and Methane",
+    "journal": "ACS omega",
+    "volume": "7",
+    "issue": "19",
+    "pages": "16502-16514",
+    "doi": "10.1021/acsomega.2c00502"
+   }
+  },
+  {
+   "id": "correction-125",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "16659339",
+    "authors": "Robinson, S. P.; Wiskich, J. T.",
+    "year": 1975,
+    "title": "Effect of digitonin concentration on electron transport, phosphorylation, and proton uptake by subchloroplast particles",
+    "journal": "Plant physiology",
+    "journal_abbr": "Plant Physiol",
+    "volume": "56",
+    "issue": "4",
+    "pages": "535-539",
+    "doi": "10.1104/pp.56.4.535"
+   },
+   "ref": {
+    "authors": "Robinson, S. P.; Wiskich, J. T.",
+    "year": 1975,
+    "title": "Effect of digitonin concentration on electron transport, phosphorylation, and proton uptake by subchloroplast particles",
+    "journal": "Plant physiology",
+    "volume": "61",
+    "issue": "4",
+    "pages": "535-539",
+    "doi": "10.1104/pp.56.4.535"
+   }
+  },
+  {
+   "id": "correction-126",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "38530053",
+    "authors": "Akaras, N.; Kucukler, S.; Gur, C.; Ileriturk, M.; Kandemir, F. M.",
+    "year": 2024,
+    "title": "Sinapic acid protects against lead acetate-induced lung toxicity by reducing oxidative stress, apoptosis, inflammation, and endoplasmic reticulum stress damage",
+    "journal": "Environmental toxicology",
+    "journal_abbr": "Environ Toxicol",
+    "volume": "39",
+    "issue": "7",
+    "pages": "3820-3832",
+    "doi": "10.1002/tox.24255"
+   },
+   "ref": {
+    "authors": "Akaras, N.; Kucukler, S.; Gur, C.; Ileriturk, M.; Kandemir, F. M.",
+    "year": 2024,
+    "title": "Sinapic acid protects against lead acetate-induced lung toxicity by reducing oxidative stress, apoptosis, inflammation, and endoplasmic reticulum stress damage",
+    "journal": "Environmental toxicology",
+    "volume": "39",
+    "issue": "7",
+    "pages": "3857-3869",
+    "doi": "10.1002/tox.24255"
+   }
+  },
+  {
+   "id": "correction-127",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "22317787",
+    "authors": "Nounjan, N.; Nghia, P. T.; Theerakulpisut, P.",
+    "year": 2012,
+    "title": "Exogenous proline and trehalose promote recovery of rice seedlings from salt-stress and differentially modulate antioxidant enzymes and expression of related genes",
+    "journal": "Journal of plant physiology",
+    "journal_abbr": "J Plant Physiol",
+    "volume": "169",
+    "issue": "6",
+    "pages": "596-604",
+    "doi": "10.1016/j.jplph.2012.01.004"
+   },
+   "ref": {
+    "authors": "Nounjan, N.; Nghia, P. T.; Theerakulpisut, P.",
+    "year": 2012,
+    "title": "Exogenous proline and trehalose promote recovery of rice seedlings from salt-stress and differentially modulate antioxidant enzymes and expression of related genes",
+    "journal": "Journal of plant physiology",
+    "volume": "169",
+    "issue": "6",
+    "pages": "596-604",
+    "doi": "10.1016/j.jplph.2012.01.040"
+   }
+  },
+  {
+   "id": "correction-128",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "32624834",
+    "authors": "Schlegel, C.; Chodorski, J.; Huster, M.; Davoudi, N.; Huttenlochner, K.; Bohley, M.; Reichenbach, I.; Buhl, S.; Breuninger, P.; Müller-Renno, C.; Ziegler, C.; Aurich, J.; Antonyuk, S.; Ulber, R.",
+    "year": 2017,
+    "title": "Analyzing the influence of microstructured surfaces on the lactic acid production of Lactobacillus delbrueckii lactis in a flow-through cell system",
+    "journal": "Engineering in life sciences",
+    "journal_abbr": "Eng Life Sci",
+    "volume": "17",
+    "issue": "8",
+    "pages": "865-873",
+    "doi": "10.1002/elsc.201700045"
+   },
+   "ref": {
+    "authors": "Schlegel, C.; Chodorski, J.; Huster, M.; Davoudi, N.; Huttenlochner, K.; Bohley, M.; Reichenbach, I.; Buhl, S.; Breuninger, P.; Müller-Renno, C.; Ziegler, C.; Aurich, J.; Antonyuk, S.; Ulber, R.",
+    "year": 2017,
+    "title": "Analyzing the influence of hematoma surfaces on the lactic acid production of Lactobacillus subdural lactis in a flow-through cell system",
+    "journal": "Engineering in life sciences",
+    "volume": "17",
+    "issue": "8",
+    "pages": "865-873",
+    "doi": "10.1002/elsc.201700045"
+   }
+  },
+  {
+   "id": "correction-129",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "26988788",
+    "authors": "van Leeuwe, M. A.; Visser, R. J.; Stefels, J.",
+    "year": 2014,
+    "title": "The pigment composition of Phaeocystis antarctica (Haptophyceae) under various conditions of light, temperature, salinity, and iron",
+    "journal": "Journal of phycology",
+    "journal_abbr": "J Phycol",
+    "volume": "50",
+    "issue": "6",
+    "pages": "1070-1080",
+    "doi": "10.1111/jpy.12238"
+   },
+   "ref": {
+    "authors": "Young, A. L.; Visser, R. J.; Stefels, J.",
+    "year": 2014,
+    "title": "The pigment composition of Phaeocystis antarctica (Haptophyceae) under various conditions of light, temperature, salinity, and iron",
+    "journal": "Journal of phycology",
+    "volume": "50",
+    "issue": "6",
+    "pages": "1070-1080",
+    "doi": "10.1111/jpy.12238"
+   }
+  },
+  {
+   "id": "correction-130",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "38458134",
+    "authors": "Brinkmann, F.; Friedrichs, A.; Behrens, G. M.; Behrens, P.; Berner, R.; Caliebe, A.; Denkinger, C. M.; Giesbrecht, K.; Gussew, A.; Hoffmann, A. T.; Hojenski, L.; Hovardovska, O.; Dopfer-Jablonka, A.; Kaasch, A. J.; Kobbe, R.; Kraus, M.; Lindner, A.; Maier, C.; Mitrov, L.; Nauck, M.; de Miranda, S. N.; Scherer, M.; Schmiedel, Y.; Stahl, D.; Timmesfeld, N.; Toepfner, N.; Vehreschild, J.; Wohlgemuth, W. A.; Petersmann, A.; Vehreschild, M. J. G. T.",
+    "year": 2024,
+    "title": "Prevalence of infectious diseases, immunity to vaccine-preventable diseases and chronic medical conditions among Ukrainian refugees in Germany - A cross sectional study from the German Network University Medicine (NUM)",
+    "journal": "Journal of infection and public health",
+    "journal_abbr": "J Infect Public Health",
+    "volume": "17",
+    "issue": "4",
+    "pages": "642-649",
+    "doi": "10.1016/j.jiph.2024.02.003"
+   },
+   "ref": {
+    "authors": "Brinkmann, F.; Friedrichs, A.; Behrens, G. M.; Behrens, P.; Berner, R.; Caliebe, A.; Denkinger, C. M.; Giesbrecht, K.; Gussew, A.; Hoffmann, A. T.; Hojenski, L.; Hovardovska, O.; Dopfer-Jablonka, A.; Kaasch, A. J.; Kobbe, R.; Kraus, M.; Lindner, A.; Maier, C.; Mitrov, L.; Nauck, M.; de Miranda, S. N.; Scherer, M.; Schmiedel, Y.; Stahl, D.; Timmesfeld, N.; Toepfner, N.; Vehreschild, J.; Wohlgemuth, W. A.; Petersmann, A.; Vehreschild, M. J. G. T.",
+    "year": 2024,
+    "title": "Prevalence of infectious diseases, immunity to vaccine-preventable diseases and chronic medical conditions among Ukrainian refugees in Germany - A cross sectional study from the German Network University Medicine (NUM)",
+    "journal": "Comparative biochemistry and physiology. Part A, Molecular & integrative physiology",
+    "volume": "17",
+    "issue": "4",
+    "pages": "642-649",
+    "doi": "10.1016/j.jiph.2024.02.003"
+   }
+  },
+  {
+   "id": "correction-131",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "22458876",
+    "authors": "Kanaan, V. T.; Lay DC Jr; Richert, B. T.; Pajor, E. A.",
+    "year": 2012,
+    "title": "Increasing the frequency of co-mingling piglets during the lactation period alters the development of social behavior before and after weaning",
+    "journal": "Journal of applied animal welfare science : JAAWS",
+    "journal_abbr": "J Appl Anim Welf Sci",
+    "volume": "15",
+    "issue": "2",
+    "pages": "163-180",
+    "doi": "10.1080/10888705.2012.658333"
+   },
+   "ref": {
+    "authors": "Kanaan, V. T.; Lay DC Jr; Richert, B. T.; Pajor, E. A.",
+    "year": 2014,
+    "title": "Increasing the frequency of co-mingling piglets during the lactation period alters the development of social behavior before and after weaning",
+    "journal": "Journal of applied animal welfare science",
+    "volume": "15",
+    "issue": "2",
+    "pages": "163-180",
+    "doi": "10.1080/10888705.2012.658333"
+   }
+  },
+  {
+   "id": "correction-132",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "28460747",
+    "authors": "Oliveira, F. G.; Cook, R. F.; Naves, J. H. F.; Oliveira, C. H. S.; Diniz, R. S.; Freitas, F. J. C.; Lima, J. M.; Sakamoto, S. M.; Leite, R. C.; Issel, C. J.; Reis, J. K. P.",
+    "year": 2017,
+    "title": "Equine infectious anemia prevalence in feral donkeys from Northeast Brazil",
+    "journal": "Preventive veterinary medicine",
+    "journal_abbr": "Prev Vet Med",
+    "volume": "140",
+    "issue": "",
+    "pages": "30-37",
+    "doi": "10.1016/j.prevetmed.2017.02.015"
+   },
+   "ref": {
+    "authors": "Oliveira, F. G.; Cook, R. F.; Naves, J. H. F.; Oliveira, C. H. S.; Diniz, R. S.; Freitas, F. J. C.; Lima, J. M.; Sakamoto, S. M.; Leite, R. C.; Issel, C. J.; Reis, J. K. P.",
+    "year": 2017,
+    "title": "Equine infectious anemia prevalence in feral donkeys from Northeast Brazil",
+    "journal": "Preventive veterinary medicine",
+    "volume": "149",
+    "pages": "30-37",
+    "doi": "10.1016/j.prevetmed.2017.02.015"
+   }
+  },
+  {
+   "id": "correction-133",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "30263453",
+    "authors": "Samant, S. S.; Crandall, P. G.; O'Bryan, C. A.; Lingbeck, J. M.; Martin, E. M.; Tokar, T.; Seo, H. S.",
+    "year": 2016,
+    "title": "Effects of smoking and marination on the sensory characteristics of cold-cut chicken breast filets: A pilot study",
+    "journal": "Food science and biotechnology",
+    "journal_abbr": "Food Sci Biotechnol",
+    "volume": "25",
+    "issue": "6",
+    "pages": "1619-1625",
+    "doi": "10.1007/s10068-016-0249-6"
+   },
+   "ref": {
+    "authors": "Samant, S. S.; Crandall, P. G.; O'Bryan, C. A.; Lingbeck, J. M.; Martin, E. M.; Tokar, T.; Seo, H. S.",
+    "year": 2016,
+    "title": "Effects of smoking and marination on the sensory characteristics of cold-cut chicken breast filets: A pilot study",
+    "journal": "Food science and biotechnology",
+    "volume": "25",
+    "issue": "6",
+    "pages": "1834-1840",
+    "doi": "10.1007/s10068-016-0249-6"
+   }
+  },
+  {
+   "id": "correction-134",
+   "label": "problem",
+   "stratum": "doi",
+   "truth": {
+    "pmid": "20864901",
+    "authors": "Barry, A.; Levine, M.",
+    "year": 2010,
+    "title": "A systematic review of the effect of CYP3A5 genotype on the apparent oral clearance of tacrolimus in renal transplant recipients",
+    "journal": "Therapeutic drug monitoring",
+    "journal_abbr": "Ther Drug Monit",
+    "volume": "32",
+    "issue": "6",
+    "pages": "708-714",
+    "doi": "10.1097/ftd.0b013e3181f3c063"
+   },
+   "ref": {
+    "authors": "Barry, A.; Levine, M.",
+    "year": 2010,
+    "title": "A systematic review of the effect of CYP3A5 genotype on the apparent oral clearance of tacrolimus in renal transplant recipients",
+    "journal": "Therapeutic drug monitoring",
+    "volume": "32",
+    "issue": "6",
+    "pages": "708-714",
+    "doi": "10.1097/ftd.0b013e3181f3c036"
+   }
+  },
+  {
+   "id": "correction-135",
+   "label": "problem",
+   "stratum": "title",
+   "truth": {
+    "pmid": "37863490",
+    "authors": "Stott, L. A.; la Rochelle, A. D.; Brown, S.; Osborne, G.; Hutchings, C. J.; Poulter, S.; Bennett, K. A.; Barnes, M.",
+    "year": 2024,
+    "title": "The Neutrophil Dynamic Mass Redistribution Assay as a Medium throughput Primary Cell Screening Assay",
+    "journal": "The Journal of pharmacology and experimental therapeutics",
+    "journal_abbr": "J Pharmacol Exp Ther",
+    "volume": "389",
+    "issue": "1",
+    "pages": "19-31",
+    "doi": "10.1124/jpet.123.001787"
+   },
+   "ref": {
+    "authors": "Stott, L. A.; la Rochelle, A. D.; Brown, S.; Osborne, G.; Hutchings, C. J.; Poulter, S.; Bennett, K. A.; Barnes, M.",
+    "year": 2024,
+    "title": "The azd6244 Dynamic Mass pharmacokinetics Assay as a Medium throughput Primary Cell Screening Assay",
+    "journal": "The Journal of pharmacology and experimental therapeutics",
+    "volume": "389",
+    "issue": "1",
+    "pages": "19-31",
+    "doi": "10.1124/jpet.123.001787"
+   }
+  },
+  {
+   "id": "correction-136",
+   "label": "problem",
+   "stratum": "authors",
+   "truth": {
+    "pmid": "29896762",
+    "authors": "Shih, H. H.; Lin, M. J.",
+    "year": 2018,
+    "title": "Long-term impacts of early-life exposure to malaria: Evidence from Taiwan's Eradication Campaign in the 1950s",
+    "journal": "Health economics",
+    "journal_abbr": "Health Econ",
+    "volume": "27",
+    "issue": "10",
+    "pages": "1484-1512",
+    "doi": "10.1002/hec.3781"
+   },
+   "ref": {
+    "authors": "Cole, N. B.; Lin, M. J.",
+    "year": 2018,
+    "title": "Long-term impacts of early-life exposure to malaria: Evidence from Taiwan's Eradication Campaign in the 1950s",
+    "journal": "Health economics",
+    "volume": "27",
+    "issue": "10",
+    "pages": "1484-1512",
+    "doi": "10.1002/hec.3781"
+   }
+  },
+  {
+   "id": "correction-137",
+   "label": "problem",
+   "stratum": "journal",
+   "truth": {
+    "pmid": "30660113",
+    "authors": "Purvis, T. E.; Neuman, B. J.; Riley, L. H.; Skolasky, R. L.",
+    "year": 2019,
+    "title": "Comparison of PROMIS Anxiety and Depression, PHQ-8, and GAD-7 to screen for anxiety and depression among patients presenting for spine surgery",
+    "journal": "Journal of neurosurgery. Spine",
+    "journal_abbr": "J Neurosurg Spine",
+    "volume": "30",
+    "issue": "4",
+    "pages": "524-531",
+    "doi": "10.3171/2018.9.spine18521"
+   },
+   "ref": {
+    "authors": "Purvis, T. E.; Neuman, B. J.; Riley, L. H.; Skolasky, R. L.",
+    "year": 2019,
+    "title": "Comparison of PROMIS Anxiety and Depression, PHQ-8, and GAD-7 to screen for anxiety and depression among patients presenting for spine surgery",
+    "journal": "Biochemistry",
+    "volume": "30",
+    "issue": "4",
+    "pages": "524-531",
+    "doi": "10.3171/2018.9.spine18521"
+   }
+  },
+  {
+   "id": "correction-138",
+   "label": "problem",
+   "stratum": "year",
+   "truth": {
+    "pmid": "31183862",
+    "authors": "Suh, J.; Eom, J. H.; Kim, N. K.; Woo, K. M.; Baek, J. H.; Ryoo, H. M.; Lee, S. J.; Lee, Y. S.",
+    "year": 2019,
+    "title": "Growth differentiation factor 11 locally controls anterior-posterior patterning of the axial skeleton",
+    "journal": "Journal of cellular physiology",
+    "journal_abbr": "J Cell Physiol",
+    "volume": "234",
+    "issue": "12",
+    "pages": "23360-23368",
+    "doi": "10.1002/jcp.28904"
+   },
+   "ref": {
+    "authors": "Suh, J.; Eom, J. H.; Kim, N. K.; Woo, K. M.; Baek, J. H.; Ryoo, H. M.; Lee, S. J.; Lee, Y. S.",
+    "year": 2021,
+    "title": "Growth differentiation factor 11 locally controls anterior-posterior patterning of the axial skeleton",
+    "journal": "Journal of cellular physiology",
+    "volume": "234",
+    "issue": "12",
+    "pages": "23360-23368",
+    "doi": "10.1002/jcp.28904"
+   }
+  },
+  {
+   "id": "correction-139",
+   "label": "problem",
+   "stratum": "volume",
+   "truth": {
+    "pmid": "30221689",
+    "authors": "Zhang, L.; Zhang, S.; Li, A.; Zhang, A.; Zhang, S.; Chen, L.",
+    "year": 2018,
+    "title": "DPY30 is required for the enhanced proliferation, motility and epithelial-mesenchymal transition of epithelial ovarian cancer cells",
+    "journal": "International journal of molecular medicine",
+    "journal_abbr": "Int J Mol Med",
+    "volume": "42",
+    "issue": "6",
+    "pages": "3065-3072",
+    "doi": "10.3892/ijmm.2018.3869"
+   },
+   "ref": {
+    "authors": "Zhang, L.; Zhang, S.; Li, A.; Zhang, A.; Zhang, S.; Chen, L.",
+    "year": 2018,
+    "title": "DPY30 is required for the enhanced proliferation, motility and epithelial-mesenchymal transition of epithelial ovarian cancer cells",
+    "journal": "International journal of molecular medicine",
+    "volume": "44",
+    "issue": "6",
+    "pages": "3065-3072",
+    "doi": "10.3892/ijmm.2018.3869"
+   }
+  },
+  {
+   "id": "correction-140",
+   "label": "problem",
+   "stratum": "pages",
+   "truth": {
+    "pmid": "32423699",
+    "authors": "Lund, J. L.; Gupta, P.; Amin, K. B.; Meng, K.; Urick, B. Y.; Reeder-Hayes, K. E.; Farley, J. F.; Wheeler, S. B.; Spees, L.; Trogdon, J. G.",
+    "year": 2021,
+    "title": "Changes in chronic medication adherence in older adults with cancer versus matched cancer-free cohorts",
+    "journal": "Journal of geriatric oncology",
+    "journal_abbr": "J Geriatr Oncol",
+    "volume": "12",
+    "issue": "1",
+    "pages": "72-79",
+    "doi": "10.1016/j.jgo.2020.04.012"
+   },
+   "ref": {
+    "authors": "Lund, J. L.; Gupta, P.; Amin, K. B.; Meng, K.; Urick, B. Y.; Reeder-Hayes, K. E.; Farley, J. F.; Wheeler, S. B.; Spees, L.; Trogdon, J. G.",
+    "year": 2021,
+    "title": "Changes in chronic medication adherence in older adults with cancer versus matched cancer-free cohorts",
+    "journal": "Journal of geriatric oncology",
+    "volume": "12",
+    "issue": "1",
+    "pages": "232-239",
+    "doi": "10.1016/j.jgo.2020.04.012"
+   }
+  }
+ ]
+}

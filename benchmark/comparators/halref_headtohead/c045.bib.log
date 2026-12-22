@@ -1,0 +1,108 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c045.bib.out
+
+  c045.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 2 flagged of 5 (2m09s)
+Wrote halref_headtohead/c045.bib.out/report.json
+Wrote halref_headtohead/c045.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c045.bib                                       │
+│ References: 5 | Flagged (>=0.5): 2 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   1 │ 0.53  │ M. Leighton, S. A.      │ Wim B. J. T. Giesen and │ 1st        │
+│     │       │ Wich, and Y. Nardiyono  │ Peter J. Van Der Meer   │ author: M. │
+│     │       │ (2009)                  │ (2009)                  │ Leighton   │
+│     │       │ The ecology of the      │ Guidelines for the      │ vs Wim B.  │
+│     │       │ orangutan in the peat   │ Rehabilitation of       │ J. T.      │
+│     │       │ swamp forests of        │ degraded peat swamp     │ Giesen     │
+│     │       │ Central Kalimantan,     │ forests in Central      │ Title:     │
+│     │       │ Indonesian Borneo       │ Kalimantan (1st draft). │ partial    │
+│     │       │ Journal of Human        │ Project report for      │ (72%)      │
+│     │       │ Evolution               │ Master Plan for the     │            │
+│     │       │                         │ Conservation and        │            │
+│     │       │                         │ Development of the      │            │
+│     │       │                         │ Ex-Mega Rice Project    │            │
+│     │       │                         │ Area in Central         │            │
+│     │       │                         │ Kalimantan.             │            │
+│     │       │                         │ Wageningen University & │            │
+│     │       │                         │ Research Publications | │            │
+│     │       │                         │ [openalex] (sim: 72%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.50  │ F. Wang (2011)          │ Wang Feng (2011)        │ 1st        │
+│     │       │ The future of a         │ The Future of a         │ author: F. │
+│     │       │ demographic             │ Demographic             │ Wang       │
+│     │       │ overachiever: Long-term │ Overachiever: Long‐Term │ vs Wang    │
+│     │       │ implications of the     │ Implications of the     │ Feng       │
+│     │       │ demographic transition  │ Demographic Transition  │            │
+│     │       │ in China                │ in China                │            │
+│     │       │ Population and          │ Population and          │            │
+│     │       │ Development Review      │ Development Review |    │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.44  │ Y. Lee, J. Kim, and S.  │ John Goodwin, Caroline  │ 1st        │
+│     │       │ Park (2022)             │ Kilty, Peter Kelly,     │ author: Y. │
+│     │       │ The impact of online    │ Áine O’Donovan, Sheila  │ Lee        │
+│     │       │ demonstrations on       │ White, and Maria        │ vs John    │
+│     │       │ student learning        │ O’Malley (2022)         │ Goodwin    │
+│     │       │ outcomes in             │ Undergraduate student   │ Author     │
+│     │       │ undergraduate biology   │ nurses’ views of online │ count: 3   │
+│     │       │ courses                 │ learning                │ vs 6       │
+│     │       │ Journal of Science      │ Teaching and learning   │ Title:     │
+│     │       │ Education and           │ in nursing | [openalex] │ partial    │
+│     │       │ Technology              │ (sim: 86%)              │ (86%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.10  │ L. Chan and S. Costa    │ Leslie Chan and Sely    │ OK         │
+│     │       │ (2005)                  │ Costa (2005)            │            │
+│     │       │ Participation in the    │ Participation in the    │            │
+│     │       │ global knowledge        │ global knowledge        │            │
+│     │       │ commons: Challenges and │ commons                 │            │
+│     │       │ opportunities for       │ New Library World |     │            │
+│     │       │ research dissemination  │ [crossref] (sim: 100%)  │            │
+│     │       │ in developing countries │                         │            │
+│     │       │ New Library World       │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.00  │ M. D. Alicke, M. L.     │ Mark D. Alicke, M. L.   │ OK         │
+│     │       │ Klotz, D. L.            │ Klotz, David L.         │            │
+│     │       │ Breitenbecher, T. J.    │ Breitenbecher, Tricia   │            │
+│     │       │ Yurak, and D. S.        │ J. Yurak, and Debbie S. │            │
+│     │       │ Vredenburg (1995)       │ Vredenburg (1995)       │            │
+│     │       │ Personal contact,       │ Personal contact,       │            │
+│     │       │ individuation, and the  │ individuation, and the  │            │
+│     │       │ better-than-average     │ better-than-average     │            │
+│     │       │ effect                  │ effect.                 │            │
+│     │       │ Journal of Personality  │ Journal of Personality  │            │
+│     │       │ and Social Psychology   │ and Social Psychology | │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m09s

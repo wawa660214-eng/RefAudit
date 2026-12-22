@@ -1,0 +1,110 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c185.bib.out
+
+  c185.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 2 flagged of 5 (2m03s)
+Wrote halref_headtohead/c185.bib.out/report.json
+Wrote halref_headtohead/c185.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c185.bib                                       │
+│ References: 5 | Flagged (>=0.5): 2 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.73  │ M. Taylor (2021)        │ Michelle Cowan, Gavin   │ Year: 2021 │
+│     │       │ Overcoming the bias in  │ L. Fox, and Keri Larson │ vs 2024    │
+│     │       │ student evaluations of  │ (2024)                  │ 1st        │
+│     │       │ instructors: A review   │ Can AI Level the        │ author: M. │
+│     │       │ of effective strategies │ Playing Field? How      │ Taylor     │
+│     │       │ Journal of Teaching and │ AI-Assisted Assessment  │ vs         │
+│     │       │ Learning                │ Impacts Gender Bias in  │ Michelle   │
+│     │       │                         │ Student Evaluations of  │ Cowan      │
+│     │       │                         │ Marketing Instructors   │ Title: low │
+│     │       │                         │ Journal of Marketing    │ match      │
+│     │       │                         │ Education |             │ (69%)      │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 69%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.59  │ Y. Kim and Y. Kim       │ I. Monteiro De Sena     │ 1st        │
+│     │       │ (2016)                  │ Silvares de Carvalho    │ author: Y. │
+│     │       │ Overview of Nuclear     │ (2016)                  │ Kim        │
+│     │       │ Power Reactor Types     │ Steels for nuclear      │ vs I.      │
+│     │       │ Nuclear Engineering and │ reactors: Eurofer 97    │ Monteiro   │
+│     │       │ Technology              │ Research Repository     │ De Sena    │
+│     │       │                         │ (Delft University of    │ Silvares   │
+│     │       │                         │ Technology) |           │ de         │
+│     │       │                         │ [openalex] (sim: 70%)   │ Carvalho   │
+│     │       │                         │                         │ Title:     │
+│     │       │                         │                         │ partial    │
+│     │       │                         │                         │ (70%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ MM Imran, J Chavda, S   │ M. M. Imran, J. Chavda, │ OK         │
+│     │       │ Shekhar, SK Yadav, P    │ Saket Shekhar, S.       │            │
+│     │       │ Agarwal, and D Sharma   │ Yadav, P. Agarwal, and  │            │
+│     │       │ (2026)                  │ D. Sharma (2026)        │            │
+│     │       │ Postoperative           │ Postoperative           │            │
+│     │       │ antibiotics do not      │ antibiotics do not      │            │
+│     │       │ reduce surgical site    │ reduce surgical site    │            │
+│     │       │ infections after clean  │ infections after clean  │            │
+│     │       │ thyroid and breast      │ thyroid and breast      │            │
+│     │       │ surgery: A randomised   │ surgery: A randomised   │            │
+│     │       │ controlled trial from a │ controlled trial from a │            │
+│     │       │ resource-constrained    │ resource-constrained    │            │
+│     │       │ setting                 │ setting                 │            │
+│     │       │ NeurIPS                 │ Tropical doctor |       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ C. Wang, W. Fan, W.     │ Chun-Yi Wang, Wen-Xuan  │ Author     │
+│     │       │ Wang, Y. Xia, J. Lu, X. │ Fan, Wei-Xiang Wang,    │ order:     │
+│     │       │ Ma, J. Yu, Y. Zheng, Y. │ Yong-He Xia, Jin-Hong   │ reordered  │
+│     │       │ Luo, W. Li, Q. Yang, M. │ Lu, Xiao-Yu Ma,         │ Author     │
+│     │       │ Lin, H. Liu, Y. Lan, C. │ Ji-Chuan Yu, Yun-Chao   │ count: 24  │
+│     │       │ Li, X. Liu, D. HE, S.   │ Zheng, Qing Yang,       │ vs 15      │
+│     │       │ Cai, X. Yu, D. Zhou, M. │ Mei-Zhen Lin, X. Yu,    │            │
+│     │       │ Kellis, X. Xiong, Q.    │ Xu-Shen Xiong, M.       │            │
+│     │       │ Xie, and Y. Dou (2026)  │ Kellis, Qi Xie, and     │            │
+│     │       │ Unravelling genome-wide │ Yan-Mei Dou (2026)      │            │
+│     │       │ mosaic microsatellite   │ Unravelling genome-wide │            │
+│     │       │ mutations at            │ mosaic microsatellite   │            │
+│     │       │ single-cell resolution  │ mutations at            │            │
+│     │       │ biorxiv                 │ single-cell resolution  │            │
+│     │       │                         │ bioRxiv |               │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ T. Sampson (2017)       │ Thomas Sampson (2017)   │ OK         │
+│     │       │ Brexit: The Economics   │ Brexit: The Economics   │            │
+│     │       │ of International        │ of International        │            │
+│     │       │ Disintegration          │ Disintegration          │            │
+│     │       │ Journal of Economic     │ [crossref] (sim: 100%)  │            │
+│     │       │ Perspectives            │                         │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m03s

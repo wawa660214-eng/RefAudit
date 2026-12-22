@@ -1,0 +1,102 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c075.bib.out
+
+  c075.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (2m20s)
+Wrote halref_headtohead/c075.bib.out/report.json
+Wrote halref_headtohead/c075.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c075.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.58  │ M. P. Cullinan and P.   │ Palwasha Afridi, Abira  │ Year: 2013 │
+│     │       │ J. Ford (2013)          │ Hamid, M. Riasat,       │ vs 2025    │
+│     │       │ The relationship        │ Hussam Muhammad Ashfaq, │ 1st        │
+│     │       │ between periodontal     │ Syed Midhat Batool, and │ author: M. │
+│     │       │ disease and systemic    │ Fahmeed Akhtar (2025)   │ P.         │
+│     │       │ health: An overview     │ THE RELATIONSHIP        │ Cullinan   │
+│     │       │ Periodontology 2000     │ BETWEEN PERIODONTAL     │ vs         │
+│     │       │                         │ DISEASE AND SYSTEMIC    │ Palwasha   │
+│     │       │                         │ HEALTH: A STUDY IN      │ Afridi     │
+│     │       │                         │ PESHAWAR                │ Author     │
+│     │       │                         │ Journal of Population   │ count: 2   │
+│     │       │                         │ Therapeutics and        │ vs 6       │
+│     │       │                         │ Clinical Pharmacology | │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 91%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.13  │ Lukas Graf, Tobias      │ Lukas Graf, T. Harks,   │ Year: 2022 │
+│     │       │ Harks, Kostas Kollias,  │ Kostas Kollias, and     │ vs 2021    │
+│     │       │ and Michael Markl       │ Michael Markl (2021)    │            │
+│     │       │ (2022)                  │ Machine-Learned         │            │
+│     │       │ Machine-Learned         │ Prediction Equilibrium  │            │
+│     │       │ Prediction Equilibrium  │ for Dynamic Traffic     │            │
+│     │       │ for Dynamic Traffic     │ Assignment              │            │
+│     │       │ Assignment              │ AAAI Conference on      │            │
+│     │       │ AAAI                    │ Artificial Intelligence │            │
+│     │       │                         │ | [semantic_scholar]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ Xinzhi Wang, Mengyue    │ Xinzhi Wang, Mengyue    │ OK         │
+│     │       │ Li, Nengjun Zhu, Jiayan │ Li, Nengjun Zhu, Jiayan │            │
+│     │       │ Qian, and Zhanyi Zheng  │ Qian, and Zhanyi Zheng  │            │
+│     │       │ (2024)                  │ (2024)                  │            │
+│     │       │ Early Fire Detection    │ Early Fire Detection    │            │
+│     │       │ Based on Local          │ Based on Local          │            │
+│     │       │ Morphological Knowledge │ Morphological Knowledge │            │
+│     │       │ Matching                │ Matching                │            │
+│     │       │ EMNLP                   │ 2024 IEEE International │            │
+│     │       │                         │ Conference on Data      │            │
+│     │       │                         │ Mining (ICDM) |         │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ J. Cramer and A. B.     │ Judd Cramer and Alan    │ OK         │
+│     │       │ Krueger (2016)          │ Krueger (2016)          │            │
+│     │       │ Disruptive change in    │ Disruptive Change in    │            │
+│     │       │ the taxi business: The  │ the Taxi Business: The  │            │
+│     │       │ case of Uber            │ Case of Uber            │            │
+│     │       │ American Economic       │ [crossref] (sim: 100%)  │            │
+│     │       │ Review                  │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Theo Braune, Mark       │ Theo Braune, Mark       │ OK         │
+│     │       │ Gillespie, Yiying Tong, │ Gillespie, Yiying Tong, │            │
+│     │       │ and Mathieu Desbrun     │ and Mathieu Desbrun     │            │
+│     │       │ (2025)                  │ (2025)                  │            │
+│     │       │ Discrete Torsion of     │ Discrete Torsion of     │            │
+│     │       │ Connection Forms on     │ Connection Forms on     │            │
+│     │       │ Simplicial Meshes       │ Simplicial Meshes       │            │
+│     │       │ ACM Trans. Graph.       │ ACM Transactions on     │            │
+│     │       │                         │ Graphics | [crossref]   │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m20s

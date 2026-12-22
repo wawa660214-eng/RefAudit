@@ -1,0 +1,103 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c040.bib.out
+
+  c040.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (2m02s)
+Wrote halref_headtohead/c040.bib.out/report.json
+Wrote halref_headtohead/c040.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c040.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   5 │ 0.43  │ H. Davis (1988)         │ Brook M Davis (2007)    │ Year: 1988 │
+│     │       │ The Debate about        │ Mackay, Constance       │ vs 2007    │
+│     │       │ Purgatory at the        │ D’Arcy                  │ Title: low │
+│     │       │ Councils of Constance   │ American National       │ match      │
+│     │       │ and Basel               │ Biography | [crossref]  │ (58%)      │
+│     │       │ The Journal of          │ (sim: 58%)              │            │
+│     │       │ Ecclesiastical History  │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.20  │ M. Parker Pearson, A.   │ Mike Parker Pearson,    │ OK         │
+│     │       │ Chamberlain, M. Jay, P. │ Andrew Chamberlain,     │            │
+│     │       │ Marshall, J. Pollard,   │ Mandy Jay, Peter        │            │
+│     │       │ C. Richards, and G.     │ Marshall, Josh Pollard, │            │
+│     │       │ Wainwright (2009)       │ Colin Richards, Julian  │            │
+│     │       │ Who was buried at       │ Thomas, Chris Tilley,   │            │
+│     │       │ Stonehenge?             │ and Kate Welham (2009)  │            │
+│     │       │ Antiquity               │ Who was buried at       │            │
+│     │       │                         │ Stonehenge?             │            │
+│     │       │                         │ Antiquity | [crossref]  │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.10  │ L. S. Blackwell, K. H.  │ Lisa Blackwell, Kali H. │ OK         │
+│     │       │ Trzesniewski, and C. S. │ Trzesniewski, and C.    │            │
+│     │       │ Dweck (2007)            │ Dweck (2007)            │            │
+│     │       │ Implicit theories of    │ Implicit theories of    │            │
+│     │       │ intelligence predict    │ intelligence predict    │            │
+│     │       │ achievement across an   │ achievement across an   │            │
+│     │       │ adolescent transition:  │ adolescent transition:  │            │
+│     │       │ A longitudinal study    │ a longitudinal study    │            │
+│     │       │ and an intervention     │ and an intervention.    │            │
+│     │       │ Child Development       │ Child Development |     │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.10  │ M. L. Goniewicz, M.     │ M. Goniewicz, Michał    │ OK         │
+│     │       │ Gawron, D. M. Smith, M. │ Gawron, Danielle M.     │            │
+│     │       │ Peng, P. Jacob, and N.  │ Smith, M. Peng, P.      │            │
+│     │       │ L. Benowitz (2017)      │ Jacob, and N. Benowitz  │            │
+│     │       │ Exposure to nicotine    │ (2017)                  │            │
+│     │       │ and selected toxicants  │ Exposure to Nicotine    │            │
+│     │       │ in cigarette smokers    │ and Selected Toxicants  │            │
+│     │       │ who switched to         │ in Cigarette Smokers    │            │
+│     │       │ electronic cigarettes:  │ Who Switched to         │            │
+│     │       │ a longitudinal          │ Electronic Cigarettes:  │            │
+│     │       │ within-subjects         │ A Longitudinal          │            │
+│     │       │ observational study     │ Within-Subjects         │            │
+│     │       │ Nicotine \& Tobacco     │ Observational Study     │            │
+│     │       │ Research                │ Nicotine & Tobacco      │            │
+│     │       │                         │ Research |              │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ Emiel Hoogeboom,        │ Emiel Hoogeboom,        │ OK         │
+│     │       │ Jonathan Heek, and Tim  │ Jonathan Heek, and Tim  │            │
+│     │       │ Salimans (2023)         │ Salimans (2023)         │            │
+│     │       │ Simple Diffusion:       │ Simple diffusion:       │            │
+│     │       │ End-to-End Diffusion    │ End-to-end diffusion    │            │
+│     │       │ for High Resolution     │ for high resolution     │            │
+│     │       │ Images                  │ images                  │            │
+│     │       │ ICML                    │ International           │            │
+│     │       │                         │ Conference on Machine   │            │
+│     │       │                         │ Learning | [openalex]   │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m02s

@@ -1,0 +1,99 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c195.bib.out
+
+  c195.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (50.6s)
+Wrote halref_headtohead/c195.bib.out/report.json
+Wrote halref_headtohead/c195.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c195.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   2 │ 0.10  │ Arindam Banerjee,       │ Arindam Banerjee,       │ OK         │
+│     │       │ Tiancong Chen, Xinyan   │ Tiancong Chen, Xinyan   │            │
+│     │       │ Li, and Yingxue Zhou    │ Li, and Ying-Xue Zhou   │            │
+│     │       │ (2022)                  │ (2022)                  │            │
+│     │       │ Stability Based         │ Stability Based         │            │
+│     │       │ Generalization Bounds   │ Generalization Bounds   │            │
+│     │       │ for Exponential Family  │ for Exponential Family  │            │
+│     │       │ Langevin Dynamics       │ Langevin Dynamics       │            │
+│     │       │ ICML                    │ International           │            │
+│     │       │                         │ Conference on Machine   │            │
+│     │       │                         │ Learning |              │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ Vincent Ng and Shengjie │ Vincent Ng and Shengjie │ OK         │
+│     │       │ Li (2023)               │ Li (2023)               │            │
+│     │       │ Multimodal Propaganda   │ Multimodal Propaganda   │            │
+│     │       │ Processing              │ Processing              │            │
+│     │       │ AAAI                    │ Proceedings of the AAAI │            │
+│     │       │                         │ Conference on           │            │
+│     │       │                         │ Artificial Intelligence │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Yifan Li, Xiaohui Yu,   │ Yifan Li, Xiaohui Yu,   │ OK         │
+│     │       │ and Nick Koudas (2024)  │ and N. Koudas (2024)    │            │
+│     │       │ Data Acquisition for    │ Data Acquisition for    │            │
+│     │       │ Improving Model         │ Improving Model         │            │
+│     │       │ Confidence              │ Confidence              │            │
+│     │       │ Proc. ACM Manag. Data   │ Proc. ACM Manag. Data | │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ Y Xiong and H Luo       │ Yi-Man Xiong, Ning-Kun  │ Author     │
+│     │       │ (2026)                  │ Xiao, Xian-Ming Ding,   │ count: 2   │
+│     │       │ Comparative             │ Jia-Ye Zhang, and       │ vs 5       │
+│     │       │ effectiveness of        │ Hao-Ran Luo (2026)      │            │
+│     │       │ non-pharmacological     │ Comparative             │            │
+│     │       │ interventions for       │ effectiveness of        │            │
+│     │       │ social anxiety disorder │ non-pharmacological     │            │
+│     │       │ in adults: a systematic │ interventions for       │            │
+│     │       │ review and              │ social anxiety disorder │            │
+│     │       │ meta-analysis           │ in adults: a systematic │            │
+│     │       │ Frontiers in psychology │ review and              │            │
+│     │       │                         │ meta-analysis           │            │
+│     │       │                         │ Frontiers in Psychology │            │
+│     │       │                         │ | [semantic_scholar]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ Thomas Anderson, Sophia │ Xin-Zhi Wang, Mengyue   │ 1st        │
+│     │       │ Kumar, and Daniel Park  │ Li, N. Zhu, Jiayan      │ author:    │
+│     │       │ (2024)                  │ Qian, and Zhan-Yi Zheng │ Thomas     │
+│     │       │ Early Fire Detection    │ (2024)                  │ Anderson   │
+│     │       │ Based on Local          │ Early Fire Detection    │ vs Xin-Zhi │
+│     │       │ Morphological Knowledge │ Based on Local          │ Wang       │
+│     │       │ Enhanced                │ Morphological Knowledge │            │
+│     │       │ ICDM                    │ Matching                │            │
+│     │       │                         │ Industrial Conference   │            │
+│     │       │                         │ on Data Mining |        │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 93%)              │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 50.7s

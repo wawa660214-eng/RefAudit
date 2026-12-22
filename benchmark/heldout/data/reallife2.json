@@ -1,0 +1,2538 @@
+{
+ "_drawn_utc": "2026-12-21T22:03:10Z",
+ "_seed": 20261225,
+ "_filter": "has-references:true,type:journal-article,from-pub-date:2010-01-01,until-pub-date:2021-12-31",
+ "_members": [
+  [
+   "Taiwan",
+   4674
+  ],
+  [
+   "Taiwan",
+   48527
+  ],
+  [
+   "Taiwan",
+   3360
+  ],
+  [
+   "Taiwan",
+   28739
+  ],
+  [
+   "Brazil",
+   20063
+  ],
+  [
+   "Brazil",
+   12190
+  ],
+  [
+   "Brazil",
+   11470
+  ],
+  [
+   "Brazil",
+   1593
+  ],
+  [
+   "Korea",
+   2051
+  ],
+  [
+   "Korea",
+   8657
+  ],
+  [
+   "Korea",
+   9959
+  ],
+  [
+   "Korea",
+   8953
+  ],
+  [
+   "Indonesia",
+   5522
+  ],
+  [
+   "Indonesia",
+   38117
+  ],
+  [
+   "Indonesia",
+   11767
+  ],
+  [
+   "Indonesia",
+   17356
+  ],
+  [
+   "Turkey",
+   5914
+  ],
+  [
+   "Turkey",
+   29389
+  ],
+  [
+   "Turkey",
+   10883
+  ],
+  [
+   "Turkey",
+   34691
+  ],
+  [
+   "Mexico",
+   3324
+  ],
+  [
+   "Mexico",
+   10295
+  ],
+  [
+   "Mexico",
+   7762
+  ],
+  [
+   "Mexico",
+   9467
+  ],
+  [
+   "Ukraine",
+   23471
+  ],
+  [
+   "Ukraine",
+   24449
+  ],
+  [
+   "Ukraine",
+   23817
+  ],
+  [
+   "Ukraine",
+   24960
+  ],
+  [
+   "Colombia",
+   17796
+  ],
+  [
+   "Colombia",
+   22756
+  ],
+  [
+   "Colombia",
+   3494
+  ],
+  [
+   "Colombia",
+   6711
+  ],
+  [
+   "Poland",
+   37438
+  ],
+  [
+   "Poland",
+   33977
+  ],
+  [
+   "Poland",
+   23731
+  ],
+  [
+   "Poland",
+   2854
+  ],
+  [
+   "Japan",
+   3033
+  ],
+  [
+   "Japan",
+   2113
+  ],
+  [
+   "Japan",
+   963
+  ],
+  [
+   "Japan",
+   386
+  ],
+  [
+   "Russia",
+   10165
+  ],
+  [
+   "Russia",
+   10648
+  ],
+  [
+   "Russia",
+   20454
+  ],
+  [
+   "Russia",
+   26407
+  ]
+ ],
+ "items": [
+  {
+   "id": "reallife2-001",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s12221-015-5172-6",
+   "citing_journal": "Fibers and Polymers",
+   "string": "H. Bai, L. Zhao, C. Lu, and G. Shi, Polymer, 50, 3292 (2009).",
+   "ref": {
+    "id": "1",
+    "authors": "Bai, L.; Zhao, C.",
+    "year": "2009",
+    "type": "other",
+    "raw_text": "H. Bai, L. Zhao, C. Lu, and G. Shi, Polymer, 50, 3292 (2009)."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "no title printed"
+  },
+  {
+   "id": "reallife2-002",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s12221-015-5172-6",
+   "citing_journal": "Fibers and Polymers",
+   "string": "H. J. Kharat, K. P. Kakde, P. A. Savle, K. Datta, P. Ghosh, and M. D. Shrisat, Polym. Adv. Technol., 18, 397 (2007).",
+   "ref": {
+    "id": "1",
+    "authors": "Kharat, K. P.; Kakde, P. A.; Savle, K.; Datta, P.",
+    "year": "2007",
+    "type": "other",
+    "raw_text": "H. J. Kharat, K. P. Kakde, P. A. Savle, K. Datta, P. Ghosh, and M. D. Shrisat, Polym. Adv. Technol., 18, 397 (2007)."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "no title printed"
+  },
+  {
+   "id": "reallife2-003",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s12221-015-5172-6",
+   "citing_journal": "Fibers and Polymers",
+   "string": "V. V. Chabukswar, S. Pethkar, and A. A. Athawale, Sens. Actuator B-Chem., 77, 657 (2001).",
+   "ref": {
+    "id": "1",
+    "authors": "Chabukswar, S.",
+    "year": "2001",
+    "type": "other",
+    "raw_text": "V. V. Chabukswar, S. Pethkar, and A. A. Athawale, Sens. Actuator B-Chem., 77, 657 (2001)."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "no title printed"
+  },
+  {
+   "id": "reallife2-004",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s13326-017-0154-9",
+   "citing_journal": "Journal of Biomedical Semantics",
+   "string": "Erling O, Mikhailov I. RDF Support in the Virtuoso DBMS. In: Networked Knowledge-Networked Media. Springer, Berlin, Heidelberg: 2009. p. 7–24.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Erling O, Mikhailov I. RDF Support in the Virtuoso DBMS. In: Networked Knowledge-Networked Media. Springer, Berlin, Heidelberg: 2009. p. 7–24."
+   },
+   "source_type": "conference paper",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-005",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s13326-017-0154-9",
+   "citing_journal": "Journal of Biomedical Semantics",
+   "string": "Boyle EI, Weng S, Gollub J, Jin H, Botstein D, Cherry JM, Sherlock G. GO:: TermFinder—open source software for accessing Gene Ontology information and finding significantly enriched Gene Ontology terms associated with a list of genes. Bioinformatics. 2004; 20(18):3710–5.",
+   "ref": {
+    "id": "1",
+    "authors": "Boyle, EI; Weng, S; Gollub, J; Jin, H; Botstein, D; Cherry, JM; Sherlock, G",
+    "year": "2004",
+    "title": "GO:: TermFinder—open source software for accessing Gene Ontology information and finding significantly enriched Gene Ontology terms associated with a list of genes",
+    "journal": "Bioinformatics",
+    "volume": "20",
+    "issue": "18",
+    "pages": "3710–5",
+    "type": "journal",
+    "raw_text": "Boyle EI, Weng S, Gollub J, Jin H, Botstein D, Cherry JM, Sherlock G. GO:: TermFinder—open source software for accessing Gene Ontology information and finding significantly enriched Gene Ontology terms associated with a list of genes. Bioinformatics. 2004; 20(18):3710–5."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-006",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s13326-017-0154-9",
+   "citing_journal": "Journal of Biomedical Semantics",
+   "string": "Caldarella A, Amunni G, Angiolini C, Crocetti E, Di Costanzo F, Di Leo A, Giusti F, Pegna AL, Mantellini P, Luzzatto L, et al.Feasibility of evaluating quality cancer care using registry data and electronic health records: a population-based study. Int J Qual Health Care. 2012; 24(4):411–8.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Caldarella A, Amunni G, Angiolini C, Crocetti E, Di Costanzo F, Di Leo A, Giusti F, Pegna AL, Mantellini P, Luzzatto L, et al.Feasibility of evaluating quality cancer care using registry data and electronic health records: a population-based study. Int J Qual Health Care. 2012; 24(4):411–8."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-007",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1016/j.ifacol.2020.12.1032",
+   "citing_journal": "IFAC-PapersOnLine",
+   "string": "Rocha, P. and Willems, J.C. (1994). Controllability for delay-differential systems. In Proc. 33rd IEEE Conf. Decision Contr., 2894–2897. Lake Buena Vista, Florida.",
+   "ref": {
+    "id": "1",
+    "authors": "Rocha, P.; Willems, J.C.",
+    "year": "1994",
+    "title": "Controllability for delay-differential systems",
+    "type": "other",
+    "venue": "In Proc. 33rd IEEE Conf. Decision Contr., 2894–2897. Lake Buena Vista, Florida",
+    "raw_text": "Rocha, P. and Willems, J.C. (1994). Controllability for delay-differential systems. In Proc. 33rd IEEE Conf. Decision Contr., 2894–2897. Lake Buena Vista, Florida."
+   },
+   "source_type": "conference paper",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-008",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00405-015-3616-7",
+   "citing_journal": "European Archives of Oto-Rhino-Laryngology",
+   "string": "Takenaka Y et al (2014) Chemoradiation therapy for squamous cell carcinoma of the external auditory canal: a meta-analysis. Head Neck. doi: 10.1002/hed.23698",
+   "ref": {
+    "id": "1",
+    "authors": "Takenaka Y et al",
+    "year": "2014",
+    "title": "Chemoradiation therapy for squamous cell carcinoma of the external auditory canal: a meta-analysis",
+    "doi": "10.1002/hed.23698",
+    "type": "other",
+    "venue": "Head Neck",
+    "raw_text": "Takenaka Y et al (2014) Chemoradiation therapy for squamous cell carcinoma of the external auditory canal: a meta-analysis. Head Neck. doi: 10.1002/hed.23698"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-009",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00405-015-3616-7",
+   "citing_journal": "European Archives of Oto-Rhino-Laryngology",
+   "string": "Prasad S, Janecka IP (1994) Efficacy of surgical treatments for squamous cell carcinoma of the temporal bone: a literature review. Otolaryngol Head Neck Surg 110(3):270–280",
+   "ref": {
+    "id": "1",
+    "authors": "Prasad, S; Janecka, IP",
+    "year": "1994",
+    "title": "Efficacy of surgical treatments for squamous cell carcinoma of the temporal bone: a literature review",
+    "journal": "Otolaryngol Head Neck Surg",
+    "volume": "110",
+    "issue": "3",
+    "pages": "270–280",
+    "type": "journal",
+    "raw_text": "Prasad S, Janecka IP (1994) Efficacy of surgical treatments for squamous cell carcinoma of the temporal bone: a literature review. Otolaryngol Head Neck Surg 110(3):270–280"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-010",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00405-015-3616-7",
+   "citing_journal": "European Archives of Oto-Rhino-Laryngology",
+   "string": "Pensak ML et al (1996) Temporal bone carcinoma: contemporary perspectives in the skull base surgical era. Laryngoscope 106(10):1234–1237",
+   "ref": {
+    "id": "1",
+    "authors": "Pensak ML et al",
+    "year": "1996",
+    "title": "Temporal bone carcinoma: contemporary perspectives in the skull base surgical era",
+    "journal": "Laryngoscope",
+    "volume": "106",
+    "issue": "10",
+    "pages": "1234–1237",
+    "type": "journal",
+    "raw_text": "Pensak ML et al (1996) Temporal bone carcinoma: contemporary perspectives in the skull base surgical era. Laryngoscope 106(10):1234–1237"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-011",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s11069-017-2969-1",
+   "citing_journal": "Natural Hazards",
+   "string": "Böhringer C, Jochem PEP (2007) Measuring the immeasurable? A survey of sustainability indices. Ecol Econ 63:1–8. doi: 10.1016/j.ecolecon.2007.03.008",
+   "ref": {
+    "id": "1",
+    "authors": "Böhringer, C; Jochem, PEP",
+    "year": "2007",
+    "title": "Measuring the immeasurable? A survey of sustainability indices",
+    "journal": "Ecol Econ",
+    "volume": "63",
+    "pages": "1–8",
+    "doi": "10.1016/j.ecolecon.2007.03.008",
+    "type": "journal",
+    "raw_text": "Böhringer C, Jochem PEP (2007) Measuring the immeasurable? A survey of sustainability indices. Ecol Econ 63:1–8. doi: 10.1016/j.ecolecon.2007.03.008"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-012",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s11069-017-2969-1",
+   "citing_journal": "Natural Hazards",
+   "string": "Dunning M, Durden S (2013) Social vulnerability analysis: a comparison of tools. Institute for Water Resources. http://www.iwr.usace.army.mil/Portals/70/docs/iwrreports/Social_Vulnerability_Analysis_Tools.pdf",
+   "ref": {
+    "id": "1",
+    "authors": "Dunning, M; Durden, S",
+    "year": "2013",
+    "title": "Social vulnerability analysis: a comparison of tools",
+    "url": "http://www.iwr.usace.army.mil/Portals/70/docs/iwrreports/Social_Vulnerability_Analysis_Tools.pdf",
+    "type": "other",
+    "venue": "Institute for Water Resources",
+    "raw_text": "Dunning M, Durden S (2013) Social vulnerability analysis: a comparison of tools. Institute for Water Resources. http://www.iwr.usace.army.mil/Portals/70/docs/iwrreports/Social_Vulnerability_Analysis_Tools.pdf"
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-013",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s11069-017-2969-1",
+   "citing_journal": "Natural Hazards",
+   "string": "Roberts R (2003) Involving the public. In: Becker H, Vanclay F (eds) The international handbook of social impact assessment. Edward Elgar Publishing, Cheltenham, pp 259–277",
+   "ref": {
+    "id": "1",
+    "authors": "Roberts, R",
+    "year": "2003",
+    "title": "Involving the public",
+    "type": "other",
+    "venue": "In: Becker H, Vanclay F (eds) The international handbook of social impact assessment. Edward Elgar Publishing, Cheltenham, pp 259–277",
+    "raw_text": "Roberts R (2003) Involving the public. In: Becker H, Vanclay F (eds) The international handbook of social impact assessment. Edward Elgar Publishing, Cheltenham, pp 259–277"
+   },
+   "source_type": "chapter",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-014",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s40279-018-0936-y",
+   "citing_journal": "Sports Medicine",
+   "string": "Bonafiglia JT, Edgett BA, Baechler BL, Nelms MW, Simpson CA, Quadrilatero J, et al. Acute upregulation of PGC-1α mRNA correlates with training-induced increases in SDH activity in human skeletal muscle. Appl Physiol Nutr Metab. 2017;42(6):656–66.",
+   "ref": {
+    "id": "1",
+    "authors": "Bonafiglia, JT; Edgett, BA; Baechler, BL; Nelms, MW; Simpson, CA; Quadrilatero, J",
+    "year": "2017",
+    "title": "Acute upregulation of PGC-1α mRNA correlates with training-induced increases in SDH activity in human skeletal muscle",
+    "journal": "Appl Physiol Nutr Metab",
+    "volume": "42",
+    "issue": "6",
+    "pages": "656–66",
+    "type": "journal",
+    "raw_text": "Bonafiglia JT, Edgett BA, Baechler BL, Nelms MW, Simpson CA, Quadrilatero J, et al. Acute upregulation of PGC-1α mRNA correlates with training-induced increases in SDH activity in human skeletal muscle. Appl Physiol Nutr Metab. 2017;42(6):656–66."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-015",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s40279-018-0936-y",
+   "citing_journal": "Sports Medicine",
+   "string": "Pedhazur EJ. Multiple regression in behavioral research: explanation and prediction. 3rd ed. San Diego: Harcourt Brace College Publishers; 1997. p. 156–94.",
+   "ref": {
+    "id": "1",
+    "authors": "Pedhazur, EJ",
+    "year": "1997",
+    "title": "Multiple regression in behavioral research: explanation and prediction",
+    "type": "book",
+    "venue": "Harcourt Brace College Publishers",
+    "raw_text": "Pedhazur EJ. Multiple regression in behavioral research: explanation and prediction. 3rd ed. San Diego: Harcourt Brace College Publishers; 1997. p. 156–94."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-016",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s40279-018-0936-y",
+   "citing_journal": "Sports Medicine",
+   "string": "Jacobs RA, Flück D, Bonne TC, Bürgi S, Christensen PM, Toigo M, et al. Improvements in exercise performance with high-intensity interval training coincide with an increase in skeletal muscle mitochondrial content and function. J Appl Physiol. 2013;115(6):785–93.",
+   "ref": {
+    "id": "1",
+    "authors": "Jacobs, RA; Flück, D; Bonne, TC; Bürgi, S; Christensen, PM; Toigo, M",
+    "year": "2013",
+    "title": "Improvements in exercise performance with high-intensity interval training coincide with an increase in skeletal muscle mitochondrial content and function",
+    "journal": "J Appl Physiol",
+    "volume": "115",
+    "issue": "6",
+    "pages": "785–93",
+    "type": "journal",
+    "raw_text": "Jacobs RA, Flück D, Bonne TC, Bürgi S, Christensen PM, Toigo M, et al. Improvements in exercise performance with high-intensity interval training coincide with an increase in skeletal muscle mitochondrial content and function. J Appl Physiol. 2013;115(6):785–93."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-017",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/01694243.2016.1178026",
+   "citing_journal": "Journal of Adhesion Science and Technology",
+   "string": "Calvert JG, Pitts JN. Photochemistry. New York (NY): Wiley; 1966. p. 205–209.",
+   "ref": {
+    "id": "1",
+    "authors": "Calvert, JG; Pitts, JN",
+    "year": "1966",
+    "title": "Photochemistry",
+    "type": "book",
+    "venue": "Wiley",
+    "raw_text": "Calvert JG, Pitts JN. Photochemistry. New York (NY): Wiley; 1966. p. 205–209."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-018",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/01694243.2016.1178026",
+   "citing_journal": "Journal of Adhesion Science and Technology",
+   "string": "Finlayson-Pitts BJ, Pitts JN. Atmospheric chemistry. New York (NY): Wiley; 1986. p. 459–469.",
+   "ref": {
+    "id": "1",
+    "authors": "Finlayson-Pitts, BJ; Pitts, JN",
+    "year": "1986",
+    "title": "Atmospheric chemistry",
+    "type": "book",
+    "venue": "Wiley",
+    "raw_text": "Finlayson-Pitts BJ, Pitts JN. Atmospheric chemistry. New York (NY): Wiley; 1986. p. 459–469."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-019",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/01694243.2016.1178026",
+   "citing_journal": "Journal of Adhesion Science and Technology",
+   "string": "Okabe H. Photochemistry of small molecules. New York (NY): Wiley; 1978. p. 179.",
+   "ref": {
+    "id": "1",
+    "authors": "Okabe, H",
+    "year": "1978",
+    "title": "Photochemistry of small molecules",
+    "type": "book",
+    "venue": "Wiley",
+    "raw_text": "Okabe H. Photochemistry of small molecules. New York (NY): Wiley; 1978. p. 179."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-020",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/17450101.2020.1759928",
+   "citing_journal": "Mobilities",
+   "string": "Van Hear, N., R. Brubaker, and T. Bessa. 2009. “Managing Mobility for Human Development: The Growing Salience of Mixed Migration.” MPRA Paper 19202. Human Development Research Paper Series. Oxford: United Nations Development Programme.",
+   "ref": {
+    "id": "1",
+    "authors": "Van Hear, N.",
+    "year": "2009",
+    "title": "Managing Mobility for Human Development: The Growing Salience of Mixed Migration",
+    "type": "other",
+    "venue": "MPRA Paper 19202. Human Development Research Paper Series. Oxford: United Nations Development Programme",
+    "raw_text": "Van Hear, N., R. Brubaker, and T. Bessa. 2009. “Managing Mobility for Human Development: The Growing Salience of Mixed Migration.” MPRA Paper 19202. Human Development Research Paper Series. Oxford: United Nations Development Programme."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-021",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/17450101.2020.1759928",
+   "citing_journal": "Mobilities",
+   "string": "“Thailand Migration Report.” 2019. Bangkok: United Nations Thematic Working Group on Migration in Thailand. https://thailand.iom.int/sites/default/files/document/publications/Thailand%20Report%202019_22012019_LowRes.pdf",
+   "ref": {
+    "id": "1",
+    "url": "https://thailand.iom.int/sites/default/files/document/publications/Thailand%20Report%202019_22012019_LowRes.pdf",
+    "raw_text": "“Thailand Migration Report.” 2019. Bangkok: United Nations Thematic Working Group on Migration in Thailand. https://thailand.iom.int/sites/default/files/document/publications/Thailand%20Report%202019_22012019_LowRes.pdf"
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-022",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/17450101.2020.1759928",
+   "citing_journal": "Mobilities",
+   "string": "Milton, S. 2018. “Arab Refugees in Bangkok Long for Home amid Immigration Crackdown.”Al Jezeera. November 12. https://www.aljazeera.com/indepth/features/arab-refugees-bangkok-long-home-immigration-crackdown-181112214711007.html",
+   "ref": {
+    "id": "1",
+    "authors": "Milton, S.",
+    "year": "2018",
+    "title": "“Arab Refugees in Bangkok Long for Home amid Immigration Crackdown.”Al Jezeera",
+    "journal": "November",
+    "volume": "12",
+    "url": "https://www.aljazeera.com/indepth/features/arab-refugees-bangkok-long-home-immigration-crackdown-181112214711007.html",
+    "type": "journal",
+    "raw_text": "Milton, S. 2018. “Arab Refugees in Bangkok Long for Home amid Immigration Crackdown.”Al Jezeera. November 12. https://www.aljazeera.com/indepth/features/arab-refugees-bangkok-long-home-immigration-crackdown-181112214711007.html"
+   },
+   "source_type": "web page or news",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-023",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1177/1559827614552960",
+   "citing_journal": "American Journal of Lifestyle Medicine",
+   "string": "PEW Research Center. Hispanics: a people in motion. http://www.pewhispanic.org/2005/01/24/hispanic-trends/.",
+   "ref": {
+    "id": "1",
+    "url": "http://www.pewhispanic.org/2005/01/24/hispanic-trends/",
+    "raw_text": "PEW Research Center. Hispanics: a people in motion. http://www.pewhispanic.org/2005/01/24/hispanic-trends/."
+   },
+   "source_type": "web page or news",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-024",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1177/1559827614552960",
+   "citing_journal": "American Journal of Lifestyle Medicine",
+   "string": "US Census Bureau. The Hispanic population in the US: 2012. http://www.census.gov/population/hispanic/data/2012.html. Accessed September 15, 2014.",
+   "ref": {
+    "id": "1",
+    "url": "http://www.census.gov/population/hispanic/data/2012.html",
+    "raw_text": "US Census Bureau. The Hispanic population in the US: 2012. http://www.census.gov/population/hispanic/data/2012.html. Accessed September 15, 2014."
+   },
+   "source_type": "web page or news",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-025",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1177/1559827614552960",
+   "citing_journal": "American Journal of Lifestyle Medicine",
+   "string": "US Census Bureau. The 2012 statistical abstract. http://www.census.gov/compendia/statab/. Accessed September 15, 2014.",
+   "ref": {
+    "id": "1",
+    "url": "http://www.census.gov/compendia/statab/",
+    "raw_text": "US Census Bureau. The 2012 statistical abstract. http://www.census.gov/compendia/statab/. Accessed September 15, 2014."
+   },
+   "source_type": "web page or news",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-026",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/13229400.2015.1020985",
+   "citing_journal": "Journal of Family Studies",
+   "string": "Lin, W.P. (2010).A study on the influence of parents’child rearing beliefs, educational expectations and achievement motivation upon the immigrant bride and native children in Keelung(Master’s thesis). National Taipei University of Education, Taipei, Taiwan.",
+   "ref": {
+    "id": "1",
+    "authors": "Lin, W.P.",
+    "year": "2010",
+    "title": "A study on the influence of parents’child rearing beliefs, educational expectations and achievement motivation upon the immigrant bride and native children in Keelung(Master’s thesis)",
+    "type": "other",
+    "venue": "National Taipei University of Education, Taipei, Taiwan",
+    "raw_text": "Lin, W.P. (2010).A study on the influence of parents’child rearing beliefs, educational expectations and achievement motivation upon the immigrant bride and native children in Keelung(Master’s thesis). National Taipei University of Education, Taipei, Taiwan."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-027",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/13229400.2015.1020985",
+   "citing_journal": "Journal of Family Studies",
+   "string": "Ministry of Education. (2014).People and culture of Taiwan. Retrieved from http://english.moe.gov.tw/ct.asp?xItem=586&ctNode=3008&mp=2",
+   "ref": {
+    "id": "1",
+    "authors": "Ministry of Education",
+    "year": "2014",
+    "title": "People and culture of Taiwan",
+    "url": "http://english.moe.gov.tw/ct.asp?xItem=586&ctNode=3008&mp=2",
+    "type": "other",
+    "venue": "Retrieved from",
+    "raw_text": "Ministry of Education. (2014).People and culture of Taiwan. Retrieved from http://english.moe.gov.tw/ct.asp?xItem=586&ctNode=3008&mp=2"
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-028",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/13229400.2015.1020985",
+   "citing_journal": "Journal of Family Studies",
+   "string": "Hoover-Dempsey, K. V. & Sandler, H. M. (2005).Final performance report for OERI Grant # R305T010673: The social context of parental involvement: A path to enhanced achievement. Final report, submitted to Institute of Education Sciences. Washington, DC: U. S. Department of Education. Retrieved April 11, 2007, from http://www.vanderbilt.edu/Peabody/family-school/Reports.html",
+   "ref": {
+    "id": "1",
+    "authors": "Hoover-Dempsey, K. V.; Sandler, H. M.",
+    "year": "2005",
+    "title": "Final performance report for OERI Grant # R305T010673: The social context of parental involvement: A path to enhanced achievement",
+    "url": "http://www.vanderbilt.edu/Peabody/family-school/Reports.html",
+    "type": "other",
+    "venue": "Final report, submitted to Institute of Education Sciences. Washington, DC: U. S. Department of Education. Retrieved April 11, 2007, from",
+    "raw_text": "Hoover-Dempsey, K. V. & Sandler, H. M. (2005).Final performance report for OERI Grant # R305T010673: The social context of parental involvement: A path to enhanced achievement. Final report, submitted to Institute of Education Sciences. Washington, DC: U. S. Department of Education. Retrieved April 11, 2007, from http://www.vanderbilt.edu/Peabody/family-school/Reports.html"
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-029",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4018/ijabim.2020010108",
+   "citing_journal": "International Journal of Asian Business and Information Management",
+   "string": "Iqbal, M., Nisha, N., & Raza, S. A. (2017). Customers' perceptions of green banking: Examining service quality dimensions in Bangladesh. In Managerial Strategies and Solutions for Business Success in Asia (pp. 1-20). Hershey, PA: IGI Global.",
+   "ref": {
+    "id": "1",
+    "authors": "Iqbal, M.; Nisha, N.; Raza, S. A.",
+    "year": "2017",
+    "title": "Customers' perceptions of green banking: Examining service quality dimensions in Bangladesh",
+    "type": "other",
+    "venue": "In Managerial Strategies and Solutions for Business Success in Asia (pp. 1-20). Hershey, PA: IGI Global",
+    "raw_text": "Iqbal, M., Nisha, N., & Raza, S. A. (2017). Customers' perceptions of green banking: Examining service quality dimensions in Bangladesh. In Managerial Strategies and Solutions for Business Success in Asia (pp. 1-20). Hershey, PA: IGI Global."
+   },
+   "source_type": "chapter",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-030",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4018/ijabim.2020010108",
+   "citing_journal": "International Journal of Asian Business and Information Management",
+   "string": "The Daily Star. (2015). Four in five households have access to financial services. Retrieved from http://www.thedailystar.net/business/four-five-households-have-access-financial-services-128914",
+   "ref": {
+    "id": "1",
+    "authors": "The Daily Star",
+    "year": "2015",
+    "title": "Four in five households have access to financial services",
+    "url": "http://www.thedailystar.net/business/four-five-households-have-access-financial-services-128914",
+    "type": "other",
+    "venue": "Retrieved from",
+    "raw_text": "The Daily Star. (2015). Four in five households have access to financial services. Retrieved from http://www.thedailystar.net/business/four-five-households-have-access-financial-services-128914"
+   },
+   "source_type": "web page or news",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-031",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4018/ijabim.2020010108",
+   "citing_journal": "International Journal of Asian Business and Information Management",
+   "string": "Kilonzo, E. M., Ariemba, J., & Migosi, J. (2018). Factors influencing the use of agency banking by bank customers in Makueni Sub-Country. International Journal of Finance & Banking Studies, 6(4), 28-40.",
+   "ref": {
+    "id": "1",
+    "authors": "Kilonzo, E. M.; Ariemba, J.; Migosi, J.",
+    "year": "2018",
+    "title": "Factors influencing the use of agency banking by bank customers in Makueni Sub-Country",
+    "journal": "International Journal of Finance & Banking Studies",
+    "volume": "6",
+    "issue": "4",
+    "pages": "28-40",
+    "type": "journal",
+    "raw_text": "Kilonzo, E. M., Ariemba, J., & Migosi, J. (2018). Factors influencing the use of agency banking by bank customers in Makueni Sub-Country. International Journal of Finance & Banking Studies, 6(4), 28-40."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-032",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/00319104.2020.1849207",
+   "citing_journal": "Physics and Chemistry of Liquids",
+   "string": "Padmanabhan G, Kumar R, Ulagendran V, et al. Molecular interaction studies of cinnamaldehyde with certain alcohols by ultrasonic method at 303.15 K. 2012;50:899–906.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Padmanabhan G, Kumar R, Ulagendran V, et al. Molecular interaction studies of cinnamaldehyde with certain alcohols by ultrasonic method at 303.15 K. 2012;50:899–906."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "garbled"
+  },
+  {
+   "id": "reallife2-033",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1016/j.pmrj.2018.11.001",
+   "citing_journal": "PM&amp;R",
+   "string": "Naranjo CA Velasco PM Quevedo WX et al. Virtual reality system for assistance in treating respiratory disorders. Paper presented at: International Conference on Augmented Reality Virtual Reality and Computer Graphics; June 24–27 2018 Otranto Italy.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Naranjo CA Velasco PM Quevedo WX et al. Virtual reality system for assistance in treating respiratory disorders. Paper presented at: International Conference on Augmented Reality Virtual Reality and Computer Graphics; June 24–27 2018 Otranto Italy."
+   },
+   "source_type": "conference paper",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-034",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4028/www.scientific.net/amm.138-139.434",
+   "citing_journal": "Applied Mechanics and Materials",
+   "string": "D. Stewart: A platform with six degree of freedom, in Proceedings of the Institution of Mechanical Engineering, Vol. 180(1965), No. 5, Part 1, pp.371-386.",
+   "ref": {
+    "id": "1",
+    "authors": "D. Stewart: A platform with six degree of freedom, in Proceedings of the Institution of Mechanical Engineering, Vol. 180",
+    "year": "1965",
+    "title": "No",
+    "type": "other",
+    "venue": "5, Part 1, pp.371-386",
+    "raw_text": "D. Stewart: A platform with six degree of freedom, in Proceedings of the Institution of Mechanical Engineering, Vol. 180(1965), No. 5, Part 1, pp.371-386."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-035",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4028/www.scientific.net/amm.138-139.434",
+   "citing_journal": "Applied Mechanics and Materials",
+   "string": "Yu, Da-Yong, Cong, Da-Cheng and Han, Jun-Wei Accuracy analysis of motion simulator of docking mechanism. Journal of Harbin Institute of Technology, 40(2008), 264-268.",
+   "ref": {
+    "id": "1",
+    "authors": "Yu, Da-Yong, Cong, Da-Cheng and Han, Jun-Wei Accuracy analysis of motion simulator of docking mechanism. Journal of Harbin Institute of Technology, 40",
+    "year": "2008",
+    "title": "264-268",
+    "type": "other",
+    "raw_text": "Yu, Da-Yong, Cong, Da-Cheng and Han, Jun-Wei Accuracy analysis of motion simulator of docking mechanism. Journal of Harbin Institute of Technology, 40(2008), 264-268."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-036",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4028/www.scientific.net/amm.138-139.434",
+   "citing_journal": "Applied Mechanics and Materials",
+   "string": "Burns G. C. and et A. L. Space Station Full-Scale Docking-Berthing Mechanisms Development, 2(1998), 51-56.",
+   "ref": {
+    "id": "1",
+    "authors": "Burns G. C. and et A. L. Space Station Full-Scale Docking-Berthing Mechanisms Development, 2",
+    "year": "1998",
+    "title": "51-56",
+    "type": "other",
+    "raw_text": "Burns G. C. and et A. L. Space Station Full-Scale Docking-Berthing Mechanisms Development, 2(1998), 51-56."
+   },
+   "source_type": "conference paper",
+   "language": "English",
+   "condition": "garbled"
+  },
+  {
+   "id": "reallife2-037",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1371/journal.pntd.0005676",
+   "citing_journal": "PLOS Neglected Tropical Diseases",
+   "string": "Drummond A, Ashton B, Buxton S, Cheung M, Cooper A, Duran C, et al. Geneious v5.4. 2011. http://www.geneious.com/",
+   "ref": {
+    "id": "1",
+    "url": "http://www.geneious.com/",
+    "raw_text": "Drummond A, Ashton B, Buxton S, Cheung M, Cooper A, Duran C, et al. Geneious v5.4. 2011. http://www.geneious.com/"
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-038",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.17644/sbd.237457",
+   "citing_journal": "Spor Bilimleri Dergisi",
+   "string": "Wang J.S. (2004). Intense exercise increases shear-induced platelet aggregation in men through enhancement of von Willbrand factor binding, glycoproteinIIb/IIIa activation, and P-selectin expression on platelets Eur J Appl Physiol: 91: 741–47.",
+   "ref": {
+    "id": "1",
+    "authors": "Wang J.S",
+    "year": "2004",
+    "title": "Intense exercise increases shear-induced platelet aggregation in men through enhancement of von Willbrand factor binding, glycoproteinIIb/IIIa activation, and P-selectin expression on platelets Eur J Appl Physiol: 91: 741–47",
+    "type": "other",
+    "raw_text": "Wang J.S. (2004). Intense exercise increases shear-induced platelet aggregation in men through enhancement of von Willbrand factor binding, glycoproteinIIb/IIIa activation, and P-selectin expression on platelets Eur J Appl Physiol: 91: 741–47."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-039",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.17644/sbd.237457",
+   "citing_journal": "Spor Bilimleri Dergisi",
+   "string": "De Graaf JC, Banga JD, Moncada S, Palmer RMJ, de Groot PG, Sixma JJ. (1992). Nitric oxide functions as an inhibitor of platelet adhesion under flow conditions. Circulation, 85:2284-2290.",
+   "ref": {
+    "id": "1",
+    "authors": "De Graaf, JC; Banga, JD; Moncada, S; Palmer, RMJ; de Groot, PG; Sixma, JJ",
+    "year": "1992",
+    "title": "Nitric oxide functions as an inhibitor of platelet adhesion under flow conditions",
+    "journal": "Circulation",
+    "volume": "85",
+    "pages": "2284-2290",
+    "type": "journal",
+    "raw_text": "De Graaf JC, Banga JD, Moncada S, Palmer RMJ, de Groot PG, Sixma JJ. (1992). Nitric oxide functions as an inhibitor of platelet adhesion under flow conditions. Circulation, 85:2284-2290."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-040",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.17644/sbd.237457",
+   "citing_journal": "Spor Bilimleri Dergisi",
+   "string": "Sakita, S., Kishi, Y., Numano, F. (1997). Acute vigorous exercise attenuartes sensivity of platelets to nitric oxide. Thromb Res 87 (5): 461 – 471.",
+   "ref": {
+    "id": "1",
+    "authors": "Sakita, S.; Kishi, Y.; Numano, F.",
+    "year": "1997",
+    "title": "Acute vigorous exercise attenuartes sensivity of platelets to nitric oxide",
+    "journal": "Thromb Res",
+    "volume": "87",
+    "issue": "5",
+    "pages": "461 – 471",
+    "type": "journal",
+    "raw_text": "Sakita, S., Kishi, Y., Numano, F. (1997). Acute vigorous exercise attenuartes sensivity of platelets to nitric oxide. Thromb Res 87 (5): 461 – 471."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-041",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1017/s1049096514002200",
+   "citing_journal": "Political Science and Politics",
+   "string": "OECD. 2013. Pensions at a Glance 2013. OECD Publishing. Available at http://www.oecd-ilibrary.org/finance-and-investment/pensions-at-a-glance-2013_pension_glance-2013-en (accessed December 8, 2014).",
+   "ref": {
+    "id": "1",
+    "authors": "OECD",
+    "year": "2013",
+    "title": "Pensions at a Glance 2013",
+    "url": "http://www.oecd-ilibrary.org/finance-and-investment/pensions-at-a-glance-2013_pension_glance-2013-en",
+    "type": "other",
+    "venue": "OECD Publishing. Available at http://www.oecd-ilibrary.org/finance-and-investment/pensions-at-a-glance-2013_pension_glance-2013-en (accessed December 8, 2014)",
+    "raw_text": "OECD. 2013. Pensions at a Glance 2013. OECD Publishing. Available at http://www.oecd-ilibrary.org/finance-and-investment/pensions-at-a-glance-2013_pension_glance-2013-en (accessed December 8, 2014)."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-042",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1017/s1049096514002200",
+   "citing_journal": "Political Science and Politics",
+   "string": "US House Ways and Means Committee. 2011. Green Book, Tables 7–9.",
+   "ref": {
+    "id": "1",
+    "authors": "US House Ways and Means Committee",
+    "year": "2011",
+    "title": "Green Book, Tables 7–9",
+    "type": "other",
+    "raw_text": "US House Ways and Means Committee. 2011. Green Book, Tables 7–9."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-043",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1017/s1049096514002200",
+   "citing_journal": "Political Science and Politics",
+   "string": "US Social Security Administration. 2012. Annual Statistical Supplement, “Supplemental Security Income,” Table 7.A1. Available at http://www.ssa.gov/policy/docs/statcomps/supplement/2012/7a.html (accessed December 8, 2014).",
+   "ref": {
+    "id": "1",
+    "authors": "US Social Security Administration",
+    "year": "2012",
+    "title": "Annual Statistical Supplement, “Supplemental Security Income,” Table 7.A1",
+    "url": "http://www.ssa.gov/policy/docs/statcomps/supplement/2012/7a.html",
+    "type": "other",
+    "venue": "Available at http://www.ssa.gov/policy/docs/statcomps/supplement/2012/7a.html (accessed December 8, 2014)",
+    "raw_text": "US Social Security Administration. 2012. Annual Statistical Supplement, “Supplemental Security Income,” Table 7.A1. Available at http://www.ssa.gov/policy/docs/statcomps/supplement/2012/7a.html (accessed December 8, 2014)."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-044",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/1573062x.2014.991741",
+   "citing_journal": "Urban Water Journal",
+   "string": "SEGEPLAN & INE, 2006. Mapas de Pobreza en Guatemala 2002. Guatemala City, Guatemala: Secretaría de Planificación y Programación de la Presidencia (SEGEPLAN) y Instituto Nacional de Estadística (INE).",
+   "ref": {
+    "id": "1",
+    "authors": "SEGEPLAN & INE",
+    "year": "2006",
+    "title": "Mapas de Pobreza en Guatemala 2002",
+    "type": "other",
+    "venue": "Guatemala City, Guatemala: Secretaría de Planificación y Programación de la Presidencia (SEGEPLAN) y Instituto Nacional de Estadística (INE)",
+    "raw_text": "SEGEPLAN & INE, 2006. Mapas de Pobreza en Guatemala 2002. Guatemala City, Guatemala: Secretaría de Planificación y Programación de la Presidencia (SEGEPLAN) y Instituto Nacional de Estadística (INE)."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-045",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/1573062x.2014.991741",
+   "citing_journal": "Urban Water Journal",
+   "string": "FUNCEDE, 2011. Comportamiento Electoral Municipal En Guatemala: Elecciones General 2007. Guatemala City, Guatemala: Serie de Estudios No. 22, Fundación Centroamericana De Desarrollo (FUNCEDE).",
+   "ref": {
+    "id": "1",
+    "authors": "FUNCEDE",
+    "year": "2011",
+    "title": "Comportamiento Electoral Municipal En Guatemala: Elecciones General 2007",
+    "type": "other",
+    "venue": "Guatemala City, Guatemala: Serie de Estudios No. 22, Fundación Centroamericana De Desarrollo (FUNCEDE)",
+    "raw_text": "FUNCEDE, 2011. Comportamiento Electoral Municipal En Guatemala: Elecciones General 2007. Guatemala City, Guatemala: Serie de Estudios No. 22, Fundación Centroamericana De Desarrollo (FUNCEDE)."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-046",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/1573062x.2014.991741",
+   "citing_journal": "Urban Water Journal",
+   "string": "INE, 2002. Censos Nacionales XI de Población y VI de Habitación 2002. Guatemala City, Guatemala: Instituto Nacional de Estadística (INE).",
+   "ref": {
+    "id": "1",
+    "authors": "INE",
+    "year": "2002",
+    "title": "Censos Nacionales XI de Población y VI de Habitación 2002",
+    "type": "other",
+    "venue": "Guatemala City, Guatemala: Instituto Nacional de Estadística (INE)",
+    "raw_text": "INE, 2002. Censos Nacionales XI de Población y VI de Habitación 2002. Guatemala City, Guatemala: Instituto Nacional de Estadística (INE)."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-047",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1063/1.4864641",
+   "citing_journal": "Physics of Plasmas",
+   "string": "R. D. Richtmeyer and K. W. Morton, Difference Methods for Initial-Value Problems (Interscience Publishers, 1957), pp. 312–313.",
+   "ref": {
+    "id": "1",
+    "raw_text": "R. D. Richtmeyer and K. W. Morton, Difference Methods for Initial-Value Problems (Interscience Publishers, 1957), pp. 312–313."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-048",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1063/1.4864641",
+   "citing_journal": "Physics of Plasmas",
+   "string": "R. L. Bowers and J. R. Wilson, Numerical Modeling in Applied Physics and Astrophysics (Jones and Bartlett Publishers, Boston, 1991), p. 155.",
+   "ref": {
+    "id": "1",
+    "raw_text": "R. L. Bowers and J. R. Wilson, Numerical Modeling in Applied Physics and Astrophysics (Jones and Bartlett Publishers, Boston, 1991), p. 155."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-049",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1017/s0016672316000148",
+   "citing_journal": "Genetics Research",
+   "string": "Garrison E. & Marth G. (2012). Haplotype-based variant detection from short-read sequencing [www document]. URL https://arxiv.org/abs/1207·3907",
+   "ref": {
+    "id": "1",
+    "authors": "Marth, G",
+    "year": "2012",
+    "title": "Haplotype-based variant detection from short-read sequencing [www document]",
+    "url": "https://arxiv.org/abs/1207·3907",
+    "type": "other",
+    "venue": "URL",
+    "raw_text": "Garrison E. & Marth G. (2012). Haplotype-based variant detection from short-read sequencing [www document]. URL https://arxiv.org/abs/1207·3907"
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-050",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1017/s0016672316000148",
+   "citing_journal": "Genetics Research",
+   "string": "Putnam D. K. , Sun J. & Zhao Z. (2011). Exploring schizophrenia drug–gene interactions through molecular network and pathway modeling. AMIA Annual Symposium Proceedings Archive 2011, 1127–1133.",
+   "ref": {
+    "id": "1",
+    "authors": "Zhao, Z",
+    "year": "2011",
+    "title": "Exploring schizophrenia drug–gene interactions through molecular network and pathway modeling",
+    "journal": "AMIA Annual Symposium Proceedings Archive",
+    "volume": "2011",
+    "pages": "1127–1133",
+    "type": "journal",
+    "raw_text": "Putnam D. K. , Sun J. & Zhao Z. (2011). Exploring schizophrenia drug–gene interactions through molecular network and pathway modeling. AMIA Annual Symposium Proceedings Archive 2011, 1127–1133."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-051",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1016/j.conbuildmat.2017.03.231",
+   "citing_journal": "Construction and Building Materials",
+   "string": "JTJ 275-2000, Corrosion prevention technical specification for concrete structures of marine harbour engineering, 2000. (in Chinese).",
+   "ref": {
+    "id": "1",
+    "authors": "JTJ 275-2000, Corrosion prevention technical specification for concrete structures of marine harbour engineering",
+    "year": "2000",
+    "title": "(in Chinese)",
+    "type": "other",
+    "raw_text": "JTJ 275-2000, Corrosion prevention technical specification for concrete structures of marine harbour engineering, 2000. (in Chinese)."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-052",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1016/j.conbuildmat.2017.03.231",
+   "citing_journal": "Construction and Building Materials",
+   "string": "ISO 15148, Hygrothermal performance of building materials and products – Determination of water absorption coefficient by partial immersion, 2002.",
+   "ref": {
+    "id": "1",
+    "raw_text": "ISO 15148, Hygrothermal performance of building materials and products – Determination of water absorption coefficient by partial immersion, 2002."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-053",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1063/1.5012886",
+   "citing_journal": "Journal of Mathematical Physics",
+   "string": "Chang, Z., “Automorphisms and twisted forms of differential Lie conformal superalgebras,” Ph.D. thesis, University of Alberta, Canada, 2013, p. 117.",
+   "ref": {
+    "id": "1",
+    "authors": "Chang, Z.",
+    "year": "2013",
+    "title": "p",
+    "type": "other",
+    "venue": "117",
+    "raw_text": "Chang, Z., “Automorphisms and twisted forms of differential Lie conformal superalgebras,” Ph.D. thesis, University of Alberta, Canada, 2013, p. 117."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-054",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1063/1.5012886",
+   "citing_journal": "Journal of Mathematical Physics",
+   "string": "Fan, G., Hong, Y., and Su, Y., “Generalized conformal derivations of Lie conformal algebras,” e-print arXiv:1602.01159 (2016).",
+   "ref": {
+    "id": "1",
+    "authors": "Fan, G.; Hong, Y.; Su, Y.",
+    "year": "2016",
+    "type": "other",
+    "raw_text": "Fan, G., Hong, Y., and Su, Y., “Generalized conformal derivations of Lie conformal algebras,” e-print arXiv:1602.01159 (2016)."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-055",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.3390/bios9040143",
+   "citing_journal": "Biosensors",
+   "string": "Ross, G., Bremer, M.G., Wichers, J.H., Van Amerongen, A., and Nielen, M.W. (2018). Rapid Antibody Selection Using Surface Plasmon Resonance for High-Speed and Sensitive Hazelnut Lateral Flow Prototypes. Biosensors, 8.",
+   "ref": {
+    "id": "1",
+    "authors": "Ross, G.; Bremer, M.G.; Wichers, J.H.; Van Amerongen, A.; Nielen, M.W.",
+    "year": "2018",
+    "title": "Rapid Antibody Selection Using Surface Plasmon Resonance for High-Speed and Sensitive Hazelnut Lateral Flow Prototypes",
+    "journal": "Biosensors",
+    "volume": "8",
+    "type": "journal",
+    "raw_text": "Ross, G., Bremer, M.G., Wichers, J.H., Van Amerongen, A., and Nielen, M.W. (2018). Rapid Antibody Selection Using Surface Plasmon Resonance for High-Speed and Sensitive Hazelnut Lateral Flow Prototypes. Biosensors, 8."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-056",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.3390/bios9040143",
+   "citing_journal": "Biosensors",
+   "string": "European Union (2011). Regulation (EU) No 1169/2011 of the European Parliament and of the Council of 25 October 2011 on the provision of food information to consumers, amending Regulations (EC) No 1924/2006 and (EC) No 1925/2006 of the European Parliament and of the Council. OJEU, L304, 18–63.",
+   "ref": {
+    "id": "1",
+    "authors": "European Union",
+    "year": "2011",
+    "title": "Regulation (EU) No 1169/2011 of the European Parliament and of the Council of 25 October 2011 on the provision of food information to consumers, amending Regulations (EC) No 1924/2006 and (EC) No 1925/2006 of the European Parliament and of the Council",
+    "type": "other",
+    "venue": "OJEU, L304, 18–63",
+    "raw_text": "European Union (2011). Regulation (EU) No 1169/2011 of the European Parliament and of the Council of 25 October 2011 on the provision of food information to consumers, amending Regulations (EC) No 1924/2006 and (EC) No 1925/2006 of the European Parliament and of the Council. OJEU, L304, 18–63."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-057",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.3390/bios9040143",
+   "citing_journal": "Biosensors",
+   "string": "Anfossi, L., Di Nardo, F., Cavalera, S., Giovannoli, C., and Baggiani, C. (2018). Multiplex Lateral Flow Immunoassay: An Overview of Strategies towards High-throughput Point-of-Need Testing. Biosensors, 9.",
+   "ref": {
+    "id": "1",
+    "authors": "Anfossi, L.; Di Nardo, F.; Cavalera, S.; Giovannoli, C.; Baggiani, C.",
+    "year": "2018",
+    "title": "Multiplex Lateral Flow Immunoassay: An Overview of Strategies towards High-throughput Point-of-Need Testing",
+    "journal": "Biosensors",
+    "volume": "9",
+    "type": "journal",
+    "raw_text": "Anfossi, L., Di Nardo, F., Cavalera, S., Giovannoli, C., and Baggiani, C. (2018). Multiplex Lateral Flow Immunoassay: An Overview of Strategies towards High-throughput Point-of-Need Testing. Biosensors, 9."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-058",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s12983-017-0209-x",
+   "citing_journal": "Frontiers in Zoology",
+   "string": "David S, Funken J, Potthast W, Blanke A. Musculoskeletal modelling of the dragonfly mandible system as an aid to understanding the role of single muscles in an evolutionary context. J Exp Biol. 2016;219:1041–9.",
+   "ref": {
+    "id": "1",
+    "authors": "David, S; Funken, J; Potthast, W; Blanke, A",
+    "year": "2016",
+    "title": "Musculoskeletal modelling of the dragonfly mandible system as an aid to understanding the role of single muscles in an evolutionary context",
+    "journal": "J Exp Biol",
+    "volume": "219",
+    "pages": "1041–9",
+    "type": "journal",
+    "raw_text": "David S, Funken J, Potthast W, Blanke A. Musculoskeletal modelling of the dragonfly mandible system as an aid to understanding the role of single muscles in an evolutionary context. J Exp Biol. 2016;219:1041–9."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-059",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s12983-017-0209-x",
+   "citing_journal": "Frontiers in Zoology",
+   "string": "Büsse S, Bybee SM. Larva, nymph and naiad – a response to the replies to Bybee et al. 2015 and the results of a survey within the entomological community. Syst Entomol. 2017;42:11–4.",
+   "ref": {
+    "id": "1",
+    "authors": "Büsse, S; Bybee, SM",
+    "year": "2017",
+    "title": "Larva, nymph and naiad – a response to the replies to Bybee et al. 2015 and the results of a survey within the entomological community",
+    "journal": "Syst Entomol",
+    "volume": "42",
+    "pages": "11–4",
+    "type": "journal",
+    "raw_text": "Büsse S, Bybee SM. Larva, nymph and naiad – a response to the replies to Bybee et al. 2015 and the results of a survey within the entomological community. Syst Entomol. 2017;42:11–4."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-060",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s12983-017-0209-x",
+   "citing_journal": "Frontiers in Zoology",
+   "string": "Blanke A, Beckmann F, Misof B. The head anatomy of Epiophlebia superstes (Odonata: Epiophlebiidae). Org Div Evol. 2013;13:55–66.",
+   "ref": {
+    "id": "1",
+    "authors": "Blanke, A; Beckmann, F; Misof, B",
+    "year": "2013",
+    "title": "The head anatomy of Epiophlebia superstes (Odonata: Epiophlebiidae)",
+    "journal": "Org Div Evol",
+    "volume": "13",
+    "pages": "55–66",
+    "type": "journal",
+    "raw_text": "Blanke A, Beckmann F, Misof B. The head anatomy of Epiophlebia superstes (Odonata: Epiophlebiidae). Org Div Evol. 2013;13:55–66."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-061",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v70i4.3866",
+   "citing_journal": "Historia Mexicana",
+   "string": "Martínez, José Luis (ed.), Documentos cortesianos, I. 1518-1528, México, Universidad Nacional Autónoma de México, Fondo de Cultura Económica, 1990, p. 10.",
+   "ref": {
+    "id": "1",
+    "authors": "Martínez, José Luis (ed.), Documentos cortesianos, I. 1518-1528, México, Universidad Nacional Autónoma de México, Fondo de Cultura Económica",
+    "year": "1990",
+    "title": "p",
+    "type": "other",
+    "venue": "10",
+    "raw_text": "Martínez, José Luis (ed.), Documentos cortesianos, I. 1518-1528, México, Universidad Nacional Autónoma de México, Fondo de Cultura Económica, 1990, p. 10."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-062",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/eaa.v55i3.2612",
+   "citing_journal": "Estudios de Asia y África",
+   "string": "De Certeau, M. (2006 [1975]). La escritura de la historia. México: Universidad Iberoamericana.",
+   "ref": {
+    "id": "1",
+    "raw_text": "De Certeau, M. (2006 [1975]). La escritura de la historia. México: Universidad Iberoamericana."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-063",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/eaa.v47i3.2141",
+   "citing_journal": "Estudios de Asia y África",
+   "string": "BBC News, “Timeline: Ayodhya Mosque Crisis”, India, 2009. [www.news.bbc.co.uk/2/hi/world/south_asia/1844930.stm, consultado el 1 de septiembre de 2010.]",
+   "ref": {
+    "id": "1",
+    "authors": "BBC News, “Timeline: Ayodhya Mosque Crisis”, India",
+    "year": "2009",
+    "title": "[www.news.bbc.co.uk/2/hi/world/south_asia/1844930.stm, consultado el 1 de septiembre de 2010.]",
+    "type": "other",
+    "raw_text": "BBC News, “Timeline: Ayodhya Mosque Crisis”, India, 2009. [www.news.bbc.co.uk/2/hi/world/south_asia/1844930.stm, consultado el 1 de septiembre de 2010.]"
+   },
+   "source_type": "web page or news",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-064",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/eg.v4i0.310",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Moreno, H. (2010). Orden discursivo y tecnologías de género en el boxeo. México: INMUJERES.",
+   "ref": {
+    "id": "1",
+    "authors": "Moreno, H.",
+    "year": "2010",
+    "title": "Orden discursivo y tecnologías de género en el boxeo",
+    "type": "other",
+    "venue": "México: INMUJERES",
+    "raw_text": "Moreno, H. (2010). Orden discursivo y tecnologías de género en el boxeo. México: INMUJERES."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-065",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/eg.v4i0.310",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Carreño, J., Bium, B., Sánchez, C. y Henales, C. (2008). Salud psicológica en la mujer estéril. Perinatología y Reproducción Humana, 22, 290-302. Recuperado de www.inper.mx/descargas/pdf/Saludpsicologica.pdf",
+   "ref": {
+    "id": "1",
+    "authors": "Carreño, J.; Bium, B.; Sánchez, C.; Henales, C.",
+    "year": "2008",
+    "title": "Salud psicológica en la mujer estéril",
+    "type": "other",
+    "venue": "Perinatología y Reproducción Humana, 22, 290-302. Recuperado de www.inper.mx/descargas/pdf/Saludpsicologica.pdf",
+    "raw_text": "Carreño, J., Bium, B., Sánchez, C. y Henales, C. (2008). Salud psicológica en la mujer estéril. Perinatología y Reproducción Humana, 22, 290-302. Recuperado de www.inper.mx/descargas/pdf/Saludpsicologica.pdf"
+   },
+   "source_type": "journal article",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-066",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/eg.v4i0.310",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Vela, F. (2001). Un acto metodológico básico de la investigación social: la entrevista",
+   "ref": {
+    "id": "1",
+    "authors": "Vela, F.",
+    "year": "2001",
+    "title": "Un acto metodológico básico de la investigación social: la entrevista",
+    "type": "other",
+    "raw_text": "Vela, F. (2001). Un acto metodológico básico de la investigación social: la entrevista"
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-067",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v33i3.1787",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Becker, Stan (1996). Couples and reproductive health: A review of couple studies. Studies in Family Planning, 27(6), 291-306. Recuperado de https://www.jstor.org/stable/2138025?seq=1#page_scan_tab_contents",
+   "ref": {
+    "id": "1",
+    "authors": "Becker, Stan",
+    "year": "1996",
+    "title": "Couples and reproductive health: A review of couple studies",
+    "url": "https://www.jstor.org/stable/2138025?seq=1#page_scan_tab_contents",
+    "type": "other",
+    "venue": "Studies in Family Planning, 27(6), 291-306. Recuperado de",
+    "raw_text": "Becker, Stan (1996). Couples and reproductive health: A review of couple studies. Studies in Family Planning, 27(6), 291-306. Recuperado de https://www.jstor.org/stable/2138025?seq=1#page_scan_tab_contents"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-068",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v33i3.1787",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Malhi, Prahbhjot, Gayatri Raina, Dalip Malhotra y Jagat Jerath (1999). Preferences for the sex of children and its implications for reproductive behaviour in urban Himachal Pradesh. The Journal of Family Welfare, 45(1), 23-30. Recuperado de https://www.popline.org/node/284262",
+   "ref": {
+    "id": "1",
+    "authors": "Malhi, Prahbhjot, Gayatri Raina, Dalip Malhotra y Jagat Jerath",
+    "year": "1999",
+    "title": "Preferences for the sex of children and its implications for reproductive behaviour in urban Himachal Pradesh",
+    "url": "https://www.popline.org/node/284262",
+    "type": "other",
+    "venue": "The Journal of Family Welfare, 45(1), 23-30. Recuperado de",
+    "raw_text": "Malhi, Prahbhjot, Gayatri Raina, Dalip Malhotra y Jagat Jerath (1999). Preferences for the sex of children and its implications for reproductive behaviour in urban Himachal Pradesh. The Journal of Family Welfare, 45(1), 23-30. Recuperado de https://www.popline.org/node/284262"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-069",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v33i3.1787",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Thomson, Elizabeth, McDonald, Elaine y Bumpass, Larry L. (1990). Fertility desires and Fertility: Hers, His, and Theirs. Demography, 27(4), 579-588. Recuperado de https://www.jstor.org/stable/2061571?seq=1#page_scan_tab_contents",
+   "ref": {
+    "id": "1",
+    "authors": "Larry, L",
+    "year": "1990",
+    "title": "Fertility desires and Fertility: Hers, His, and Theirs",
+    "url": "https://www.jstor.org/stable/2061571?seq=1#page_scan_tab_contents",
+    "type": "other",
+    "venue": "Demography, 27(4), 579-588. Recuperado de",
+    "raw_text": "Thomson, Elizabeth, McDonald, Elaine y Bumpass, Larry L. (1990). Fertility desires and Fertility: Hers, His, and Theirs. Demography, 27(4), 579-588. Recuperado de https://www.jstor.org/stable/2061571?seq=1#page_scan_tab_contents"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-070",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v64i4.3129",
+   "citing_journal": "Historia Mexicana",
+   "string": "Lozoya, Jorge Alberto, El ejército mexicano, México, El Colegio de México, 1970.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Lozoya, Jorge Alberto, El ejército mexicano, México, El Colegio de México, 1970."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-071",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v64i4.3129",
+   "citing_journal": "Historia Mexicana",
+   "string": "Fallaw, Ben, Cardenas Compomised: The Failure of Reform in Postrrevolutionary Yucatan, Estados Unidos, Duke University Press, 2001, 240 pp.",
+   "ref": {
+    "id": "1",
+    "authors": "Fallaw, Ben, Cardenas Compomised: The Failure of Reform in Postrrevolutionary Yucatan, Estados Unidos, Duke University Press",
+    "year": "2001",
+    "title": "240 pp",
+    "type": "other",
+    "raw_text": "Fallaw, Ben, Cardenas Compomised: The Failure of Reform in Postrrevolutionary Yucatan, Estados Unidos, Duke University Press, 2001, 240 pp."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-072",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v64i4.3129",
+   "citing_journal": "Historia Mexicana",
+   "string": "Ibarrola, Bernardo, “Cien años de historiografía militar mexicana”, en Historia de los ejércitos mexicanos, México, Instituto Nacional de Estudios Históricos de las Revoluciones de México, 2013, pp. 519-537.",
+   "ref": {
+    "id": "1",
+    "authors": "Ibarrola, Bernardo, “Cien años de historiografía militar mexicana”, en Historia de los ejércitos mexicanos, México, Instituto Nacional de Estudios Históricos de las Revoluciones de México",
+    "year": "2013",
+    "title": "pp",
+    "type": "other",
+    "venue": "519-537",
+    "raw_text": "Ibarrola, Bernardo, “Cien años de historiografía militar mexicana”, en Historia de los ejércitos mexicanos, México, Instituto Nacional de Estudios Históricos de las Revoluciones de México, 2013, pp. 519-537."
+   },
+   "source_type": "chapter",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-073",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v31i1.1505",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Barnes, Douglas F., Kerry Krutilla y William Hyde (2004), The Urban Household Energy Transition. Energy, Poverty, and the Environment in the Developing World, Nueva York, Banco Mundial.",
+   "ref": {
+    "id": "1",
+    "authors": "Barnes, Douglas F., Kerry Krutilla y William Hyde",
+    "year": "2004",
+    "title": "The Urban Household Energy Transition",
+    "type": "other",
+    "venue": "Energy, Poverty, and the Environment in the Developing World, Nueva York, Banco Mundial",
+    "raw_text": "Barnes, Douglas F., Kerry Krutilla y William Hyde (2004), The Urban Household Energy Transition. Energy, Poverty, and the Environment in the Developing World, Nueva York, Banco Mundial."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-074",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v31i1.1505",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Bongaarts, John (2001), “Household Size and Composition in the Developing World in the 1990s”, Population Studies, vol. 55, núm. 3, pp. 263-279.",
+   "ref": {
+    "id": "1",
+    "authors": "Bongaarts, John",
+    "year": "2001",
+    "title": "Household Size and Composition in the Developing World in the 1990s",
+    "type": "other",
+    "venue": "Population Studies, vol. 55, núm. 3, pp. 263-279",
+    "raw_text": "Bongaarts, John (2001), “Household Size and Composition in the Developing World in the 1990s”, Population Studies, vol. 55, núm. 3, pp. 263-279."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-075",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v31i1.1505",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "ASF (2008), Informe del resultado de la revisión y fiscalización superior de la Cuenta Pública 2007, t. 7, vol. 2, Sector Energía, México, Auditoría Superior de la Federación, Cámara de Diputados.",
+   "ref": {
+    "id": "1",
+    "authors": "ASF",
+    "year": "2008",
+    "title": "Informe del resultado de la revisión y fiscalización superior de la Cuenta Pública 2007, t",
+    "type": "other",
+    "venue": "7, vol. 2, Sector Energía, México, Auditoría Superior de la Federación, Cámara de Diputados",
+    "raw_text": "ASF (2008), Informe del resultado de la revisión y fiscalización superior de la Cuenta Pública 2007, t. 7, vol. 2, Sector Energía, México, Auditoría Superior de la Federación, Cámara de Diputados."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-076",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/reg.v6i0.427",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Petchesky, Rosalind y Judd, Karen. (2006). Cómo negocian las mujeres sus derechos en el mundo. Una intersección entre culturas, política y religiones. México, D. F.: El Colegio De México.",
+   "ref": {
+    "id": "1",
+    "authors": "Petchesky, Rosalind y Judd, Karen",
+    "year": "2006",
+    "title": "Cómo negocian las mujeres sus derechos en el mundo",
+    "type": "other",
+    "venue": "Una intersección entre culturas, política y religiones. México, D. F.: El Colegio De México",
+    "raw_text": "Petchesky, Rosalind y Judd, Karen. (2006). Cómo negocian las mujeres sus derechos en el mundo. Una intersección entre culturas, política y religiones. México, D. F.: El Colegio De México."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-077",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/reg.v6i0.427",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Rodríguez, Yuriria. (2007). La interpelación del sujeto: género y erotismo en hombres jóvenes de la ciudad de México. En Ana Amuchástegui e Ivonne Szasz (Eds.), Sucede que me canso de ser hombre... Relatos y reflexiones sobre hombres y masculinidades en México (pp. 343–394). México, D.F.: El Colegio de México.",
+   "ref": {
+    "id": "1",
+    "authors": "Rodríguez, Yuriria",
+    "year": "2007",
+    "title": "La interpelación del sujeto: género y erotismo en hombres jóvenes de la ciudad de México",
+    "type": "other",
+    "venue": "En Ana Amuchástegui e Ivonne Szasz (Eds.), Sucede que me canso de ser hombre... Relatos y reflexiones sobre hombres y masculinidades en México (pp. 343–394). México, D.F.: El Colegio de México",
+    "raw_text": "Rodríguez, Yuriria. (2007). La interpelación del sujeto: género y erotismo en hombres jóvenes de la ciudad de México. En Ana Amuchástegui e Ivonne Szasz (Eds.), Sucede que me canso de ser hombre... Relatos y reflexiones sobre hombres y masculinidades en México (pp. 343–394). México, D.F.: El Colegio de México."
+   },
+   "source_type": "chapter",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-078",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/reg.v6i0.427",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Evangelista, Angélica y Kauffer, Edith. (2009). Iniciación sexual y unión conyugal entre jóvenes de tres municipios de la región fronteriza de Chiapas. La Ventana. Revista de estudios de género, 30(4), 181–222. Recuperado de http://revistalaventana.cucsh.udg.mx/index.php/LV/article/view/1003/925",
+   "ref": {
+    "id": "1",
+    "authors": "Evangelista, Angélica y Kauffer, Edith",
+    "year": "2009",
+    "title": "Iniciación sexual y unión conyugal entre jóvenes de tres municipios de la región fronteriza de Chiapas",
+    "url": "http://revistalaventana.cucsh.udg.mx/index.php/LV/article/view/1003/925",
+    "type": "other",
+    "venue": "La Ventana. Revista de estudios de género, 30(4), 181–222. Recuperado de",
+    "raw_text": "Evangelista, Angélica y Kauffer, Edith. (2009). Iniciación sexual y unión conyugal entre jóvenes de tres municipios de la región fronteriza de Chiapas. La Ventana. Revista de estudios de género, 30(4), 181–222. Recuperado de http://revistalaventana.cucsh.udg.mx/index.php/LV/article/view/1003/925"
+   },
+   "source_type": "journal article",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-079",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/eg.v3i6.176",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Sartre, J. P. (1964). Les Mots. París: Gallimard.",
+   "ref": {
+    "id": "1",
+    "authors": "Sartre, J. P.",
+    "year": "1964",
+    "title": "Les Mots",
+    "type": "other",
+    "venue": "París: Gallimard",
+    "raw_text": "Sartre, J. P. (1964). Les Mots. París: Gallimard."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-080",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/eg.v3i6.176",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Ortner, Sherry B. (1984). Theory in Anthropology since the Sixties. Comparative Studies in Society and History. 26(1), pp. 126-166.",
+   "ref": {
+    "id": "1",
+    "authors": "Sherry, B",
+    "year": "1984",
+    "title": "Theory in Anthropology since the Sixties",
+    "type": "other",
+    "venue": "Comparative Studies in Society and History. 26(1), pp. 126-166",
+    "raw_text": "Ortner, Sherry B. (1984). Theory in Anthropology since the Sixties. Comparative Studies in Society and History. 26(1), pp. 126-166."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-081",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/eg.v3i6.176",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Bourdieu, P. (1998). La Domination masculine, Paris: Seuil.",
+   "ref": {
+    "id": "1",
+    "authors": "Bourdieu, P.",
+    "year": "1998",
+    "title": "La Domination masculine, Paris: Seuil",
+    "type": "other",
+    "raw_text": "Bourdieu, P. (1998). La Domination masculine, Paris: Seuil."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-082",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/fi.v61i2.2831",
+   "citing_journal": "Foro Internacional",
+   "string": "KARA A., Ramón, “Plan de la OMS de acceso mundial a la vacuna contra el Covid-19 suma adeptos, pero no atrae a EE.UU. ni China”, Emol, 21 de septiembre de 2020, https://www.emol.com/noticias/Internacional/2020/09/21/998510/OMS-plan-vacuna-coronavirus.html",
+   "ref": {
+    "id": "1",
+    "url": "https://www.emol.com/noticias/Internacional/2020/09/21/998510/OMS-plan-vacuna-coronavirus.html",
+    "raw_text": "KARA A., Ramón, “Plan de la OMS de acceso mundial a la vacuna contra el Covid-19 suma adeptos, pero no atrae a EE.UU. ni China”, Emol, 21 de septiembre de 2020, https://www.emol.com/noticias/Internacional/2020/09/21/998510/OMS-plan-vacuna-coronavirus.html"
+   },
+   "source_type": "web page or news",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-083",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/fi.v61i2.2831",
+   "citing_journal": "Foro Internacional",
+   "string": "XING, Li, “The Rise of China and its Impact on World Economic Stratification and Re-stratification”, Cambridge Review of International Affairs, versión en línea, 2020, https://doi.org/10.1080/09557571.2020.1800589",
+   "ref": {
+    "id": "1",
+    "doi": "10.1080/09557571.2020.1800589",
+    "raw_text": "XING, Li, “The Rise of China and its Impact on World Economic Stratification and Re-stratification”, Cambridge Review of International Affairs, versión en línea, 2020, https://doi.org/10.1080/09557571.2020.1800589"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-084",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/fi.v61i2.2831",
+   "citing_journal": "Foro Internacional",
+   "string": "BRAVEBOY-WAGNER, Jacqueline Anne (ed.), The Foreign Policies of the Global South, Boulder y Londres, Lynne Rienner Publishers y Clacso, 2003.",
+   "ref": {
+    "id": "1",
+    "raw_text": "BRAVEBOY-WAGNER, Jacqueline Anne (ed.), The Foreign Policies of the Global South, Boulder y Londres, Lynne Rienner Publishers y Clacso, 2003."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-085",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v66i2.3347",
+   "citing_journal": "Historia Mexicana",
+   "string": "Getchell, Michelle Denise, “Revisiting the 1954 Coup in Guatemala: The Soviet Union, the United Nations and ‘Hemispheric Solidarity’ ”, en Journal of Cold War Studies, 17: 2 (2015), pp. 73-102.",
+   "ref": {
+    "id": "1",
+    "authors": "Getchell, Michelle Denise, “Revisiting the 1954 Coup in Guatemala: The Soviet Union, the United Nations and ‘Hemispheric Solidarity’ ”, en Journal of Cold War Studies, 17: 2",
+    "year": "2015",
+    "title": "pp",
+    "type": "other",
+    "venue": "73-102",
+    "raw_text": "Getchell, Michelle Denise, “Revisiting the 1954 Coup in Guatemala: The Soviet Union, the United Nations and ‘Hemispheric Solidarity’ ”, en Journal of Cold War Studies, 17: 2 (2015), pp. 73-102."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-086",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v66i2.3347",
+   "citing_journal": "Historia Mexicana",
+   "string": "Meyer, Lorenzo, “La Guerra Fría en el mundo periférico: el caso del régimen autoritario mexicano. La utilidad del anticomunismo discreto”, en Spenser (coord.), 2004, pp. 95-118.",
+   "ref": {
+    "id": "1",
+    "authors": "Meyer, Lorenzo, “La Guerra Fría en el mundo periférico: el caso del régimen autoritario mexicano. La utilidad del anticomunismo discreto”, en Spenser (coord.)",
+    "year": "2004",
+    "title": "pp",
+    "type": "other",
+    "venue": "95-118",
+    "raw_text": "Meyer, Lorenzo, “La Guerra Fría en el mundo periférico: el caso del régimen autoritario mexicano. La utilidad del anticomunismo discreto”, en Spenser (coord.), 2004, pp. 95-118."
+   },
+   "source_type": "chapter",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-087",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v66i2.3347",
+   "citing_journal": "Historia Mexicana",
+   "string": "Fazio Vengoa, Hugo, “América Latina vista por los académicos soviéticos: preámbulo de las relaciones ruso-latinoamericanas”, en Historia Crítica, 15 (1997), pp. 31-49.",
+   "ref": {
+    "id": "1",
+    "authors": "Fazio Vengoa, Hugo, “América Latina vista por los académicos soviéticos: preámbulo de las relaciones ruso-latinoamericanas”, en Historia Crítica, 15",
+    "year": "1997",
+    "title": "pp",
+    "type": "other",
+    "venue": "31-49",
+    "raw_text": "Fazio Vengoa, Hugo, “América Latina vista por los académicos soviéticos: preámbulo de las relaciones ruso-latinoamericanas”, en Historia Crítica, 15 (1997), pp. 31-49."
+   },
+   "source_type": "journal article",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-088",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v36i3.1982",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "INEGI. (1999). Metodología, censos económicos 1999. Aguascalientes, México: Instituto Nacional de Estadística y Geografía. https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=702825168377",
+   "ref": {
+    "id": "1",
+    "authors": "INEGI",
+    "year": "1999",
+    "title": "Metodología, censos económicos 1999",
+    "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=702825168377",
+    "type": "other",
+    "venue": "Aguascalientes, México: Instituto Nacional de Estadística y Geografía",
+    "raw_text": "INEGI. (1999). Metodología, censos económicos 1999. Aguascalientes, México: Instituto Nacional de Estadística y Geografía. https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=702825168377"
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-089",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v36i3.1982",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Hoyt, H. (1939). The structure and growth of residential neighborhoods in American cities. Washington, DC: Federal Housing Administration.",
+   "ref": {
+    "id": "1",
+    "authors": "Hoyt, H.",
+    "year": "1939",
+    "title": "The structure and growth of residential neighborhoods in American cities",
+    "type": "other",
+    "venue": "Washington, DC: Federal Housing Administration",
+    "raw_text": "Hoyt, H. (1939). The structure and growth of residential neighborhoods in American cities. Washington, DC: Federal Housing Administration."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-090",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v36i3.1982",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Cushman y Wakefield (2016). Main streets across the world. Londres: Cushman and Wakefield Research Publication. http://www.cushmanwakefield.mx/en/research-and-insight/2015/main-streets-across-the-world-2015",
+   "ref": {
+    "id": "1",
+    "authors": "Cushman y Wakefield",
+    "year": "2016",
+    "title": "Main streets across the world",
+    "url": "http://www.cushmanwakefield.mx/en/research-and-insight/2015/main-streets-across-the-world-2015",
+    "type": "other",
+    "venue": "Londres: Cushman and Wakefield Research Publication",
+    "raw_text": "Cushman y Wakefield (2016). Main streets across the world. Londres: Cushman and Wakefield Research Publication. http://www.cushmanwakefield.mx/en/research-and-insight/2015/main-streets-across-the-world-2015"
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-091",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/ee.v25i1.113",
+   "citing_journal": "Estudios Económicos de El Colegio de México",
+   "string": "Baird, S., J. Friedman, and N. Schady. 2007. Infant Mortality over the Business Cycle in the Developing World, Policy Research Working Paper Series, no. 4346, The World Bank.",
+   "ref": {
+    "id": "1",
+    "authors": "Baird, S.",
+    "year": "2007",
+    "title": "Infant Mortality over the Business Cycle in the Developing World, Policy Research Working Paper Series, no",
+    "type": "other",
+    "venue": "4346, The World Bank",
+    "raw_text": "Baird, S., J. Friedman, and N. Schady. 2007. Infant Mortality over the Business Cycle in the Developing World, Policy Research Working Paper Series, no. 4346, The World Bank."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-092",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/ee.v25i1.113",
+   "citing_journal": "Estudios Económicos de El Colegio de México",
+   "string": "World Bank. 2009. World Development Indicators, online information available, at:http://databank.worldbank.org/ddp/home.do?Step=12&id=4&CNO=2.",
+   "ref": {
+    "id": "1",
+    "authors": "World Bank",
+    "year": "2009",
+    "title": "World Development Indicators, online information available, at:",
+    "url": "http://databank.worldbank.org/ddp/home.do?Step=12&id=4&CNO=2",
+    "type": "other",
+    "raw_text": "World Bank. 2009. World Development Indicators, online information available, at:http://databank.worldbank.org/ddp/home.do?Step=12&id=4&CNO=2."
+   },
+   "source_type": "web page or news",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-093",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/ee.v25i1.113",
+   "citing_journal": "Estudios Económicos de El Colegio de México",
+   "string": "Alderman, H., J. Hoddinott, and B. Kinsey. 2006. Long Term Consequences of Early Childhood Malnutrition, Oxford Economics Papers, 58(3): 450-474.",
+   "ref": {
+    "id": "1",
+    "authors": "Alderman, H.",
+    "year": "2006",
+    "title": "Long Term Consequences of Early Childhood Malnutrition, Oxford Economics Papers, 58(3): 450-474",
+    "type": "other",
+    "raw_text": "Alderman, H., J. Hoddinott, and B. Kinsey. 2006. Long Term Consequences of Early Childhood Malnutrition, Oxford Economics Papers, 58(3): 450-474."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-094",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v70i1.4076",
+   "citing_journal": "Historia Mexicana",
+   "string": "Pujol-Andreu, Josep, “Wheat varieties and technological change in Europe, 19 and 20 centuries: New issues in economic history”, en Historia Agraria (ago. 2011), pp. 71-103.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Pujol-Andreu, Josep, “Wheat varieties and technological change in Europe, 19 and 20 centuries: New issues in economic history”, en Historia Agraria (ago. 2011), pp. 71-103."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-095",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v70i1.4076",
+   "citing_journal": "Historia Mexicana",
+   "string": "Parain, Charles, “L’origine des plantes cultivées”, en Annales d’histoire économique et sociale, 7: 36 (30 nov. 1935), pp. 624-628.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Parain, Charles, “L’origine des plantes cultivées”, en Annales d’histoire économique et sociale, 7: 36 (30 nov. 1935), pp. 624-628."
+   },
+   "source_type": "journal article",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-096",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v70i1.4076",
+   "citing_journal": "Historia Mexicana",
+   "string": "Sociedade Nacional de Agricultura, “O cultivo da canna de assucar em Cuba. Conferência do Dr. Mario Calvino, director da Estaçao Experimental Agronomica de Cuba”, en A Lavoura, Boletim da Sociedade Nacional de Agricultura, XXVII: 4 (abr. 1923), pp. 436-440.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Sociedade Nacional de Agricultura, “O cultivo da canna de assucar em Cuba. Conferência do Dr. Mario Calvino, director da Estaçao Experimental Agronomica de Cuba”, en A Lavoura, Boletim da Sociedade Nacional de Agricultura, XXVII: 4 (abr. 1923), pp. 436-440."
+   },
+   "source_type": "report, standard, thesis or software",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-097",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v35i3.1914",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Bardach, E. (1977). The implementation game: What happens after a bill becomes a law. Cambridge, MA: The MIT Press.",
+   "ref": {
+    "id": "1",
+    "authors": "Bardach, E.",
+    "year": "1977",
+    "title": "The implementation game: What happens after a bill becomes a law",
+    "type": "other",
+    "venue": "Cambridge, MA: The MIT Press",
+    "raw_text": "Bardach, E. (1977). The implementation game: What happens after a bill becomes a law. Cambridge, MA: The MIT Press."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-098",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v35i3.1914",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Pressman, J. y Wildawsky, A. (1973). Implementation. Berkeley, CA: University of California Press.",
+   "ref": {
+    "id": "1",
+    "authors": "Pressman, J.; Wildawsky, A.",
+    "year": "1973",
+    "title": "Implementation",
+    "type": "other",
+    "venue": "Berkeley, CA: University of California Press",
+    "raw_text": "Pressman, J. y Wildawsky, A. (1973). Implementation. Berkeley, CA: University of California Press."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-099",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v35i3.1914",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Ugalde, V. (2014). La política contra la contaminación: entre ruptura e incrementalismo. En S. Giorguli y V. Ugalde (coords.), Gobierno, territorio y población: las políticas públicas en la mira (pp. 763-797). Ciudad de México: El Colegio de México, A.C",
+   "ref": {
+    "id": "1",
+    "authors": "Ugalde, V.",
+    "year": "2014",
+    "title": "La política contra la contaminación: entre ruptura e incrementalismo",
+    "type": "other",
+    "venue": "En S. Giorguli y V. Ugalde (coords.), Gobierno, territorio y población: las políticas públicas en la mira (pp. 763-797). Ciudad de México: El Colegio de México, A.C",
+    "raw_text": "Ugalde, V. (2014). La política contra la contaminación: entre ruptura e incrementalismo. En S. Giorguli y V. Ugalde (coords.), Gobierno, territorio y población: las políticas públicas en la mira (pp. 763-797). Ciudad de México: El Colegio de México, A.C"
+   },
+   "source_type": "chapter",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-100",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/ee.v28i1.82",
+   "citing_journal": "Estudios Económicos de El Colegio de México",
+   "string": "Courant, P., E. Gramlich, and D.L. Rubinfeld. 1979. The Stimulative Effects of Intergovernmental Grants: or Why Money Sticks Where It Hits, in P. Mieszkowski and W.H. Oakland (eds.) Fiscal Federalism and Grants-In-Aid, Urban Institute, pp. 5-21.",
+   "ref": {
+    "id": "1",
+    "authors": "Courant, P.",
+    "year": "1979",
+    "title": "The Stimulative Effects of Intergovernmental Grants: or Why Money Sticks Where It Hits, in P",
+    "type": "other",
+    "venue": "Mieszkowski and W.H. Oakland (eds.) Fiscal Federalism and Grants-In-Aid, Urban Institute, pp. 5-21",
+    "raw_text": "Courant, P., E. Gramlich, and D.L. Rubinfeld. 1979. The Stimulative Effects of Intergovernmental Grants: or Why Money Sticks Where It Hits, in P. Mieszkowski and W.H. Oakland (eds.) Fiscal Federalism and Grants-In-Aid, Urban Institute, pp. 5-21."
+   },
+   "source_type": "chapter",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-101",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/ee.v28i1.82",
+   "citing_journal": "Estudios Económicos de El Colegio de México",
+   "string": "Díaz A. and C. McLure. 2000. Tax Assignment, in M. Giugale and S. Webb (eds.) Achievements and Challenges of Fiscal Decentralization, Washington, World Bank, pp.177-199.",
+   "ref": {
+    "id": "1",
+    "authors": "Díaz A. and C. McLure",
+    "year": "2000",
+    "title": "Tax Assignment, in M",
+    "type": "other",
+    "venue": "Giugale and S. Webb (eds.) Achievements and Challenges of Fiscal Decentralization, Washington, World Bank, pp.177-199",
+    "raw_text": "Díaz A. and C. McLure. 2000. Tax Assignment, in M. Giugale and S. Webb (eds.) Achievements and Challenges of Fiscal Decentralization, Washington, World Bank, pp.177-199."
+   },
+   "source_type": "chapter",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-102",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/ee.v28i1.82",
+   "citing_journal": "Estudios Económicos de El Colegio de México",
+   "string": "Deller, S. and N. Walzer. 1995. Structural Shifts in the Treatment of Intergovernmental Aid: The Case of Rural Roads, Journal of Agricultural Applied Economics, 27(2): 522-535.",
+   "ref": {
+    "id": "1",
+    "authors": "Deller, S.",
+    "year": "1995",
+    "title": "Structural Shifts in the Treatment of Intergovernmental Aid: The Case of Rural Roads, Journal of Agricultural Applied Economics, 27(2): 522-535",
+    "type": "other",
+    "raw_text": "Deller, S. and N. Walzer. 1995. Structural Shifts in the Treatment of Intergovernmental Aid: The Case of Rural Roads, Journal of Agricultural Applied Economics, 27(2): 522-535."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-103",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v68i2.3595",
+   "citing_journal": "Historia Mexicana",
+   "string": "Woodrow, Borah, \"The Co­ llection of Tithes in the Bishopric of Oaxaca during the Sixteenth Century\", en The Hispanic American Historical Review, 21:3 (1941), pp. 498-517.",
+   "ref": {
+    "id": "1",
+    "authors": "Woodrow, Borah, \"The Co­ llection of Tithes in the Bishopric of Oaxaca during the Sixteenth Century\", en The Hispanic American Historical Review, 21:3",
+    "year": "1941",
+    "title": "pp",
+    "type": "other",
+    "venue": "498-517",
+    "raw_text": "Woodrow, Borah, \"The Co­ llection of Tithes in the Bishopric of Oaxaca during the Sixteenth Century\", en The Hispanic American Historical Review, 21:3 (1941), pp. 498-517."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "garbled"
+  },
+  {
+   "id": "reallife2-104",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v68i2.3595",
+   "citing_journal": "Historia Mexicana",
+   "string": "Costeloe, Michael, \"The Administration, Collection and Distribution of Tithes in the Archbishopric of Mexico, 1800-1860\", en The Americas, 23: 1 (1966), pp. 3-27.",
+   "ref": {
+    "id": "1",
+    "authors": "Costeloe, Michael, \"The Administration, Collection and Distribution of Tithes in the Archbishopric of Mexico, 1800-1860\", en The Americas, 23: 1",
+    "year": "1966",
+    "title": "pp",
+    "type": "other",
+    "venue": "3-27",
+    "raw_text": "Costeloe, Michael, \"The Administration, Collection and Distribution of Tithes in the Archbishopric of Mexico, 1800-1860\", en The Americas, 23: 1 (1966), pp. 3-27."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-105",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v68i2.3595",
+   "citing_journal": "Historia Mexicana",
+   "string": "Staples, Anne, La Iglesia en la primera república federal mexicana (1824-1835 ), México, Secretaría de Educación Pública, 1976.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Staples, Anne, La Iglesia en la primera república federal mexicana (1824-1835 ), México, Secretaría de Educación Pública, 1976."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-106",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/reg.v7i1.701",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Lagarde, Marcela. (1997). Género y feminismo. Desarrollo humano y democracia. España: horas y Horas",
+   "ref": {
+    "id": "1",
+    "authors": "Lagarde, Marcela",
+    "year": "1997",
+    "title": "Género y feminismo",
+    "type": "other",
+    "venue": "Desarrollo humano y democracia. España: horas y Horas",
+    "raw_text": "Lagarde, Marcela. (1997). Género y feminismo. Desarrollo humano y democracia. España: horas y Horas"
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-107",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/reg.v7i1.701",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Klein, Naomi. (2001). No logo. El poder de las marcas. Barcelona: Paidós.",
+   "ref": {
+    "id": "1",
+    "authors": "Klein, Naomi",
+    "year": "2001",
+    "title": "No logo",
+    "type": "other",
+    "venue": "El poder de las marcas. Barcelona: Paidós",
+    "raw_text": "Klein, Naomi. (2001). No logo. El poder de las marcas. Barcelona: Paidós."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-108",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/reg.v7i1.701",
+   "citing_journal": "Revista Interdisciplinaria de Estudios de Género de El Colegio de México",
+   "string": "Rodríguez, Ángel. (2011). Narrativa radiofónica: ritmos, duraciones y arquitecturas sonoras. En Francisco García y Mario Rajas (Coords.), Narrativas audiovisuales: los discursos (pp. 239-258). Madrid: Icono 14 Editorial.",
+   "ref": {
+    "id": "1",
+    "authors": "Rodríguez, Ángel",
+    "year": "2011",
+    "title": "Narrativa radiofónica: ritmos, duraciones y arquitecturas sonoras",
+    "type": "other",
+    "venue": "En Francisco García y Mario Rajas (Coords.), Narrativas audiovisuales: los discursos (pp. 239-258). Madrid: Icono 14 Editorial",
+    "raw_text": "Rodríguez, Ángel. (2011). Narrativa radiofónica: ritmos, duraciones y arquitecturas sonoras. En Francisco García y Mario Rajas (Coords.), Narrativas audiovisuales: los discursos (pp. 239-258). Madrid: Icono 14 Editorial."
+   },
+   "source_type": "chapter",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-109",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v69i4.4053",
+   "citing_journal": "Historia Mexicana",
+   "string": "Morales, Humberto, “Los franceses en México: 1890-1910. Nueva revisión histórica: agentes comerciales, residentes e imperialismo informal”, en Signos Históricos, 17 (2007), pp. 174-223.",
+   "ref": {
+    "id": "1",
+    "authors": "Morales, Humberto, “Los franceses en México: 1890-1910. Nueva revisión histórica: agentes comerciales, residentes e imperialismo informal”, en Signos Históricos, 17",
+    "year": "2007",
+    "title": "pp",
+    "type": "other",
+    "venue": "174-223",
+    "raw_text": "Morales, Humberto, “Los franceses en México: 1890-1910. Nueva revisión histórica: agentes comerciales, residentes e imperialismo informal”, en Signos Históricos, 17 (2007), pp. 174-223."
+   },
+   "source_type": "journal article",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-110",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v69i4.4053",
+   "citing_journal": "Historia Mexicana",
+   "string": "Williams, Rosalind, Dream Worlds: Mass Consumption in Late Nineteenth-Century France, Berkeley, Universidad de California, 1992.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Williams, Rosalind, Dream Worlds: Mass Consumption in Late Nineteenth-Century France, Berkeley, Universidad de California, 1992."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-111",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/hm.v69i4.4053",
+   "citing_journal": "Historia Mexicana",
+   "string": "Tenorio, Mauricio, Artilugio de la nación moderna: México en las exposiciones universales, 1880-1930, México, Fondo de Cultura Económica, 1998.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Tenorio, Mauricio, Artilugio de la nación moderna: México en las exposiciones universales, 1880-1930, México, Fondo de Cultura Económica, 1998."
+   },
+   "source_type": "book",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-112",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v36i2.1901",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Madrid, L. (2011). Los pagos por servicios ambientales hidrológicos: más allá de la conservación pasiva de los bosques. Investigación Ambiental, 3(2), 52-58. https://agua.org.mx/wp-content/uploads/2012/04/los_pagos_por_servicios_ambientales_hidrologicos.pdf",
+   "ref": {
+    "id": "1",
+    "authors": "Madrid, L.",
+    "year": "2011",
+    "title": "Los pagos por servicios ambientales hidrológicos: más allá de la conservación pasiva de los bosques",
+    "journal": "Investigación Ambiental",
+    "volume": "3",
+    "issue": "2",
+    "pages": "52-58",
+    "url": "https://agua.org.mx/wp-content/uploads/2012/04/los_pagos_por_servicios_ambientales_hidrologicos.pdf",
+    "type": "journal",
+    "raw_text": "Madrid, L. (2011). Los pagos por servicios ambientales hidrológicos: más allá de la conservación pasiva de los bosques. Investigación Ambiental, 3(2), 52-58. https://agua.org.mx/wp-content/uploads/2012/04/los_pagos_por_servicios_ambientales_hidrologicos.pdf"
+   },
+   "source_type": "journal article",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-113",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v36i2.1901",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "García- Frapolli, E. (2012). Exclusión en áreas protegidas: una aproximación desde los programas de manejo. En L. Durand, F. Figueroa y M. Guzmán (eds.), La naturaleza en contexto. Hacia una ecología política mexicana (pp. 221-236). Morelos, México: UNAM / Colsan.",
+   "ref": {
+    "id": "1",
+    "authors": "García- Frapolli, E.",
+    "year": "2012",
+    "title": "Exclusión en áreas protegidas: una aproximación desde los programas de manejo",
+    "type": "other",
+    "venue": "En L. Durand, F. Figueroa y M. Guzmán (eds.), La naturaleza en contexto. Hacia una ecología política mexicana (pp. 221-236). Morelos, México: UNAM / Colsan",
+    "raw_text": "García- Frapolli, E. (2012). Exclusión en áreas protegidas: una aproximación desde los programas de manejo. En L. Durand, F. Figueroa y M. Guzmán (eds.), La naturaleza en contexto. Hacia una ecología política mexicana (pp. 221-236). Morelos, México: UNAM / Colsan."
+   },
+   "source_type": "chapter",
+   "language": "other",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-114",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.24201/edu.v36i2.1901",
+   "citing_journal": "Estudios Demográficos y Urbanos",
+   "string": "Scott, J. (2013). Seeing like a state: How certain schemes to improve the human condition have failed. New Haven: Yale University Press.",
+   "ref": {
+    "id": "1",
+    "authors": "Scott, J.",
+    "year": "2013",
+    "title": "Seeing like a state: How certain schemes to improve the human condition have failed",
+    "type": "other",
+    "venue": "New Haven: Yale University Press",
+    "raw_text": "Scott, J. (2013). Seeing like a state: How certain schemes to improve the human condition have failed. New Haven: Yale University Press."
+   },
+   "source_type": "book",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-115",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.5554/22562087.e990",
+   "citing_journal": "Colombian Journal of Anesthesiology",
+   "string": "Stundner O, Memtsoudis SG. Regional Anesthesia and Analgesia in Critically Ill Patients. Region Anesth Pain M. 2012;37(5):537–44. doi: https://doi.org/10.1097/AAP.0b013e3182625f1a",
+   "ref": {
+    "id": "1",
+    "authors": "Stundner, O; Memtsoudis, SG",
+    "year": "2012",
+    "title": "Regional Anesthesia and Analgesia in Critically Ill Patients",
+    "journal": "Region Anesth Pain M",
+    "volume": "37",
+    "issue": "5",
+    "pages": "537–44",
+    "doi": "10.1097/aap.0b013e3182625f1a",
+    "type": "journal",
+    "raw_text": "Stundner O, Memtsoudis SG. Regional Anesthesia and Analgesia in Critically Ill Patients. Region Anesth Pain M. 2012;37(5):537–44. doi: https://doi.org/10.1097/AAP.0b013e3182625f1a"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-116",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.5554/22562087.e990",
+   "citing_journal": "Colombian Journal of Anesthesiology",
+   "string": "Riker RR, Shehabi Y, Bokesch PM, Ceraso D, Wisemandle W, Koura F, et al. Dexmedetomidine vs midazolam for sedation of critically ill patients: a randomized trial. JAMA. 2009;301(5):489-99. doi: https://doi.org/10.1001/jama.2009.56",
+   "ref": {
+    "id": "1",
+    "authors": "Riker, RR; Shehabi, Y; Bokesch, PM; Ceraso, D; Wisemandle, W; Koura, F",
+    "year": "2009",
+    "title": "Dexmedetomidine vs midazolam for sedation of critically ill patients: a randomized trial",
+    "journal": "JAMA",
+    "volume": "301",
+    "issue": "5",
+    "pages": "489-99",
+    "doi": "10.1001/jama.2009.56",
+    "type": "journal",
+    "raw_text": "Riker RR, Shehabi Y, Bokesch PM, Ceraso D, Wisemandle W, Koura F, et al. Dexmedetomidine vs midazolam for sedation of critically ill patients: a randomized trial. JAMA. 2009;301(5):489-99. doi: https://doi.org/10.1001/jama.2009.56"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-117",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.5554/22562087.e990",
+   "citing_journal": "Colombian Journal of Anesthesiology",
+   "string": "Horlocker TT, Vandermeuelen E, Kopp SL, Gogarten W, Leffert LR, Benzon HT. Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy. Region Anesth Pain M. 2018;43(3):263–309. doi: https://doi.org/10.1097/AAP.0000000000000763",
+   "ref": {
+    "id": "1",
+    "authors": "Horlocker, TT; Vandermeuelen, E; Kopp, SL; Gogarten, W; Leffert, LR; Benzon, HT",
+    "year": "2018",
+    "title": "Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy",
+    "journal": "Region Anesth Pain M",
+    "volume": "43",
+    "issue": "3",
+    "pages": "263–309",
+    "doi": "10.1097/aap.0000000000000763",
+    "type": "journal",
+    "raw_text": "Horlocker TT, Vandermeuelen E, Kopp SL, Gogarten W, Leffert LR, Benzon HT. Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy. Region Anesth Pain M. 2018;43(3):263–309. doi: https://doi.org/10.1097/AAP.0000000000000763"
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-118",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.5554/22562087.e950",
+   "citing_journal": "Colombian Journal of Anesthesiology",
+   "string": "Kwon M-J, Kim E-H, Song I-K, Lee J-H, Kim H-S, Kim J-T. Optimizing prone cardiopulmonary resuscitation. Anesth Analg. 2017;124(2):520-3. doi: https://doi.org/10.1213/ANE.0000000000001369.",
+   "ref": {
+    "id": "1",
+    "authors": "Kwon M-J, Kim E-H, Song I-K, Lee J-H, Kim H-S, Kim J-T",
+    "year": "2017",
+    "title": "Optimizing prone cardiopulmonary resuscitation",
+    "journal": "Anesth Analg",
+    "volume": "124",
+    "issue": "2",
+    "pages": "520-3",
+    "doi": "10.1213/ane.0000000000001369",
+    "type": "journal",
+    "raw_text": "Kwon M-J, Kim E-H, Song I-K, Lee J-H, Kim H-S, Kim J-T. Optimizing prone cardiopulmonary resuscitation. Anesth Analg. 2017;124(2):520-3. doi: https://doi.org/10.1213/ANE.0000000000001369."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-119",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.5554/22562087.e950",
+   "citing_journal": "Colombian Journal of Anesthesiology",
+   "string": "Mazer SP, Weisfeldt M, Bai D, Cardinale C, Arora R, Ma C, et al. Reverse CPR: a pilot study of CPR in the prone position. Resuscitation. 2003;57(3):279-85. doi: https://doi.org/10.1016/S0300-9572(03)00037-6.",
+   "ref": {
+    "id": "1",
+    "authors": "Mazer, SP; Weisfeldt, M; Bai, D; Cardinale, C; Arora, R; Ma, C",
+    "year": "2003",
+    "title": "Reverse CPR: a pilot study of CPR in the prone position",
+    "journal": "Resuscitation",
+    "volume": "57",
+    "issue": "3",
+    "pages": "279-85",
+    "doi": "10.1016/s0300-9572(03",
+    "type": "journal",
+    "raw_text": "Mazer SP, Weisfeldt M, Bai D, Cardinale C, Arora R, Ma C, et al. Reverse CPR: a pilot study of CPR in the prone position. Resuscitation. 2003;57(3):279-85. doi: https://doi.org/10.1016/S0300-9572(03)00037-6."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  },
+  {
+   "id": "reallife2-120",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.5554/22562087.e950",
+   "citing_journal": "Colombian Journal of Anesthesiology",
+   "string": "Goyal P, Choi JJ, Pinheiro LC, Schenck EJ, Chen R, Jabri A, et al. Clinical characteristics of Covid-19 in New York City. N Engl J Med. 2020;382(24):2372-4. doi: http://doi.org/10.1056/NEJMc2010419.",
+   "ref": {
+    "id": "1",
+    "authors": "Goyal, P; Choi, JJ; Pinheiro, LC; Schenck, EJ; Chen, R; Jabri, A",
+    "year": "2020",
+    "title": "Clinical characteristics of Covid-19 in New York City",
+    "journal": "N Engl J Med",
+    "volume": "382",
+    "issue": "24",
+    "pages": "2372-4",
+    "doi": "10.1056/nejmc2010419",
+    "type": "journal",
+    "raw_text": "Goyal P, Choi JJ, Pinheiro LC, Schenck EJ, Chen R, Jabri A, et al. Clinical characteristics of Covid-19 in New York City. N Engl J Med. 2020;382(24):2372-4. doi: http://doi.org/10.1056/NEJMc2010419."
+   },
+   "source_type": "journal article",
+   "language": "English",
+   "condition": "intact"
+  }
+ ]
+}

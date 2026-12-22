@@ -1,0 +1,206 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c100.bib
+   Local File: c100.bib
+   file://refchecker_headtohead/c100.bib
+2026-12-22 00:02:56,662 - INFO - Processing BibTeX file: refchecker_headtohead/c100.bib
+   Bibliography extraction: .bib bibliography
+2026-12-22 00:03:27,517 - WARNING - OpenReview browser verification prevented metadata lookup for https://openreview.net/forum?id=XDJwuEYHhme
+[1/19] Towards the Generalization of Contrastive Self-Supervised Learning
+       Nanyang Ye, Kaican Li, Haoyue Bai, Runpeng Yu, Lanqing Hong, Fengwei Zhou, Zhenguo Li, Jun Zhu
+       ICLR
+       2023
+
+      ❓ Could not verify: Towards the Generalization of Contrastive Self-Supervised Learning
+         Subreason: Paper not found on OpenReview
+[2/19] Robustness and Accuracy Could Be Reconcilable by (Proper) Definition
+       Tianyu Pang, Xiao Yang, Yinpeng Dong, Hang Su, Jun Zhu
+       ICML
+       2022
+       10.48550/arXiv.2202.10103
+       https://doi.org/10.48550/arxiv.2202.10103
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2202.10103
+       ArXiv URL: https://arxiv.org/abs/2202.10103
+      ❌ Error: Author 2 mismatch:
+                      cited:  Xiao Yang
+                      actual: Min Lin
+[3/19] Managing cultural diversity: Implications for organizational competitiveness
+       T. H. Cox, S. Blake
+       Academy of Management Executive
+       1991
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.5465/ame.1991.4274465
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Academy of Management Executive
+                      actual: Academy of Management Perspectives
+[4/19] Intermittent versus continuous enteral nutrition in critically ill patients: an updated systematic review and meta-analysis of randomized controlled trials
+       S Zhang, S Yu, K Zhang, H Lin
+       J. Mach. Learn. Res.
+       2026
+       10.3389/fnut.2026.1786580
+       https://doi.org/10.3389/fnut.2026.1786580
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3389/fnut.2026.1786580
+      ⚠️  Warning: Venue mismatch:
+                      cited:  J. Mach. Learn. Res.
+                      actual: Frontiers in Nutrition
+[5/19] STAR-Rec: Making Peace with Length Variance and Pattern Diversity in Sequential Recommendation
+       Maolin Wang, Sheng Zhang, Ruocheng Guo, Wanyu Wang, Xuetao Wei, Zitao Liu, Hongzhi Yin, Yi Chang, Xiangyu Zhao
+       SIGIR
+       2025
+       10.1145/3726302.3730087
+       https://doi.org/10.1145/3726302.3730087
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3726302.3730087
+[6/19] The gap year: A developmental perspective
+       K. Henderson
+       Journal of Adolescent Research
+       2019
+
+      ❓ Could not verify: The gap year: A developmental perspective
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[7/19] Untargeted Attack against Federated Recommendation Systems via Poisonous Item Embeddings and the Defense
+       Yang Yu, Qi Liu, Likang Wu, Runlong Yu, Sanshi Lei Yu, Zaixi Zhang
+       AAAI
+       2023
+       10.1609/AAAI.V37I4.25611
+       https://doi.org/10.1609/aaai.v37i4.25611
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1609/aaai.v37i4.25611
+[8/19] Transformer for Classification
+       Annalina Buckmann, Jan Magnus Nold, Yasemin Acar, Yixin Zou
+       SOUPS
+       2025
+
+      ❓ Could not verify: Transformer for Classification
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[9/19] Transformational, transactional, and laissez-faire leadership styles: A meta-analysis comparing women and men
+       A. H. Eagly, M. C. Johannesen-Schmidt, M. L. Engen
+       Psychological Bulletin
+       2003
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/64abaf52dd802cf569379cf52bbb9822d56857aa
+       DOI URL: https://doi.org/10.1037/0033-2909.129.4.569
+[10/19] Police use of force: An examination of contemporary issues and tactics
+       M. Hoffman
+       Journal of Criminal Justice
+       2017
+
+      ❓ Could not verify: Police use of force: An examination of contemporary issues and tactics
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[11/19] Towards Mechanistic Interpretability in Reinforcement Learning Systems
+       Hiroshi Tanaka, Lisa Johnson, Ahmed Khan
+       ICLR
+       2026
+
+      ❓ Could not verify: Towards Mechanistic Interpretability in Reinforcement Learning Systems
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, OpenReview, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[12/19] The Unicorn and the Lamb: A Study of the Imagery of Purity in Some Middle English and Old French Literature
+       A. Lavers
+       Mediaeval Studies
+       1983
+
+      ❓ Could not verify: The Unicorn and the Lamb: A Study of the Imagery of Purity in Some Middle English and Old French Literature
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[13/19] Testing Burrows's Delta
+       D. L. Hoover
+       Literary and Linguistic Computing
+       2004
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1093/llc/19.4.453
+[14/19] The Future of Employment: How Susceptible are Jobs to Computerisation?
+       C. B. Frey, M. A. Osborne
+       Technological Forecasting and Social Change
+       2017
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1016/j.techfore.2016.08.019
+[15/19] Not just for poor kids: The impact of universal free school breakfast on meal participation and student outcomes
+       J. Leos-Urbel, A. E. Schwartz, M. Weinstein, S. Corcoran
+       Economics of Education Review
+       2013
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1016/j.econedurev.2013.06.007
+[16/19] Adapting flow cytometry for studying immune cell seasonality in wild migratory bats
+       M. Allira, K. Dyer, B. Demory, M. Hightower, B. Olbrys, K. Norman, M. Lang, D. Becker
+       biorxiv
+       2026
+       10.64898/2026.02.03.702504
+       https://doi.org/10.64898/2026.02.03.702504
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.03.702504
+[17/19] Conditional Enhanced Generation by Conditioning Variational Auto-Encoders
+       Priya Chatterjee, Marco Bianchi, Soo-Yeon Choi
+       ICLR
+       2022
+
+      ❓ Could not verify: Conditional Enhanced Generation by Conditioning Variational Auto-Encoders
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, OpenReview, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[18/19] Toward Fast, Flexible, and Robust Low-Light Image Enhancement
+       Long Ma, Tengyu Ma, Risheng Liu, Xin Fan, Zhongxuan Luo
+       CVPR
+       2030
+       10.1109/CVPR52688.2022.00555
+       https://doi.org/10.1109/cvpr52688.2022.00555
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr52688.2022.00555
+      ⚠️  Warning: Year mismatch:
+                      cited:  2030
+                      actual: 2022
+[19/19] Life cycle analysis of lithium-ion batteries for automotive applications
+       Q. Dai, J. C. Kelly, L. Gaines
+       Batteries
+       2019
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/856208bebe782a6c543b8eaefc7fc0649e32ce77
+       DOI URL: https://doi.org/10.3390/batteries5020048
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 19
+❌ Total errors: 1
+⚠️  Total warnings: 3
+❓ Total unverified: 7
+🏅 Citation health: Poor — errors need correction

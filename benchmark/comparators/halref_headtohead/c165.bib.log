@@ -1,0 +1,102 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c165.bib.out
+
+  c165.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 2 flagged of 5 (3m21s)
+Wrote halref_headtohead/c165.bib.out/report.json
+Wrote halref_headtohead/c165.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c165.bib                                       │
+│ References: 5 | Flagged (>=0.5): 2 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.68  │ Adil Ahmad, Alex        │ A.Shaji George,         │ 1st        │
+│     │       │ Schultz, Byoungyoung    │ A.S.Hovan George, and   │ author:    │
+│     │       │ Lee, and Pedro Fonseca  │ Tamilarasu Baskar       │ Adil Ahmad │
+│     │       │ (2023)                  │ (2023)                  │ vs A.Shaji │
+│     │       │ An Extensible           │ Edge Computing and the  │ George     │
+│     │       │ Orchestration and       │ Future of Cloud         │ Title: low │
+│     │       │ Protection Framework    │ Computing: A Survey of  │ match      │
+│     │       │ for Confidential Cloud  │ Industry Perspectives   │ (56%)      │
+│     │       │ Computing               │ and Predictions         │            │
+│     │       │ OSDI                    │ Zenodo (CERN European   │            │
+│     │       │                         │ Organization for        │            │
+│     │       │                         │ Nuclear Research) |     │            │
+│     │       │                         │ [openalex] (sim: 56%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.58  │ S. Ghosh (2021)         │ Mark E. Nuttall (2021)  │ 1st        │
+│     │       │ The global critical     │ Greenland and the       │ author: S. │
+│     │       │ mineral challenge:      │ geopolitics of critical │ Ghosh      │
+│     │       │ Geopolitics, risks and  │ minerals                │ vs Mark E. │
+│     │       │ mitigation              │ One Earth | [openalex]  │ Nuttall    │
+│     │       │ Resources Policy        │ (sim: 72%)              │ Title:     │
+│     │       │                         │                         │ partial    │
+│     │       │                         │                         │ (72%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.44  │ J. Stapleton (1998)     │ Jane Stapleton (2015)   │ Year: 1998 │
+│     │       │ The Golden Thread at    │ An ‘Extended But-For’   │ vs 2015    │
+│     │       │ the Heart of Tort Law:  │ Test for the Causal     │ Title: low │
+│     │       │ Protection from the     │ Relation in the Law of  │ match      │
+│     │       │ Risk of Harm            │ Obligations             │ (54%)      │
+│     │       │ Oxford Journal of Legal │ Oxford Journal of Legal │            │
+│     │       │ Studies                 │ Studies | [crossref]    │            │
+│     │       │                         │ (sim: 54%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.06  │ Wei Fan, Shun Zheng,    │ Wei Fan, Shun Zheng,    │ OK         │
+│     │       │ Xiaohan Yi, Wei Cao,    │ Yi, Xiaohan, Wei Cao,   │            │
+│     │       │ Yanjie Fu, Jiang Bian,  │ Yanjie Fu, Jiang Bian,  │            │
+│     │       │ and Tie-Yan Liu (2022)  │ and Tie‐Yan Liu (2022)  │            │
+│     │       │ DEPTS: Deep Expansion   │ DEPTS: Deep Expansion   │            │
+│     │       │ Learning for Periodic   │ Learning for Periodic   │            │
+│     │       │ Time Series Forecasting │ Time Series Forecasting │            │
+│     │       │ NeurIPS                 │ International           │            │
+│     │       │                         │ Conference on Learning  │            │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.06  │ J. D. Angrist, P. A.    │ Joshua Angrist, Parag   │ Year: 2013 │
+│     │       │ Pathak, and C. R.       │ Pathak, and Christopher │ vs 2011    │
+│     │       │ Walters (2013)          │ Walters (2011)          │            │
+│     │       │ Explaining charter      │ Explaining Charter      │            │
+│     │       │ school effectiveness    │ School Effectiveness    │            │
+│     │       │ American Economic       │ [crossref] (sim: 100%)  │            │
+│     │       │ Journal: Applied        │                         │            │
+│     │       │ Economics               │                         │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 3m21s

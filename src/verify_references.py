@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-verify_references.py  v3.0  --  Reference forensic checker for fabricated ("hallucinated")
+verify_references.py  v3.1  --  Reference forensic checker for fabricated ("hallucinated")
                                   and erroneous citations
 
 v3.0 adds multi-source verification (Crossref + OpenAlex + PubMed), a
@@ -72,7 +72,7 @@ try:
 except ImportError:  # offline mode still works
     requests = None
 
-__version__ = "3.0.3"
+__version__ = "3.3.0"
 
 CROSSREF = "https://api.crossref.org"
 HANDLE_API = "https://doi.org/api/handles"
@@ -80,12 +80,14 @@ DATACITE = "https://api.datacite.org/dois"
 
 # Filled in by main(); used for the Crossref "polite pool".
 MAILTO = ""
-CACHE = None          # dict url -> [status, json]  (only 200/404 cached)
+CACHE = None          # dict url -> [status, json, unix time]  (only 200/404 cached)
+CACHE_MAX_AGE_S = 7 * 86400   # older entries are fetched again (--cache-days)
 CACHE_PATH = None
 CACHE_DIRTY = False
 SLEEP_S = 1.0
 TIMEOUT_S = 30
 QUIET = False
+SCHOLARLY_GENERAL = ("crossref", "openalex")  # v3.1.0: only these can testify to ABSENCE
 # bibliographic indexes consulted when a reference must be FOUND by search
 SOURCES = ["crossref", "openalex", "pubmed"]
 
@@ -105,7 +107,7 @@ MIN_YEAR = 1800
 ERROR_VERDICTS = {
     "RETRACTED", "DOI_NOT_FOUND", "DOI_MISMATCH", "JOURNAL_MISMATCH",
     "NOT_FOUND_ANYWHERE", "LIKELY_FABRICATED", "AUTHOR_MISMATCH",
-    "GHOST", "BAD_DOI_SYNTAX", "OFFLINE_FAIL",
+    "GHOST", "BAD_DOI_SYNTAX", "OFFLINE_FAIL", "IMPLAUSIBLE_YEAR", "PLACEHOLDER_AUTHORS",
 }
 CHIMERA_TITLE = 0.90  # title this close but zero author overlap => chimeric reference
 HINT_MIN = 0.50       # closest real work reported as a hint (never as a fix)
@@ -116,7 +118,8 @@ HINT_MIN = 0.50       # closest real work reported as a hint (never as a fix)
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
 DOI_RE = re.compile(r"^10\.\d{4,9}/\S+$", re.I)
-DOI_FIND_RE = re.compile(r"10\.\d{4,9}/[^\s\"'<>\]\)},]+", re.I)
+# parentheses belong to the DOI when they are balanced: 10.1016/S0300-9572(03)00037-6 (v3.1.2)
+DOI_FIND_RE = re.compile(r"10\.\d{4,9}/(?:\([^\s()<>\"']*\)|[^\s\"'<>\]\)(},])+", re.I)
 YEAR_RE = re.compile(r"\b(1[89]\d\d|20\d\d)\b")
 
 STOPWORDS = {"of", "the", "and", "for", "in", "on", "a", "an", "de", "la",
@@ -129,7 +132,21 @@ IRREGULAR_ABBREV = {
 }
 
 
+# Letters that Unicode does not decompose, and the romanization of Cyrillic and Greek (v3.2.0).
+# Until v3.1.2 every letter outside a-z was dropped before two titles were compared, so the
+# title of a Ukrainian article did not match itself and a Turkish dotless i hid an author.
+_FOLD = {"ł": "l", "ø": "o", "đ": "d", "ð": "d", "þ": "th", "ß": "ss", "æ": "ae", "œ": "oe", "ı": "i", "ħ": "h", "ŋ": "n", "ə": "a",
+         "ʼ": "", "ь": "", "ъ": "", "’": "’"}
+_FOLD.update(zip("абвгґдеєжзиіїйклмнопрстуфхцчшщюяёыэ",
+                 "a b v h g d e ie zh z y i i i k l m n o p r s t u f kh ts ch sh shch iu ia e y e".split()))
+_FOLD.update(zip("αβγδεζηθικλμνξοπρσςτυφχψω", "a v g d e z i th i k l m n x o p r s s t y f ch ps o".split()))
+_FOLD.update({k.upper(): v[:1].upper() + v[1:] for k, v in list(_FOLD.items()) if k.upper() != k and len(k.upper()) == 1})
+_FOLD_TABLE = str.maketrans(_FOLD)
+_NON_LATIN_RE = re.compile(r"[\u0370-\u03ff\u0400-\u052f\u0530-\u0eff\u1100-\u11ff\u3040-\u9fff\uac00-\ud7af]")
+
+
 def strip_accents(s):
+    s = unicodedata.normalize("NFC", s).translate(_FOLD_TABLE)
     return "".join(c for c in unicodedata.normalize("NFKD", s)
                    if not unicodedata.combining(c))
 
@@ -143,8 +160,57 @@ def norm_text(s):
     s = strip_accents(s).lower()
     s = s.replace("&", " and ")
     s = re.sub(r"[\-–—_/]", " ", s)
-    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    s = re.sub(r"[^a-z0-9 ]", _keep_letter, s)
     return _WS_RE.sub(" ", s).strip()
+
+
+def _keep_letter(m):
+    """Chinese, Japanese, Korean, Arabic ... letters stay; punctuation and symbols become spaces."""
+    return m.group(0) if _NON_LATIN_RE.match(m.group(0)) and m.group(0).isalnum() else " "
+
+
+def text_length(s):
+    """Length of a normalised title; one ideograph carries about as much as three letters."""
+    n = norm_text(s)
+    return len(n) + 2 * len(re.findall(r"[\u3040-\u9fff\uac00-\ud7af]", n))
+
+
+def query_text(s):
+    """A title as a search term, in its own script: an index holds the Cyrillic title, not our romanization."""
+    s = str(s or "")
+    if len(_NON_LATIN_RE.findall(s)) <= 0.3 * len(re.findall(r"[^\W\d_]", s)):
+        return norm_text(_NON_LATIN_RE.sub(" ", s))          # Greek letters in a formula
+    s = html.unescape(_TAG_RE.sub(" ", str(s))).lower()
+    return _WS_RE.sub(" ", "".join(c if c.isalnum() or c in "’'ʼ" else " " for c in s)).strip()
+
+
+# --- language of a title or journal name (v3.2.0) ---------------------------------------------
+_EN = set("of the and for with from by on an to is are at its their how what between among using through under into within "
+          "journal research review studies science sciences letters international society annual transactions".split())
+_FOREIGN = set("""de la las los el del en y e da do dos das em um uma di della delle degli il lo le les des du et une un pour sur dans aux
+der die das und fur von zur zum im ein eine auf ve ile icin bir uzerine w i z na do dla ze pri o ob od po s v ta u za pro yak shcho
+och av för den det til og med dan yang untuk dalam pada terhadap van het een voor revista boletin cuadernos anales rivista zeitschrift
+jurnal dergisi vestnik visnyk zhurnal roczniki zeszyty naukowe naukovi zapysky trudy cahiers annales tidskrift problemy""".split())
+
+
+def not_english(s):
+    """True when a title or journal name is evidently not English: another script, or function
+    words of another language and none of English.  Doubtful cases count as English."""
+    s = str(s or "")
+    if len(_NON_LATIN_RE.findall(s)) > 0.3 * max(1, len(re.findall(r"\w", s))):
+        return True
+    words = re.sub(r"\[[^\]]*\]", " ", s)               # "Original title [English translation]"
+    toks = norm_text(words).split()
+    foreign = [t for t in toks if t in _FOREIGN]
+    if any(t in _EN for t in toks):
+        return False
+    return len(set(foreign)) >= 1 and (len(foreign) >= 2 or len(toks) <= 8 or bool(re.search(r"[^\x00-\x7f‘’“”–—]", words))) \
+        or words != s and len(toks) >= 3
+
+
+def languages_differ(a, b):
+    """One name is English and the other is not, so their wording cannot be compared."""
+    return bool(norm_text(a)) and bool(norm_text(b)) and not_english(a) != not_english(b)
 
 
 def tokens(s):
@@ -198,9 +264,20 @@ def title_similarity(a, b):
     if not na or not nb:
         return 0.0
     base = max(seq_ratio(na, nb), jaccard(na.split(), nb.split()))
-    # containment: one is a truncation / subtitle-less form of the other
-    if len(na) >= 15 and len(nb) >= 15 and (na in nb or nb in na):
+    # containment: one is a truncation / subtitle-less form of the other.  'Nature and function' is
+    # no short form of 'Nature and functions of autoantibodies' (v3.2.0: whole words, four at least)
+    shrt = min(na, nb, key=len)
+    if len(na) >= 15 and len(nb) >= 15 and (na in nb or nb in na) \
+            and (len(shrt) >= 25 or (" %s " % shrt in " %s " % max(na, nb, key=len) and len(shrt.split()) >= 2 and (na.startswith(nb) or nb.startswith(na)))):
         base = max(base, 0.96)
+    ca, cb = na.replace(" ", ""), nb.replace(" ", "")
+    if min(len(ca), len(cb)) >= 25 and (ca in cb or cb in ca):         # formulas are spaced differently
+        base = max(base, 0.96)
+    # a long title cited without its second half, with a misprint on either side (v3.3.0)
+    if len(shrt) >= 40 and len(shrt.split()) >= 6:
+        whole = max(na, nb, key=len)
+        if len(whole) > len(shrt) and seq_ratio(shrt, whole[:len(shrt)]) >= 0.97:
+            base = max(base, 0.90)
     return round(base, 3)
 
 
@@ -226,6 +303,114 @@ def _prefix_align(short_toks, full_toks):
     return matched / len(short), matched / len(full)
 
 
+def _spelled_by_prefixes(acr, words):
+    """True if `acr` (3 letters or more) is made of the beginnings of two or more
+    consecutive words: 'neurips' <- NEURal Information Processing Systems."""
+    def rest(left, k):
+        if not left:
+            return True
+        if k >= len(words):
+            return False
+        return any(words[k].startswith(left[:n]) and rest(left[n:], k + 1)
+                   for n in range(1, min(len(left), len(words[k])) + 1))
+    if len(acr) < 3:
+        return False
+    return any(words[k].startswith(acr[:n]) and rest(acr[n:], k + 1)
+               for k in range(len(words)) for n in range(1, len(acr)))
+
+
+# Venues usually cited by an acronym that the registry record does not print (v3.1.1).
+# The value lists words that identify the venue in the record's container title.
+VENUE_ACRONYMS = {
+    "WWW": ("web conference", "world wide web"), "KDD": ("knowledge discovery data mining",),
+    "CVPR": ("computer vision pattern recognition",), "ICCV": ("international computer vision",),
+    "ECCV": ("european computer vision", "computer vision eccv"), "NEURIPS": ("neural information processing systems",),
+    "NIPS": ("neural information processing systems",), "ICML": ("international machine learning",),
+    "ICLR": ("learning representations",), "AAAI": ("aaai",), "IJCAI": ("joint artificial intelligence",),
+    "ACL": ("computational linguistics",), "EMNLP": ("empirical methods natural language",),
+    "NAACL": ("north american computational linguistics",), "AISTATS": ("artificial intelligence statistics",),
+    "SIGIR": ("information retrieval",), "CIKM": ("information knowledge management",),
+    "CHI": ("human factors computing",), "CCS": ("computer communications security",), "SOSP": ("operating systems principles",),
+    "ICSE": ("software engineering",), "ICDM": ("data mining",), "ICDE": ("data engineering",),
+    "ICRA": ("robotics automation",), "IROS": ("intelligent robots systems",), "WACV": ("applications computer vision",),
+    "ICASSP": ("acoustics speech signal",), "STOC": ("theory computing",), "FOCS": ("foundations computer science",),
+    "PNAS": ("national academy sciences",), "JAMA": ("american medical association", "jama"),
+    "NEJM": ("new england medicine",), "BMJ": ("bmj", "british medical"), "PRL": ("physical review letters",),
+}
+
+# "sources" under which an index files repository copies; they name no journal
+REPOSITORY_RE = re.compile(
+    r"^(arxiv|biorxiv|medrxiv|chemrxiv|psyarxiv|ssrn|pubmed|europe pmc|zenodo|figshare|research square|"
+    r"repec|research papers in economics|doaj|osf|hal\b|datacite|preprints? ?org|crossref|zbmath|dialnet|la referencia|"
+    r"cinii|.*\b(repository|repositorio|research archive)\b)")
+
+
+# USENIX proceedings are not registered with Crossref and OpenAlex holds them unevenly, so a paper
+# that is missing from both says little about whether it exists (v3.1.1).
+UNREGISTERED_VENUE_RE = re.compile(r"\b(usenix|osdi|nsdi|soups|hotos|hotcloud|hotstorage|woot)\b")
+
+
+def is_repository_copy(meta):
+    """The matched record is a preprint or a repository copy, so its 'container' cannot
+    confirm or contradict the journal or conference that the reference names (v3.1.0)."""
+    if (meta.get("type") or "").lower() in ("posted-content", "preprint") or meta.get("source_type") == "repository":
+        return True                       # OpenAlex says what kind of source it is (v3.2.0)
+    names = [norm_text(c) for c in (meta.get("containers") or [meta.get("container")]) if c]
+    return bool(names) and all(REPOSITORY_RE.match(n) for n in names)
+
+
+def venue_unconfirmed(ref, meta):
+    j = norm_text(ref.get("journal") or "")
+    if not j or repository_cited(ref, meta):
+        return False
+    # a record that names no venue at all cannot contradict one either (v3.1.1); nor can an English
+    # journal title contradict the same journal cited in its own language, or a proceedings
+    # series the conference it serves (v3.2.0)
+    c = meta.get("container") or ""
+    if not is_repository_copy(meta) and languages_differ(ref.get("journal"), c):
+        reg = cr_journal_registry(ref["journal"])
+        return reg is None or reg[0] < REGISTRY_MIN       # a registered journal has its own records
+    return is_repository_copy(meta) or not norm_text(c) \
+        or bool(CONFERENCE_RE.search(j) and SERIES_RE.search(norm_text(c)))
+
+
+CONFERENCE_RE = re.compile(r"\b(conference|symposium|congress|workshop|meeting|colloquium)\b")
+SERIES_RE = re.compile(r"\b(conference series|web of conferences|lecture notes|procedia|aip conference proceedings|communications in computer|"
+                       r"advances in intelligent systems|ifac|studies in computational)\b")
+
+
+def unknown_acronym(ref, registry=None):
+    """The venue is cited by an acronym that the tool cannot expand and that is not itself the
+    title of a registered journal: it contradicts nothing, so it must not accuse (v3.1.1)."""
+    r = str(ref.get("journal") or "").strip()
+    if not re.fullmatch(r"[A-Z][A-Za-z]{1,9}", r) or sum(c.isupper() for c in r) < 2 or r.upper() in VENUE_ACRONYMS:
+        return False
+    reg = (registry or cr_journal_registry)(r)
+    return reg is None or norm_text(reg[1] or "") != norm_text(r)
+
+
+# word stems of abbreviated journal titles (ISO 4 style)
+ABBREV_RE = re.compile(r"^(j|z|zh|int|am|eur|br|can|ind|chin|turk|rev|arch|ann|bull|proc|trans|acta|res|dev|sci|technol|eng|engng|manag|prod|anim|"
+                       r"comput|syst|med|clin|surg|biol|chem|phys|biochem|biokhim|environ|ecol|agric|vet|educ|psychol|math|stat|appl|exp|gen|electr|"
+                       r"mech|mater|nutr|physiol|pharmacol|\w{4,}(ol|og|ophys|iochem|onom|entom))$")
+
+
+def unknown_abbreviation(ref, registry_score):
+    """'Ukrain Biokhim Zh', 'J Comput Res Dev': an abbreviated journal title that the registry does not
+    recognise.  It may well be a journal whose full title Crossref does hold, or a national journal
+    outside Crossref, so 'not in the registry' says nothing about it (v3.3.0)."""
+    toks = [t for t in norm_text(ref.get("journal") or "").split() if t not in STOPWORDS]
+    return registry_score < REGISTRY_MIN and 2 <= len(toks) <= 7 and sum(bool(ABBREV_RE.match(t)) for t in toks) >= max(2, len(toks) / 2) \
+        or registry_score < REGISTRY_MIN and len(toks) == 2 and bool(re.match(r"^\w{4,}(ol|og)$", toks[0]))
+
+
+def repository_cited(ref, meta):
+    """The reference cites a preprint server and the record is a preprint (v3.1.1).  Crossref
+    leaves the container of bioRxiv and medRxiv preprints empty, so there is nothing to compare."""
+    j = norm_text(ref.get("journal") or "")
+    return bool(REPOSITORY_RE.match(j)) and is_repository_copy(meta) and not norm_text(meta.get("container") or "")
+
+
 def journal_similarity(a, b):
     """Abbreviation-aware journal-name similarity ('Appl. Phys. Lett.' vs
     'Applied Physics Letters' -> ~0.93)."""
@@ -241,16 +426,36 @@ def journal_similarity(a, b):
             mf, cov = _prefix_align(shrt, full)
             if mf == 1.0 and cov >= 0.5:
                 best = max(best, 0.93)
+            # 'Transp Res Rec' and 'Transportation Research Record: Journal of the ...' (v3.2.0)
+            lead = [t for t in full if t not in STOPWORDS][:len(shrt)]
+            if len(shrt) >= 3 and len(lead) == len(shrt) and all(len(x) >= 2 and y.startswith(x) for x, y in zip(shrt, lead)):
+                best = max(best, 0.90)
     if len(na) >= 8 and (na in nb or nb in na):
         best = max(best, 0.90)
-    # v3.0.3: a bare acronym ('PNAS', 'PRL', 'JACS') that spells the initials of the other
-    # name is only a loose match (WARN, human check), never a journal mismatch.
+    # 'CHI Extended Abstracts' in 'Extended Abstracts of the 2023 CHI Conference on ...' (v3.1.2)
+    for raw, shrt, full in ((a, ta, tb), (b, tb, ta)):
+        if 2 <= len(shrt) < len(full) and re.search(r"\b[A-Z]{3,}\b", str(raw)) and str(raw) != str(raw).upper() and set(shrt) <= set(full):
+            best = max(best, 0.90)
+    # A bare acronym (v3.0.3; mixed case and containers such as "... (CVPR)" v3.1.0).
+    # Printed inside the other name it is a match; spelled by the beginnings of the other
+    # name's words (PNAS, PRL, NeurIPS) it is a loose match: WARN, never a mismatch.
     for raw, shrt, full in ((a, ta, tb), (b, tb, ta)):
         r = str(raw).strip()
-        if len(shrt) == 1 and re.fullmatch(r"[A-Z]{2,8}", r) and len(full) >= 2:
-            ini = "".join(t[0] for t in full if t not in STOPWORDS)
-            if shrt[0] == ini or (len(shrt[0]) >= 3 and ini.startswith(shrt[0])):
-                best = max(best, ACRONYM_SIM)
+        if len(shrt) == 1 and len(full) >= 2 and re.fullmatch(r"[A-Z][A-Za-z]{1,9}", r) \
+                and sum(c.isupper() for c in r) >= 2:
+            known = VENUE_ACRONYMS.get(r.upper())
+            if known and any(all(w in full for w in k.split()) for k in known):
+                best = max(best, 0.90)
+        if len(shrt) == 1 and len(full) >= 2 and re.fullmatch(r"[A-Z][A-Za-z]{1,9}", r) \
+                and sum(c.isupper() for c in r) >= 2:
+            if shrt[0] in full:
+                best = max(best, 0.90)
+            else:
+                words = [t for t in full if t not in STOPWORDS and not t.isdigit()]
+                ini = "".join(t[0] for t in words)
+                if (len(shrt[0]) >= 3 and ini.startswith(shrt[0])) or shrt[0] == ini \
+                        or _spelled_by_prefixes(shrt[0], words):
+                    best = max(best, ACRONYM_SIM)
     return round(best, 3)
 
 
@@ -268,7 +473,7 @@ PREFIX_PUBLISHER = {
     "10.1046": "Wiley (legacy)", "10.1056": "NEJM", "10.1061": "ASCE",
     "10.1063": "AIP", "10.1073": "PNAS", "10.1080": "Taylor & Francis",
     "10.1088": "IOP", "10.1090": "AMS", "10.1093": "Oxford UP",
-    "10.1097": "Wolters Kluwer", "10.1101": "CSHL/bioRxiv", "10.1103": "APS",
+    "10.1097": "Wolters Kluwer", "10.1101": "CSHL/bioRxiv", "10.64898": "openRxiv (bioRxiv/medRxiv)", "10.1103": "APS",
     "10.1109": "IEEE", "10.1111": "Wiley", "10.1115": "ASME",
     "10.1117": "SPIE", "10.1126": "AAAS (Science)", "10.1136": "BMJ",
     "10.1137": "SIAM", "10.1145": "ACM", "10.1155": "Hindawi/Wiley",
@@ -306,7 +511,7 @@ JOURNAL_PREFIX_HINTS = [
      {"10.3390"}, "MDPI"),
     (re.compile(r"^frontiers in\b"), {"10.3389"}, "Frontiers"),
     (re.compile(r"^arxiv\b"), {"10.48550"}, "arXiv"),
-    (re.compile(r"^biorxiv\b"), {"10.1101"}, "bioRxiv"),
+    (re.compile(r"^(biorxiv|medrxiv)\b"), {"10.1101", "10.64898"}, "bioRxiv/medRxiv"),
 ]
 
 
@@ -396,7 +601,11 @@ def _normalise_entry(e, position):
                     break
     return {
         "id": str(rid) if rid is not None else str(position),
-        "raw": None,
+        "raw": d.get("raw_text") or None,      # the entry as printed, when the input was text
+        "type": str(d.get("type") or "").lower(),
+        # a printed book entry names a publisher, not a journal (v3.1.0)
+        "venue_is_publisher": bool(d.get("venue")) and not any(
+            d.get(k) for k in _JOURNAL_KEYS if k != "venue") and not d.get("volume"),
         "title": _pick(d, _TITLE_KEYS),
         "journal": _pick(d, _JOURNAL_KEYS),
         "authors": _pick(d, _AUTHOR_KEYS),
@@ -437,6 +646,18 @@ PLACEHOLDER_NAMES = {"na", "nan", "none", "anonymous", "anon", "unknown", "autho
                      "et", "al", "n/a"}
 
 
+def _families_romanized(s):
+    out = []
+    for c in re.split(r"[;,&]|\bта\b|\bи\b|\bі\b", re.sub(r"\([^)]*\)", " ", s)):
+        words = [w for w in re.findall(r"[^\W\d_][^\W\d_'’ʼ\-]*(?:['’ʼ\-][^\W\d_]+)*\.?", c) if not w.endswith(".")]
+        words = [w for w in words if len(w) > 1 or _NON_LATIN_RE.match(w) and re.match(r"[\u3040-\u9fff\uac00-\ud7af]", w)]
+        if words:
+            f = re.sub(r"['’ʼ]", "", strip_accents(words[0] if len(words) == 1 or len(words[-1]) <= 2 else words[-1])).lower()
+            if f not in out and f not in PLACEHOLDER_NAMES:
+                out.append(f)
+    return out
+
+
 def cited_families(authors):
     """Extract probable family names (ordered, first author first)."""
     if authors is None:
@@ -453,6 +674,8 @@ def cited_families(authors):
     else:
         s = str(authors)
         s = re.sub(r"\bet al\.?", " ", s, flags=re.I)
+        if _NON_LATIN_RE.search(s):            # "Луговий, В.І., Регейло, І.Ю." (v3.2.0)
+            return _families_romanized(s)
         chunks = re.split(r";|\band\b|&", s)
         if len(chunks) == 1:
             # "Wang, F. C., Chen, T. H."  /  "Wang FC, Chen TH" patterns
@@ -466,6 +689,8 @@ def cited_families(authors):
             chunks = s.split(",")
     fams = []
     for c in chunks:
+        if len(chunks) > 1 and re.match(r"\s*[^,]{2,40},\s*[A-Z]", c) and c.count(",") == 1:
+            c = c.split(",")[0]           # "Thomson, Elizabeth": the family name is printed first (v3.2.0)
         words = [w for w in re.findall(r"[A-Za-z][A-Za-z'\-]+", strip_accents(c))
                  if len(w) >= 2]
         if words:
@@ -494,9 +719,11 @@ def http_get_json(url, timeout=None, retries=3):
     """GET url, return (status_code, parsed_json_or_None).  -1 = network error."""
     global _session, CACHE_DIRTY
     if CACHE is not None and url in CACHE:
-        STATS["cache_hits"] += 1
-        st, data = CACHE[url]
-        return st, data
+        hit = CACHE[url]
+        # v3.1.0: entries carry their retrieval time; stale or undated ones are refetched
+        if len(hit) > 2 and time.time() - hit[2] <= CACHE_MAX_AGE_S:
+            STATS["cache_hits"] += 1
+            return hit[0], hit[1]
     STATS["http_calls"] += 1
     if requests is None:
         return -1, None
@@ -518,13 +745,13 @@ def http_get_json(url, timeout=None, retries=3):
                 except ValueError:
                     data = None
                 if CACHE is not None and data is not None:   # v3.0.3: never cache a malformed body
-                    CACHE[url] = [200, data]
+                    CACHE[url] = [200, data, int(time.time())]
                     CACHE_DIRTY = True
                 time.sleep(SLEEP_S)
                 return 200, data
             if r.status_code == 404:
                 if CACHE is not None:
-                    CACHE[url] = [404, None]
+                    CACHE[url] = [404, None, int(time.time())]
                     CACHE_DIRTY = True
                 time.sleep(SLEEP_S)
                 return 404, None
@@ -536,7 +763,10 @@ def http_get_json(url, timeout=None, retries=3):
                     pass
                 time.sleep(wait)
                 continue
-            return r.status_code, None
+            try:
+                return r.status_code, r.json()      # doi.org explains a 400 in its body
+            except ValueError:
+                return r.status_code, None
         except Exception:
             last = -1
             time.sleep(SLEEP_S * (attempt + 1))
@@ -563,7 +793,7 @@ def cr_get_updates(doi):
     st, data = http_get_json(CROSSREF + "/works?rows=10&filter=updates:" + _q(doi))
     if st == 200 and data:
         return data.get("message", {}).get("items", []) or []
-    return []
+    return None      # v3.1.0: the query failed; "no notice" must not be inferred
 
 
 def cr_search(title, first_author=None, rows=5):
@@ -621,6 +851,8 @@ def handle_exists(doi):
     if st == 200 and data is not None:
         rc = data.get("responseCode")
         return rc == 1
+    if st == 400 and isinstance(data, dict) and data.get("responseCode") == 301:
+        return False        # v3.1.0: "That prefix doesn't live here": never registered
     return None  # unknown (network problem)
 
 
@@ -643,7 +875,7 @@ def datacite_get(doi):
             "families": fams,
             "type": (a.get("types") or {}).get("resourceTypeGeneral", ""),
         }
-    return None
+    return None if st in (200, 404) else False     # False: DataCite did not answer
 
 
 def cr_extract(item):
@@ -658,6 +890,8 @@ def cr_extract(item):
                     if norm_text(a.get("family") or a.get("name") or "") not in PLACEHOLDER_NAMES]
     fams = [strip_accents(a.get("family", "")).lower()
             for a in real_authors if a.get("family")]
+    fams += [a["family"] + a["given"] for a in real_authors          # '王' + '小明' is cited as '王小明'
+             if a.get("given") and re.match(r"[\u3040-\u9fff\uac00-\ud7af]", str(a.get("family") or ""))]
     full = []
     for a in real_authors:
         if a.get("family"):
@@ -706,12 +940,16 @@ CONCERN_TYPES = {"expression_of_concern", "expression-of-concern"}
 
 
 def retraction_status(doi, work_meta):
-    """Return ('RETRACTED'|'CONCERN'|'CORRECTED'|'', detail)."""
+    """Return ('RETRACTED'|'CONCERN'|'CORRECTED'|'UNCHECKED'|'', detail).
+    UNCHECKED: the update query failed, so the absence of a notice is unknown."""
     title_n = norm_text(work_meta.get("title", ""))
     if title_n.startswith("retracted") or title_n.startswith("withdrawn"):
         return "RETRACTED", "title is marked RETRACTED/WITHDRAWN"
     worst, detail = "", ""
-    for it in cr_get_updates(doi):
+    updates = cr_get_updates(doi)
+    if updates is None:
+        return "UNCHECKED", "Crossref did not answer the retraction query"
+    for it in updates:
         for u in it.get("update-to", []):
             if norm_doi(u.get("DOI", "")) != doi:
                 continue
@@ -729,17 +967,39 @@ def retraction_status(doi, work_meta):
 # --------------------------------------------------------------------------
 # matching + per-reference verdict
 # --------------------------------------------------------------------------
+def split_translation(title):
+    """'Yevropa osvity [The Europe of education]' -> the two titles; otherwise [title] (v3.2.0)."""
+    m = re.match(r"^\s*([^\[\]]{8,}?)\s*\[([^\[\]]{8,})\]\s*\.?$", str(title or ""))
+    return [m.group(1), m.group(2)] if m else [title or ""]
+
+
+def _loose(f):
+    """Romanizations differ (Lokshyna, Lokshina); reduce them to one form."""
+    for a, b in (("kh", "h"), ("g", "h"), ("shch", "sh"), ("iu", "u"), ("yu", "u"), ("ia", "a"), ("ya", "a"), ("ie", "e"),
+                 ("ye", "e"), ("y", "i"), ("j", "i"), ("w", "v"), ("ii", "i")):
+        f = f.replace(a, b)
+    return f
+
+
+def _families(ref, meta):
+    fams, mf = cited_families(ref.get("authors")), meta.get("families") or []
+    if _NON_LATIN_RE.search(str(ref.get("authors") or "") + " ".join(map(str, meta.get("authors_full") or []))) or meta.get("romanized"):
+        return [_loose(f) for f in fams], [_loose(f) for f in mf]      # v3.2.0
+    return fams, mf
+
+
 def match_scores(ref, meta):
-    t = title_similarity(ref.get("title") or "", meta.get("title") or "")
+    t = max([title_similarity(x, meta.get("title") or "") for x in [ref.get("title") or ""] + split_translation(ref.get("title"))])
     j = 0.0
     cj = ref.get("journal") or ""
     if cj:
         cands = meta.get("containers") or ([meta.get("container")] if meta.get("container") else [])
         for c in cands:
             j = max(j, journal_similarity(cj, c or ""))
-    fams = cited_families(ref.get("authors"))
-    meta_fams = meta.get("families") or []
-    first_ok = bool(fams) and bool(meta_fams) and fams[0] in meta_fams
+        if repository_cited(ref, meta):
+            j = 1.0
+    fams, meta_fams = _families(ref, meta)
+    first_ok = bool(fams) and bool(meta_fams) and (fams[0] in meta_fams or _name_order_swapped(ref, meta))
     inter = len(set(fams) & set(meta_fams))
     frac = inter / max(1, min(len(fams), len(meta_fams))) if fams and meta_fams else 0.0
     ydiff = None
@@ -758,24 +1018,79 @@ def _author_disjoint(ref, meta):
     """True when the reference names authors, the record names authors, and not a
     single family name is shared (allowing prefix/substring variants such as
     'van der berg' vs 'berg', or transliteration-truncated names)."""
-    fams = cited_families(ref.get("authors"))
-    meta_fams = meta.get("families") or []
+    fams, meta_fams = _families(ref, meta)
     if not fams or not meta_fams:
         return False
+    # 'Evangelista' is cited, 'Evangelista García, A.' is filed under 'garcia' (v3.2.0)
+    parts = {w for x in meta.get("authors_full") or [] if "," in x for w in strip_accents(x.split(",")[0]).lower().split()[:-1]}
+    if any(len(a) >= 4 and a in parts for a in fams) and len(fams) < 3:
+        return False
+    full = {strip_accents(x.split(",")[0]).lower(): x for x in meta.get("authors_full") or [] if "," in x}
     for a in fams:
         for b in meta_fams:
             if a == b or (len(a) >= 4 and len(b) >= 4 and (a in b or b in a)):
+                # v3.1.1: 'Michael Zhang' is not 'Zhang, S.'.  A shared family name counts for nothing
+                # when the initials contradict it, provided that several authors are cited.
+                if len(fams) >= 3 and a == b and b in full and _initials_conflict(ref, a, full[b]):
+                    continue
                 return False
-    return True
+    return not _name_order_swapped(ref, meta)
+
+
+def _initials(chunk, family):
+    words = re.findall(r"[a-z]+", re.sub(r"(?<=[A-Z])(?=[A-Z])", " ", strip_accents(chunk)).lower())
+    fam = re.findall(r"[a-z]+", family)
+    return {w[0] for w in words if w not in fam and w not in ("jr", "sr", "and")}
+
+
+def _initials_conflict(ref, family, found):
+    chunks = re.split(r";|\band\b|&", str(ref.get("authors") or ""))
+    if len(chunks) < 3:
+        return False                          # comma-separated names cannot be split safely
+    mine = [c for c in chunks if re.search(r"\b%s\b" % re.escape(family), strip_accents(c).lower())]
+    a, b = set().union(*[_initials(c, family) for c in mine]) if mine else set(), _initials(found, family)
+    return bool(a) and bool(b) and not a & b
+
+
+INSTITUTION_RE = re.compile(r"\b(organi[sz]ations?|ministry|committee|commission|association|agency|agencies|institutes?|"
+                            r"department|council|bureau|office|group|society|foundation|centres?|centers?|university|"
+                            r"government|bank|nations|consortium|collaboration)\b", re.I)
+
+
+def weak_author_evidence(ref, meta):
+    """Different authors on this record do not show that the citation is a chimera."""
+    if len(norm_text(ref.get("title") or "").split()) <= (5 if ref.get("type") in NON_ARTICLE_TYPES else 2):
+        return True                       # many works share a title such as 'Photochromism'
+    if (ref.get("venue_is_publisher") or ref.get("type") == "book") and not ref.get("doi"):
+        return True                       # books share titles; a publisher is cited, no journal (v3.2.0)
+    if ref.get("type") in ("book", "chapter", "other") and not ref.get("journal") and (ref.get("raw") or ref.get("venue_is_publisher")) \
+            and meta.get("type") in ("journal-article", "article", "review") and not is_repository_copy(meta):
+        return True                       # a book is cited; the article under its title is a review of it (v3.1.2)
+    return not meta.get("doi") and (is_repository_copy(meta) or not meta.get("container")) or bool(INSTITUTION_RE.search(re.split(r";|,", str(ref.get("authors") or ""))[0]))
+
+
+def _name_order_swapped(ref, meta):
+    """The record files the first author's given name as the family name, as registries often do
+    for Chinese and Korean authors: 'F. Wang' against 'Feng, W.' (v3.1.1)."""
+    m = re.match(r"\s*([A-Z])[A-Za-z\-]*\.?\s+([A-Z][A-Za-z\-]+)\s*(?:;|,|$)", str(ref.get("authors") or "")) or None
+    if m:
+        given, family = m.group(1), m.group(2)
+    else:
+        m = re.match(r"\s*([A-Z][A-Za-z\-]+),\s*([A-Z])", str(ref.get("authors") or ""))
+        if not m:
+            return False
+        given, family = m.group(2), m.group(1)
+    r = re.match(r"\s*([A-Z][A-Za-z\-]+),\s*([A-Z])", str((meta.get("authors_full") or [""])[0]))
+    return bool(r) and r.group(1)[0] == given and r.group(2) == family[0] and r.group(1).lower() != family.lower()
 
 
 def search_source(ref, source, rows=5):
     """Query ONE index for the reference.  Returns
     {'status': 'ok'|'error'|'skipped', 'best': (score, meta)|None,
      'chimera': (score, meta)|None, 'closest': (score, meta)|None}."""
-    out = {"status": "skipped", "best": None, "chimera": None, "closest": None}
+    out = {"status": "skipped", "best": None, "chimera": None, "closest": None, "accepted": []}
     title = ref.get("title")
-    if not title or len(norm_text(title)) < 8:
+    if not title or text_length(title) < 8:
         return out
     import sources as _src
     fn = _src.SEARCHERS.get(source)
@@ -783,6 +1098,10 @@ def search_source(ref, source, rows=5):
         return out
     fams = cited_families(ref.get("authors"))
     status, items = fn(title, fams[0] if fams else None, rows)
+    alt = split_translation(title)
+    if status == "ok" and len(alt) == 2 and not any(match_scores(ref, m)["title"] >= SUGGEST_MIN for m in items):
+        status, more = fn(alt[1], fams[0] if fams else None, rows)       # the translated title (v3.2.0)
+        items = items + more
     out["status"] = status
     best = chim = close = None
     for meta in items:
@@ -795,6 +1114,7 @@ def search_source(ref, source, rows=5):
         rank = sc["title"] + (0.05 if ok_author else 0) + (0.03 if ok_year else 0) + \
             (0.04 if ok_journal else 0)
         if sc["title"] >= SUGGEST_MIN and ok_author:
+            out["accepted"].append((rank, sc, meta))
             if best is None or rank > best[0]:
                 best = (rank, sc, meta)
         elif sc["title"] >= CHIMERA_TITLE and _author_disjoint(ref, meta):
@@ -820,10 +1140,11 @@ def multi_search(ref, sources=None, stop_at_first=True):
     """
     sources = list(sources or SOURCES)
     agg = {"best": None, "chimera": None, "closest": None,
-           "answered": [], "failed": [], "found_in": [], "per_source": {}}
+           "answered": [], "failed": [], "found_in": [], "per_source": {}, "accepted": []}
     for src in sources:
         r = search_source(ref, src)
         agg["per_source"][src] = r
+        agg["accepted"] += r["accepted"]
         if r["status"] == "ok":
             agg["answered"].append(src)
         elif r["status"] == "error":
@@ -870,6 +1191,9 @@ def corrected_record(ref, meta):
         "doi": meta.get("doi") or "",
         "source_index": meta.get("source", ""),
     }
+    if venue_unconfirmed(ref, meta):       # a preprint must not overwrite the cited venue
+        for f in ("year", "journal", "volume", "issue", "pages"):
+            rec[f] = ref.get(f) or ""
     return rec
 
 
@@ -906,10 +1230,24 @@ def format_apa(rec):
     return s
 
 
-def _attach_correction(res, ref, meta):
+def _attach_correction(res, ref, meta, agg=None):
+    """Attach the proposed replacement.  When the search accepted several registry
+    records with different DOIs (duplicates, versions, similar titles), the others are
+    listed in alternative_records so that a person can choose (v3.1.0)."""
     rec = corrected_record(ref, meta)
     res["corrected"] = rec
     res["corrected_apa"] = format_apa(rec)
+    alts, seen = [], {meta.get("doi") or ""}
+    for _, sc, m in sorted((agg or {}).get("accepted") or [], key=lambda x: -x[0]):
+        d = m.get("doi") or ""
+        if d and d not in seen:
+            seen.add(d)
+            alts.append("%s | %s | %s | %s" % (d, (m.get("title") or "")[:120], m.get("container") or "",
+                                              m.get("year") or ""))
+    if alts:
+        res["alternative_records"] = alts[:4]
+        res["issues"].append("[REVIEW] %d other registry record(s) also match this citation; confirm "
+                             "which one was meant: %s" % (len(alts), "; ".join(alts[:4])))
 
 
 def blank_result(ref):
@@ -922,7 +1260,8 @@ def blank_result(ref):
         "found_journal": "", "doi": ref.get("doi") or "",
         "doi_status": "", "suggested_doi": "", "retraction": "",
         "source": "", "url": "",
-        "sources_answered": "", "found_in": "", "closest_match": "",
+        "sources_answered": "", "sources_failed": "", "found_in": "", "closest_match": "",
+        "lookup": "", "first_pass_verdict": "", "alternative_records": [],
         "corrected": None, "corrected_apa": "",
     }
 
@@ -957,12 +1296,214 @@ def offline_issues(ref):
             hint = prefix_hint_conflict(ref.get("journal") or "", doi)
             if hint:
                 issues.append(("WARN", "SUSPECT_PREFIX: " + hint))
-    if norm_text(ref.get("journal") or "").startswith("arxiv") or doi_prefix(doi) in ("10.48550", "10.1101"):
+    if norm_text(ref.get("journal") or "").startswith("arxiv") or doi_prefix(doi) in ("10.48550", "10.1101", "10.64898"):
         issues.append(("INFO", "preprint (arXiv/bioRxiv) -- not peer-reviewed"))
     return issues
 
 
+NON_ARTICLE_TYPES = {
+    "book", "booklet", "inbook", "incollection", "chapter", "book-chapter", "thesis", "phdthesis",
+    "mastersthesis", "dissertation", "techreport", "report", "manual", "misc", "online", "webpage",
+    "unpublished", "chap", "thes", "rprt", "elec", "web", "gen", "edbook", "standard"}
+
+
+def raw_text_search(ref, rows=5):
+    """Second reading of an entry (v3.1.0).  When the fields of a pasted or .docx entry could
+    not be separated, or the separated title was found nowhere, the whole printed string is
+    sent to Crossref.  A record is accepted only if its complete title (at least 4 words and
+    20 characters) stands in the printed string together with an author's family name and a
+    year within one of the record's.  Returns (status, meta or None)."""
+    raw = ref.get("raw") or ""
+    text = " %s " % norm_text(raw)
+    if len(text.split()) < 6 or "crossref" not in SOURCES:
+        return "skipped", None
+    import sources as _src
+    status, items = _src.crossref_search(raw[:250], None, rows)
+    years = {int(y) for y in YEAR_RE.findall(raw)}
+    for meta in items:
+        t = norm_text(meta.get("title") or "")
+        if len(t) < 20 or len(t.split()) < 4 or " %s " % t not in text:
+            continue
+        if not any(" %s " % norm_text(f) in text for f in meta.get("families") or [] if len(f) > 1):
+            continue
+        if meta.get("year") and years and min(abs(int(meta["year"]) - y) for y in years) > 1:
+            continue
+        return status, meta
+    return status, None
+
+
+def coordinate_search(ref, rows=5):
+    """An entry printed without a title (v3.2.0).  A record is accepted when the first author, the
+    journal, the volume and the first page all agree and the years differ by one at most."""
+    fams, page = cited_families(ref.get("authors")), _norm_pages(ref.get("pages")).split("-")[0]
+    if ref.get("title") or not (fams and page and ref.get("journal") and ref.get("volume")) or "crossref" not in SOURCES:
+        return "skipped", None
+    import sources as _src
+    status, items = _src.crossref_search(" ".join(str(ref.get(k) or "") for k in ("authors", "journal", "volume", "pages", "year"))[:250], fams[0], rows)
+    for meta in items:
+        sc = match_scores(ref, meta)
+        if sc["first_author"] and sc["journal"] >= JOURNAL_OK and str(meta.get("volume") or "") == str(ref["volume"]) \
+                and _norm_pages(meta.get("page")).split("-")[0] == page and (sc["year_diff"] or 0) <= 1:
+            return status, meta
+    return status, None
+
+
+def _accept_raw_match(res, ref, meta, agg):
+    """Fill `res` for a work recognised from the printed string.  True if accepted."""
+    raw_n = " %s " % norm_text(ref.get("raw") or "")
+    names = [c for c in meta.get("containers") or [] if c]
+    res.update({"title_sim": 1.0, "author_ok": "yes", "found_title": meta["title"][:300],
+                "found_journal": meta["container"], "year_found": meta["year"] or "",
+                "suggested_doi": meta["doi"], "source": "crossref-text", "doi_status": "no-doi",
+                "url": "https://doi.org/" + meta["doi"] if meta["doi"] else "", "lookup": "FOUND",
+                "found_in": "crossref"})
+    _attach_correction(res, ref, meta, agg)
+    res["issues"].append("[INFO] recognised from the full text of the entry, because its fields could "
+                         "not be separated reliably" if ref.get("title") or not ref.get("journal") else
+                         "[INFO] the entry prints no title; first author, journal, volume, first page and year agree")
+    if names and not any(" %s " % norm_text(c) in raw_n for c in names):
+        res["issues"].append("[WARN] the record names '%s' as the source; compare it with the entry"
+                             % meta["container"])
+    res["issues"].append("[FIX] no DOI cited; crossref match found -> back-fill DOI %s" % meta["doi"])
+    res["verdict"], res["severity"] = "NO_DOI_SUGGESTED", "WARN"
+
+
+# template text left in the author field (v3.2.0)
+PLACEHOLDER_AUTHOR_RE = re.compile(r"\b(first ?name|last ?name|another ?author|author ?(one|two|[a-c1-3])|(first|second|third) author|"
+                                   r"(jane|john) doe|your name|name surname)\b", re.I)
+
+
+def placeholder_authors(authors):
+    names = [n.strip() for n in re.split(r";|\band\b|&", str(authors or "")) if n.strip()]
+    return [n for n in names if PLACEHOLDER_AUTHOR_RE.search(n) and not re.fullmatch(r"(.*\W)?et al\.?", n, re.I)]
+
+
+TITLE_EXACT = 0.93    # below this a matched title is reported as worded differently
+
+
+def _norm_pages(v):
+    v = re.sub(r"[\s.]", "", str(v or "").lower()).replace("\u2013", "-").replace("\u2014", "-")
+    return re.sub(r"^(pp?|article|art|e-?locator)", "", v)
+
+
+def _pages_differ(cited, found):
+    """True only for a real conflict: '1273-96' equals '1273-1296', and a start page alone
+    or an article number on one side only is not a conflict."""
+    a, b = _norm_pages(cited), _norm_pages(found)
+    if not a or not b or a == b:
+        return False
+    if ("-" in a) != ("-" in b):
+        return a.split("-")[0] != b.split("-")[0] and "-" in b
+    (a1, _, a2), (b1, _, b2) = a.partition("-"), b.partition("-")
+    return a1 != b1 or not (a2.endswith(b2) or b2.endswith(a2))
+
+
+ETAL_RE = re.compile(r"\bet\.? ?al\b|\bothers\b|\.\.\.|\u2026|\bgroup\b|\bcollaboration\b", re.I)
+
+
+def norm_space(s):
+    return _WS_RE.sub(" ", _TAG_RE.sub(" ", str(s or ""))).strip()
+
+
+def title_word_changes(cited, found):
+    """Words replaced in an otherwise matching title ('survey' for 'review'), or None (v3.1.1).
+    Spacing, small function words, spelling variants and a missing subtitle are not reported."""
+    na, nb = norm_text(cited), norm_text(found)
+    if not na or not nb or na in nb or nb in na or na.replace(" ", "") == nb.replace(" ", ""):
+        return None
+    a, b = na.split(), nb.split()
+    changed = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op != "replace":
+            continue
+        x, y = " ".join(a[i1:i2]), " ".join(b[j1:j2])
+        if x in STOPWORDS and y in STOPWORDS or min(len(x), len(y)) < 3 or seq_ratio(x.replace(" ", ""), y.replace(" ", "")) >= 0.75:
+            continue
+        changed.append((x, y))
+    return ("; ".join(c[0] for c in changed), "; ".join(c[1] for c in changed)) if changed else None
+
+
+def field_differences(ref, meta, sc):
+    """Differences in fields that do not decide the verdict (v3.1.0).  They were silently
+    corrected or silently ignored before; now each one is reported."""
+    out = []
+    words = title_word_changes(ref.get("title"), meta.get("title"))
+    if ref.get("title") and (sc["title"] < TITLE_EXACT or words):
+        out.append("title is worded differently on the record: '%s'%s"
+                   % (norm_space(meta.get("title"))[:160], " (cited '%s', record '%s')" % words if words else ""))
+    fams, mf = cited_families(ref.get("authors")), meta.get("families") or []
+    lead = re.split(r";| & | and ", str(ref.get("authors") or ""))[0]       # skip institutional authors
+    if len(fams) > 1 and mf and len(lead.split()) <= 5 and not any(fams[0] == x or (len(fams[0]) >= 4 and (fams[0] in x or x in fams[0]))
+                                        for x in mf if x):
+        out.append("first author '%s' is not among the authors on the record (%s)"
+                   % (fams[0], ", ".join((meta.get("authors_full") or [])[:3])))
+    listed = [c for c in str(ref.get("authors") or "").split(";") if c.strip()]
+    if len(listed) > 1 and len(listed) < len(mf) and not ETAL_RE.search("%s %s" % (ref.get("authors"), (ref.get("raw") or "")[:600])):
+        out.append("the reference names %d authors, the record %d, and no 'et al.' is given"
+                   % (len(listed), len(mf)))
+    cv, mv = (re.sub(r"\D", "", str(x or "")) for x in (ref.get("volume"), meta.get("volume")))
+    if cv and mv and cv != mv:
+        out.append("volume differs: cited %s vs %s" % (ref["volume"], meta["volume"]))
+    if _pages_differ(ref.get("pages"), meta.get("page")):
+        out.append("pages differ: cited %s vs %s" % (ref["pages"], meta["page"]))
+    return ["[WARN] FIELD_DIFFERS: " + x for x in out]
+
+
+def _stems(title):
+    return {t[:5] for t in norm_text(title).split() if len(t) > 3 and t not in STOPWORDS}
+
+
+def _not_comparable(ref, meta):
+    """Reason why a low title score on the cited DOI does not show another work (v3.2.0), or ''."""
+    cited, found = ref.get("title") or "", meta.get("title") or ""
+    if not cited or not found:
+        return ""
+    fams, mf = _families(ref, meta)
+    year_ok = not (ref.get("year") and meta.get("year")) or abs(int(ref["year"]) - int(meta["year"])) <= 1
+    if languages_differ(cited, found) and year_ok and not (fams and mf and _author_disjoint(ref, meta)):
+        # without authors to compare, the cited title must not turn up under another DOI
+        if fams and mf or multi_search(ref)["best"] is None:
+            return "a title in another language than the one cited"
+    # a preprint whose title was changed in a later version: the same authors in the same order (v3.3.0)
+    if len(fams) >= 3 and len(fams) == len(mf) and sum(x == y for x, y in zip(fams, mf)) >= 0.8 * len(fams) and year_ok \
+            and is_repository_copy(meta) and len(_stems(cited) & _stems(found)) >= 3:
+        return "a preprint by the same authors under another title"
+    # the DOI of the book or report that contains the chapter cited
+    rest = norm_text(str(ref.get("raw") or "").replace(cited, " ")).split()
+    book = norm_text(re.split(r"[(:]", found)[0]).split()[:12]
+    if len(book) >= 4 and any(seq_ratio(_loose(" ".join(book)), _loose(" ".join(rest[k:k + len(book)]))) >= 0.85
+                              for k in range(max(0, len(rest) - len(book)) + 1)):
+        return "the volume that contains the chapter cited"
+    return ""
+
+
+def _venue_note(res, ref, meta):
+    why = ("is a preprint or repository copy" if is_repository_copy(meta) or not meta.get("container") else
+           "names its source in another language or by its series")
+    res["issues"].append("[WARN] VENUE_UNCONFIRMED: the work exists, but the record found %s ('%s'); it neither "
+                         "confirms nor contradicts the cited '%s' -- check the venue by hand"
+                         % (why, meta.get("container") or meta.get("source") or "", ref["journal"]))
+
+
 def check_reference(ref, online=True):
+    """Check one normalised reference.  See the verdict table in the user guide."""
+    res = _check_reference(ref, online)
+    import datetime as _dt
+    last = _dt.date.today().year + 1
+    if online and ref.get("year") and int(ref["year"]) > last and res["severity"] != "ERROR" \
+            and res["verdict"] not in ("NETWORK_ERROR", "LOOKUP_INCOMPLETE"):
+        # v3.1.0: a year that has not begun cannot be right, whatever else matches
+        res["issues"].append("[ERROR] IMPLAUSIBLE_YEAR: %s lies in the future%s" % (
+            ref["year"], "; the matched record says %s" % res["year_found"] if res["year_found"] else ""))
+        res["verdict"], res["severity"] = "IMPLAUSIBLE_YEAR", "ERROR"
+    ph = placeholder_authors(ref.get("authors"))
+    if online and ph and res["severity"] != "ERROR":
+        res["issues"].append("[ERROR] PLACEHOLDER_AUTHORS: '%s' is template text, not a name" % "; ".join(ph)[:80])
+        res["verdict"], res["severity"] = "PLACEHOLDER_AUTHORS", "ERROR"
+    return res
+
+
+def _check_reference(ref, online=True):
     res = blank_result(ref)
     off = offline_issues(ref)
     res["issues"] = [("[%s] " % s) + m for s, m in off]
@@ -987,12 +1528,26 @@ def check_reference(ref, online=True):
         return res
 
     if ghost:
-        res["verdict"], res["severity"] = "GHOST", "ERROR"
+        # v3.1.0: a printed entry whose fields could not be separated is not an empty one
+        st, meta = coordinate_search(ref)
+        if not meta:
+            st, meta = raw_text_search(ref)
+        if meta:
+            res["issues"] = []
+            _accept_raw_match(res, ref, meta, None)
+        elif len(norm_text(ref.get("raw") or "").split()) >= 6:
+            res["issues"] = ["[WARN] UNPARSED: author, title and source could not be separated and the "
+                             "text matched no record -- check by hand"]
+            res["verdict"], res["severity"] = "UNPARSED", "WARN"
+            res["lookup"] = {"ok": "NOT_FOUND_INCOMPLETE", "error": "UNAVAILABLE"}.get(st, "")
+        else:
+            res["verdict"], res["severity"] = "GHOST", "ERROR"
         return res
 
     # ---------- online, DOI present ----------
     if doi and not bad_syntax:
         st, item = cr_get_work(doi)
+        res["lookup"] = "FOUND" if st == 200 else ("" if st == 404 else "UNAVAILABLE")
         if st == -1:
             res["verdict"], res["severity"] = "NETWORK_ERROR", "WARN"
             res["issues"].append("[WARN] could not reach api.crossref.org")
@@ -1019,13 +1574,24 @@ def check_reference(ref, online=True):
             elif ret == "CORRECTED":
                 res["retraction"] = "HAS_CORRECTION (%s)" % detail
                 res["issues"].append("[INFO] has correction/erratum: " + detail)
+            elif ret == "UNCHECKED":
+                res["retraction"] = "NOT_CHECKED (%s)" % detail
+                res["issues"].append("[INFO] retraction status not checked: " + detail)
 
+            # some records hold only the words before the colon: 'NeRF' (v3.3.0)
+            head = norm_text(re.split(r"[:?]", ref.get("title") or "")[0])
+            if head and head != norm_text(ref["title"]) and head == norm_text(meta.get("title")) and sc["first_author"] \
+                    and sc["author_frac"] >= 0.5:
+                sc["title"] = max(sc["title"], TITLE_STRONG)
             title_given = bool(ref.get("title"))
             authors_ok = sc["first_author"] or sc["author_frac"] >= 0.5 or not ref.get("authors")
             year_ok = sc["year_diff"] is None or sc["year_diff"] <= 1
             journal_given = bool(ref.get("journal"))
 
-            if (not title_given) or sc["title"] >= TITLE_STRONG:
+            # the DOI, first author, journal and year agree: a misquoted title, not another work
+            misquoted = (TITLE_WEAK <= sc["title"] < TITLE_STRONG and sc["first_author"] and year_ok
+                         and journal_given and sc["journal"] >= JOURNAL_OK)
+            if (not title_given) or sc["title"] >= TITLE_STRONG or misquoted:
                 _attach_correction(res, ref, meta)
                 if title_given and _author_disjoint(ref, meta):
                     res["issues"].append(
@@ -1039,7 +1605,12 @@ def check_reference(ref, online=True):
                 if sc["year_diff"] is not None and sc["year_diff"] > 1:
                     res["issues"].append("[WARN] year differs: cited %s vs %s"
                                          % (ref.get("year"), meta["year"]))
-                if journal_given and sc["journal"] < JOURNAL_BAD:
+                if sc["journal"] < JOURNAL_OK and venue_unconfirmed(ref, meta):
+                    _venue_note(res, ref, meta)
+                    res["verdict"], res["severity"] = "VERIFIED_WARN", "WARN"
+                    return res
+                acr = journal_given and sc["journal"] < JOURNAL_BAD and unknown_acronym(ref)
+                if journal_given and sc["journal"] < JOURNAL_BAD and not acr:
                     reg = cr_journal_registry(ref["journal"])
                     extra = ""
                     if reg is not None:
@@ -1056,11 +1627,15 @@ def check_reference(ref, online=True):
                                          % (ref["journal"], meta["container"], extra))
                     res["verdict"], res["severity"] = "JOURNAL_MISMATCH", "ERROR"
                     return res
+                diffs = field_differences(ref, meta, sc)
+                res["issues"] += diffs
                 if journal_given and sc["journal"] < JOURNAL_OK:
                     res["issues"].append("[WARN] journal name only loosely matches '%s' -- check abbreviation"
                                          % meta["container"])
                     res["verdict"] = "VERIFIED_WARN"
                 elif not authors_ok or (sc["year_diff"] or 0) > 1:
+                    res["verdict"] = "VERIFIED_WARN"
+                elif diffs and journal_given and title_given:
                     res["verdict"] = "VERIFIED_WARN"
                 elif not journal_given or not title_given:
                     res["verdict"] = "VERIFIED_WARN"
@@ -1071,6 +1646,11 @@ def check_reference(ref, online=True):
                 res["severity"] = "OK" if res["verdict"] == "VERIFIED" else "WARN"
                 return res
 
+            other = _not_comparable(ref, meta)
+            if other:                     # v3.2.0
+                res["issues"].append("[WARN] the DOI leads to '%s', %s -- compare by hand" % (norm_space(meta["title"])[:120], other))
+                res["verdict"], res["severity"] = "PARTIAL_MATCH", "WARN"
+                return res
             if sc["title"] < TITLE_WEAK or (ref.get("authors") and _author_disjoint(ref, meta)):
                 res["issues"].append("[ERROR] DOI_MISMATCH: DOI resolves to a DIFFERENT paper: '%s'"
                                      % meta["title"][:120])
@@ -1080,7 +1660,7 @@ def check_reference(ref, online=True):
                 if cand:
                     csc, cmeta = cand
                     res["suggested_doi"] = cmeta["doi"]
-                    _attach_correction(res, ref, cmeta)
+                    _attach_correction(res, ref, cmeta, agg)
                     res["issues"].append("[FIX] correct DOI is probably %s ('%s', %s) [%s]"
                                          % (cmeta["doi"], cmeta["container"], cmeta["year"],
                                             cmeta.get("source", "")))
@@ -1107,12 +1687,29 @@ def check_reference(ref, online=True):
                                 "found_journal": dc["container"], "year_found": dc["year"] or "",
                                 "source": "datacite", "doi_status": "datacite:200",
                                 "url": "https://doi.org/" + doi})
-                    if (not ref.get("title")) or sc["title"] >= TITLE_STRONG:
+                    if ref.get("title") and sc["title"] >= TITLE_STRONG and _author_disjoint(ref, dc):
+                        res["author_ok"] = "no"
+                        res["verdict"], res["severity"] = "AUTHOR_MISMATCH", "ERROR"
+                        res["issues"].append("[ERROR] AUTHOR_MISMATCH: the DOI and title are real, but none of "
+                                             "the cited authors appear on the DataCite record")
+                    elif (not ref.get("title")) or sc["title"] >= TITLE_STRONG:
                         res["verdict"], res["severity"] = "VERIFIED_DATACITE", "WARN"
                         res["issues"].append("[INFO] registered at DataCite (dataset/preprint), not Crossref")
+                        if sc["journal"] < JOURNAL_OK and venue_unconfirmed(ref, dc):
+                            _venue_note(res, ref, dc)
+                    elif _not_comparable(ref, dc) or sc["title"] >= TITLE_WEAK:      # as for Crossref records (v3.2.0)
+                        res["verdict"], res["severity"] = "PARTIAL_MATCH", "WARN"
+                        res["issues"].append("[WARN] the DOI leads to '%s'%s -- compare by hand" % (
+                            norm_space(dc["title"])[:120], ", " + _not_comparable(ref, dc) if _not_comparable(ref, dc) else ""))
                     else:
                         res["verdict"], res["severity"] = "DOI_MISMATCH", "ERROR"
                         res["issues"].append("[ERROR] DataCite record does not match cited title")
+                    return res
+                if dc is False:
+                    res["lookup"] = "UNAVAILABLE"
+                    res["verdict"], res["severity"] = "NETWORK_ERROR", "WARN"
+                    res["issues"].append("[WARN] DOI exists (doi.org), is not in Crossref, and DataCite "
+                                         "did not answer -- rerun later")
                     return res
                 res["verdict"], res["severity"] = "DOI_NOT_IN_CROSSREF", "WARN"
                 res["issues"].append("[WARN] DOI exists (doi.org) but is not in Crossref/DataCite -- verify manually")
@@ -1128,7 +1725,7 @@ def check_reference(ref, online=True):
                     res["suggested_doi"] = cmeta["doi"]
                     res["found_title"] = cmeta["title"][:300]
                     res["found_journal"] = cmeta["container"]
-                    _attach_correction(res, ref, cmeta)
+                    _attach_correction(res, ref, cmeta, agg)
                     res["issues"].append("[FIX] real DOI is probably %s ('%s', %s) [%s]"
                                          % (cmeta["doi"], cmeta["container"], cmeta["year"],
                                             cmeta.get("source", "")))
@@ -1140,6 +1737,7 @@ def check_reference(ref, online=True):
                 res["doi_status"] = "handle:404"
                 return res
             res["verdict"], res["severity"] = "NETWORK_ERROR", "WARN"
+            res["lookup"] = "UNAVAILABLE"
             res["issues"].append("[WARN] Crossref 404 and doi.org unreachable -- rerun later")
             return res
 
@@ -1161,14 +1759,35 @@ def check_reference(ref, online=True):
             "source": cmeta.get("source", "crossref") + "-search", "doi_status": "no-doi",
             "url": ("https://doi.org/" + cmeta["doi"]) if cmeta["doi"] else "",
         })
-        _attach_correction(res, ref, cmeta)
-        if ref.get("journal") and cmeta.get("container") and sc["journal"] < JOURNAL_BAD:
+        _attach_correction(res, ref, cmeta, agg)
+        rec_is_book = (cmeta.get("type") or "") in (
+            "book-chapter", "book", "monograph", "reference-entry", "edited-book", "reference-book")
+        no_venue = ref.get("venue_is_publisher")
+        if sc["journal"] < JOURNAL_OK and venue_unconfirmed(ref, cmeta):
+            _venue_note(res, ref, cmeta)
+        elif sc["journal"] < JOURNAL_BAD and cmeta.get("container") and (
+                (no_venue and not rec_is_book) or (not no_venue and rec_is_book and (sc["year_diff"] or 0) > 1)):
+            # a review of the book cited, or a later reprint of the article cited: not the same record
+            res["corrected"], res["corrected_apa"], res["suggested_doi"] = None, "", ""
+            res["issues"].append("[WARN] the closest record (%s, '%s', %s) looks like a reprint or a review of "
+                                 "the work cited -- compare by hand"
+                                 % (cmeta["doi"] or cmeta.get("source"), cmeta["container"], cmeta["year"]))
+            res["verdict"], res["severity"] = "PARTIAL_MATCH", "WARN"
+            return res
+        elif no_venue:
+            pass                              # a publisher was cited, so there is no journal to compare
+        elif ref.get("journal") and cmeta.get("container") and sc["journal"] < JOURNAL_BAD \
+                and unknown_acronym(ref):
+            res["issues"].append("[WARN] journal name only loosely matches '%s' -- check abbreviation" % cmeta["container"])
+        elif ref.get("journal") and cmeta.get("container") and sc["journal"] < JOURNAL_BAD:
             res["issues"].append("[ERROR] found the paper (%s) but in journal '%s', not the cited '%s'"
                                  % (cmeta["doi"] or cmeta.get("source"), cmeta["container"], ref["journal"]))
             res["verdict"], res["severity"] = "JOURNAL_MISMATCH", "ERROR"
             return res
         if sc["year_diff"] is not None and sc["year_diff"] > 1:
             res["issues"].append("[WARN] year differs: cited %s vs %s" % (ref.get("year"), cmeta["year"]))
+        if not is_repository_copy(cmeta):
+            res["issues"] += field_differences(ref, cmeta, sc)
         if bad_syntax:
             res["issues"].append("[FIX] malformed DOI; the work exists -> use DOI %s" % cmeta["doi"])
             res["verdict"], res["severity"] = "BAD_DOI_SYNTAX", "ERROR"
@@ -1182,19 +1801,46 @@ def check_reference(ref, online=True):
             res["verdict"], res["severity"] = "VERIFIED_NO_DOI", "WARN"
         return res
 
+    if agg["chimera"] and any(x in SCHOLARLY_GENERAL for x in agg["failed"]):
+        # v3.1.1: the index that did not answer may hold the work under the cited authors
+        sc, cmeta = agg["chimera"]
+        res["lookup"] = "NOT_FOUND_INCOMPLETE"
+        res["issues"].append("[WARN] LOOKUP_INCOMPLETE: a work with this title exists under other authors (%s: %s), "
+                             "but %s did not answer -- undecided, rerun later"
+                             % (cmeta["doi"] or cmeta.get("source"), ", ".join((cmeta.get("authors_full") or [])[:3]),
+                                ", ".join(x for x in agg["failed"] if x in SCHOLARLY_GENERAL)))
+        res["verdict"], res["severity"] = "LOOKUP_INCOMPLETE", "WARN"
+        return res
+    if agg["chimera"] and weak_author_evidence(ref, agg["chimera"][1]):
+        # v3.1.1: a repository record without a DOI, or an institution as author, is no ground to accuse
+        sc, cmeta = agg["chimera"]
+        res.update({"title_sim": sc["title"], "found_title": cmeta["title"][:300],
+                    "found_journal": cmeta["container"], "year_found": cmeta["year"] or ""})
+        res["issues"].append("[WARN] a work with this title is filed under other authors (%s: %s), but the record is a "
+                             "repository entry or the cited author is an institution -- compare by hand"
+                             % (cmeta["doi"] or cmeta.get("source"), ", ".join((cmeta.get("authors_full") or [])[:4])))
+        res["verdict"], res["severity"] = "PARTIAL_MATCH", "WARN"
+        return res
     if agg["chimera"]:
         sc, cmeta = agg["chimera"]
         res.update({"title_sim": sc["title"], "found_title": cmeta["title"][:300],
                     "found_journal": cmeta["container"], "year_found": cmeta["year"] or "",
                     "suggested_doi": cmeta["doi"], "author_ok": "no",
                     "source": cmeta.get("source", "") + "-search", "doi_status": "no-doi"})
-        _attach_correction(res, ref, cmeta)
+        _attach_correction(res, ref, cmeta, agg)
         res["issues"].append(
             "[ERROR] AUTHOR_MISMATCH: a work with this title exists (%s) but none of the cited "
             "authors wrote it (actual: %s)" % (cmeta["doi"] or cmeta.get("source"),
                                                ", ".join((cmeta.get("authors_full") or [])[:4])))
         res["verdict"], res["severity"] = "AUTHOR_MISMATCH", "ERROR"
         return res
+
+    # nothing found by title: read the printed entry once more as a whole
+    if ref.get("raw") and not bad_syntax:
+        st, meta = raw_text_search(ref)
+        if meta:
+            _accept_raw_match(res, ref, meta, agg)
+            return res
 
     # nothing found by search
     if bad_syntax:
@@ -1206,44 +1852,157 @@ def check_reference(ref, online=True):
                              % "/".join(agg["failed"]))
         return res
     _closest_hint(res, agg)
-    reg = cr_journal_registry(ref["journal"]) if ref.get("journal") else None
-    if reg is not None:
-        rsc, rtitle, rissn = reg
-        if rsc < REGISTRY_MIN:
-            res["issues"].append("[ERROR] article not found AND journal '%s' is not in the Crossref "
-                                 "registry -- possibly fabricated reference/journal" % ref["journal"])
-            res["verdict"], res["severity"] = "NOT_FOUND_ANYWHERE", "ERROR"
+    general_failed = [x for x in agg["failed"] if x in SCHOLARLY_GENERAL]
+    if ref.get("journal"):
+        reg = cr_journal_registry(ref["journal"])
+        # v3.1.0: every absence verdict, including NOT_FOUND_ANYWHERE, now passes the
+        # same gate; an unanswered service leads to LOOKUP_INCOMPLETE, never to ERROR.
+        if general_failed or (reg is None and _fabrication_consensus(agg)):
+            down = general_failed + (["journal registry"] if reg is None else [])
+            res["lookup"] = "NOT_FOUND_INCOMPLETE"
+            res["issues"].append("[WARN] LOOKUP_INCOMPLETE: nothing found in %s, but %s did not answer "
+                                 "-- undecided, rerun later"
+                                 % ("/".join(agg["answered"]) or "any index", ", ".join(down)))
+            res["verdict"], res["severity"] = "LOOKUP_INCOMPLETE", "WARN"
+            return res
+        rsc, rtitle, rissn = reg if reg is not None else (0.0, None, None)
+        kind = ref.get("type") or ""
+        if kind in NON_ARTICLE_TYPES or (kind == "other" and rsc < REGISTRY_MIN):
+            # books, chapters, theses, reports and web pages are covered too unevenly for
+            # an absence to mean anything (v3.1.0)
+            res["issues"].append("[WARN] %s not found in %s; these indexes cover such sources unevenly "
+                                 "-- check by hand" % ("source" if kind == "other" else kind,
+                                                       "/".join(agg["answered"]) or "any index"))
+            res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
+            return res
+        if rsc < REGISTRY_MIN and _fabrication_consensus(agg) and ref.get("title"):
+            st, meta = last_witness(ref)
+            if meta:
+                res.update({"title_sim": 1.0, "author_ok": "yes", "found_title": meta["title"][:300], "found_journal": meta["container"],
+                            "year_found": meta["year"] or "", "source": "openreview", "url": meta["url"], "lookup": "FOUND",
+                            "found_in": "openreview"})
+                res["issues"].append("[INFO] found in OpenReview (%s); the record has no DOI%s"
+                                     % (meta["url"], ", venue '%s'" % meta["container"] if meta["container"] else ""))
+                sc = match_scores(ref, meta)
+                res["title_sim"], res["journal_sim"] = sc["title"], sc["journal"]
+                if norm_text(ref["title"]) != norm_text(meta["title"]):
+                    res["issues"].append("[WARN] FIELD_DIFFERS: title is worded differently on the record: '%s'" % meta["title"][:200])
+                if meta["containers"] and sc["journal"] < JOURNAL_BAD \
+                        and not re.search(r"\bmachine learning research\b", norm_text(ref["journal"])):      # the series of ICML, AISTATS, COLT
+                    res["issues"].append("[ERROR] JOURNAL_MISMATCH: cited '%s', but OpenReview names '%s'"
+                                         % (ref["journal"], meta["container"]))
+                    res["verdict"], res["severity"] = "JOURNAL_MISMATCH", "ERROR"
+                    return res
+                res["verdict"], res["severity"] = "VERIFIED_NO_DOI", "WARN"
+                return res
+            if st == "error":
+                res["sources_failed"] = "/".join(agg["failed"] + ["openreview"])
+                res["lookup"] = "NOT_FOUND_INCOMPLETE"
+                res["issues"].append("[WARN] LOOKUP_INCOMPLETE: nothing found in %s, but OpenReview did not answer -- undecided, "
+                                     "rerun later" % "/".join(agg["answered"]))
+                res["verdict"], res["severity"] = "LOOKUP_INCOMPLETE", "WARN"
+                return res
+        gap = coverage_gap(ref, rsc)
+        if gap:
+            res["issues"].append("[WARN] not found in %s, but %s; the indexes cover such works unevenly, so their silence says "
+                                 "little -- check by hand" % ("/".join(agg["answered"]) or "any index", gap))
+            res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
+            return res
+        if UNREGISTERED_VENUE_RE.search(norm_text(ref["journal"])):
+            res["issues"].append("[WARN] not found in %s, but USENIX proceedings carry no DOI and are indexed "
+                                 "unevenly -- look the paper up at usenix.org" % ("/".join(agg["answered"]) or "any index"))
+            res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
             return res
         if _fabrication_consensus(agg):
+            if rsc < REGISTRY_MIN:
+                res["issues"].append("[ERROR] article not found in %s AND journal '%s' is not in the "
+                                     "Crossref registry -- possibly fabricated reference/journal, or a "
+                                     "source these indexes do not cover"
+                                     % ("/".join(agg["answered"]), ref["journal"]))
+                res["verdict"], res["severity"] = "NOT_FOUND_ANYWHERE", "ERROR"
+                return res
             res["issues"].append(
                 "[ERROR] LIKELY_FABRICATED: journal '%s' exists (ISSN %s) but no article with this "
                 "title is indexed in %s" % (rtitle, rissn, "/".join(agg["answered"])))
             res["verdict"], res["severity"] = "LIKELY_FABRICATED", "ERROR"
             return res
-        res["issues"].append("[WARN] journal '%s' exists (ISSN %s) but this article was not "
-                             "found (indexes answering: %s) -- verify manually"
-                             % (rtitle, rissn, "/".join(agg["answered"]) or "none"))
+        known = ("journal '%s' exists (ISSN %s)" % (rtitle, rissn) if rsc >= REGISTRY_MIN else
+                 "journal '%s' was not confirmed in the Crossref registry" % ref["journal"])
+        res["issues"].append("[WARN] %s and this article was not found, but fewer than two general "
+                             "indexes were consulted (%s) -- verify manually"
+                             % (known, "/".join(agg["answered"]) or "none"))
         res["verdict"], res["severity"] = "NOT_FOUND_IN_CROSSREF", "WARN"
         return res
-    if ref.get("url") or not ref.get("journal"):
-        res["issues"].append("[WARN] non-journal or web reference not found in %s -- automatic "
-                             "verification limited; check the book/web source by hand"
-                             % ("/".join(agg["answered"]) or "any index"))
-        res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
+    if general_failed:
+        res["issues"].append("[WARN] LOOKUP_INCOMPLETE: %s did not answer -- undecided, rerun later"
+                             % ", ".join(general_failed))
+        res["verdict"], res["severity"] = "LOOKUP_INCOMPLETE", "WARN"
         return res
-    res["verdict"], res["severity"] = "NOT_FOUND_IN_CROSSREF", "WARN"
+    res["issues"].append("[WARN] non-journal or web reference not found in %s -- automatic "
+                         "verification limited; check the book/web source by hand"
+                         % ("/".join(agg["answered"]) or "any index"))
+    res["verdict"], res["severity"] = "UNVERIFIABLE_TYPE", "WARN"
     return res
 
 
+REPORT_RE = re.compile(r"\b(technical (paper|report|note|bulletin)|working paper|discussion paper|report no|bulletin no|preprint no|press release)\b")
+
+
+def coverage_gap(ref, registry_score):
+    """Why the silence of Crossref and OpenAlex is weak evidence for this entry, or '' (v3.2.0).
+    A journal that Crossref has registered deposits its articles there, so silence keeps its weight."""
+    if registry_score >= REGISTRY_MIN:
+        return ""
+    if not_english(ref.get("title")) or not_english(ref.get("journal")):
+        return "the work is not in English and its journal is not registered with Crossref"
+    if ref.get("year") and int(ref["year"]) < 1980:
+        return "the work appeared before 1980 in a journal not registered with Crossref"
+    if REPORT_RE.search(norm_text(ref.get("journal") or "")):
+        return "it is a report"
+    if re.search(r"https?://|\bretrieved from\b", str(ref.get("journal") or ""), re.I):
+        return "it is a web page"
+    if unknown_abbreviation(ref, registry_score):
+        return "its journal is given only by an abbreviation that the register does not recognise"
+    if unknown_acronym(ref, lambda j: (registry_score, "", "")):
+        return "its journal is given only by an acronym that no register expands"
+    return ""
+
+
+def last_witness(ref):
+    """OpenReview, asked before a work in a journal or conference unknown to Crossref is reported
+    as not found (v3.3.0).  A record counts only when title and authors both agree."""
+    import sources as _src
+    status, items = _src.openreview_search(ref["title"])
+    good = [(match_scores(ref, m), m) for m in items]
+    good = [(sc["journal"], bool(m["containers"]), k, m) for k, (sc, m) in enumerate(good)
+            if sc["title"] >= 0.90 and m["families"] and (sc["first_author"] or sc["author_frac"] >= 0.5)]
+    if not good:
+        return status, None
+    # one paper may be held several times (submission, DBLP mirror): the record that agrees on the venue speaks
+    return "ok", max(good, key=lambda g: (g[0], g[1], -g[2]))[3]
+
+
 def _record_search(res, agg):
+    """Record which indexes answered and what the search as a whole established:
+    FOUND, NOT_FOUND_COMPLETE (both general indexes answered, nothing matched),
+    NOT_FOUND_INCOMPLETE (a general index failed or was switched off) or UNAVAILABLE."""
     res["sources_answered"] = "/".join(agg["answered"])
+    res["sources_failed"] = "/".join(agg["failed"])
+    if agg["best"] or agg["chimera"]:
+        res["lookup"] = "FOUND"
+    elif _fabrication_consensus(agg):
+        res["lookup"] = "NOT_FOUND_COMPLETE"
+    else:
+        res["lookup"] = "NOT_FOUND_INCOMPLETE" if agg["answered"] else "UNAVAILABLE"
     res["found_in"] = "/".join(agg["found_in"])
 
 
 def _fabrication_consensus(agg):
-    """'Not found' counts as evidence of fabrication only when at least two
-    independent indexes answered the query.  A failed index is never evidence."""
-    return len(agg["answered"]) >= 2
+    """'Not found' counts as evidence of fabrication only when both general-purpose
+    indexes (Crossref and OpenAlex) answered the query.  A failed index is never
+    evidence.  PubMed can confirm a work but cannot testify to its absence, because it
+    covers only biomedicine (v3.1.0; until v3.0.3 any two answering indexes sufficed)."""
+    return all(x in agg["answered"] for x in SCHOLARLY_GENERAL)
 
 
 def _closest_hint(res, agg):
@@ -1333,8 +2092,8 @@ def orphan_check(refs, manuscript_path):
 CSV_COLS = ["id", "verdict", "severity", "title_sim", "journal_sim", "author_ok",
             "year_cited", "year_found", "cited_title", "found_title",
             "cited_journal", "found_journal", "doi", "doi_status",
-            "suggested_doi", "retraction", "sources_answered", "found_in",
-            "closest_match", "corrected_apa", "issues", "url"]
+            "suggested_doi", "retraction", "lookup", "sources_answered", "sources_failed",
+            "first_pass_verdict", "found_in", "closest_match", "alternative_records", "corrected_apa", "issues", "url"]
 
 
 def write_csv(results, path):
@@ -1344,6 +2103,7 @@ def write_csv(results, path):
         for r in results:
             row = dict(r)
             row["issues"] = " | ".join(r.get("issues") or [])
+            row["alternative_records"] = " || ".join(r.get("alternative_records") or [])
             w.writerow(row)
 
 
@@ -1388,7 +2148,7 @@ def write_fixed(refs, results, path):
         rec = res.get("corrected")
         sug = res.get("suggested_doi")
         if rec and verdict in CORRECTABLE:
-            changes = []
+            changes, before = [], {}
             for field in ("authors", "year", "title", "journal", "volume", "issue", "pages", "doi"):
                 new = rec.get(field)
                 if new in (None, ""):
@@ -1399,8 +2159,14 @@ def write_fixed(refs, results, path):
                     continue          # same first author: keep the user's author formatting
                 if not _same(old, new):
                     entry[_key_for(orig, field)] = new
+                    before[field] = old if old not in (None, "") else ""
                     changes.append("%s: '%s' -> '%s'" % (field, str(old or "")[:60], str(new)[:60]))
             if changes:
+                # full, untruncated trail from the original citation to the proposal
+                entry["_original"] = before
+                entry["_source_record"] = {"index": rec.get("source_index") or "", "doi": rec.get("doi") or ""}
+                if res.get("alternative_records"):
+                    entry["_alternative_records"] = res["alternative_records"]
                 entry["_fix_note"] = ("corrected from %s record (%s): %s"
                                       % (rec.get("source_index") or "registry", verdict, "; ".join(changes)))
                 fixed += 1
@@ -1466,7 +2232,7 @@ def p(msg=""):
 # --------------------------------------------------------------------------
 KNOWN_LONG_FLAGS = {"offline", "csv", "json", "fix", "mailto", "manuscript",
                     "limit", "only", "sleep", "timeout", "no-cache", "quiet",
-                    "version", "help", "live", "sources", "apa", "cache"}
+                    "version", "help", "live", "sources", "apa", "cache", "cache-days", "recheck", "recheck-wait"}
 
 
 def fix_argv(argv):
@@ -1482,7 +2248,7 @@ def fix_argv(argv):
 
 
 def main(argv=None):
-    global MAILTO, CACHE, CACHE_PATH, CACHE_DIRTY, SLEEP_S, TIMEOUT_S, QUIET, SOURCES
+    global MAILTO, CACHE, CACHE_PATH, CACHE_DIRTY, CACHE_MAX_AGE_S, SLEEP_S, TIMEOUT_S, QUIET, SOURCES
     import argparse
     ap = argparse.ArgumentParser(
         description="Forensic reference checker: fabricated references, fake DOIs, chimeric "
@@ -1509,11 +2275,18 @@ def main(argv=None):
                          "(default: crossref,openalex,pubmed)")
     ap.add_argument("--cache", default="", help="path of the response cache "
                     "(default: .refcheck_cache.json next to the input)")
+    ap.add_argument("--cache-days", type=float, default=7.0,
+                    help="cached answers older than this many days are fetched again (default 7)")
     ap.add_argument("--only", default="", help="comma-separated ref ids to re-check")
     ap.add_argument("--limit", type=int, default=0, help="check only the first N refs")
     ap.add_argument("--sleep", type=float, default=1.0, help="seconds between API calls")
     ap.add_argument("--timeout", type=float, default=30, help="per-request timeout")
-    ap.add_argument("--no-cache", action="store_true", help="ignore the local response cache")
+    ap.add_argument("--recheck", type=int, default=1, metavar="N",
+                    help="check references left undecided by a service failure again, up to N times "
+                         "(default 1; 0 = off)")
+    ap.add_argument("--recheck-wait", type=float, default=20.0, metavar="S",
+                    help="pause before each recheck round, seconds (default 20)")
+    ap.add_argument("--no-cache", action="store_true", help="ignore the local response cache (neither read nor written)")
     ap.add_argument("--quiet", action="store_true")
     ap.add_argument("--version", action="version", version="%(prog)s " + __version__)
     args = ap.parse_args(fix_argv(list(sys.argv[1:] if argv is None else argv)))
@@ -1526,6 +2299,7 @@ def main(argv=None):
     MAILTO = args.mailto.strip()
     SLEEP_S = max(0.0, args.sleep)
     TIMEOUT_S = args.timeout
+    CACHE_MAX_AGE_S = max(0.0, args.cache_days) * 86400
     QUIET = args.quiet
     online = not args.offline
     SOURCES = [x.strip().lower() for x in args.sources.split(",") if x.strip()]
@@ -1544,6 +2318,10 @@ def main(argv=None):
     import refinput
     try:
         refs = refinput.load_any(args.refs)
+    except ImportError as e:              # v3.1.0: .docx input needs python-docx
+        sys.stderr.write("!! reading %s needs an extra package (%s).\n   Install it with:  pip install "
+                         "python-docx\n" % (args.refs, e))
+        return 2
     except (OSError, ValueError) as e:    # v3.0.3: plain message instead of a traceback
         sys.stderr.write("!! cannot read the reference list %s: %s\n" % (args.refs, e))
         return 2
@@ -1576,7 +2354,9 @@ def main(argv=None):
         p("\nInterrupted: %d of %d reference(s) checked; responses so far are cached, "
           "rerun the same command to resume." % (len(results), len(refs)))
         return 130
-    net_fail = sum(1 for r in results if r["verdict"] == "NETWORK_ERROR")
+    if online and args.recheck > 0:
+        recheck_undecided(refs, results, dup_issues, args.recheck, args.recheck_wait, p)
+    net_fail = sum(1 for r in results if r["verdict"] in UNDECIDED_VERDICTS)
 
     orphans = uncited = None
     if args.manuscript:
@@ -1636,6 +2416,35 @@ def main(argv=None):
           "sandbox, api.crossref.org / doi.org must be allowed by the egress proxy.")
         return 3
     return 1 if bad else 0
+
+
+UNDECIDED_VERDICTS = ("NETWORK_ERROR", "LOOKUP_INCOMPLETE")
+
+
+def recheck_undecided(refs, results, dup_issues, rounds=1, wait_s=20.0, p=lambda m="": None):
+    """Self-correction pass (v3.1.0).  References left undecided because a service failed
+    are checked again, up to `rounds` times, after a pause.  Failed answers are never
+    cached, so only the failed queries are repeated.  The first verdict is kept in
+    first_pass_verdict; a reference that stays undecided stays undecided.
+    Returns the number of references whose verdict was settled."""
+    by_id, settled = {}, 0
+    for r in refs:
+        by_id[r["id"]] = r
+    for _ in range(int(rounds)):
+        todo = [k for k, r in enumerate(results) if r["verdict"] in UNDECIDED_VERDICTS]
+        if not todo:
+            break
+        p("\n%d reference(s) undecided because a service did not answer; rechecking in %g s ..."
+          % (len(todo), wait_s))
+        time.sleep(max(0.0, wait_s))
+        for k in todo:
+            again = []
+            first = results[k].get("first_pass_verdict") or results[k]["verdict"]
+            _check_all([by_id[results[k]["id"]]], True, dup_issues, again, p)
+            again[0]["first_pass_verdict"] = first
+            results[k] = again[0]
+            settled += again[0]["verdict"] not in UNDECIDED_VERDICTS
+    return settled
 
 
 def _check_all(refs, online, dup_issues, results, p):

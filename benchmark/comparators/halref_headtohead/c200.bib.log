@@ -1,0 +1,105 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c200.bib.out
+
+  c200.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 2 flagged of 5 (3m38s)
+Wrote halref_headtohead/c200.bib.out/report.json
+Wrote halref_headtohead/c200.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c200.bib                                       │
+│ References: 5 | Flagged (>=0.5): 2 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.77  │ A. J. Martin (2017)     │ Martin Kerby, Linda     │ Year: 2017 │
+│     │       │ Gap year experiences    │ Lorenza, Julie Dyson,   │ vs 2021    │
+│     │       │ among Australian high   │ Robyn Ewing, and        │ 1st        │
+│     │       │ school students:        │ Margaret Baguley (2021) │ author: A. │
+│     │       │ Benefits, risks, and    │ Challenges,             │ J. Martin  │
+│     │       │ future policy           │ implications and the    │ vs Martin  │
+│     │       │ implications            │ future of the           │ Kerby      │
+│     │       │ Australian Educational  │ Australian Curriculum:  │ Author     │
+│     │       │ Researcher              │ The Arts                │ count: 1   │
+│     │       │                         │ The Australian          │ vs 5       │
+│     │       │                         │ Educational Researcher  │ Title: low │
+│     │       │                         │ | [crossref] (sim: 67%) │ match      │
+│     │       │                         │                         │ (67%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.69  │ Anthony Kobanda and     │ Jianhao Shen, Chenguang │ 1st        │
+│     │       │ Waris Radji (2022)      │ Wang, Linyuan Gong, and │ author:    │
+│     │       │ Intrinsic-Energy Joint  │ Dawn Xiaodong Song      │ Anthony    │
+│     │       │ Embedding Predictive    │ (2022)                  │ Kobanda    │
+│     │       │ Architectures Induce    │ Joint Language Semantic │ vs Jianhao │
+│     │       │ Quasimetric Spaces      │ and Structure Embedding │ Shen       │
+│     │       │ Workshop on Neural      │ for Knowledge Graph     │ Title: low │
+│     │       │ Differential Equations  │ Completion              │ match      │
+│     │       │                         │ arXiv | [openalex]      │ (52%)      │
+│     │       │                         │ (sim: 52%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.44  │ R.S. Summers (1994)     │ Andy Summers (2024)     │ Year: 1994 │
+│     │       │ Atiyah's The Damages    │ Mitigation in the Law   │ vs 2024    │
+│     │       │ Lottery: A Critical     │ of Damages              │ Title: low │
+│     │       │ Assessment              │ [crossref] (sim: 54%)   │ match      │
+│     │       │ Cambridge Law Journal   │                         │ (54%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.29  │ Christopher Jung,       │ Osbert Bastani, Varun   │ Year: 2023 │
+│     │       │ Georgy Noarov, Ramya    │ Gupta, Christopher      │ vs 2022    │
+│     │       │ Ramalingam, and Aaron   │ Jung, Georgy Noarov,    │ 1st        │
+│     │       │ Roth (2023)             │ Ramya Ramalingam, and   │ author:    │
+│     │       │ Batch Multivalid        │ Aaron Roth (2022)       │ Christoph… │
+│     │       │ Conformal Prediction    │ Practical Adversarial   │ Jung       │
+│     │       │ ICLR                    │ Multivalid Conformal    │ vs Osbert  │
+│     │       │                         │ Prediction              │ Bastani    │
+│     │       │                         │ Advances in Neural      │            │
+│     │       │                         │ Information Processing  │            │
+│     │       │                         │ Systems 35 | [crossref] │            │
+│     │       │                         │ (sim: 91%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ Fan Zhou and Chengtai   │ Fan Zhou and Chengtai   │ OK         │
+│     │       │ Cao (2021)              │ Cao (2021)              │            │
+│     │       │ Overcoming Catastrophic │ Overcoming Catastrophic │            │
+│     │       │ Forgetting in Graph     │ Forgetting in Graph     │            │
+│     │       │ Neural Networks with    │ Neural Networks with    │            │
+│     │       │ Experience Replay       │ Experience Replay       │            │
+│     │       │ AAAI                    │ Proceedings of the AAAI │            │
+│     │       │                         │ Conference on           │            │
+│     │       │                         │ Artificial Intelligence │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 3m38s

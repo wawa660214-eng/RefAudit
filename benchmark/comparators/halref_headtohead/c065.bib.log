@@ -1,0 +1,88 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c065.bib.out
+
+  c065.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 2 flagged of 5 (2m21s)
+Wrote halref_headtohead/c065.bib.out/report.json
+Wrote halref_headtohead/c065.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c065.bib                                       │
+│ References: 5 | Flagged (>=0.5): 2 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   5 │ 0.52  │ C. Lubienski and S.     │ Richard Buddin (2006)   │ 1st        │
+│     │       │ Lubienski (2006)        │ Assessing the           │ author: C. │
+│     │       │ The effectiveness of    │ Effectiveness of        │ Lubienski  │
+│     │       │ charter schools: A      │ California Charter      │ vs Richard │
+│     │       │ meta-analysis of the    │ Schools                 │ Buddin     │
+│     │       │ empirical evidence      │ [openalex] (sim: 77%)   │ Title:     │
+│     │       │ Review of Educational   │                         │ partial    │
+│     │       │ Research                │                         │ (77%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.50  │ K. L. Smith (2021)      │ Thomas James Dolan      │ 1st        │
+│     │       │ The Development of      │ (2021)                  │ author: K. │
+│     │       │ Molten Salt Reactors: A │ Molten Salt Reactors    │ L. Smith   │
+│     │       │ Review of Progress and  │ TechRxiv | [openalex]   │ vs Thomas  │
+│     │       │ Challenges              │ (sim: 100%)             │ James      │
+│     │       │ Journal of Nuclear      │                         │ Dolan      │
+│     │       │ Materials and Energy    │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.10  │ Long Ma, Tengyu Ma,     │ Long Ma, Teng-Yu Ma,    │ OK         │
+│     │       │ Risheng Liu, Xin Fan,   │ Risheng Liu, Xin Fan,   │            │
+│     │       │ and Zhongxuan Luo       │ and Zhong-Xuan Luo      │            │
+│     │       │ (2022)                  │ (2022)                  │            │
+│     │       │ Toward Fast, Flexible,  │ Supplemental Materials: │            │
+│     │       │ and Robust Low-Light    │ Toward Fast, Flexible,  │            │
+│     │       │ Image Enhancement       │ and Robust Low-Light    │            │
+│     │       │ CVPR                    │ Image Enhancement       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ C. J. Ferguson and J.   │ Christopher J. Ferguson │ OK         │
+│     │       │ Kilburn (2009)          │ and John Kilburn (2009) │            │
+│     │       │ The public health risks │ The Public Health Risks │            │
+│     │       │ of media violence: A    │ of Media Violence: A    │            │
+│     │       │ meta-analytic review    │ Meta-Analytic Review    │            │
+│     │       │ Journal of Pediatrics   │ The Journal of          │            │
+│     │       │                         │ Pediatrics | [crossref] │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ Enes Altinisik, Safa    │ Enes Altinisik, Safa    │ OK         │
+│     │       │ Messaoud, Husrev Taha   │ Messaoud, Husrev Taha   │            │
+│     │       │ Sencar, and Sanjay      │ Sencar, and Sanjay      │            │
+│     │       │ Chawla (2023)           │ Chawla (2023)           │            │
+│     │       │ A3T: accuracy aware     │ A3T: accuracy aware     │            │
+│     │       │ adversarial training.   │ adversarial training    │            │
+│     │       │ Mach. Learn.            │ Machine Learning |      │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m21s

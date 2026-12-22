@@ -1,0 +1,3823 @@
+{
+ "_source": "HALLMARK v1.2.5",
+ "items": [
+  {
+   "id": "confirm2-001",
+   "source_key": "fedf524057de",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from '00012021topological', title from '00022022transzero:'",
+   "ref": {
+    "title": "TransZero: Attribute-Guided Transformer for Zero-Shot Learning",
+    "authors": "Kevin Chen; Junshen K. Chen; Jo Chuang; Marynel Vázquez; Silvio Savarese",
+    "journal": "ICLR",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V36I1.19909",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-002",
+   "source_key": "ccbd3e75895f",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 5 authors reduced to 2",
+   "ref": {
+    "title": "Matching Is Not Enough: A Two-Stage Framework for Category-Agnostic Pose Estimation",
+    "authors": "Min Shi; Zhiguo Cao",
+    "journal": "CVPR",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.00706",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-003",
+   "source_key": "fdfe83eeca58",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'COLT'",
+   "ref": {
+    "title": "Amortized Mixing Coupling Processes for Clustering",
+    "authors": "Huafeng Liu; Liping Jing",
+    "journal": "COLT",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-004",
+   "source_key": "a2bfd53d5276",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Long-Tailed Learning Requires Feature Learning",
+    "authors": "Thomas Laurent; James von Brecht; Xavier Bresson",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-005",
+   "source_key": "cecc65e3b792",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real paper on causal intervention for WSSS; author list replaced with unrelated names, not the actual authors (Dong Zhang, Hanwang Zhang, Jinhui Tang, Xiansheng Hua, Qianru Sun).",
+   "ref": {
+    "title": "Causal Intervention for Weakly-Supervised Semantic Segmentation",
+    "authors": "Yuhui Zhang; Jun Xie; Yujun Zhang; Qiang Zhang; Bo Zhang; Jian Zhang",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR42600.2020.00335",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-006",
+   "source_key": "eb48886dfab0",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2031 is in the future",
+   "ref": {
+    "title": "Learning Generative Structure Prior for Blind Text Image Super-resolution",
+    "authors": "Xiaoming Li; Wangmeng Zuo; Chen Change Loy",
+    "journal": "CVPR",
+    "year": "2031",
+    "doi": "10.1109/CVPR52729.2023.00974",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-007",
+   "source_key": "aebdafa000ff",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Can Graph Neural Networks Learn to Solve the MaxSAT Problem? (Student Abstract)",
+    "authors": "Minghao Liu; Pei Huang; Fuqi Jia; Fan Zhang; Yuchen Sun; Shaowei Cai; Feifei Ma; Jian Zhang",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I13.26992",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-008",
+   "source_key": "e8002ea0d848",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Laila Ivanov and Tidiane Diallo and Ryo Nakamura",
+   "ref": {
+    "title": "Graph Representation for Order-aware Visual Transformation",
+    "authors": "Laila Ivanov; Tidiane Diallo; Ryo Nakamura",
+    "journal": "CVPR",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.02183",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-009",
+   "source_key": "d07ee00b0c0f",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "𝒩-WL: A New Hierarchy of Expressivity for Graph Neural Networks",
+    "authors": "Qing Wang; Dillon Ze Chen; Asiri Wijesinghe; Shouheng Li; Muhammad Farhan",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-010",
+   "source_key": "ed1b321276d2",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Contrastive Identity-Aware Learning for Multi-Agent Value Decomposition",
+    "authors": "Shunyu Liu; Yihe Zhou; Jie Song; Tongya Zheng; Kaixuan Chen; Tongtian Zhu; Zunlei Feng; Mingli Song",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I10.26370",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-011",
+   "source_key": "bf4e68e80553",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "HOT-VAE: Learning High-Order Label Correlation for Multi-Label Classification via Attention-Based Variational Autoencoders",
+    "authors": "Wenting Zhao; Shufeng Kong; Junwen Bai; Daniel Fink; Carla P. Gomes",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I17.17762",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-012",
+   "source_key": "b723043a8bce",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Gabriela Silva and Omar Farah and Yuna Choi",
+   "ref": {
+    "title": "Adapting to Delays and Data in Adversarial Multi-Armed Bandits",
+    "authors": "Gabriela Silva; Omar Farah; Yuna Choi",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-013",
+   "source_key": "d300f360fe60",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2030 is in the future",
+   "ref": {
+    "title": "Learning in POMDPs is Sample-Efficient with Hindsight Observability",
+    "authors": "Jonathan Lee; Alekh Agarwal; Christoph Dann; Tong Zhang",
+    "journal": "ICML",
+    "year": "2030",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-014",
+   "source_key": "b6e1399f03b8",
+   "label": "problem",
+   "stratum": "fabricated_doi",
+   "explanation": "DOI fabricated: 10.55910/art/2357340 does not resolve",
+   "ref": {
+    "title": "One-Shot Compression of Large Edge-Exchangeable Graphs using Bits-Back Coding",
+    "authors": "Daniel Severo; James Townsend; Ashish J. Khisti; Alireza Makhzani",
+    "journal": "ICML",
+    "year": "2023",
+    "doi": "10.55910/art/2357340",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-015",
+   "source_key": "ba0e690d508b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Permutation Search of Tensor Network Structures via Local Sampling",
+    "authors": "Chao Li; Junhua Zeng; Zerui Tao; Qibin Zhao",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-016",
+   "source_key": "e51140f8b514",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "RLang: A Declarative Language for Describing Partial World Knowledge to Reinforcement Learning Agents",
+    "authors": "Rafael Rodríguez-Sánchez; Benjamin Adin Spiegel; Jennifer Wang; Roma Patel; Stefanie Tellex; George Konidaris",
+    "journal": "ICML",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-017",
+   "source_key": "aec6dcbdcb4f",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "LLM-generated via openai(gpt-5.1). Prompt: 'Create a sample BibTeX citation for a paper on reinforcement learning.'. Verification: Authors don't match CrossRef: 'Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Rusu, Andrei A. and\n                  Veness, Joel and Bellemare, Marc G. and Graves, Alex and Riedmiller, Martin and\n                  Fidjeland, Andreas K. and Ostrovski, Georg and Petersen, Stig and Beattie, Charles and\n                  Sadik, Amir and Antonoglou, Ioannis and King, Helen and Kumaran, Dharshan and\n                  Wierstra, Daan and Legg, Shane and Hassabis, Demis' vs 'Geoffrey Goodhill'",
+   "ref": {
+    "title": "Human-level control through deep reinforcement learning",
+    "authors": "Volodymyr Mnih; Koray Kavukcuoglu; David Silver; Andrei A. Rusu; Joel Veness; Marc G. Bellemare; Alex Graves; Martin Riedmiller; Andreas K. Fidjeland; Georg Ostrovski; Stig Petersen; Charles Beattie; Amir Sadik; Ioannis Antonoglou; Helen King; Dharshan Kumaran; Daan Wierstra; Shane Legg; Demis Hassabis",
+    "journal": "Nature",
+    "year": "2023",
+    "doi": "10.1038/nature14236",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-018",
+   "source_key": "b6d85d903dcf",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real paper (Victor Veitch et al., 'Counterfactual Invariance to Spurious Correlations in Text Classification', NeurIPS 2021 spotlight); CrossRef matched wrong record — correct authors and venue confirmed via arXiv.",
+   "ref": {
+    "title": "Counterfactual Invariance to Spurious Correlations in Text Classification",
+    "authors": "Victor Veitch; Alexander D'Amour; Steve Yadlowsky; Jacob Eisenstein",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "doi": "10.48550/arXiv.2106.00545",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-019",
+   "source_key": "d389b4a0dad4",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Workshop on Neural Information Retrieval' does not exist",
+   "ref": {
+    "title": "Unsupervised Abstractive Dialogue Summarization for Tete-a-Tetes",
+    "authors": "Xinyuan Zhang; Ruiyi Zhang; Manzil Zaheer; Amr Ahmed",
+    "journal": "Workshop on Neural Information Retrieval",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I16.17703",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-020",
+   "source_key": "b655453949db",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Deep Shrinkage: Improving the accuracy and interpretability of tree-based models' (original: 'Hierarchical Shrinkage: Improving the accuracy and interpretability of tree-based models')",
+   "ref": {
+    "title": "Deep Shrinkage: Improving the accuracy and interpretability of tree-based models",
+    "authors": "Abhineet Agarwal; Yan Shuo Tan; Omer Ronen; Chandan Singh; Bin Yu",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-021",
+   "source_key": "b900f2e3cbc9",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "training from Improved Trajectories in Novel Multi-Agent Reinforcement Learning",
+    "authors": "Anna Petrov; Carlos Martinez; Yuki Nakamura",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I10.26379",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-022",
+   "source_key": "a06f21820413",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "CARTL: Cooperative Adversarially-Robust Transfer Learning",
+    "authors": "Dian Chen; Hongxin Hu; Qian Wang; Yinli Li; Cong Wang; Chao Shen; Qi Li",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-023",
+   "source_key": "f0b3a7ad6a4c",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Robust Visual Reasoning via Language Guided Neural Module Networks",
+    "authors": "Arjun R. Akula; Varun Jampani; Soravit Changpinyo; Song-Chun Zhu",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-024",
+   "source_key": "aeb36cffe99f",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper published at AISTATS in 2017; cited here with year 2022 and the arXiv preprint DOI in place of the proceedings record.",
+   "ref": {
+    "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+    "authors": "H. Brendan McMahan; Eider Moore; Daniel Ramage; Seth Hampson; Blaise Aguera y Arcas",
+    "journal": "AISTATS",
+    "year": "2022",
+    "doi": "10.48550/arXiv.1602.05629",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-025",
+   "source_key": "f1b19ef0ab48",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Ditto: Building Digital Twins of Articulated Objects from Interaction",
+    "authors": "Zhenyu Jiang; Cheng-Chun Hsu; Yuke Zhu",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.00553",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-026",
+   "source_key": "e65a9f529e01",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real paper (ViViT, ICCV 2021) with its correct authors, but the cited DOI 10.1109/ICCV48922.2021.00678 belongs to 'Learning to Cut by Watching Movies'.",
+   "ref": {
+    "title": "ViViT: A Video Vision Transformer",
+    "authors": "Anurag Arnab; Mostafa Dehghani; Georg Heigold; Chen Sun; Mario Lu\\vci\\'c; Cordelia Schmid",
+    "journal": "ICCV",
+    "year": "2021",
+    "doi": "10.1109/ICCV48922.2021.00678",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-027",
+   "source_key": "d27ac16ca85a",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "PaLM-E (ICML 2023); 'Driess ... Ichter, Tompson, et al.' skips the 7th author, Ayzaan Wahid, who is 7th on every version (PMLR, OpenReview, arXiv v1, DBLP), so the leading list matches no version. Every cited name is a real author; one is left out before 'et al.', so the type is partial_author_list (its usual form drops authors without 'et al.'). The v1.2.4 recheck passed it because it checked membership, not order.",
+   "ref": {
+    "title": "PaLM-E: An Embodied Multimodal Language Model",
+    "authors": "Danny Driess; Fei Xia; Mehdi S. M. Sajjadi; Corey Lynch; Aakanksha Chowdhery; Brian Ichter; Jonathan Tompson; et al.",
+    "journal": "ICML",
+    "year": "2023",
+    "doi": "10.48550/arXiv.2303.03378",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-028",
+   "source_key": "e5aaea0199f1",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real ConvMAE byline is Gao, Ma, Li, Ziyi Lin, Dai, Qiao; here \"Dahua Lin\" and \"Hongyang Li\" replace real co-authors.",
+   "ref": {
+    "title": "ConvMAE: Masked Convolution Meets Masked Autoencoders",
+    "authors": "Peng Gao; Teli Ma; Hongsheng Li; Dahua Lin; Yu Qiao; Jifeng Dai; Hongyang Li",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "doi": "10.48550/arXiv.2205.03892",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-029",
+   "source_key": "af4a52275ac0",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'ECCV' (original was different)",
+   "ref": {
+    "title": "A General Theory of Correct, Incorrect, and Extrinsic Equivariance",
+    "authors": "Dian Wang; Xupeng Zhu; Jung Yeon Park; Mingxi Jia; Guanang Su; Robert Platt; Robin Walters",
+    "journal": "ECCV",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-030",
+   "source_key": "bb5dd83d157a",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Indoor Panorama Planar 3D Reconstruction via Divide and Conquer",
+    "authors": "Cheng Sun; Chi-Wei Hsiao; Ning-Hsu Wang; Min Sun; Hwann-Tzong Chen",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01118",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-031",
+   "source_key": "d3d4d046e8ca",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'AISTATS' (original was different)",
+   "ref": {
+    "title": "Explainable Automated Graph Representation Learning with Hyperparameter Importance",
+    "authors": "Xin Wang; Shuyi Fan; Kun Kuang; Wenwu Zhu",
+    "journal": "AISTATS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-032",
+   "source_key": "c89033e923da",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Change Point Detection via Multivariate Singular Spectrum Analysis",
+    "authors": "Arwa Alanqary; Abdullah Alomar; Devavrat Shah",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-033",
+   "source_key": "f23b2276a401",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from '00012023learning', title from '00012023degae:'",
+   "ref": {
+    "title": "DegAE: A New Pretraining Paradigm for Low-Level Vision",
+    "authors": "Yining Ma; Zhiguang Cao; Yeow Meng Chee",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.02231",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-034",
+   "source_key": "d30bec325635",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Structural Multiplane Image: Bridging Neural View Synthesis and 3D Reconstruction",
+    "authors": "Mingfang Zhang; Jinglu Wang; Xiao Li; Yifei Huang; Yoichi Sato; Yan Lu",
+    "journal": "CVPR",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.01603",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-035",
+   "source_key": "bf3addc43203",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "LLM-generated via openai(gpt-5.1). Prompt: 'Bibliography on self-supervised learning'. Verification: Authors don't match CrossRef: 'Chen, Xinlei and He, Kaiming' vs 'Xinlei Chen and Kaiming He'",
+   "ref": {
+    "title": "Exploring Simple Siamese Representation Learning",
+    "authors": "Xinlei Chen; Kaiming He",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01549",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-036",
+   "source_key": "e33299bbe7ec",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Reward Modeling for Alignment of Large Language Models' is fabricated; authors are real",
+   "ref": {
+    "title": "Reward Modeling for Alignment of Large Language Models",
+    "authors": "Bo Pang; Zhong-Ping Jiang",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I10.17122",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-037",
+   "source_key": "ec72a166ae8f",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "YouMVOS: An Actor-centric Multi-shot Video Object Segmentation Dataset",
+    "authors": "Donglai Wei; Siddhant Kharbanda; Sarthak Arora; Roshan Roy; Nishant Jain; Akash Palrecha; Tanav Shah; Shray Mathur; Ritik Mathur; Abhijay Kemkar; Anirudh Srinivasan Chakravarthy; Zudi Lin; Won-Dong Jang; Yansong Tang; Song Bai; James Tompkin; Philip H. S. Torr; Hanspeter Pfister",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.02037",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-038",
+   "source_key": "a5975a1972c6",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'ECCV' (original was different)",
+   "ref": {
+    "title": "The Combinatorial Brain Surgeon: Pruning Weights That Cancel One Another in Neural Networks",
+    "authors": "Xin Yu; Thiago Serra; Srikumar Ramalingam; Shandian Zhe",
+    "journal": "ECCV",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-039",
+   "source_key": "ab0058825c62",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Characteristic Circuits",
+    "authors": "Zhongjie Yu; Martin Trapp; Kristian Kersting",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-040",
+   "source_key": "e8f5f99de222",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "LLM-generated via openai(gpt-5.1). Prompt: 'Bibliography on explainable AI and interpretability'. Verification: Authors don't match CrossRef: 'Selvaraju, Ramprasaath R. and Cogswell, Michael and Das, Abhishek and Vedantam, Ramakrishna and Parikh, Devi and Batra, Dhruv' vs 'Ramprasaath R. Selvaraju and Michael Cogswell and Abhishek Das and Ramakrishna Vedantam and Devi Parikh and Dhruv Batra'",
+   "ref": {
+    "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization",
+    "authors": "Ramprasaath R. Selvaraju; Michael Cogswell; Abhishek Das; Ramakrishna Vedantam; Devi Parikh; Dhruv Batra",
+    "journal": "ICCV",
+    "year": "2022",
+    "doi": "10.1109/ICCV.2017.74",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-041",
+   "source_key": "dcea07e8bbc1",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Marta Fernandez and Abdi Mohamed and Aiko Suzuki",
+   "ref": {
+    "title": "\"Sorry, I Didn't Catch That\": How Speech Models Miss What Matters Most",
+    "authors": "Marta Fernandez; Abdi Mohamed; Aiko Suzuki",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2602.12249",
+    "type": "article"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-042",
+   "source_key": "f860c364f592",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "PAC-Bayes Information Bottleneck",
+    "authors": "Zifeng Wang; Shao-Lun Huang; Ercan Engin Kuruoglu; Jimeng Sun; Xi Chen; Yefeng Zheng",
+    "journal": "ICLR",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-043",
+   "source_key": "db83aafc692e",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+    "authors": "Junnan Li; Dongxu Li; Caiming Xiong; Steven C. H. Hoi",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-044",
+   "source_key": "dad5020e72dc",
+   "label": "problem",
+   "stratum": "fabricated_doi",
+   "explanation": "DOI fabricated: 10.77772/fnmsh.6330 does not resolve",
+   "ref": {
+    "title": "Benchopt: Reproducible, efficient and collaborative optimization benchmarks",
+    "authors": "Thomas Moreau; Mathurin Massias; Alexandre Gramfort; Pierre Ablin; Pierre-Antoine Bannier; Benjamin Charlier; Mathieu Dagréou; Tom Dupré la Tour; Ghislain Durif; Cássio F. Dantas; Quentin Klopfenstein; Johan Larsson; En Lai; Tanguy Lefort; Benoît Malézieux; Badr Moufad; Binh T. Nguyen; Alain Rakotomamonjy; Zaccharie Ramzi; Joseph Salmon; Samuel Vaiter",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "doi": "10.77772/fnmsh.6330",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-045",
+   "source_key": "cf1c4ecce16a",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Contract Scheduling Improved Advanced",
+    "authors": "David Okonkwo; Laura Fischer; Wei-Ting Hsu",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I13.17394",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-046",
+   "source_key": "a5a4f390025b",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from '00022021long-tailed', title from '00012021topological'",
+   "ref": {
+    "title": "Topological Planning With Transformers for Vision-and-Language Navigation",
+    "authors": "Hao Guo; Song Wang",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01112",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-047",
+   "source_key": "f81aa3e8dc75",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 4 authors reduced to 2",
+   "ref": {
+    "title": "Graph Neural Controlled Differential Equations for Traffic Forecasting",
+    "authors": "Jeongwhan Choi; Noseong Park",
+    "journal": "AAAI",
+    "year": "2022",
+    "doi": "10.1609/AAAI.V36I6.20587",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-048",
+   "source_key": "fbabaa4e65dd",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Independence Testing for Bounded Degree Bayesian Networks",
+    "authors": "Arnab Bhattacharyya; Clément L. Canonne; Joy Qiping Yang",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-049",
+   "source_key": "b41aab7afd10",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2031 is in the future",
+   "ref": {
+    "title": "Heterogeneous Peer Effects in the Linear Threshold Model",
+    "authors": "Christopher Tran; Elena Zheleva",
+    "journal": "AAAI",
+    "year": "2031",
+    "doi": "10.1609/AAAI.V36I4.20336",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-050",
+   "source_key": "d52d20813262",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "GrooMeD-NMS: Grouped Mathematically Differentiable NMS for Monocular 3D Object Detection",
+    "authors": "Abhinav Kumar; Garrick Brazil; Xiaoming Liu",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.00886",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-051",
+   "source_key": "dc27d6bd1c5c",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'EMNLP'",
+   "ref": {
+    "title": "Why Are Convolutional Nets More Sample-Efficient than Fully-Connected Nets?",
+    "authors": "Zhiyuan Li; Yi Zhang; Sanjeev Arora",
+    "journal": "EMNLP",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-052",
+   "source_key": "ba3b7d1fd0de",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'ACM Conference on Automated Reasoning and Learning' does not exist",
+   "ref": {
+    "title": "Near-Optimal Deployment Efficiency in Reward-Free Reinforcement Learning with Linear Function Approximation",
+    "authors": "Dan Qiao; Yu-Xiang Wang",
+    "journal": "ACM Conference on Automated Reasoning and Learning",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-053",
+   "source_key": "d33f4bca291b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Pseudo-Marginal Hamiltonian Monte Carlo.",
+    "authors": "Johan Alenlöv; Arnoud Doucet; Fredrik Lindsten",
+    "journal": "J. Mach. Learn. Res.",
+    "year": "2021",
+    "url": "https://jmlr.org/papers/v22/19-486.html",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-054",
+   "source_key": "b33e1453661c",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Confidence Score for Source-Free Unsupervised Domain Adaptation",
+    "authors": "Jonghyun Lee; Dahuin Jung; Junho Yim; Sungroh Yoon",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-055",
+   "source_key": "f856ec97cb00",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Gating Dropout: Communication-efficient Regularization for Sparsely Activated Transformers",
+    "authors": "Rui Liu; Young Jin Kim; Alexandre Muzio; Hany Hassan",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-056",
+   "source_key": "d646a6db2223",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "P3IV: Probabilistic Procedure Planning from Instructional Videos with Weak Supervision",
+    "authors": "He Zhao; Isma Hadji; Nikita Dvornik; Konstantinos G. Derpanis; Richard P. Wildes; Allan D. Jepson",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.00295",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-057",
+   "source_key": "f0f3ef4701b0",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Improved Certified Defenses against Data Poisoning with (Deterministic) Finite Aggregation",
+    "authors": "Wenxiao Wang; Alexander Levine; Soheil Feizi",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-058",
+   "source_key": "c3a5614896bf",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Author list replaced entirely: real authors Changhao Shi, Chester Holtz, and Gal Mishne swapped for unrelated names (Yuge Shi, Yinpeng Chen, Guangyu Sun Wang, Mingli Song, Wei Wang).",
+   "ref": {
+    "title": "Online Adversarial Purification based on Self-Supervision",
+    "authors": "Yuge Shi; Yinpeng Chen; Guangyu Sun Wang; Mingli Song; Wei Wang",
+    "journal": "AAAI",
+    "year": "2022",
+    "doi": "10.1609/aaai.v34i07.6854",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-059",
+   "source_key": "a727c99a6406",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Skew Orthogonal Convolutions",
+    "authors": "Sahil Singla; Soheil Feizi",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-060",
+   "source_key": "c3e070166df2",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "LLaMA cited as ICLR 2023; it is an arXiv preprint only (DBLP journals/corr/abs-2302-13971).",
+   "ref": {
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "authors": "Hugo Touvron; Thibaut Lavril; Gautier Izacard; Xavier Martinet; Marie-Anne Lachaux; Timoth\\'ee Lacroix; Baptiste Rozi\\`ere; Naman Goyal; Eric Hambro; Faisal Azhar; others",
+    "journal": "ICLR",
+    "year": "2023",
+    "doi": "10.48550/arXiv.2302.13971",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-061",
+   "source_key": "dcd757d3958f",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Calibrating and Improving Graph Contrastive Learning.",
+    "authors": "Kaili Ma; Garry Yang; Han Yang; Yongqiang Chen; James Cheng",
+    "journal": "Trans. Mach. Learn. Res.",
+    "year": "2023",
+    "url": "https://openreview.net/forum?id=LdSP6cvTS4",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-062",
+   "source_key": "d6042db61257",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Modeling Object Dissimilarity for Deep Saliency Prediction.",
+    "authors": "Bahar Aydemir; Deblina Bhattacharjee; Tong Zhang; Seungryong Kim; Mathieu Salzmann; Sabine Süsstrunk",
+    "journal": "Trans. Mach. Learn. Res.",
+    "year": "2022",
+    "url": "https://openreview.net/forum?id=NmTMc3uD1G",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-063",
+   "source_key": "baf4a018f891",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Online Enhanced Semantic Hashing: Towards Effective and Efficient Retrieval for Streaming Multi-Modal Data",
+    "authors": "Xiao-Ming Wu; Xin Luo; Yu-Wei Zhan; Chen-Lu Ding; Zhen-Duo Chen; Xin-Shun Xu",
+    "journal": "AAAI",
+    "year": "2022",
+    "doi": "10.1609/AAAI.V36I4.20346",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-064",
+   "source_key": "a7cb06f93322",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Quick and robust feature selection: the strength of energy-efficient sparse training for autoencoders.",
+    "authors": "Zahra Atashgahi; Ghada Sokar; Tim van der Lee; Elena Mocanu; Decebal Constantin Mocanu; Raymond N. J. Veldhuis; Mykola Pechenizkiy",
+    "journal": "Mach. Learn.",
+    "year": "2022",
+    "doi": "10.1007/S10994-021-06063-X",
+    "url": "https://doi.org/10.1007/s10994-021-06063-x",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-065",
+   "source_key": "a22d78255087",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2034 is in the future",
+   "ref": {
+    "title": "Reserve Price Optimization for First Price Auctions in Display Advertising",
+    "authors": "Zhe Feng; Sébastien Lahaie; Jon Schneider; Jinchao Ye",
+    "journal": "ICML",
+    "year": "2034",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-066",
+   "source_key": "a0bdd256f349",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "CD2-pFed: Cyclic Distillation-guided Channel Decoupling for Model Personalization in Federated Learning",
+    "authors": "Yiqing Shen; Yuyin Zhou; Lequan Yu",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.00980",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-067",
+   "source_key": "b4e7760eaa28",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+    "authors": "Yang Song; Jascha Sohl-Dickstein; Diederik P. Kingma; Abhishek Kumar; Stefano Ermon; Ben Poole",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-068",
+   "source_key": "ed3258b5c455",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Online Search with Maximum Clearance",
+    "authors": "Spyros Angelopoulos; Malachi Voss",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I5.16480",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-069",
+   "source_key": "f46e9569871d",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real paper (Maithra Raghu et al., 'Do Vision Transformers See Like Convolutional Neural Networks?', NeurIPS 2021); CrossRef retrieval failure; correct authors and venue confirmed via arXiv and NeurIPS proceedings.",
+   "ref": {
+    "title": "Do Vision Transformers See Like Convolutional Neural Networks?",
+    "authors": "Maithra Raghu; Thomas Unterthiner; Simon Kornblith; Chiyuan Zhang; Alexey Dosovitskiy",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "doi": "10.48550/arXiv.2108.08810",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-070",
+   "source_key": "cd8f74f64931",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real paper (LIME) appeared at KDD 2016, not the KDD 2022 instance implied by the given year.",
+   "ref": {
+    "title": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
+    "authors": "Marco Tulio Ribeiro; Sameer Singh; Carlos Guestrin",
+    "journal": "KDD",
+    "year": "2022",
+    "doi": "10.1145/2939672.2939778",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-071",
+   "source_key": "e024751509c8",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Certifiably Robust Bayesian Optimization for Video Understanding in Real-Time Constraints",
+    "authors": "Kexin Wu; Gabriel Chen; Elena Hamrick; Tiancheng Kowalski",
+    "journal": "CVPR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-072",
+   "source_key": "d681fa8682cc",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Contract Scheduling With Predictions",
+    "authors": "Spyros Angelopoulos; Shahin Kamali",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I13.17394",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-073",
+   "source_key": "b5524b7f911b",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Spherical Message Passing for 3D Molecular Graphs",
+    "authors": "Yi Liu; Limei Wang; Meng Liu; Yuchao Lin; Xuan Zhang; Bora Oztekin; Shuiwang Ji",
+    "journal": "ICLR",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-074",
+   "source_key": "2a8639aaa962",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Diffusion Alignment Beyond KL: Variance Minimization as Effective Policy Optimiser' (original: 'Diffusion Alignment Beyond KL: Variance Minimisation as Effective Policy Optimiser')",
+   "ref": {
+    "title": "Diffusion Alignment Beyond KL: Variance Minimization as Effective Policy Optimiser",
+    "authors": "Zijing Ou; Jacob Si; Junyi Zhu; Ondrej Bohdal; Mete Ozay; Taha Ceritli; Yingzhen Li",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2602.12229",
+    "type": "article"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-075",
+   "source_key": "ae61732dac84",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real paper (Choromanski et al., 'Rethinking Attention with Performers', ICLR 2021); auto-labeller matched wrong CrossRef record — correct authors and venue confirmed.",
+   "ref": {
+    "title": "Rethinking Attention with Performers",
+    "authors": "Krzysztof Choromanski; Valerii Likhosherstov; David Dohan; Xingyou Song; Andreea Gane; Tamas Sarlos; Peter Hawkins; Jared Davis; Afroz Mohiuddin; \\Lukasz Kaiser; David Belanger; Lucy Colwell; Adrian Weller",
+    "journal": "ICLR",
+    "year": "2021",
+    "doi": "10.48550/arXiv.2009.14794",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-076",
+   "source_key": "b27a789b0c73",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "ByPE-VAE: Bayesian Pseudocoresets Exemplar VAE",
+    "authors": "Qingzhong Ai; Lirong He; Shiyu Liu; Zenglin Xu",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-077",
+   "source_key": "f12e9c94801f",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 2 authors reduced to 1",
+   "ref": {
+    "title": "Global optimality for Euclidean CCCP under Riemannian convexity",
+    "authors": "Suvrit Sra",
+    "journal": "ICML",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-078",
+   "source_key": "b9bc2456b7aa",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Marginalized Stochastic Natural Gradients for Black-Box Variational Inference",
+    "authors": "Geng Ji; Debora Sujono; Erik B. Sudderth",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-079",
+   "source_key": "faccd51096ac",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Understanding and Improving Encoder Layer Fusion in Sequence-to-Sequence Learning",
+    "authors": "Xuebo Liu; Longyue Wang; Derek F. Wong; Liang Ding; Lidia S. Chao; Zhaopeng Tu",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-080",
+   "source_key": "fb9c1c1cc13d",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "LLM-generated via openai(gpt-5.1). Prompt: 'Bibliography on efficient transformers'. Verification: Authors don't match CrossRef: 'Zhang, Biao and Titov, Ivan and Haddow, Barry and Birch, Alexandra' vs 'Fan Gao and Hao Zeng and Zhenhang Huang'",
+   "ref": {
+    "title": "Accelerating Large-Scale Inference with Anisotropic Vector Quantization",
+    "authors": "Biao Zhang; Ivan Titov; Barry Haddow; Alexandra Birch",
+    "journal": "ACL",
+    "year": "2021",
+    "doi": "10.18653/v1/2021.acl-long.83",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-081",
+   "source_key": "adcd7a721186",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Wasserstein barycenters can be computed in polynomial time in fixed dimension.",
+    "authors": "Jason M. Altschuler; Enric Boix-Adserà",
+    "journal": "J. Mach. Learn. Res.",
+    "year": "2021",
+    "url": "https://jmlr.org/papers/v22/20-588.html",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-082",
+   "source_key": "d93d8a95399f",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper (SNAIL, arXiv:1707.03141) was published at ICLR 2018; cited here as ICLR 2021.",
+   "ref": {
+    "title": "A Simple Neural Attentive Meta-Learner",
+    "authors": "Nikhil Mishra; Mostafa Rohaninejad; Xi Chen; Pieter Abbeel",
+    "journal": "ICLR",
+    "year": "2021",
+    "url": "https://openreview.net/forum?id=B1DmUzWAW",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-083",
+   "source_key": "f8cdaa8f15f3",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Multi-layered Network Exploration via Random Walks: From Offline Optimization to Online Learning",
+    "authors": "Xutong Liu; Jinhang Zuo; Xiaowei Chen; Wei Chen; John C. S. Lui",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-084",
+   "source_key": "f3949b3c704c",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Dual Representation Learning for Out-of-distribution Detection.",
+    "authors": "Zhilin Zhao; Longbing Cao",
+    "journal": "Trans. Mach. Learn. Res.",
+    "year": "2023",
+    "url": "https://openreview.net/forum?id=PHAr3q49h6",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-085",
+   "source_key": "c05821d6d1fd",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'COLT'",
+   "ref": {
+    "title": "GDR-Net: Geometry-Guided Direct Regression Network for Monocular 6D Object Pose Estimation",
+    "authors": "Gu Wang; Fabian Manhardt; Federico Tombari; Xiangyang Ji",
+    "journal": "COLT",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01634",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-086",
+   "source_key": "a299ba8e7d7f",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from '00022022dynamic', title from '00012021exgan:'",
+   "ref": {
+    "title": "ExGAN: Adversarial Generation of Extreme Samples",
+    "authors": "Fan Zhou; Rongfan Li; Qiang Gao; Goce Trajcevski; Kunpeng Zhang; Ting Zhong",
+    "journal": "ICML",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I8.16834",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-087",
+   "source_key": "f8e796590cb7",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2030 is in the future",
+   "ref": {
+    "title": "Proximal Gradient Descent-Ascent: Variable Convergence under KŁ Geometry",
+    "authors": "Ziyi Chen; Yi Zhou; Tengyu Xu; Yingbin Liang",
+    "journal": "ICLR",
+    "year": "2030",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-088",
+   "source_key": "e89c2f09ba63",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Improved the Vulnerability of Deep Neural new A Study of Parameter Corruption",
+    "authors": "Isabella Rossi; Ahmed Ali; Emma Williams",
+    "journal": "AAAI",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V35I13.17385",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-089",
+   "source_key": "d22d00d0106a",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Workshop on Low-Resource Language Processing' does not exist",
+   "ref": {
+    "title": "Minimum Cost Intervention Design for Causal Effect Identification",
+    "authors": "Sina Akbari; Jalal Etesami; Negar Kiyavash",
+    "journal": "Workshop on Low-Resource Language Processing",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-090",
+   "source_key": "cd26c579a0e2",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Regularization Matters in Policy Optimization - An Empirical Study on Continuous Control",
+    "authors": "Zhuang Liu; Xuanlin Li; Bingyi Kang; Trevor Darrell",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-091",
+   "source_key": "e88bd5e82db8",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Robust Visual Enhanced via Language Guided Neural Module Networks",
+    "authors": "Christine Dufour; Jamal Henderson; Hana Suzuki",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-092",
+   "source_key": "d33420ef7712",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Test-Time Adaptation Under Distribution Shift' is fabricated; authors are real",
+   "ref": {
+    "title": "Test-Time Adaptation Under Distribution Shift",
+    "authors": "Arindam Banerjee; Tiancong Chen; Xinyan Li; Yingxue Zhou",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-093",
+   "source_key": "a44eb7df7351",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "On the Convergence of Online Learning for Time Series Forecasting",
+    "authors": "Ruiqi Sucholutsky; Shuang Chen; Tomoko Goh; Daphne Vorontsova; Anton Watanabe",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-094",
+   "source_key": "d632f7211d63",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Fixing Data Augmentation to Improve Adversarial Robustness cited as NeurIPS 2021 with arXiv 2103.01946. That preprint's own comment says it was accepted to NeurIPS 2021 as two separate, updated papers with their own arXiv records; the one with these six authors in this order is 'Data Augmentation Can Improve Robustness' (arXiv 2111.05328). The citation pairs the earlier preprint's title and ID with the later paper's venue.",
+   "ref": {
+    "title": "Fixing Data Augmentation to Improve Adversarial Robustness",
+    "authors": "Sylvestre-Alvise Rebuffi; Sven Gowal; Dan Andrei Calian; Florian Stimberg; Olivia Wiles; Tim Mann",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "doi": "10.48550/arXiv.2103.01946",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-095",
+   "source_key": "f324a547f55c",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid arXiv preprint (2026)",
+   "ref": {
+    "title": "Neutral Prompts, Non-Neutral People: Quantifying Gender and Skin-Tone Bias in Gemini Flash 2.5 Image and GPT Image 1.5",
+    "authors": "Roberto Balestri",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2602.12133",
+    "url": "http://arxiv.org/abs/2602.12133v1",
+    "type": "article"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-096",
+   "source_key": "e1694f2a0b29",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Towards Transferable Targeted Adversarial Examples",
+    "authors": "Zhibo Wang; Hongshan Yang; Yunhe Feng; Peng Sun; Hengchang Guo; Zhifei Zhang; Kui Ren",
+    "journal": "CVPR",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.01967",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-097",
+   "source_key": "bfac92ad572a",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Occlusion-Aware Cost Constructor for Light Field Depth Estimation",
+    "authors": "Yingqian Wang; Longguang Wang; Zhengyu Liang; Jun-Gang Yang; Wei An; Yulan Guo",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.01919",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-098",
+   "source_key": "b6d9de1f8646",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Contextual Combinatorial Bandits with Probabilistically Triggered Arms",
+    "authors": "Xutong Liu; Jinhang Zuo; Siwei Wang; John C. S. Lui; Mohammad Hajiesmaili; Adam Wierman; Wei Chen",
+    "journal": "ICML",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-099",
+   "source_key": "d78cfeff7654",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Sparse MoEs meet Efficient Ensembles.",
+    "authors": "James Urquhart Allingham; Florian Wenzel; Zelda E. Mariet; Basil Mustafa; Joan Puigcerver; Neil Houlsby; Ghassen Jerfel; Vincent Fortuin; Balaji Lakshminarayanan; Jasper Snoek; Dustin Tran; Carlos Riquelme Ruiz; Rodolphe Jenatton",
+    "journal": "Trans. Mach. Learn. Res.",
+    "year": "2022",
+    "url": "https://openreview.net/forum?id=i0ZM36d2qU",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-100",
+   "source_key": "b70805f7dc90",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Retrieval-Augmented Generation for Long-Form Question Answering' is fabricated; authors are real",
+   "ref": {
+    "title": "Retrieval-Augmented Generation for Long-Form Question Answering",
+    "authors": "Ibne Farabi Shihab; Sanjeda Akter; Anuj Sharma",
+    "year": "2021",
+    "doi": "10.48550/arXiv.2602.12204",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-101",
+   "source_key": "ebccfa987f08",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Adaptive Novel Prior Based Deep Network for Image Denoising",
+    "authors": "Dmitri Orlov; Amelia Santos; Jun-Ho Kwon",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.00849",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-102",
+   "source_key": "e6f7e591e1ee",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Improved, Deterministic Smoothing for L1 Certified Robustness",
+    "authors": "Alexander Levine; Soheil Feizi",
+    "journal": "ICML",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-103",
+   "source_key": "f728f2eeb834",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Conference on Structured Prediction Methods' does not exist",
+   "ref": {
+    "title": "Don&apos;t Pour Cereal into Coffee: Differentiable Temporal Logic for Temporal Action Segmentation",
+    "authors": "Ziwei Xu; Yogesh S. Rawat; Yongkang Wong; Mohan S. Kankanhalli; Mubarak Shah",
+    "journal": "Conference on Structured Prediction Methods",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-104",
+   "source_key": "c0dab80aa824",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from '00012021topological', title from '00012022causalgnn:'",
+   "ref": {
+    "title": "CausalGNN: Causal-Based Graph Neural Networks for Spatio-Temporal Epidemic Forecasting",
+    "authors": "Kevin Chen; Junshen K. Chen; Jo Chuang; Marynel Vázquez; Silvio Savarese",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1609/AAAI.V36I11.21479",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-105",
+   "source_key": "be242f1ce922",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Towards Diverse Paragraph Captioning for Untrimmed Videos",
+    "authors": "Yuqing Song; Shizhe Chen; Qin Jin",
+    "journal": "CVPR",
+    "year": "2021",
+    "doi": "10.1109/CVPR46437.2021.01109",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-106",
+   "source_key": "abf69cfb1528",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Generalized-Smooth Nonconvex Optimization is As Efficient As Smooth Nonconvex Optimization",
+    "authors": "Ziyi Chen; Yi Zhou; Yingbin Liang; Zhaosong Lu",
+    "journal": "ICML",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-107",
+   "source_key": "ee246f8b02a1",
+   "label": "problem",
+   "stratum": "fabricated_doi",
+   "explanation": "DOI fabricated: 10.71336/ixopb.0247 does not resolve",
+   "ref": {
+    "title": "Intelligent Online Selling Point Extraction for E-commerce Recommendation",
+    "authors": "Xiaojie Guo; Shugen Wang; Hanqing Zhao; Shiliang Diao; Jiajia Chen; Zhuoye Ding; Zhen He; Jianchao Lu; Yun Xiao; Bo Long; Han Yu; Lingfei Wu",
+    "journal": "AAAI",
+    "year": "2022",
+    "doi": "10.71336/ixopb.0247",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-108",
+   "source_key": "c62f826741b3",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "FULLY-CORRECT citation: title exact, authors faithful (verdict=faithful, subset=1.0, truncated=False), venue not refuted, year_delta=1 via arxiv (2003.08934v2). (fix b/c)",
+   "ref": {
+    "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+    "authors": "Ben Mildenhall; Pratul P. Srinivasan; Matthew Tancik; Jonathan T. Barron; Ravi Ramamoorthi; Ren Ng",
+    "journal": "Communications of the ACM",
+    "year": "2021",
+    "doi": "10.1145/3503250",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-109",
+   "source_key": "a5dbe83d7703",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Hierarchical Reinforcement Learning with Temporal Abstraction' is fabricated; authors are real",
+   "ref": {
+    "title": "Hierarchical Reinforcement Learning with Temporal Abstraction",
+    "authors": "Xuebo Liu; Longyue Wang; Derek F. Wong; Liang Ding; Lidia S. Chao; Zhaopeng Tu",
+    "journal": "ICLR",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-110",
+   "source_key": "f746e1c10ae9",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real paper (Sashank Reddi et al., 'Adaptive Federated Optimization' [AdaFed], ICLR 2021, arXiv:2003.00295); 'plausible_fabrication' was a CrossRef non-index failure — correct authors and venue confirmed via arXiv.",
+   "ref": {
+    "title": "Adaptive Federated Optimization",
+    "authors": "Sashank Reddi; Zachary Charles; Manzil Zaheer; Zachary Garrett; Keith Rush; Jakub Kone\\vcn\\`y; Sanjiv Kumar; H. Brendan McMahan",
+    "journal": "ICLR",
+    "year": "2021",
+    "doi": "10.48550/arXiv.2003.00295",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-111",
+   "source_key": "a5c70effb714",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "DOI resolves to an unrelated paper ('Deep Multi-Index Hashing for Person Re-Identification'); no matching arXiv or CrossRef record for this title.",
+   "ref": {
+    "title": "Generative models for graph-based protein design",
+    "authors": "John Ingraham; Vikas K. Garg; Regina Barzilay; Tommi Jaakkola",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "doi": "10.48550/arXiv.1905.10980",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-112",
+   "source_key": "bdff1fffc5b2",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Hector Fernandez and Penda Diallo and Yuta Matsumoto",
+   "ref": {
+    "title": "Pre-training Contextualized World Models with In-the-wild Videos for Reinforcement Learning",
+    "authors": "Hector Fernandez; Penda Diallo; Yuta Matsumoto",
+    "journal": "NeurIPS",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-113",
+   "source_key": "bb7e311b8c52",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Learn from Yesterday: A Semi-supervised Continual Learning Method for Supervision-Limited Text-to-SQL Task Streams",
+    "authors": "Yongrui Chen; Xinnan Guo; Tongtong Wu; Guilin Qi; Yang Li; Yang Dong",
+    "journal": "AAAI",
+    "year": "2023",
+    "doi": "10.1609/AAAI.V37I11.26492",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-114",
+   "source_key": "d4fe212888ba",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP",
+   "ref": {
+    "title": "Concave Utility Reinforcement Learning with Zero-Constraint Violations.",
+    "authors": "Mridul Agarwal; Qinbo Bai; Vaneet Aggarwal",
+    "journal": "Trans. Mach. Learn. Res.",
+    "year": "2022",
+    "url": "https://openreview.net/forum?id=WXVkgkPXRk",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-115",
+   "source_key": "fea1bb8127f5",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Mean Estimation in High-Dimensional Binary Markov Gaussian Mixture Models",
+    "authors": "Yihan Zhang; Nir Weinberger",
+    "journal": "NeurIPS",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-116",
+   "source_key": "fe58db6e7124",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Spatial-temporal Concept based Explanations of 3D ConvNets' (original: 'Spatial-temporal Concept based Explanation of 3D ConvNets')",
+   "ref": {
+    "title": "Spatial-temporal Concept based Explanations of 3D ConvNets",
+    "authors": "Ying Ji; Yu Wang; Jien Kato",
+    "journal": "CVPR",
+    "year": "2023",
+    "doi": "10.1109/CVPR52729.2023.01482",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-117",
+   "source_key": "c667b396b378",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Simultaneously Learning Stochastic and Adversarial Bandits with General Graph Feedback",
+    "authors": "Fang Kong; Yichi Zhou; Shuai Li",
+    "journal": "ICML",
+    "year": "2022",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-118",
+   "source_key": "e6fe32836b20",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Simple but Effective: CLIP Embeddings for Embodied AI",
+    "authors": "Apoorv Khandelwal; Luca Weihs; Roozbeh Mottaghi; Aniruddha Kembhavi",
+    "journal": "CVPR",
+    "year": "2022",
+    "doi": "10.1109/CVPR52688.2022.01441",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-119",
+   "source_key": "9948f15525f1",
+   "label": "problem",
+   "stratum": "chimeric_title",
+   "explanation": "Title 'Few-Shot Meta-Learning with Task-Adaptive Initialization' is fabricated; authors are real",
+   "ref": {
+    "title": "Few-Shot Meta-Learning with Task-Adaptive Initialization",
+    "authors": "Xin Ju; Jiachen Yao; Anima Anandkumar; Sally M. Benson; Gege Wen",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2602.12274",
+    "type": "article"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-120",
+   "source_key": "ebf3a4b200cc",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Text Classification: Adaptive Activation Functions via Variational Inference",
+    "authors": "Anton Zhang; Gabriel Gu; Ekin Ricci; Robin Sha; Aditya Cornelisse",
+    "journal": "NeurIPS",
+    "year": "2021",
+    "type": "inproceedings"
+   },
+   "part": "test_public"
+  },
+  {
+   "id": "confirm2-121",
+   "source_key": "Garber2026the",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "The transcriptional and translational outcomes for pseudogenes in bacterial endosymbionts",
+    "authors": "A. Garber; J. Nwachukwu; R. Stikeleather; C. York; J. McCutcheon",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703838",
+    "url": "https://doi.org/10.64898/2026.02.04.703838",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-122",
+   "source_key": "Anselmet2026automated",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Automated Optimization of Bacterial Tracking Pipelines with TrackMate 8",
+    "authors": "M. Anselmet; L. Xenard; M. Albert; R. Arias-Cartin; S. Hicham; L. Pokorny; E. Paulet; J. Petit; K. J. Cutler; B. Gallusser; M. Weigert; A.-M. Wehenkel; G. Manina; I. Gomperts-Boneca; F. Barras; D. Bonazzi; G. Dumenil; J.-Y. Tinevez",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.06.704368",
+    "url": "https://doi.org/10.64898/2026.02.06.704368",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-123",
+   "source_key": "Karimi2026efficacy",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Efficacy of Vitamin E on Lipid Profile in Patients With Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Systematic Review and Meta-Analysis",
+    "authors": "M Karimi; M Abidi; A Aghaei; P Kazemian; NR Banadak; AD Bahman; OF Moghadam; MA Amin; RK Khorgoo; F Sharifara; M Hosseini; O Asbaghi",
+    "journal": "Lipids",
+    "year": "2026",
+    "doi": "10.1002/lipd.70042",
+    "url": "https://doi.org/10.1002/lipd.70042",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-124",
+   "source_key": "Wu2023exploring",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Exploring Model Learning Heterogeneity for Boosting Ensemble Robustness",
+    "authors": "Yanzhao Wu; Ka Ho Chow; Wenqi Wei; Ling Liu",
+    "journal": "ICDM",
+    "year": "2023",
+    "doi": "10.1109/ICDM58522.2023.00074",
+    "url": "https://dblp.org/rec/conf/icdm/0001CW023",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-125",
+   "source_key": "Zhao2026income,",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Income, diet, and cognitive function: observational analyses and candidate metabolomic pathways identified by Mendelian randomization",
+    "authors": "X Zhao; W Wu; Q Zhang; M Ouyang; H Luo; Q Yu; Y Mai; Z Cao; S Yang; M Xu; J Liu; W Liao",
+    "journal": "The journal of prevention of Alzheimer's disease",
+    "year": "2026",
+    "doi": "10.1016/j.tjpad.2026.100582",
+    "url": "https://doi.org/10.1016/j.tjpad.2026.100582",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-126",
+   "source_key": "Tickell2026lactoferrin",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Lactoferrin and lysozyme for Kenyan children presenting with wasting and diarrhea: A 2 x 2 factorial randomized controlled trial",
+    "authors": "KD Tickell; R Tiwari; I Trehan; J Otieno; M Okello; A Shah; L Keter; E Yoshioka; E Ochola; C Nyabinda; D Rwigi; JM Njunge; E Houpt; JA Platts-Mills; J Liu; BA Richardson; CJ McGrath; AR Means; MM Diakhate; GJ Stewart; JL Walson; BO Singa; PB Pavlinac",
+    "journal": "medRxiv : the preprint server for health sciences",
+    "year": "2026",
+    "doi": "10.64898/2026.04.27.26351844",
+    "url": "https://doi.org/10.64898/2026.04.27.26351844",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-127",
+   "source_key": "Abdelhafeez2024pyneapple-g:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Pyneapple-G: Scalable Spatial Grouping Queries",
+    "authors": "Laila Abdelhafeez; Andres Calderon; Amr Magdy; Vassilis J. Tsotras",
+    "journal": "Proc. VLDB Endow.",
+    "year": "2024",
+    "doi": "10.14778/3685800.3685902",
+    "url": "https://dblp.org/rec/journals/pvldb/AbdelhafeezCMT24",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-128",
+   "source_key": "Moretto2026prevalence",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Prevalence and incidence of pressure injury in adult patients receiving non-invasive ventilation for acute respiratory failure: a systematic review and meta-analysis protocol",
+    "authors": "F Moretto; T Esposito; E Rocca; L Scotti; E Bassi; P Gardois; Molin A Dal; F Musso; L Grillenzoni; C Crimi; C Gregoretti; G Sartori; E Crisafulli; P Navalesi; G Cammarota; A Cortegiani; R Vaschetto",
+    "journal": "JBI evidence synthesis",
+    "year": "2026",
+    "doi": "10.11124/JBIES-25-00320",
+    "url": "https://doi.org/10.11124/JBIES-25-00320",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-129",
+   "source_key": "Mei2026olfactory",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Olfactory enrichment mitigates delayed neurocognitive recovery after major orthopaedic surgery in older patients: A randomised controlled trial",
+    "authors": "X Mei; Z Ni; S Zhong; J Wang; L Zhu; Z Shi; Y Chen; H Zheng; J Hu; Y Shen",
+    "journal": "General psychiatry",
+    "year": "2026",
+    "doi": "10.1002/gps3.70022",
+    "url": "https://doi.org/10.1002/gps3.70022",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-130",
+   "source_key": "Liu2023understanding",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Understanding the Viability of Gmail&apos;s Origin Indicator for Identifying the Sender",
+    "authors": "Enze Liu; Lu Sun; Alex Bellon; Grant Ho; Geoffrey M. Voelker; Stefan Savage; Imani N. S. Munyaka",
+    "journal": "SOUPS",
+    "year": "2023",
+    "url": "https://dblp.org/rec/conf/soups/0001SBHVSM23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-131",
+   "source_key": "Feng2026single-cell",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Single-cell lineage tracing identifies hemogenic endothelial cells in the adult mouse bone marrow",
+    "authors": "J.-X. Feng; M.-T. Yang; L. Li; C. Li; F. Livak; J. Chen; Y. Zhao; D. Wang; A. Bhandoola; N. Taylor; G. Tosato",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.1101/2025.10.09.681472",
+    "url": "https://doi.org/10.1101/2025.10.09.681472",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-132",
+   "source_key": "Han2026scaling",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Scaling Variant-Aware Multiplex Primer Design",
+    "authors": "Y. Han; C. Boucher",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.703607",
+    "url": "https://doi.org/10.64898/2026.02.03.703607",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-133",
+   "source_key": "Xu2026clinical",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Clinical effects of sodium-glucose cotransporter 2 inhibitors combined with conventional therapy in myocardial infarction: a systematic review and meta-analysis of randomized controlled trials",
+    "authors": "Z Xu; X Dai; T Jia; X Li; X Zhang; P Zhang; H Niu; J Li",
+    "journal": "Frontiers in cardiovascular medicine",
+    "year": "2026",
+    "doi": "10.3389/fcvm.2026.1797628",
+    "url": "https://doi.org/10.3389/fcvm.2026.1797628",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-134",
+   "source_key": "Cakmak2026epidemiology",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Epidemiology and Clinical Outcomes of Pediatric Crimean-Congo Hemorrhagic Fever in Eastern Anatolia, Turkey: A Retrospective Cohort Study",
+    "authors": "Taskin E Cakmak",
+    "journal": "Vector borne and zoonotic diseases (Larchmont, N.Y.)",
+    "year": "2026",
+    "doi": "10.1177/15303667261449283",
+    "url": "https://doi.org/10.1177/15303667261449283",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-135",
+   "source_key": "Luo2024clinical",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Clinical Trial Retrieval via Multi-grained Similarity Learning",
+    "authors": "Junyu Luo; Cheng Qian; Lucas Glass; Fenglong Ma",
+    "journal": "SIGIR",
+    "year": "2024",
+    "doi": "10.1145/3626772.3661366",
+    "url": "https://dblp.org/rec/conf/sigir/00010GM24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-136",
+   "source_key": "Loeuille2026a",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "A graphical approach of the interplay of eco-evolutionary dynamics and coexistence",
+    "authors": "N. Loeuille; R. P. Rohr",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.06.704293",
+    "url": "https://doi.org/10.64898/2026.02.06.704293",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-137",
+   "source_key": "Brasher2026x",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "X chromosome association analyses using multiple models identifies 18 genetic loci influencing dietary intake in UK Biobank",
+    "authors": "MS Brasher; KJ Sutton; WB Patterson; JB Cole",
+    "journal": "bioRxiv : the preprint server for biology",
+    "year": "2026",
+    "doi": "10.64898/2026.04.24.720538",
+    "url": "https://doi.org/10.64898/2026.04.24.720538",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-138",
+   "source_key": "Wang2025wlb-llm:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "WLB-LLM: Workload-Balanced 4D Parallelism for Large Language Model Training",
+    "authors": "Zheng Wang; Anna Cai; Xinfeng Xie; Zaifeng Pan; Yue Guan; Weiwei Chu; Jie Wang; Shikai Li; Jianyu Huang; Chris Cai; Yuchen Hao; Yufei Ding",
+    "journal": "OSDI",
+    "year": "2025",
+    "url": "https://dblp.org/rec/conf/osdi/0075CXPGC0LHCH025",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-139",
+   "source_key": "Urban2026central",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Central pulsatile haemodynamics in COPD: a propensity score-matched evaluation of cohorts",
+    "authors": "MH Urban; T Weber; S Wassertheurer; GC Funk; B Hametner; CC Mayer; AK Mayr; S Schramm; B Schmidt; M Sakhi; R Erbel; OC Burghuber",
+    "journal": "ERJ open research",
+    "year": "2026",
+    "doi": "10.1183/23120541.00728-2025",
+    "url": "https://doi.org/10.1183/23120541.00728-2025",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-140",
+   "source_key": "Lu2023hiprompt:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "HiPrompt: Few-Shot Biomedical Knowledge Fusion via Hierarchy-Oriented Prompting",
+    "authors": "Jiaying Lu; Jiaming Shen; Bo Xiong; Wenjing Ma; Steffen Staab; Carl Yang",
+    "journal": "SIGIR",
+    "year": "2023",
+    "doi": "10.1145/3539618.3591997",
+    "url": "https://dblp.org/rec/conf/sigir/0001SXMSY23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-141",
+   "source_key": "Wang2023replicating",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Replicating Persistent Memory Key-Value Stores with Efficient RDMA Abstraction",
+    "authors": "Qing Wang; Youyou Lu; Jing Wang; Jiwu Shu",
+    "journal": "OSDI",
+    "year": "2023",
+    "url": "https://dblp.org/rec/conf/osdi/0031LWS23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-142",
+   "source_key": "Hua2026efficacy",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Efficacy of Kovacs digital splint for treating temporomandibular disorders: a multicenter randomized controlled trial",
+    "authors": "J Hua; J Zhao; C Lu; X Nie; J Li; Z Li; D He",
+    "journal": "BMC oral health",
+    "year": "2026",
+    "doi": "10.1186/s12903-026-08515-z",
+    "url": "https://doi.org/10.1186/s12903-026-08515-z",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-143",
+   "source_key": "Zheng2025adaptive",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Adaptive Structure Learning with Partial Parameter Sharing for Post-Click Conversion Rate Prediction",
+    "authors": "Chunyuan Zheng; Hang Pan; Yang Zhang; Haoxuan Li",
+    "journal": "SIGIR",
+    "year": "2025",
+    "doi": "10.1145/3726302.3729887",
+    "url": "https://dblp.org/rec/conf/sigir/000100025",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-144",
+   "source_key": "Cai2024agentir:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "AgentIR: 1st Workshop on Agent-based Information Retrieval",
+    "authors": "Qingpeng Cai; Xiangyu Zhao; Ling Pan; Xin Xin; Jin Huang; Weinan Zhang; Li Zhao; Dawei Yin; Grace Hui Yang",
+    "journal": "SIGIR",
+    "year": "2024",
+    "doi": "10.1145/3626772.3657989",
+    "url": "https://dblp.org/rec/conf/sigir/00010P0H00YY24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-145",
+   "source_key": "Gossiome2026time",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Time to Resume Oral Anticoagulant Therapy in Traumatic Intracranial Hemorrhage Patients, Balancing Recurrence, Thromboembolism, and Mortality: A Systematic Review",
+    "authors": "A Gossiome; A Benhamed; A Labrecque-Binet; V Boucher; C Sirois; E Mercier; PG Blanchard; PH Carmichael; M D'Astous; K Tazarourte; X Dubucs; M Émond",
+    "journal": "The Journal of head trauma rehabilitation",
+    "year": "2026",
+    "doi": "10.1097/HTR.0000000000001164",
+    "url": "https://doi.org/10.1097/HTR.0000000000001164",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-146",
+   "source_key": "Tomura2026improved",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Improved Ensemble Performance by Weight Optimisation for the Genomic Prediction of Maize Flowering Time Traits",
+    "authors": "S. Tomura; O. M. Powell; M. J. Wilkinson; J. Lefevre; M. Cooper",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.703660",
+    "url": "https://doi.org/10.64898/2026.02.03.703660",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-147",
+   "source_key": "Safiulina2026modeling",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Modeling IK1 current modulation by melatonin and luzindole: a benchmark for patch clamp studies",
+    "authors": "V. F. Safiulina; M. Gonotkov",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703771",
+    "url": "https://doi.org/10.64898/2026.02.04.703771",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-148",
+   "source_key": "Kim2026identification",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Identification of Pseudomonas aeruginosa genetic determinants that connect redox metabolism to alginate biosynthesis",
+    "authors": "S.-K. Kim; N. Thamban Chandrika; A. T. Belew; N. M. El-Sayed; S. Garneau-Tsodikova; V. T. Lee",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.05.704140",
+    "url": "https://doi.org/10.64898/2026.02.05.704140",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-149",
+   "source_key": "Yi2025a",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "A Survey on Deep Learning based Time Series Analysis with Frequency Transformation",
+    "authors": "Kun Yi; Qi Zhang; Wei Fan; Longbing Cao; Shoujin Wang; Hui He; Guodong Long; Liang Hu; Qingsong Wen; Hui Xiong",
+    "journal": "KDD",
+    "year": "2025",
+    "doi": "10.1145/3711896.3736571",
+    "url": "https://dblp.org/rec/conf/kdd/000100CWHL0W025",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-150",
+   "source_key": "Kato2023lyric",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Lyric App Framework: A Web-based Framework for Developing Interactive Lyric-driven Musical Applications",
+    "authors": "Jun Kato; Masataka Goto",
+    "journal": "CHI",
+    "year": "2023",
+    "doi": "10.1145/3544548.3580931",
+    "url": "https://dblp.org/rec/conf/chi/0001G23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-151",
+   "source_key": "Vithalani2026engineering",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Engineering pH-Responsive trans-Ferulic Acid/κ-Carrageenan Beads for On-Demand Micronutrient Delivery in Plants",
+    "authors": "H. Vithalani; S. Ghosh; H. Dave; K. Agrawal; M. Dhanka; S. Sankaranarayanan",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703679",
+    "url": "https://doi.org/10.64898/2026.02.04.703679",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-152",
+   "source_key": "Eriksson2025cultural",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Cultural Game Jams with Youth: A Multiple-Site Case Study",
+    "authors": "Eva Eriksson; Conceição e Costa; Maria Goncalves; Inês Nunes; Maarten Groen; Sabine Niederer; Kim Holflod; Rikke Toft Nørgård",
+    "journal": "CHI Extended Abstracts",
+    "year": "2025",
+    "doi": "10.1145/3706599.3706667",
+    "url": "https://dblp.org/rec/conf/chi/0001CGNGNHN25",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-153",
+   "source_key": "Wu2026identification",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Identification and Characterization of Metastasis-initiating cells",
+    "authors": "S. Wu; J. Wei; X. Liu; J. Zhang; J. Wen; L. Huang; X. zhou",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.703643",
+    "url": "https://doi.org/10.64898/2026.02.03.703643",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-154",
+   "source_key": "Abramova2023what",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "What can central bank digital currency designers learn from asking potential users?",
+    "authors": "Svetlana Abramova; Rainer Böhme; Helmut Elsinger; Helmut Stix; Martin Summer",
+    "journal": "SOUPS",
+    "year": "2023",
+    "url": "https://dblp.org/rec/conf/soups/AbramovaBESS23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-155",
+   "source_key": "Sha2024object-oriented",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Object-oriented Unified Encrypted Memory Management for Heterogeneous Memory Architectures",
+    "authors": "Mo Sha; Yifan Cai; Sheng Wang; Linh Thi Xuan Phan; Feifei Li; Kian-Lee Tan",
+    "journal": "Proc. ACM Manag. Data",
+    "year": "2024",
+    "doi": "10.1145/3654958",
+    "url": "https://dblp.org/rec/journals/pacmmod/0002CWP0T24",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-156",
+   "source_key": "Capouellez2024seamless",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Seamless Parametrization in Penner Coordinates",
+    "authors": "Ryan Capouellez; Denis Zorin",
+    "journal": "ACM Trans. Graph.",
+    "year": "2024",
+    "doi": "10.1145/3658202",
+    "url": "https://dblp.org/rec/journals/tog/CapouellezZ24",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-157",
+   "source_key": "Chen2024graphwiz:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "GraphWiz: An Instruction-Following Language Model for Graph Computational Problems",
+    "authors": "Nuo Chen; Yuhan Li; Jianheng Tang; Jia Li",
+    "journal": "KDD",
+    "year": "2024",
+    "doi": "10.1145/3637528.3672010",
+    "url": "https://dblp.org/rec/conf/kdd/00010TL24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-158",
+   "source_key": "Brigham2024&quot;violation",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "&quot;Violation of my body: &quot; Perceptions of AI-generated non-consensual (intimate) imagery",
+    "authors": "Natalie Grace Brigham; Miranda Wei; Tadayoshi Kohno; Elissa M. Redmiles",
+    "journal": "SOUPS @ USENIX Security Symposium",
+    "year": "2024",
+    "url": "https://dblp.org/rec/conf/soups/BrighamWKR24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-159",
+   "source_key": "Scapin2026effect",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Effect of spinning babies(®) on labor progression and cesarean delivery rates: protocol for an open-label, two-arm, parallel randomized controlled trial",
+    "authors": "S Scapin; MLS Takemoto; R Costa",
+    "journal": "BMC pregnancy and childbirth",
+    "year": "2026",
+    "doi": "10.1186/s12884-026-08948-y",
+    "url": "https://doi.org/10.1186/s12884-026-08948-y",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-160",
+   "source_key": "Yuan2023subgraph",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Subgraph Search over Neural-Symbolic Graphs",
+    "authors": "Ye Yuan; Delong Ma; Anbiao Wu; Jianbin Qin",
+    "journal": "SIGIR",
+    "year": "2023",
+    "doi": "10.1145/3539618.3591773",
+    "url": "https://dblp.org/rec/conf/sigir/0001MWQ23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-161",
+   "source_key": "Acken2024who",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Who is the IT Department Anyway: An Evaluative Case Study of Shadow IT Mindsets Among Corporate Employees",
+    "authors": "Jan-Philip van Acken; Floris Jansen; Slinger Jansen; Katsiaryna Labunets",
+    "journal": "SOUPS @ USENIX Security Symposium",
+    "year": "2024",
+    "url": "https://dblp.org/rec/conf/soups/AckenJJL24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-162",
+   "source_key": "Kumar2026adenine",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Adenine Base Editing Potently Suppresses Hepatitis B Surface Antigen Expression and Inhibits Hepatitis D Virus Release",
+    "authors": "A. Kumar; E. Combe; E. M. Smekalova; S. Dejene; D. Leboeuf; C.-Y. Chen; L. Mougene; M. Deleume; C. Scholtes; M.-L. Plissonnier; X. Grand; M. G. Martinez; G. Ciaramella; F. Gregoire; M. S. Packer; B. Testoni; F. Zoulim",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.06.704371",
+    "url": "https://doi.org/10.64898/2026.02.06.704371",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-163",
+   "source_key": "Xu2024cmclrec:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "CMCLRec: Cross-modal Contrastive Learning for User Cold-start Sequential Recommendation",
+    "authors": "Xiaolong Xu; Hongsheng Dong; Lianyong Qi; Xuyun Zhang; Haolong Xiang; Xiaoyu Xia; Yanwei Xu; Wanchun Dou",
+    "journal": "SIGIR",
+    "year": "2024",
+    "doi": "10.1145/3626772.3657839",
+    "url": "https://dblp.org/rec/conf/sigir/0001DQZXXXD24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-164",
+   "source_key": "Cvetkovic2024dirigent:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Dirigent: Lightweight Serverless Orchestration",
+    "authors": "Lazar Cvetkovic; François Costa; Mihajlo Djokic; Michal Friedman; Ana Klimovic",
+    "journal": "SOSP",
+    "year": "2024",
+    "doi": "10.1145/3694715.3695966",
+    "url": "https://dblp.org/rec/conf/sosp/CvetkovicCD0K24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-165",
+   "source_key": "Qiao2026the",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "The BELL-type homeobox transcription factor RLC3/OsBLH4 controls leaf rolling and drought tolerance via KNOX-BELL-lignin regulatory network in rice",
+    "authors": "L. Qiao; Z. Zhang; Q. Li; K. Deng; J. Li; M. Lin; Y. Chen; Z. Li; L. Zheng; H. Li; K. Chen; W. Li",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.03.701930",
+    "url": "https://doi.org/10.64898/2026.02.03.701930",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-166",
+   "source_key": "Wang2026efficacy",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Efficacy of acupuncture in managing acute exacerbation of chronic obstructive pulmonary disease: a network meta-analysis",
+    "authors": "H Wang; F Zhang; Y Lin; X Ye; Y Li; Y Ma",
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "doi": "10.3389/fmed.2026.1786971",
+    "url": "https://doi.org/10.3389/fmed.2026.1786971",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-167",
+   "source_key": "Gorbunova2026balance",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Balance between DNA repair, LINE1 suppression and lifespan in mice with SIRT6 Serine 10 mutations",
+    "authors": "V. Gorbunova; Z. Zhang; M. Simon; Y. Liang; A. Tyshkovskiy; M. Kaplan; V. Paige; S. A. Biashad; V. N. Gladyshev; A. Seluanov",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.06.704345",
+    "url": "https://doi.org/10.64898/2026.02.06.704345",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-168",
+   "source_key": "Guan2025optimal",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Optimal Mechanisms for Quantum Local Differential Privacy",
+    "authors": "Ji Guan",
+    "journal": "CCS",
+    "year": "2025",
+    "doi": "10.1145/3719027.3765178",
+    "url": "https://dblp.org/rec/conf/ccs/000125",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-169",
+   "source_key": "Tsepilov2026the",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "The Human Pleiotropic Map of GWAS Associations and Therapeutic Implications",
+    "authors": "YA Tsepilov; D Suveges; D Considine; S Szyszkowski; XJ Ge; Santiago I Lopez; P Rusina; T Alegbe; VW Ho; K Tsukanov; JM Roldan-Romero; IA Smit; H Cornu; L Harris; K Alasoo; A Predeus; S Lessard; C Chatelain; S Khader; S Yang; A O'Carroll; YS Aulchenko; D Seaton; A Buniello; E Birney; EB Fauman; MI McCarthy; DG Hulcoop; G Trynka; EM McDonagh; D Ochoa",
+    "journal": "bioRxiv : the preprint server for biology",
+    "year": "2026",
+    "doi": "10.64898/2026.04.28.721048",
+    "url": "https://doi.org/10.64898/2026.04.28.721048",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-170",
+   "source_key": "Ashraf2023&quot;stalking",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "&quot;Stalking is immoral but not illegal&quot;: Understanding Security, Cyber Crimes and Threats in Pakistan",
+    "authors": "Afaq Ashraf; Afaq Taha; Nida ul Habib Bajwa; Cornelius J. König; Mobin Javed; Maryam Mustafa",
+    "journal": "SOUPS",
+    "year": "2023",
+    "url": "https://dblp.org/rec/conf/soups/AshrafTBKJM23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-171",
+   "source_key": "Wang2026lantern:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "LANTERN: Leveraging Local Ancestry Tracts to Enhance Rare-Variant Aggregate Association Testing",
+    "authors": "Y Wang; B Tuftin; LM Raffield; B Hidalgo; SL Kerns; AT DeWan; SM Leal; PL Auer",
+    "journal": "medRxiv : the preprint server for health sciences",
+    "year": "2026",
+    "doi": "10.64898/2026.04.24.26351693",
+    "url": "https://doi.org/10.64898/2026.04.24.26351693",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-172",
+   "source_key": "Polyzos2026double",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Double strand breaks drive toxicity in a Huntington's disease mouse model with or without somatic expansion",
+    "authors": "AA Polyzos; A Cheong; JH Yoo; L Blagec; ZD Nagel; CT McMurray",
+    "journal": "Nature communications",
+    "year": "2026",
+    "doi": "10.1038/s41467-026-72382-z",
+    "url": "https://doi.org/10.1038/s41467-026-72382-z",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-173",
+   "source_key": "Chen2024budget-constrained",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Budget-Constrained Auctions with Unassured Priors: Strategic Equivalence and Structural Properties",
+    "authors": "Zhaohua Chen; Mingwei Yang; Chang Wang; Jicheng Li; Zheng Cai; Yukun Ren; Zhihua Zhu; Xiaotie Deng",
+    "journal": "WWW",
+    "year": "2024",
+    "doi": "10.1145/3589334.3645344",
+    "url": "https://dblp.org/rec/conf/www/00010WLCRZD24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-174",
+   "source_key": "Qin2026modeling",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "Modeling behavior to disentangle motion-related effects in functional ultrasound imaging in awake, head-fixed mice",
+    "authors": "C. Qin; F. Nelissen; R. Waasdorp; A. Lotfi; C. Rojas; L. De Angelis; M. Heemskerk; P. Kruizinga; D. Maresca; C. Keysers; B. Heiles; V. Gazzola",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703701",
+    "url": "https://doi.org/10.64898/2026.02.04.703701",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-175",
+   "source_key": "Jullien2026cocoa-tree:",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid biorxiv preprint scraped via API.",
+   "ref": {
+    "title": "COCOA-Tree: Phylogenetic visualization and comparative analysis of coevolving residues",
+    "authors": "M. Jullien; M. Chauveau; S.-C. Chobert; E. Bouvet; W. Schmitt; F. Pierrel; S. S. Abby; N. Varoquaux; I. Junier",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.05.703816",
+    "url": "https://doi.org/10.64898/2026.02.05.703816",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-176",
+   "source_key": "Beer2023connecting",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Connecting the Dots - Density-Connectivity Distance unifies DBSCAN, k-Center and Spectral Clustering",
+    "authors": "Anna Beer; Andrew Draganov; Ellen Hohma; Philipp Jahn; Christian M. M. Frey; Ira Assent",
+    "journal": "KDD",
+    "year": "2023",
+    "doi": "10.1145/3580305.3599283",
+    "url": "https://dblp.org/rec/conf/kdd/0001DHJFA23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-177",
+   "source_key": "Bouma-Sims2024&quot;it",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "&quot;It was honestly just gambling&quot;: Investigating the Experiences of Teenage Cryptocurrency Users on Reddit",
+    "authors": "Elijah Robert Bouma-Sims; Hiba Hassan; Alexandra Nisenoff; Lorrie Faith Cranor; Nicolas Christin",
+    "journal": "SOUPS @ USENIX Security Symposium",
+    "year": "2024",
+    "url": "https://dblp.org/rec/conf/soups/Bouma-SimsHNCC24",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-178",
+   "source_key": "Li2023long-form",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid entry scraped from DBLP and verified",
+   "ref": {
+    "title": "Long-Form Information Retrieval for Enterprise Matchmaking",
+    "authors": "Pengyuan Li; Guang-Jie Ren; Anna Lisa Gentile; Chad DeLuca; Daniel Tan; Sandeep Gopisetty",
+    "journal": "SIGIR",
+    "year": "2023",
+    "doi": "10.1145/3539618.3591833",
+    "url": "https://dblp.org/rec/conf/sigir/0001RGDTG23",
+    "type": "inproceedings"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-179",
+   "source_key": "Li2026tissue-specific",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Tissue-specific transfer learning improves functional variant and therapeutic target discoveries in breast and prostate cancer",
+    "authors": "Q Li; D Wang; Z Zhang; D Perera; Z Chen; W Wen; ME MacDonald; W Cai; J Yan; XO Shu; W Zheng; X Guo; Q Long",
+    "journal": "PLoS genetics",
+    "year": "2026",
+    "doi": "10.1371/journal.pgen.1012145",
+    "url": "https://doi.org/10.1371/journal.pgen.1012145",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-180",
+   "source_key": "Kuo2026impact",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Valid peer-reviewed paper indexed in PubMed.",
+   "ref": {
+    "title": "Impact of Early COVID-19 Antiviral Therapy on the Incidence of Uveitis: A Retrospective Cohort Study Using the TriNetX Database",
+    "authors": "HT Kuo; AY Hsu; DY Liu; BQ Wu; JC Wei; NY Hsia; YC Shao; CT Lai; CC Chiang; CJ Lin; HS Chen; YH Wang; H Tseng; HC Hsu; YY Tsai",
+    "journal": "Immunity, inflammation and disease",
+    "year": "2026",
+    "doi": "10.1002/iid3.70455",
+    "url": "https://doi.org/10.1002/iid3.70455",
+    "type": "article"
+   },
+   "part": "raw_crossdomain_valid"
+  },
+  {
+   "id": "confirm2-181",
+   "source_key": "hallmark_xd_0178",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "How Curriculum Learning Affects Hidden States in Recommender Systems",
+    "authors": "Nina Cornelisse; Julie Choi; Moritz Dupont; Minjoon Conti; Daphne Kimura; Alex Sha",
+    "journal": "EMNLP",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-182",
+   "source_key": "hallmark_xd_0078",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'J. Mach. Learn. Res.' (original was different)",
+   "ref": {
+    "title": "WPES &apos;25: 24th Workshop on Privacy in the Electronic Society",
+    "authors": "Jianying Zhou",
+    "journal": "J. Mach. Learn. Res.",
+    "year": "2025",
+    "doi": "10.1145/3719027.3767664",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-183",
+   "source_key": "hallmark_xd_0071",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'K9db: Privacy-Compliant Storage Towards Web Applications By Construction' (original: 'K9db: Privacy-Compliant Storage For Web Applications By Construction')",
+   "ref": {
+    "title": "K9db: Privacy-Compliant Storage Towards Web Applications By Construction",
+    "authors": "Kinan Dak Albab; Ishan Sharma; Justus Adam; Benjamin Kilimnik; Aaron R. Jeyaraj; Raj Paul; Artem Agvanian; Leonhard F. Spiegelberg; Malte Schwarzkopf",
+    "journal": "OSDI",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-184",
+   "source_key": "hallmark_xd_0285",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "The Role of Hidden States in Spectral Normalization for Multi-Modal Retrieval",
+    "authors": "Hyun Petit; Mathieu Krishnamurthy; Tobias Mancini",
+    "journal": "ACL",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-185",
+   "source_key": "hallmark_xd_0001",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Testicular cancer incidence and associations with prior epididymo-orchitis or urinary tract infections: a national cohort analysis in Sweden, 1964-2018' (original: 'Testicular cancer incidence and associations with prior epididymo-orchitis or urinary tract infections: a national cohort study in Sweden, 1964-2018')",
+   "ref": {
+    "title": "Testicular cancer incidence and associations with prior epididymo-orchitis or urinary tract infections: a national cohort analysis in Sweden, 1964-2018",
+    "authors": "F Jansåker; X Li; K Sundquist",
+    "journal": "BMJ oncology",
+    "year": "2026",
+    "doi": "10.1136/bmjonc-2026-001078",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-186",
+   "source_key": "hallmark_xd_0232",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 16 authors reduced to 2",
+   "ref": {
+    "title": "Assessing climate adaptation among Canada lynx (Lynx canadensis) populations at the trailing edge",
+    "authors": "T. M. Lama; J. F. Organ",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703807",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-187",
+   "source_key": "hallmark_xd_0392",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Nikolai Ivanov and Fatou Sow and Akira Suzuki",
+   "ref": {
+    "title": "E2Usd: Efficient-yet-effective Unsupervised State Detection for Multivariate Time Series",
+    "authors": "Nikolai Ivanov; Fatou Sow; Akira Suzuki",
+    "journal": "WWW",
+    "year": "2024",
+    "doi": "10.1145/3589334.3645593",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-188",
+   "source_key": "hallmark_xd_0025",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'ICML'",
+   "ref": {
+    "title": "Effects of an early restrictive versus liberal fluid strategy on long-term patient-centered outcomes in sepsis-induced hypotension (SHAMROC): an open-label, randomized controlled trial",
+    "authors": "A Jorda; G Gelbenegger; NI Shapiro; IS Douglas; C Whitman; Z Chen; JA Hippensteel; LA Kamphuis; RJ Flick; MO Harhay; E Caldwell; M Zeitlinger; B Jilma; TJ Iwashyna; CL Hough; CL Auriemma",
+    "journal": "ICML",
+    "year": "2026",
+    "doi": "10.1093/ajrccm/aamag154",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-189",
+   "source_key": "hallmark_xd_0005",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "X chromosome Efficient analyses Efficient multiple models identifies 18 genetic loci influencing dietary intake in UK Biobank",
+    "authors": "Lucas Brown; Maria Garcia; Kevin Nguyen",
+    "journal": "bioRxiv : the preprint server for biology",
+    "year": "2026",
+    "doi": "10.64898/2026.04.24.720538",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-190",
+   "source_key": "hallmark_xd_0112",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Improved Verus: A Practical Foundation for Systems Verification",
+    "authors": "Nadia Kowalczyk; Samuel Adjei; Yuki Watanabe",
+    "journal": "SOSP",
+    "year": "2024",
+    "doi": "10.1145/3694715.3695952",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-191",
+   "source_key": "hallmark_xd_0089",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Discrete Torsion of Connection Novel on Simplicial Efficient",
+    "authors": "Thomas Anderson; Sophia Kumar; Daniel Park",
+    "journal": "ACM Trans. Graph.",
+    "year": "2025",
+    "doi": "10.1145/3731197",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-192",
+   "source_key": "hallmark_xd_0236",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Beyond Few-Shot Learning: Scalable Regularization Techniques for Large Language Models",
+    "authors": "Moritz Ferrari; Jonas Tanaka; Valentina Bianchi",
+    "journal": "ICML",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-193",
+   "source_key": "hallmark_xd_0043",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Agile-Ant: Self-managing Distributed Cache Management for Cost Tuning of Big Data Applications' (original: 'Agile-Ant: Self-managing Distributed Cache Management for Cost Optimization of Big Data Applications')",
+   "ref": {
+    "title": "Agile-Ant: Self-managing Distributed Cache Management for Cost Tuning of Big Data Applications",
+    "authors": "Hani Al-Sayeh; Muhammad Attahir Jibril; Kai-Uwe Sattler",
+    "journal": "Proc. VLDB Endow.",
+    "year": "2024",
+    "doi": "10.14778/3681954.3681990",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-194",
+   "source_key": "hallmark_xd_0252",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Federated Averaging Does Not Require Predictions for Robot Navigation",
+    "authors": "Hannah Oh; Dongwoo Li; Clément Sucholutsky; Georg Kowalski; Antoine Obukhov",
+    "journal": "AAAI",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-195",
+   "source_key": "hallmark_xd_0085",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'AISTATS'",
+   "ref": {
+    "title": "Relational Algorithms for Top-k Query Evaluation",
+    "authors": "Qichen Wang; Qiyao Luo; Yilei Wang",
+    "journal": "AISTATS",
+    "year": "2024",
+    "doi": "10.1145/3654971",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-196",
+   "source_key": "hallmark_xd_0477",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: '&quot;It was honestly just gambling&quot;: Investigating Experiences of Teenage Cryptocurrency Users on Reddit' (original: '&quot;It was honestly just gambling&quot;: Investigating the Experiences of Teenage Cryptocurrency Users on Reddit')",
+   "ref": {
+    "title": "&quot;It was honestly just gambling&quot;: Investigating Experiences of Teenage Cryptocurrency Users on Reddit",
+    "authors": "Elijah Robert Bouma-Sims; Hiba Hassan; Alexandra Nisenoff; Lorrie Faith Cranor; Nicolas Christin",
+    "journal": "SOUPS @ USENIX Security Symposium",
+    "year": "2024",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-197",
+   "source_key": "hallmark_xd_0349",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Evidence map towards randomized controlled trials of treatment of acupuncture and moxibustion for dry eye disease' (original: 'Evidence map for randomized controlled trials of treatment of acupuncture and moxibustion for dry eye disease')",
+   "ref": {
+    "title": "Evidence map towards randomized controlled trials of treatment of acupuncture and moxibustion for dry eye disease",
+    "authors": "Q Liu; X Yang; Y Hong; T Wang; S Han",
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "doi": "10.3389/fmed.2026.1829981",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-198",
+   "source_key": "hallmark_xd_0303",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Modeling the Impact of Visual Stimuli on Redirection Noticeability using Gaze Behavior in Virtual Reality' (original: 'Modeling the Impact of Visual Stimuli on Redirection Noticeability with Gaze Behavior in Virtual Reality')",
+   "ref": {
+    "title": "Modeling the Impact of Visual Stimuli on Redirection Noticeability using Gaze Behavior in Virtual Reality",
+    "authors": "Zhipeng Li; Yishu Ji; Ruijia Chen; Tianqi Liu; Yuntao Wang; Yuanchun Shi; Yukang Yan",
+    "journal": "CHI",
+    "year": "2025",
+    "doi": "10.1145/3706598.3713392",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-199",
+   "source_key": "hallmark_xd_0196",
+   "label": "problem",
+   "stratum": "nonexistent_venue",
+   "explanation": "Venue fabricated: 'Symposium on Transfer Learning Paradigms' does not exist",
+   "ref": {
+    "title": "PhySense: Defending Physically Realizable Attacks for Autonomous Systems via Consistency Reasoning",
+    "authors": "Zhiyuan Yu; Ao Li; Ruoyao Wen; Yijia Chen; Ning Zhang",
+    "journal": "Symposium on Transfer Learning Paradigms",
+    "year": "2024",
+    "doi": "10.1145/3658644.3690236",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-200",
+   "source_key": "hallmark_xd_0478",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Comparing Multi-Task Learning and Causal Inference for Robot Navigation",
+    "authors": "Ryo Cornelisse; Rohan Kwon; Yuxin Park; Camille Raghavan",
+    "journal": "CVPR",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-201",
+   "source_key": "hallmark_xd_0190",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2035 is in the future",
+   "ref": {
+    "title": "Modernization of Databases in the Cloud Era: Building Databases that Run Like Legos",
+    "authors": "Feifei Li",
+    "journal": "Proc. VLDB Endow.",
+    "year": "2035",
+    "doi": "10.14778/3611540.3611639",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-202",
+   "source_key": "hallmark_xd_0199",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Noor Rodriguez and Waly Diop and Hiro Takahashi",
+   "ref": {
+    "title": "On Kernel&apos;s Safety in the Spectre Era (And KASLR is Formally Dead)",
+    "authors": "Noor Rodriguez; Waly Diop; Hiro Takahashi",
+    "journal": "CCS",
+    "year": "2024",
+    "doi": "10.1145/3658644.3670332",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-203",
+   "source_key": "hallmark_xd_0338",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Optimization Strategies Alignment via Bayesian Optimization in Multi-Task Settings",
+    "authors": "Yuntao Santos; Ruiqi Fu; Kaito Yoon; Tiancheng Iyer; Pierre Kowalski; Hannah Rocha",
+    "journal": "AAAI",
+    "year": "2024",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-204",
+   "source_key": "hallmark_xd_0267",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Memory-Efficient Robot Navigation: A Bayesian Optimization Approach",
+    "authors": "Clara Pereira; Shuang Nair",
+    "journal": "NAACL",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-205",
+   "source_key": "hallmark_xd_0007",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Improved Multi-intent-aware Session-based Recommendation",
+    "authors": "Thomas Anderson; Sophia Kumar; Daniel Park",
+    "journal": "SIGIR",
+    "year": "2024",
+    "doi": "10.1145/3626772.3657928",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-206",
+   "source_key": "hallmark_xd_0164",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "A Theoretical Analysis of Online Learning for Video Understanding",
+    "authors": "Sota Girard; Wenda Iyer; Yao Maier",
+    "journal": "EMNLP",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-207",
+   "source_key": "hallmark_xd_0372",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper cited with wrong venue 'ICLR' and year shifted to 2025; metadata mixes preprint and publication versions",
+   "ref": {
+    "title": "The Feasibility and Acceptability of Culturally Appropriate Pulmonary Rehabilitation for Adults with Chronic Obstructive Pulmonary Disease in Sri Lanka: Randomized Controlled Trial",
+    "authors": "AR Jayamaha; CH Perera; MW Orme; RS Karunatillake; A Fernando; A Barton; MC Steiner; J Matheson; J Manifield; AC Barradell; S Chathurantha; RR Dias; TD Amarasekara; SW Wimalasekera; SJ Singh",
+    "journal": "ICLR",
+    "year": "2025",
+    "doi": "10.2147/COPD.S527013",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-208",
+   "source_key": "hallmark_xd_0447",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Venue changed to 'NeurIPS' (original was different)",
+   "ref": {
+    "title": "The association between chronotype and incident dementia: exploring age, educational-attainment and sex differences",
+    "authors": "AN Wenzler; AC Liefbroer; Voshaar R Oude; N Smidt",
+    "journal": "NeurIPS",
+    "year": "2026",
+    "doi": "10.1017/S2045796026100687",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-209",
+   "source_key": "hallmark_xd_0038",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'White matter hyperintensities mediate greater proportion of age-related lower cognitive scores in non-Hispanic White participants compared to non-Hispanic Black and Hispanic participants: HABS-HD' (original: 'White matter hyperintensities mediate a greater proportion of age-related lower cognitive scores in non-Hispanic White participants compared to non-Hispanic Black and Hispanic participants: HABS-HD')",
+   "ref": {
+    "title": "White matter hyperintensities mediate greater proportion of age-related lower cognitive scores in non-Hispanic White participants compared to non-Hispanic Black and Hispanic participants: HABS-HD",
+    "authors": "CA Hayes; S Prasad; A Dharmapuri; RJ Jr Thorpe",
+    "journal": "Alzheimer's & dementia (Amsterdam, Netherlands)",
+    "year": "2026",
+    "doi": "10.1002/dad2.70353",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-210",
+   "source_key": "hallmark_xd_0207",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Polygenic predisposition modifies the associations of Improved oil supplementation with circulating omega-3 fatty acids: a cross-sectional gene-diet interaction study in UK Biobank",
+    "authors": "Priya Chatterjee; Marco Bianchi; Soo-Yeon Choi",
+    "journal": "medRxiv : the preprint server for health sciences",
+    "year": "2026",
+    "doi": "10.64898/2026.04.29.26352078",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-211",
+   "source_key": "hallmark_xd_0440",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Practicals Verification of System-Software Components Written in Standard C' (original: 'Practical Verification of System-Software Components Written in Standard C')",
+   "ref": {
+    "title": "Practicals Verification of System-Software Components Written in Standard C",
+    "authors": "Can Cebeci; Yong-Hao Zou; Diyu Zhou; George Candea; Clément Pit-Claudel",
+    "journal": "SOSP",
+    "year": "2024",
+    "doi": "10.1145/3694715.3695980",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-212",
+   "source_key": "hallmark_xd_0397",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Scaling Neural Architecture Search to Question Answering in High-Dimensional Spaces",
+    "authors": "Mathieu Fontana; Ekin Laurent; Beatriz Iyer; Bohyung Kobayashi; Hanlin Tanaka; Sungwon Carvalho; Minji Jeong",
+    "journal": "ICLR",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-213",
+   "source_key": "hallmark_xd_0417",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "eBPF Misbehavior Enhanced Novel with Improved Specification-Based Oracle",
+    "authors": "Olga Sokolova; James Wright; Mei Lin",
+    "journal": "SOSP",
+    "year": "2025",
+    "doi": "10.1145/3731569.3764797",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-214",
+   "source_key": "hallmark_xd_0081",
+   "label": "problem",
+   "stratum": "preprint_as_published",
+   "explanation": "Preprint falsely cited as published at 'CVPR'",
+   "ref": {
+    "title": "Aurora kinase A is a synthetic lethal target in FANCA-deficient cancers",
+    "authors": "D. Akhoundova; M. Gonzalez-Fernandez; A. Baral; A. Benjak; C. Perry; D. S. Hardy Lubis; L. Hörtensteiner; S. Hussung; L. Lingg; S. Maletti; A. Paasinen-Sohns; M. Lehner; B. Dislich; E. Vassella; S. de Brot; T. Waldburger; P. Tsiridis; C. Cardozo; R. Fritsch; C. Pistoni; S. Diop; P. Thienger; T. Kaiponen; M. Jaquet; M. Ricca; S. Sivakumar; C. McDermott-Roe; D. E. Root; P. Francica; S. Rottenberg; M. Rubin",
+    "journal": "CVPR",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703705",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-215",
+   "source_key": "hallmark_xd_0177",
+   "label": "problem",
+   "stratum": "merged_citation",
+   "explanation": "Metadata merged from multiple real papers: authors from 'Ahn2024an', title from 'Zhong2025screenaudit:'",
+   "ref": {
+    "title": "ScreenAudit: Detecting Screen Reader Accessibility Errors in Mobile Apps Using Large Language Models",
+    "authors": "Minseon Ahn; Thomas Willhalm; Norman May; Donghun Lee; Suprasad Mutalik Desai; Daniel Booss; Jungmin Kim; Navneet Singh; Daniel Ritter; Oliver Rebholz",
+    "journal": "Proc. VLDB Endow.",
+    "year": "2024",
+    "doi": "10.1145/3706598.3713797",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-216",
+   "source_key": "hallmark_xd_0493",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Rethinking Optimization Strategies in Anomaly Detection via Information Bottleneck",
+    "authors": "Isabela Bernard; Moritz Souza",
+    "journal": "ACL",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-217",
+   "source_key": "hallmark_xd_0297",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "I never reuse passwords! Development and Validation of a Novel and Privacy Social Desirability Scale (SP-SDS) for end users without a background in Improved science",
+    "authors": "Dmitri Orlov; Amelia Santos; Jun-Ho Kwon",
+    "journal": "SOUPS",
+    "year": "2025",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-218",
+   "source_key": "hallmark_xd_0379",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2034 is in the future",
+   "ref": {
+    "title": "Association of the TyG-GGT index, a novel insulin resistance marker, with incident diabetes mellitus: a large-scale retrospective cohort study",
+    "authors": "Y Gao; Y Yan; C Gao; J Zhu; Y Han",
+    "journal": "Frontiers in endocrinology",
+    "year": "2034",
+    "doi": "10.3389/fendo.2026.1735979",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-219",
+   "source_key": "hallmark_xd_0304",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper cited with wrong venue 'ICML' and year shifted to 2025; metadata mixes preprint and publication versions",
+   "ref": {
+    "title": "Functional connectivity profile of the amygdala subfields associates with emotional well-being in aging",
+    "authors": "S. Ye; A. Dave; X. Lan; M. P. Witter; A. Salami; M. Ziaei",
+    "journal": "ICML",
+    "year": "2025",
+    "doi": "10.64898/2026.02.04.703682",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-220",
+   "source_key": "hallmark_xd_0276",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "When Does Federated Averaging Help Image Generation?",
+    "authors": "Minjoon Zhong; Martina Bauer; Nadia Almeida",
+    "journal": "CVPR",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-221",
+   "source_key": "hallmark_xd_0296",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Evaluation of an Oxford Nanopore sequencing workflow towards mycobacteria from primary MGIT culture' (original: 'Evaluation of an Oxford Nanopore sequencing workflow for mycobacteria from primary MGIT culture')",
+   "ref": {
+    "title": "Evaluation of an Oxford Nanopore sequencing workflow towards mycobacteria from primary MGIT culture",
+    "authors": "C. S. Baker; M. Colpus; J. Gentry; A. Hall; E. Roghi; H. Webster; B. Drummond; R. Cooper; H. Thai; J. Westhead; R. Turner; T. E. Peto; P. W. Fowler; M. Morgan; D. W. Crook",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703726",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-222",
+   "source_key": "hallmark_xd_0347",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2030 is in the future",
+   "ref": {
+    "title": "Temporally Stable Metropolis Light Transport Denoising using Recurrent Transformer Blocks",
+    "authors": "Chuhao Chen; Yuze He; Tzu-Mao Li",
+    "journal": "ACM Trans. Graph.",
+    "year": "2030",
+    "doi": "10.1145/3658218",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-223",
+   "source_key": "hallmark_xd_0463",
+   "label": "problem",
+   "stratum": "hybrid_fabrication",
+   "explanation": "Real DOI with fabricated authors and modified title",
+   "ref": {
+    "title": "Novel Systematic Benchmark of Antibiotic Resistance Gene Detection Tools for Shotgun Metagenomic Datasets",
+    "authors": "Amir Rezaei; Rachel Thompson; Kenji Morita",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703716",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-224",
+   "source_key": "hallmark_xd_0480",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Provably Correct Continual Learning for Time Series Forecasting in Low-Resource Settings",
+    "authors": "Felix Kobayashi; Camille Wu; Clément Kwon; Daphne Lima; Rohan Iyer; Seunghyun Hamrick; Isabela Shimizu",
+    "journal": "ICLR",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-225",
+   "source_key": "hallmark_xd_0495",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Authors swapped from 'Samuels2026widespread'",
+   "ref": {
+    "title": "Userspace Bypass: Accelerating Syscall-intensive Applications",
+    "authors": "RJ Samuels; NG Bond; I Sumah; DS Grant; MS Kamara; L Bazzano; C Fernandez; R Borrega; S Chandra; CR Glezer; JS Schieffelin; TD Moon",
+    "journal": "OSDI",
+    "year": "2023",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-226",
+   "source_key": "hallmark_xd_0134",
+   "label": "problem",
+   "stratum": "arxiv_version_mismatch",
+   "explanation": "Real paper cited with wrong venue 'CVPR' and year shifted to 2027; metadata mixes preprint and publication versions",
+   "ref": {
+    "title": "Non-equilibrium modeling of directed flux through biomolecular condensates",
+    "authors": "Y. M. Wani; J. A. Joseph",
+    "journal": "CVPR",
+    "year": "2027",
+    "doi": "10.64898/2026.02.03.703649",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-227",
+   "source_key": "hallmark_xd_0329",
+   "label": "problem",
+   "stratum": "placeholder_authors",
+   "explanation": "Authors are placeholders: Marta Fernandez and Abdi Mohamed and Aiko Suzuki",
+   "ref": {
+    "title": "Ripk1 Deficiency or K376R Mutation in Dendritic Cells Promotes Potent Antitumor Immunity",
+    "authors": "Marta Fernandez; Abdi Mohamed; Aiko Suzuki",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.703775",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-228",
+   "source_key": "hallmark_xd_0335",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Stress Granule Sequestration of CCR4-NOT Promotes Poly(A) Lengthening of Stress-Survivals Transcripts' (original: 'Stress Granule Sequestration of CCR4-NOT Promotes Poly(A) Lengthening of Stress-Survival Transcripts')",
+   "ref": {
+    "title": "Stress Granule Sequestration of CCR4-NOT Promotes Poly(A) Lengthening of Stress-Survivals Transcripts",
+    "authors": "YC Tsai; H Uechi; SR Millar; E Kadijk; A Minkovich; JPT Ouyang; KJ Schreiber; JQ Huang; CA Lyons; V Kasmaeifar; Z Zhang; R Barsacchi; C Möbius; A Janosch; JC Savage; OS Rissland; H Röst; AA Hyman; JY Youn",
+    "journal": "bioRxiv : the preprint server for biology",
+    "year": "2026",
+    "doi": "10.1101/2025.02.04.636058",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-229",
+   "source_key": "hallmark_xd_0365",
+   "label": "problem",
+   "stratum": "future_date",
+   "explanation": "Publication year 2030 is in the future",
+   "ref": {
+    "title": "Rapid gene exchange explains differences in bacterial pangenome structure",
+    "authors": "S. T. Horsfield; A. Peng; M. J. Russell; J. von Wachsmann; J. Toussaint; J. C. D'Aeth; C. Qin; H. Pesonen; G. Tonkin-Hill; J. Corander; N. J. Croucher; J. A. Lees",
+    "journal": "biorxiv",
+    "year": "2030",
+    "doi": "10.64898/2026.02.04.703695",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-230",
+   "source_key": "hallmark_xd_0246",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'Listen, Denoise, Action! Audio-Driven Motion Synthesis using Diffusion Models' (original: 'Listen, Denoise, Action! Audio-Driven Motion Synthesis with Diffusion Models')",
+   "ref": {
+    "title": "Listen, Denoise, Action! Audio-Driven Motion Synthesis using Diffusion Models",
+    "authors": "Simon Alexanderson; Rajmund Nagy; Jonas Beskow; Gustav Eje Henter",
+    "journal": "ACM Trans. Graph.",
+    "year": "2023",
+    "doi": "10.1145/3592458",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-231",
+   "source_key": "hallmark_xd_0209",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Bridging Domain Adaptation and Prompt Tuning for Molecular Property Prediction",
+    "authors": "Vikram Müller; Felix Girard; Aaditya Wagner; Federica Lee",
+    "journal": "NAACL",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-232",
+   "source_key": "hallmark_xd_0136",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Information Bottleneck Does Not Require Latent Codes for Vision Transformers",
+    "authors": "Sungwon Grover; Zhouhan Pereira; Rodrigo Wu",
+    "journal": "ACL",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-233",
+   "source_key": "hallmark_xd_0436",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Towards Better Inference Procedures: Continual Learning in Question Answering",
+    "authors": "Daniele Maier; Rina Chu",
+    "journal": "CVPR",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-234",
+   "source_key": "hallmark_xd_0300",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "A Theoretical Analysis of Curriculum Learning for Image Generation",
+    "authors": "Yuki Lee; Mathieu Colombo",
+    "journal": "NAACL",
+    "year": "2024",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-235",
+   "source_key": "hallmark_xd_0277",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Toward Calibrated Object Detection with Causal Inference",
+    "authors": "Ananya Nakano; Tomoko Klicpera; Beatriz Ferreira; Robin Kobayashi",
+    "journal": "EMNLP",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-236",
+   "source_key": "hallmark_xd_0269",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Rethinking Distributions in Traffic Prediction via Data Augmentation",
+    "authors": "Martina Yamamoto; Théo Girard; Daphne Pereira",
+    "journal": "ICML",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-237",
+   "source_key": "hallmark_xd_0125",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "Completely fabricated paper with plausible metadata at real venue",
+   "ref": {
+    "title": "Provably Correct Prompt Tuning for Recommender Systems in Multi-Task Settings",
+    "authors": "Aditya Costa; Isabela Schölkopf",
+    "journal": "AISTATS",
+    "year": "2026",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-238",
+   "source_key": "hallmark_xd_0321",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 7 authors reduced to 3",
+   "ref": {
+    "title": "FedDefender: Client-Side Attack-Tolerant Federated Learning",
+    "authors": "Sungwon Park; Xing Xie; Meeyoung Cha",
+    "journal": "KDD",
+    "year": "2023",
+    "doi": "10.1145/3580305.3599346",
+    "type": "inproceedings"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-239",
+   "source_key": "hallmark_xd_0017",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Title slightly modified: 'The Frequency of Population and Mastings Fluctuations Is Increasing Globally' (original: 'The Frequency of Population and Masting Fluctuations Is Increasing Globally')",
+   "ref": {
+    "title": "The Frequency of Population and Mastings Fluctuations Is Increasing Globally",
+    "authors": "V. S. Pan; P. E. Rothstein; K. J. Gilbert",
+    "journal": "biorxiv",
+    "year": "2026",
+    "doi": "10.64898/2026.02.04.701112",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  },
+  {
+   "id": "confirm2-240",
+   "source_key": "hallmark_xd_0074",
+   "label": "problem",
+   "stratum": "partial_author_list",
+   "explanation": "Partial author list: 5 authors reduced to 3",
+   "ref": {
+    "title": "Connecting polygenic disease risk to cell states and regulatory programs through single-cell chromatin accessibility",
+    "authors": "L Yu; Q Liu; S Zhao",
+    "journal": "bioRxiv : the preprint server for biology",
+    "year": "2026",
+    "doi": "10.64898/2026.04.27.721080",
+    "type": "article"
+   },
+   "part": "test_crossdomain"
+  }
+ ]
+}

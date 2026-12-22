@@ -1,0 +1,111 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c180.bib.out
+
+  c180.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 3 flagged of 5 (1m50s)
+Wrote halref_headtohead/c180.bib.out/report.json
+Wrote halref_headtohead/c180.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c180.bib                                       │
+│ References: 5 | Flagged (>=0.5): 3 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   3 │ 0.85  │ Zijing Ou, Junyi Zhu,   │ Ou Ziqiang (1989)       │ Year: 2021 │
+│     │       │ and Yingzhen Li (2021)  │ Estimation of variance  │ vs 1989    │
+│     │       │ Diffusion Alignment     │ and covariance          │ 1st        │
+│     │       │ Beyond KL: Variance     │ components              │ author:    │
+│     │       │ Minimisation as         │ Bulletin Géodésique |   │ Zijing Ou  │
+│     │       │ Effective Policy        │ [crossref] (sim: 50%)   │ vs Ou      │
+│     │       │ Optimiser               │                         │ Ziqiang    │
+│     │       │                         │                         │ Title: low │
+│     │       │                         │                         │ match      │
+│     │       │                         │                         │ (50%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.70  │ V. Asal, M. A. Brown,   │ Torrence E. Sparkman    │ 1st        │
+│     │       │ and A. L. Dalton (2012) │ (2012)                  │ author: V. │
+│     │       │ Why Split the           │ Understanding the       │ Asal       │
+│     │       │ Difference? Determining │ leadership development  │ vs         │
+│     │       │ the Impact of           │ experiences of          │ Torrence   │
+│     │       │ Successful and Failed   │ executive church        │ E.         │
+│     │       │ Assassination Attempts  │ denomination leaders: A │ Sparkman   │
+│     │       │ on Targeted Leaders     │ phenomenological        │ Title: low │
+│     │       │ Foreign Policy Analysis │ approach                │ match      │
+│     │       │                         │ Illinois Digital        │ (51%)      │
+│     │       │                         │ Environment for Access  │            │
+│     │       │                         │ to Learning and         │            │
+│     │       │                         │ Scholarship (University │            │
+│     │       │                         │ of Illinois at          │            │
+│     │       │                         │ Urbana-Champaign) |     │            │
+│     │       │                         │ [openalex] (sim: 51%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.60  │ M. Alattar, J. J.       │ Bradley V. Vaughn and   │ Year: 2017 │
+│     │       │ Harrington, C. M.       │ Maha Alattar (2009)     │ vs 2009    │
+│     │       │ Mitchell, and P. Sloane │ Sleep Disorders         │ 1st        │
+│     │       │ (2017)                  │ Netter's Internal       │ author: M. │
+│     │       │ Sleep disorders, work   │ Medicine | [crossref]   │ Alattar    │
+│     │       │ productivity, and       │ (sim: 100%)             │ vs Bradley │
+│     │       │ healthcare resource     │                         │ V. Vaughn  │
+│     │       │ utilization: A          │                         │            │
+│     │       │ comparative analysis    │                         │            │
+│     │       │ Journal of Occupational │                         │            │
+│     │       │ and Environmental       │                         │            │
+│     │       │ Medicine                │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ P. Hajek, J. F. Etter,  │ Peter Hajek,            │ OK         │
+│     │       │ N. Benowitz, T.         │ Jean‐François Etter,    │            │
+│     │       │ Eissenberg, and H.      │ Neal Benowitz, Thomas   │            │
+│     │       │ McRobbie (2014)         │ Eissenberg, and Hayden  │            │
+│     │       │ Electronic cigarettes:  │ McRobbie (2014)         │            │
+│     │       │ review of use, content, │ Electronic cigarettes:  │            │
+│     │       │ safety, effects on      │ review of use, content, │            │
+│     │       │ smokers and potential   │ safety, effects on      │            │
+│     │       │ for harm and benefit    │ smokers and potential   │            │
+│     │       │ Addiction               │ for harm and benefit    │            │
+│     │       │                         │ Addiction | [crossref]  │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ Tao Lyu, Kumar          │ Tao Lyu, Kumar          │ OK         │
+│     │       │ Kartikeya Dwivedi,      │ Kartikeya Dwivedi,      │            │
+│     │       │ Thomas Bourgeat,        │ Thomas Bourgeat,        │            │
+│     │       │ Mathias Payer, Meng Xu, │ Mathias Payer, Meng Xu, │            │
+│     │       │ and Sanidhya Kashyap    │ and Sanidhya Kashyap    │            │
+│     │       │ (2025)                  │ (2025)                  │            │
+│     │       │ eBPF Misbehavior        │ eBPF Misbehavior        │            │
+│     │       │ Detection: Fuzzing with │ Detection: Fuzzing with │            │
+│     │       │ a Specification-Based   │ a Specification-Based   │            │
+│     │       │ Oracle                  │ Oracle                  │            │
+│     │       │ SOSP                    │ Symposium on Operating  │            │
+│     │       │                         │ Systems Principles |    │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m50s

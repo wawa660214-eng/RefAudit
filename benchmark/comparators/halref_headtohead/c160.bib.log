@@ -1,0 +1,102 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c160.bib.out
+
+  c160.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (2m38s)
+Wrote halref_headtohead/c160.bib.out/report.json
+Wrote halref_headtohead/c160.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c160.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   2 │ 0.66  │ Kaito Ricci, Sota Goh,  │ Haotian Zheng, Qizhou   │ 1st        │
+│     │       │ Sungwon Choi, Rafael    │ Wang, Zhen Fang, Xiaobo │ author:    │
+│     │       │ Inoue, and Sara         │ Xia, Feng Liu,          │ Kaito      │
+│     │       │ Sucholutsky (2023)      │ Tongliang Liu, and Bo   │ Ricci      │
+│     │       │ Federated Averaging in  │ Han (2023)              │ vs Haotian │
+│     │       │ Out-of-Distribution     │ Out-of-distribution     │ Zheng      │
+│     │       │ Detection: Applications │ Detection Learning with │ Title: low │
+│     │       │ to Large Language       │ Unreliable              │ match      │
+│     │       │ Models                  │ Out-of-distribution     │ (64%)      │
+│     │       │ ICLR                    │ Sources                 │            │
+│     │       │                         │ neural information      │            │
+│     │       │                         │ processing systems |    │            │
+│     │       │                         │ [openalex] (sim: 64%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.10  │ C. J. Ferguson (2007)   │ Christopher J. Ferguson │ OK         │
+│     │       │ Evidence for            │ (2007)                  │            │
+│     │       │ publication bias in     │ Evidence for            │            │
+│     │       │ video game violence     │ publication bias in     │            │
+│     │       │ effects literature: A   │ video game violence     │            │
+│     │       │ meta-analytic review    │ effects literature: A   │            │
+│     │       │ Aggression and Violent  │ meta-analytic review    │            │
+│     │       │ Behavior                │ Aggression and Violent  │            │
+│     │       │                         │ Behavior | [crossref]   │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.10  │ J. Slemrod (1995)       │ J. Slemrod (1995)       │ OK         │
+│     │       │ Income Creation or      │ Income Creation or      │            │
+│     │       │ Income Shifting?        │ Income Shifting?        │            │
+│     │       │ Behavioral Responses to │ Behavioral Responses to │            │
+│     │       │ the Tax Reform Act of   │ the Tax Reform Act of   │            │
+│     │       │ 1986                    │ 1986                    │            │
+│     │       │ American Economic       │ [semantic_scholar]      │            │
+│     │       │ Review                  │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ Laura Martinez, Hassan  │ Nicholas Lee, Lutfi     │ 1st        │
+│     │       │ Ahmed, and Rina         │ Eren Erdogan, Chris     │ author:    │
+│     │       │ Taniguchi (2026)        │ Joseph John, Surya      │ Laura      │
+│     │       │ Agentic Test-Time       │ Krishnapillai, Michael  │ Martinez   │
+│     │       │ Scaling for WebAgents   │ W. Mahoney, Kurt        │ vs         │
+│     │       │                         │ Keutzer, and Amir       │ Nicholas   │
+│     │       │                         │ Gholami (2026)          │ Lee        │
+│     │       │                         │ Agentic Test-Time       │ Author     │
+│     │       │                         │ Scaling for WebAgents   │ count: 3   │
+│     │       │                         │ arXiv | [openalex]      │ vs 7       │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.05  │ Xiaogang Wang, Xun Sun, │ Xiaogang Wang, Xun Sun, │ OK         │
+│     │       │ Xinyu Cao, Kai Xu, and  │ Xinyu Cao, Kai Xu, and  │            │
+│     │       │ Bin Zhou (2021)         │ Bin Zhou (2021)         │            │
+│     │       │ Learning Fine-Grained   │ Learning Fine-Grained   │            │
+│     │       │ Segmentation of 3D      │ Segmentation of 3D      │            │
+│     │       │ Shapes Without Part     │ Shapes without Part     │            │
+│     │       │ Labels                  │ Labels                  │            │
+│     │       │ CVPR                    │ 2021 IEEE/CVF           │            │
+│     │       │                         │ Conference on Computer  │            │
+│     │       │                         │ Vision and Pattern      │            │
+│     │       │                         │ Recognition (CVPR) |    │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m38s

@@ -1,0 +1,105 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c145.bib.out
+
+  c145.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (2m30s)
+Wrote halref_headtohead/c145.bib.out/report.json
+Wrote halref_headtohead/c145.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c145.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   3 │ 0.49  │ L. A. Jones, V. Wall,   │ Thomas J. Jones (2022)  │ Year: 2018 │
+│     │       │ B. F. Quinn, and N.     │ Relationships Between   │ vs 2022    │
+│     │       │ Woodard (2018)          │ Undergraduate Student   │ Author     │
+│     │       │ Impact of an online     │ Performance,            │ count: 4   │
+│     │       │ virtual laboratory on   │ Engagement, and         │ vs 1       │
+│     │       │ student academic        │ Attendance in an Online │ Title:     │
+│     │       │ performance and         │ Environment             │ partial    │
+│     │       │ engagement in           │ Frontiers in Education  │ (73%)      │
+│     │       │ undergraduate           │ | [crossref] (sim: 73%) │            │
+│     │       │ introductory anatomy    │                         │            │
+│     │       │ and physiology courses  │                         │            │
+│     │       │ Journal of College      │                         │            │
+│     │       │ Science Teaching        │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.44  │ Y. Boucher and A. Simms │ Søren Marcus Pedersen,  │ 1st        │
+│     │       │ (2020)                  │ Michael Friis Pedersen, │ author: Y. │
+│     │       │ The environmental and   │ Jens Erik Ørum, S.      │ Boucher    │
+│     │       │ social impacts of       │ Fountas, Athanasios Τ.  │ vs Søren   │
+│     │       │ critical minerals: A    │ Balafoutis, F.K. van    │ Marcus     │
+│     │       │ review                  │ Evert, Fenny van        │ Pedersen   │
+│     │       │ Journal of Cleaner      │ Egmond, Andrea Knierim, │ Author     │
+│     │       │ Production              │ Maria Lee Kernecker,    │ count: 2   │
+│     │       │                         │ and Abdul Mounem        │ vs 10      │
+│     │       │                         │ Mouazen (2020)          │ Title:     │
+│     │       │                         │ Economic, environmental │ partial    │
+│     │       │                         │ and social impacts      │ (88%)      │
+│     │       │                         │ Elsevier eBooks |       │            │
+│     │       │                         │ [openalex] (sim: 88%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.10  │ D. Karapliafis, U.      │ Dimitris Karapliafis,   │ OK         │
+│     │       │ Neri, I. Olendraite, J. │ Uri Neri, Ingrida       │            │
+│     │       │ Charon, S. Sakaguchi,   │ Olendraitė, Justine     │            │
+│     │       │ X. Hou, D. de Ridder,   │ Charon, Shoichi         │            │
+│     │       │ M. P. Zwart, and A.     │ Sakaguchi, Xin Hou, D.  │            │
+│     │       │ Kupczok (2026)          │ de Ridder, M. Zwart,    │            │
+│     │       │ RdRpCATCH: A unified    │ and Anne Kupczok (2026) │            │
+│     │       │ resource for RNA virus  │ RdRpCATCH: a unified    │            │
+│     │       │ discovery using viral   │ resource for RNA virus  │            │
+│     │       │ RNA-dependent RNA       │ discovery using viral   │            │
+│     │       │ polymerase profile      │ RNA-dependent RNA       │            │
+│     │       │ Hidden Markov models    │ polymerase profile      │            │
+│     │       │ biorxiv                 │ Hidden Markov models    │            │
+│     │       │                         │ bioRxiv |               │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ R. Garofalo (1999)      │ R. Garofalo (1999)      │ OK         │
+│     │       │ From Music Publishing   │ From Music Publishing   │            │
+│     │       │ to MP3: Music and       │ to MP3: Music and       │            │
+│     │       │ Industry in the         │ Industry in the         │            │
+│     │       │ Twentieth Century       │ Twentieth Century       │            │
+│     │       │ American Music          │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ Max L. Wilson (2023)    │ Max L Wilson (2023)     │ OK         │
+│     │       │ CHI2023 Course on How   │ CHI2023 Course on How   │            │
+│     │       │ to Peer Review for CHI  │ to Peer Review for CHI  │            │
+│     │       │ (and Beyond)            │ (and Beyond)            │            │
+│     │       │ CHI Extended Abstracts  │ Extended Abstracts of   │            │
+│     │       │                         │ the 2023 CHI Conference │            │
+│     │       │                         │ on Human Factors in     │            │
+│     │       │                         │ Computing Systems |     │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m30s

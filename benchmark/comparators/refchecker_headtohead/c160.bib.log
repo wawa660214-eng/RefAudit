@@ -1,0 +1,225 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c160.bib
+   Local File: c160.bib
+   file://refchecker_headtohead/c160.bib
+2026-12-22 00:10:58,316 - INFO - Processing BibTeX file: refchecker_headtohead/c160.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Evidence for publication bias in video game violence effects literature: A meta-analytic review
+       C. J. Ferguson
+       Aggression and Violent Behavior
+       2007
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1016/j.avb.2007.01.001
+[2/20] Federated Averaging in Out-of-Distribution Detection: Applications to Large Language Models
+       Kaito Ricci, Sota Goh, Sungwon Choi, Rafael Inoue, Sara Sucholutsky
+       ICLR
+       2023
+
+      ❓ Could not verify: Federated Averaging in Out-of-Distribution Detection: Applications to Large Language Models
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, OpenReview, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[3/20] Agentic Test-Time Scaling for WebAgents
+       Laura Martinez, Hassan Ahmed, Rina Taniguchi
+       2026
+       10.48550/arXiv.2602.12276
+       https://doi.org/10.48550/arxiv.2602.12276
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2602.12276
+       ArXiv URL: https://arxiv.org/abs/2602.12276
+      ❌ Error: no matching authors:
+                      cited:  Laura Martinez, Hassan Ahmed, Rina Taniguchi
+                      actual: Nicholas Lee, Lutfi Eren Erdogan, Chris Joseph John, Surya Krishnapillai, Michael W. Mahoney, Kurt Keutzer, Amir Gholami
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[4/20] Learning Fine-Grained Segmentation of 3D Shapes Without Part Labels
+       Xiaogang Wang, Xun Sun, Xinyu Cao, Kai Xu, Bin Zhou
+       CVPR
+       2021
+       10.1109/CVPR46437.2021.01014
+       https://doi.org/10.1109/cvpr46437.2021.01014
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr46437.2021.01014
+[5/20] Income Creation or Income Shifting? Behavioral Responses to the Tax Reform Act of
+       J. Slemrod
+       American Economic Review
+       1995
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/46a930080cdc68189324b5e13887e6e0d5a618c1
+[6/20] DEPTS: Deep Expansion Learning for Periodic Time Series Forecasting
+       Wei Fan, Shun Zheng, Xiaohan Yi, Wei Cao, Yanjie Fu, Jiang Bian, Tie-Yan Liu
+       NeurIPS
+       2022
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/d62fdf39a501f79df7c514a023e02a4dd0bcc967
+       ArXiv URL: https://arxiv.org/abs/2203.07681
+       DOI URL: https://doi.org/10.48550/arxiv.2203.07681
+      ⚠️  Warning: Venue mismatch:
+                      cited:  NeurIPS
+                      actual: International Conference on Learning Representations
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2203.07681
+[7/20] The global critical mineral challenge: Geopolitics, risks and mitigation
+       S. Ghosh
+       Resources Policy
+       2021
+
+      ❓ Could not verify: The global critical mineral challenge: Geopolitics, risks and mitigation
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[8/20] Explaining charter school effectiveness
+       J. D. Angrist, P. A. Pathak, C. R. Walters
+       American Economic Journal: Applied Economics
+       2013
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1257/app.5.4.1
+[9/20] An Extensible Orchestration and Protection Framework for Confidential Cloud Computing
+       Adil Ahmad, Alex Schultz, Byoungyoung Lee, Pedro Fonseca
+       OSDI
+       2023
+
+      ❓ Could not verify: An Extensible Orchestration and Protection Framework for Confidential Cloud Computing
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[10/20] The Golden Thread at the Heart of Tort Law: Protection from the Risk of Harm
+       J. Stapleton
+       Oxford Journal of Legal Studies
+       1998
+
+      ❓ Could not verify: The Golden Thread at the Heart of Tort Law: Protection from the Risk of Harm
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[11/20] Adversarial Style Augmentation via Large Language Model for Robust Fake News Detection
+       Sungwon Park, Sungwon Han, Xing Xie, Jae-Gil Lee, Meeyoung Cha
+       WWW
+       2025
+       10.1145/3696410.3714569
+       https://doi.org/10.1145/3696410.3714569
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3696410.3714569
+      ⚠️  Warning: Venue mismatch:
+                      cited:  WWW
+                      actual: on Web Conference
+[12/20] Big Bird: Transformers for Longer Sequences
+       Manzil Zaheer, Guru Guruganesh, Kumar Avinava Dubey, Joshua Ainslie, Chris Alberti, Santiago Ontanon, Philip Pham, Anirudh Ravula, Qifan Wang, Li Yang, Amr Ahmed
+       NeurIPS
+       2023
+       10.48550/arXiv.2007.14062
+       https://doi.org/10.48550/arxiv.2007.14062
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2007.14062
+       ArXiv URL: https://arxiv.org/abs/2007.14062
+      ⚠️  Warning: Year mismatch:
+                      cited:  2023
+                      actual: 2020
+[13/20] Time-aware tensor decomposition for sparse tensors
+       Dawon Ahn, Jun-Gi Jang, U Kang
+       Mach. Learn.
+       2022
+       10.1007/S10994-021-06059-7
+       https://doi.org/10.1007/s10994-021-06059-7
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1007/s10994-021-06059-7
+[14/20] Delaying the academy: A gap year education
+       J. O'Shea
+       Studies in Higher Education
+       2014
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/0afbda537241f4b25632d1a97f74a479839b6c54
+       DOI URL: https://doi.org/10.1080/13562517.2011.570438
+      ⚠️  Warning: Year mismatch:
+                      cited:  2014
+                      actual: 2011
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Studies in Higher Education
+                      actual: Teaching in Higher Education
+[15/20] A Population Coupling Model Identifies Reduced Propagation from V1 to Higher Visual Areas During Locomotion
+       Q. Xin, K. N. Urban, J. H. Siegle, R. E. Kass
+       AISTATS
+       2026
+       10.64898/2026.02.04.703681
+       https://doi.org/10.64898/2026.02.04.703681
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.04.703681
+[16/20] Black-Box Batch Active Learning for Regression
+       Andreas Kirsch
+       Trans. Mach. Learn. Res.
+       2023
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2302.08981
+       ArXiv URL: https://arxiv.org/abs/2302.08981
+[17/20] Assessing the vulnerability to climate change in coastal Bangladesh: Development and application of an analytical framework
+       R. Kumari, A. Choudhary, A. P. Dimri
+       Science of the Total Environment
+       2018
+
+      ❓ Could not verify: Assessing the vulnerability to climate change in coastal Bangladesh: Development and application of an analytical framework
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[18/20] The labor of surveillance and bureaucratized killing: New subjectivities of military drone operators
+       P. Asaro
+       Social Semiotics
+       2013
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/308c847fc79fbdeaa002dc15c27320e05c12c308
+       DOI URL: https://doi.org/10.1080/10350330.2013.777591
+[19/20] Does de-escalation training work? A systematic review and call for evidence in police use-of-force reform
+       R. S. Engel, H. D. McManus, T. D. Herold
+       Criminology \& Public Policy
+       2020
+
+       Matched Database: OpenAlex
+       Verified URL: https://doi.org/10.1111/1745-9133.12467
+[20/20] Game location effects in professional soccer: A case for emphasis on psychological factors
+       M. V. Jones, S. R. Bray, S. Olivier
+       Journal of Sports Sciences
+       2005
+
+      ❓ Could not verify: Game location effects in professional soccer: A case for emphasis on psychological factors
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 1
+⚠️  Total warnings: 5
+ℹ️  Total information: 1
+❓ Total unverified: 6
+🚩 Total likely hallucinated: 1
+🏅 Citation health: Critical — likely hallucinations present

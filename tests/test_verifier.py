@@ -301,6 +301,14 @@ def fake_http_get_json(url, timeout=None, retries=3):
     if "esummary.fcgi" in u and "12345678" in u:
         return 200, {"result": {"uids": ["12345678"], "12345678": PM_REC}}
 
+    if "openreview.net/notes/search" in u:
+        if "unanswered" in u:
+            return -1, None
+        if "spherical" in u and "api.openreview" in u:
+            return 200, {"notes": [{"id": "x1", "forum": "x1", "content": {
+                "title": "Spherical Message Passing for 3D Molecular Graphs", "authors": ["Yi Liu", "Limei Wang"], "venue": "ICLR 2022 Poster"}}]}
+        return 200, {"notes": []}
+
     raise AssertionError("test fixture missing for URL: " + url)
 
 
@@ -441,7 +449,7 @@ def test_v3_scenarios():
         r = vr.check_reference(_ref(
             id="22", title="Pollinator corridors openalex down pubmed down urban heat islands",
             journal="Journal of Applied Ecology", authors="Harper, L.", year=2021, doi=""))
-        check("v3 single source answered -> warn", r["verdict"] == "NOT_FOUND_IN_CROSSREF", r["verdict"])
+        check("v3 single source answered -> warn", r["verdict"] == "LOOKUP_INCOMPLETE" and r["severity"] == "WARN", r["verdict"])
 
         # found only in OpenAlex -> DOI suggested from OpenAlex, corrected APA produced
         r = vr.check_reference(_ref(
@@ -701,7 +709,7 @@ def test_v303_fixes():
                      ("PRL", "Physical Review Letters"),
                      ("JACS", "Journal of the American Chemical Society")):
         sc = js(ab, full)
-        check("acronym %s loose" % ab, vr.JOURNAL_BAD <= sc < vr.JOURNAL_OK, str(sc))
+        check("acronym %s no mismatch" % ab, vr.JOURNAL_BAD <= sc, str(sc))   # known acronyms match since 3.1.1
     check("acronym of another journal", js("PNAS", "Physical Review Letters") < vr.JOURNAL_BAD)
     check("lower-case word is no acronym", js("pnas", "Physical Review Letters") < vr.JOURNAL_BAD)
 
@@ -750,7 +758,465 @@ def test_v303_fixes():
     finally:
         vr.check_reference = real
     check("Ctrl-C -> exit 130", rc == 130, str(rc))
-    check("version 3.0.3", vr.__version__ == "3.0.3")
+
+
+# ==========================================================================
+# v3.1.0: fixes requested in peer review
+# ==========================================================================
+def test_v310_fixes():
+    import subprocess
+    import sources as S
+    real, real_sources = vr.http_get_json, list(vr.SOURCES)
+    fab = dict(title="Nano-enhanced perpetual motion harvesting device with zero point energy",
+               authors="Q. Nobody", year=2022)
+
+    # PubMed author list is no longer overwritten by the journal title
+    m = S.pubmed_extract(PM_REC)
+    check("310 pubmed authors", m["authors_full"] == ["Okafor, C. N.", "Lindqvist, P."], str(m["authors_full"]))
+    check("310 pubmed journal", m["container"] == "Kidney International", m["container"])
+    lancet = dict(PM_REC, fulljournalname="Lancet (London, England)", source="Lancet")
+    apa = vr.format_apa(vr.corrected_record(_ref(title="x"), S.pubmed_extract(lancet)))
+    check("310 pubmed apa", apa.startswith("Okafor, C. N., & Lindqvist, P. (2018)"), apa)
+
+    def router(down=(), registry=True):
+        def get(url, timeout=None, retries=3):
+            u = unquote(url).lower()
+            if "openalex" in down and "api.openalex.org" in u: return 503, None
+            if "crossref" in down and "query.bibliographic" in u: return 429, None
+            if "pubmed" in down and "eutils" in u: return 429, None
+            if "updates" in down and "filter=updates" in u: return 429, None
+            if "datacite" in down and "datacite" in u: return 503, None
+            if not registry and "/journals?" in u: return 429, None
+            return fake_http_get_json(url)
+        return get
+
+    try:
+        vr.SOURCES = ["crossref", "openalex", "pubmed"]
+        for jn in ("Journal of Infinite Energy Research", "Journal of Applied Ecology"):
+            known = "Applied" in jn
+            tag = "known" if known else "unregistered"
+            vr.http_get_json = router()
+            r = vr.check_reference(_ref(journal=jn, **fab))
+            check("310 %s complete -> ERROR" % tag, r["severity"] == "ERROR" and r["lookup"] == "NOT_FOUND_COMPLETE",
+                  r["verdict"])
+            for down in (["openalex"], ["crossref"], ["openalex", "pubmed"], ["crossref", "pubmed"]):
+                vr.http_get_json = router(down)
+                r = vr.check_reference(_ref(journal=jn, **fab))
+                check("310 %s, %s down -> undecided" % (tag, "+".join(down)),
+                      r["verdict"] == "LOOKUP_INCOMPLETE" and r["severity"] == "WARN"
+                      and r["lookup"] == "NOT_FOUND_INCOMPLETE", r["verdict"])
+            vr.http_get_json = router(["pubmed"])
+            r = vr.check_reference(_ref(journal=jn, **fab))
+            check("310 %s, pubmed down -> still decided" % tag, r["severity"] == "ERROR", r["verdict"])
+            vr.http_get_json = router(registry=False)
+            r = vr.check_reference(_ref(journal=jn, **fab))
+            check("310 %s, registry down -> undecided" % tag, r["verdict"] == "LOOKUP_INCOMPLETE", r["verdict"])
+            vr.http_get_json, vr.SOURCES = router(), ["crossref"]
+            r = vr.check_reference(_ref(journal=jn, **fab))
+            check("310 %s, --sources crossref never accuses" % tag, r["verdict"] == "NOT_FOUND_IN_CROSSREF", r["verdict"])
+            vr.SOURCES = ["crossref", "openalex", "pubmed"]
+        vr.http_get_json = router(["crossref", "openalex", "pubmed"])
+        r = vr.check_reference(_ref(journal="Journal of Applied Ecology", **fab))
+        check("310 all down -> UNAVAILABLE", r["verdict"] == "NETWORK_ERROR" and r["lookup"] == "UNAVAILABLE", r["verdict"])
+
+        # a failed retraction query is reported, not read as "no retraction"
+        gw = _ref(title=GW_MSG["title"][0], journal="Physical Review Letters", authors="B. P. Abbott",
+                  year=2016, doi="10.1103/physrevlett.116.061102")
+        vr.http_get_json = router(["updates"])
+        r = vr.check_reference(gw)
+        check("310 retraction unchecked", r["retraction"].startswith("NOT_CHECKED"), r["retraction"])
+        vr.http_get_json = router(["datacite"])
+        r = vr.check_reference(_ref(title="Dataset of vibration measurements", doi="10.5281/zenodo.1234567"))
+        check("310 datacite down -> NETWORK_ERROR", r["verdict"] == "NETWORK_ERROR", r["verdict"])
+
+        # several registry records match: all are listed for the user
+        vr.http_get_json = router()
+        r = vr.check_reference(_ref(title=DUP_A["title"][0], authors="Pastushenkov, Y. G.", year=2002))
+        check("310 alternatives listed", len(r["alternative_records"]) == 1
+              and any("[REVIEW]" in i for i in r["issues"]), str(r["alternative_records"]))
+        long_title = ("Deep learning for structural health monitoring of bridges")
+        ref = _ref(title=long_title, authors="Zhang, Y.", journal="Engineering Structures", year=2017)
+        res = vr.check_reference(ref)
+        out = os.path.join(tempfile.mkdtemp(), "f.json")
+        vr.write_fixed([ref], [res], out)
+        e = json.load(open(out, encoding="utf-8"))[0]
+        check("310 original kept", e["_original"].get("year") == 2017 and e["year"] == 2020
+              and e["_source_record"]["doi"] == "10.1016/j.engstruct.2020.111234", str(e))
+
+        # self-correction: an outage that ends is settled in the recheck pass
+        ref = _ref(id="1", journal="Journal of Applied Ecology", **fab)
+        vr.http_get_json = router(["openalex"])
+        results = [vr.check_reference(ref)]
+        vr.http_get_json = router()
+        n = vr.recheck_undecided([ref], results, {}, 1, 0)
+        check("310 recheck settles", n == 1 and results[0]["verdict"] == "LIKELY_FABRICATED"
+              and results[0]["first_pass_verdict"] == "LOOKUP_INCOMPLETE", str(results[0]["verdict"]))
+        vr.http_get_json = router(["openalex"])
+        results = [vr.check_reference(ref)]
+        n = vr.recheck_undecided([ref], results, {}, 2, 0)
+        check("310 lasting outage stays undecided", n == 0 and results[0]["verdict"] == "LOOKUP_INCOMPLETE")
+    finally:
+        vr.http_get_json, vr.SOURCES = real, real_sources
+
+    # cache: fresh entries are used, stale and undated entries are fetched again; failures never stored
+    class Resp:
+        def __init__(self, code, body): self.status_code, self._b, self.headers = code, body, {}
+        def json(self): return self._b
+
+    class Sess:
+        def __init__(self, code): self.code, self.n = code, 0
+        def get(self, *a, **k): self.n += 1; return Resp(self.code, {"new": 1})
+    old = (vr._session, vr.CACHE, vr.SLEEP_S, vr.requests)
+    try:
+        vr.requests, vr.SLEEP_S = vr.requests or object(), 0.0
+        now = int(vr.time.time())
+        vr._session = s = Sess(200)
+        vr.CACHE = {"u1": [200, {"old": 1}, now], "u2": [200, {"old": 1}, now - 30 * 86400], "u3": [200, {"old": 1}]}
+        check("310 cache fresh", vr.http_get_json("u1")[1] == {"old": 1} and s.n == 0)
+        check("310 cache stale", vr.http_get_json("u2")[1] == {"new": 1} and s.n == 1)
+        check("310 cache undated", vr.http_get_json("u3")[1] == {"new": 1} and s.n == 2)
+        sleep, vr.time.sleep = vr.time.sleep, lambda s_: None
+        try:
+            vr._session = Sess(429)
+            st, _ = vr.http_get_json("u4", retries=2)
+        finally:
+            vr.time.sleep = sleep
+        check("310 failures never cached", st == 429 and "u4" not in vr.CACHE and vr._session.n == 2)
+    finally:
+        vr._session, vr.CACHE, vr.SLEEP_S, vr.requests = old
+
+    # venue acronyms: printed in the container = match; spelled by its words = loose; else no match
+    cvpr = "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    nips = "Advances in Neural Information Processing Systems 36"
+    check("310 acronym printed", vr.journal_similarity("CVPR", cvpr) >= vr.JOURNAL_OK)
+    for acr, full in (("NeurIPS", nips), ("NIPS", nips), ("PNAS", "Proceedings of the National Academy of Sciences"),
+                      ("ICLR", "International Conference on Learning Representations")):
+        sim = vr.journal_similarity(acr, full)
+        check("310 acronym spelled " + acr, vr.JOURNAL_BAD <= sim, str(sim))
+    check("310 wrong acronym", max(vr.journal_similarity("JAMA", "The Lancet"),
+                                   vr.journal_similarity("ICML", cvpr)) < vr.JOURNAL_BAD)
+
+    # preprint records, future years, unregistered DOI prefixes, DataCite authors
+    pre = {"title": ["Accelerating motion planning via optimal transport"], "container-title": [],
+           "issued": {"date-parts": [[2021]]}, "author": [{"family": "Le", "given": "An"}],
+           "DOI": "10.1101/2021.01.01.000001", "type": "posted-content"}
+    data = {"data": {"attributes": {"titles": [{"title": pre["title"][0]}], "publisher": "arXiv",
+                                    "creators": [{"name": "Le, An", "familyName": "Le"}], "publicationYear": 2021}}}
+
+    def net(url, timeout=None, retries=3):
+        if "handles" in url:
+            return (200, {"responseCode": 1}) if "10.48550" in url else (400, {"responseCode": 301})
+        if "datacite" in url:
+            return 200, data
+        if "/works/10.1101" in url:
+            return 200, {"message": dict(pre)}
+        if "/works/10." in url:
+            return 404, None
+        if "/journals" in url:
+            return 200, {"message": {"items": []}}
+        if "crossref" in url:
+            return 200, {"message": {"items": [dict(pre)]}}
+        return 200, {"results": [], "esearchresult": {"idlist": []}}
+    t, au = pre["title"][0], "Le, An"
+    vr.http_get_json = net
+    try:
+        ref = _ref(title=t, authors=au, journal="NeurIPS", year=2023)
+        r = vr.check_reference(ref)
+        check("310 preprint record: venue unconfirmed", r["severity"] == "WARN"
+              and any("VENUE_UNCONFIRMED" in i for i in r["issues"]), r["verdict"])
+        check("310 preprint keeps cited venue", r["corrected"]["journal"] == "NeurIPS"
+              and r["corrected"]["year"] == 2023, str(r["corrected"]))
+        r = vr.check_reference(_ref(title=t, authors=au, journal="NeurIPS", year=2023, doi=pre["DOI"]))
+        check("310 preprint DOI: venue unconfirmed", r["verdict"] == "VERIFIED_WARN", r["verdict"])
+        r = vr.check_reference(_ref(title=t, authors=au, journal="bioRxiv", year=2093))
+        check("310 future year", r["verdict"] == "IMPLAUSIBLE_YEAR" and r["severity"] == "ERROR", r["verdict"])
+        r = vr.check_reference(_ref(title=t, authors=au, journal="NeurIPS", year=2023, doi="10.77771/kmd2gsa23f"))
+        check("310 unregistered prefix is not an outage", r["verdict"] == "DOI_NOT_FOUND", r["verdict"])
+        r = vr.check_reference(_ref(title=t, authors="Smith, J.; Jones, K.", journal="arXiv", year=2021,
+                                    doi="10.48550/arxiv.2101.00001"))
+        check("310 DataCite author check", r["verdict"] == "AUTHOR_MISMATCH", r["verdict"])
+        r = vr.check_reference(_ref(title=t, authors=au, journal="arXiv", year=2021, doi="10.48550/arxiv.2101.00001"))
+        check("310 DataCite match", r["verdict"] == "VERIFIED_DATACITE", r["verdict"])
+    finally:
+        vr.http_get_json = real
+
+    # PubMed: words it does not index never enter the query; a misprint triggers a shorter one
+    import sources as _s
+    seen = []
+
+    def pm(url, *a, **k):
+        seen.append(vr.html.unescape(url).replace("%20", " ").replace("%5B", "[").replace("%5D", "]"))
+        return 200, {"esearchresult": {"idlist": []}, "results": []}
+    vr.http_get_json = pm
+    try:
+        _s.pubmed_search("Heterochromatin islands and their dynamic reorganization with three features", "Imai")
+        check("310 pubmed stopwords", "their[ti]" not in seen[0] and "with[ti]" not in seen[0]
+              and "heterochromatin[ti]" in seen[0], seen[0])
+        check("310 pubmed second query", len(seen) == 2 and "imai[au]" in seen[1] and seen[1].count("[ti]") == 4,
+              str(seen[1:]))
+        seen.clear()
+        _s.openalex_search("Heterochromatin islands and their dynamic reorganization", "Imai")
+        check("310 openalex second query", len(seen) == 2 and "raw_author_name.search:imai" in seen[1], str(seen))
+    finally:
+        vr.http_get_json = real
+
+    # volume, pages, first author and wording are compared as well
+    rec = {"title": "Monitoring of long bridges with fibre sensors", "families": ["ito", "kato"], "volume": "21",
+           "page": "1273-1296", "authors_full": ["Ito, K.", "Kato, R."], "container": "Eng. Struct."}
+    base = dict(title=rec["title"], authors="Ito, K.; Kato, R.", year=2020, volume="21", pages="1273-96")
+    for name, change, word in (("none", {}, ""), ("volume", {"volume": "12"}, "volume"),
+                               ("pages", {"pages": "1373-1396"}, "pages"), ("start page only", {"pages": "1273"}, ""),
+                               ("first author", {"authors": "Smith, J.; Kato, R."}, "first author"),
+                               ("title", {"title": "Monitoring of short tunnels with fibre sensors"}, "title")):
+        ref = _ref(**dict(base, **change))
+        got = vr.field_differences(ref, rec, vr.match_scores(ref, rec))
+        check("310 field differences: " + name, (len(got) == 1 and word in got[0]) if word else got == [], str(got))
+
+    # printed entries
+    import run_audit as ra
+    for name, text, want in (
+        ("vancouver subtitle", "Rodbell M. Metabolism of isolated fat cells. I. Effects of hormones on glucose "
+         "metabolism and lipolysis. J Biol Chem. 1964; 239: 375-80.", {"journal": "J Biol Chem", "volume": "239"}),
+        ("vancouver supplement", "Despres JP, Brun LD. The insulin resistance syndrome. Int J Obes. 1995; 19 Suppl 1: "
+         "S76-86.", {"journal": "Int J Obes", "pages": "S76-86", "n_authors": 2}),
+        ("vancouver book", "Halliwell B, Gutteridge JMC. Free Radicals in Biology and Medicine. 3rd ed. Oxford: "
+         "Oxford University Press; 1998.", {"title": "Free Radicals in Biology and Medicine", "type": "book"}),
+        ("springer", "Anosov, D.V.: Geodesic flows on closed manifolds. Proc. Steklov Math. Inst. 90 (1967)",
+         {"title": "Geodesic flows on closed manifolds", "year": "1967", "volume": "90"}),
+        ("harvard quoted", "Davis, E. (2008), \u201cColleges need clear paths\u201d, Journal of Higher Education, "
+         "Vol. 12 No. 3, pp. 45-67.", {"title": "Colleges need clear paths", "journal": "Journal of Higher Education",
+                                       "volume": "12", "issue": "3", "pages": "45-67"})):
+        got = ra.parse_entry(text, 1)
+        check("310 parse " + name, all(got.get(k) == v for k, v in want.items()), str({k: got.get(k) for k in want}))
+
+    # missing python-docx -> one-line hint, exit 2; --help on the small utilities
+    src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src")
+    d = tempfile.mkdtemp()
+    open(os.path.join(d, "p.docx"), "wb").close()
+    code = ("import sys; sys.modules['docx']=None; sys.path.insert(0, %r); import verify_references as v; "
+            "sys.exit(v.main([%r, '--offline']))" % (src, os.path.join(d, "p.docx")))
+    r = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)
+    check("310 docx hint", r.returncode == 2 and "pip install python-docx" in r.stderr
+          and "Traceback" not in r.stderr, r.stderr[-200:])
+    for tool in ("make_apa7.py", "check_clean.py"):
+        r = subprocess.run([sys.executable, os.path.join(src, tool), "--help"], capture_output=True, text=True)
+        check("310 --help " + tool, r.returncode == 0 and "usage" in r.stdout, r.stderr[-200:])
+
+
+def test_v311_fixes():
+    """Faults that the held-out evaluation of version 3.1.0 brought to light."""
+    js = vr.journal_similarity
+    # venue acronyms: known ones are expanded, unknown ones contradict nothing, known wrong ones still do
+    check("311 WWW", js("WWW", "Proceedings of the ACM on Web Conference 2025") >= vr.JOURNAL_OK)
+    check("311 KDD", js("KDD", "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining") >= vr.JOURNAL_OK)
+    reg = lambda name: (0.4, "Quarterly Xylography", "") if name == "QXYZ" else (1.0, name, "1234-5678")
+    check("311 unknown acronym", vr.unknown_acronym({"journal": "QXYZ"}, reg))
+    check("311 acronym that is a journal title", not vr.unknown_acronym({"journal": "LEUKOS"}, reg))
+    check("311 known wrong acronym", js("CVPR", "Journal of Applied Botany") < vr.JOURNAL_BAD)
+    # bioRxiv preprints carry no container in Crossref
+    pre = {"title": "A long enough title about cellulosome structure", "container": "", "containers": [], "type": "posted-content",
+           "year": 2026, "families": ["minor"], "authors_full": ["Minor, C. M."], "doi": "10.64898/2026.02.05.704116"}
+    ref = {"title": pre["title"], "authors": "C. M. Minor", "journal": "biorxiv", "year": 2026}
+    check("311 bioRxiv cited as bioRxiv", vr.match_scores(ref, pre)["journal"] == 1.0 and not vr.venue_unconfirmed(ref, pre))
+    ref["journal"] = "AISTATS"
+    check("311 preprint cited as a conference", vr.venue_unconfirmed(ref, pre))
+    pre["type"] = "journal-article"
+    check("311 record without a venue", vr.venue_unconfirmed(ref, pre))
+    # family and given name exchanged on the record
+    rec = {"title": "The future of a demographic overachiever", "container": "Population and Development Review",
+           "containers": ["Population and Development Review"], "year": 2011, "families": ["feng"], "authors_full": ["Feng, W."],
+           "doi": "10.1/x", "type": "journal-article", "source": "crossref"}
+    ref = {"title": rec["title"], "authors": "F. Wang", "journal": "Population and Development Review", "year": 2011}
+    check("311 name order", not vr._author_disjoint(ref, rec) and vr.match_scores(ref, rec)["first_author"])
+    check("311 name order, comma", not vr._author_disjoint(dict(ref, authors="Wang, F."), rec))
+    check("311 other author", vr._author_disjoint(dict(ref, authors="G. Wang"), rec))
+    # other authors in one index are no accusation while the other general index is silent
+    keep = vr.multi_search, vr.cr_journal_registry
+    sc = vr.match_scores(dict(ref, authors="G. Miller"), rec)
+    agg = {"best": None, "chimera": (sc, rec), "closest": None, "answered": ["crossref"], "failed": ["openalex"],
+           "found_in": [], "per_source": {}, "accepted": []}
+    vr.multi_search = lambda *a, **k: agg
+    r = vr.check_reference(vr._normalise_entry(dict(ref, authors="G. Miller", id="1"), 1))
+    check("311 chimera during an outage", r["verdict"] == "LOOKUP_INCOMPLETE" and r["severity"] == "WARN", r["verdict"])
+    agg.update(answered=["crossref", "openalex"], failed=[])
+    r = vr.check_reference(vr._normalise_entry(dict(ref, authors="G. Miller", id="1"), 1))
+    check("311 chimera, both answered", r["verdict"] == "AUTHOR_MISMATCH" and r["severity"] == "ERROR", r["verdict"])
+    rec.update(doi="", container="Rothamsted Repository (Rothamsted)", containers=["Rothamsted Repository (Rothamsted)"])
+    r = vr.check_reference(vr._normalise_entry(dict(ref, authors="G. Miller", id="1"), 1))
+    check("311 other authors on a repository record", r["severity"] == "WARN", r["verdict"])
+    rec.update(doi="10.1/x", container="Population and Development Review", containers=["Population and Development Review"])
+    check("311 institution as author", vr.weak_author_evidence({"authors": "World Health Organization"}, rec)
+          and not vr.weak_author_evidence({"authors": "G. Miller", "title": rec["title"]}, rec))
+    check("311 one-word title", vr.weak_author_evidence({"authors": "Brown, G. H.", "title": "Photochromism"}, rec))
+    # a paper missing from both indexes, cited from a venue that registers no DOIs
+    agg.update(chimera=None)
+    vr.cr_journal_registry = lambda *a, **k: (0.0, None, None)
+    r = vr.check_reference(vr._normalise_entry(dict(ref, journal="OSDI", id="1"), 1))
+    check("311 USENIX venue", r["verdict"] == "UNVERIFIABLE_TYPE" and r["severity"] == "WARN", r["verdict"])
+    r = vr.check_reference(vr._normalise_entry(dict(ref, journal="Journal of Imaginary Results", id="1"), 1))
+    check("311 other unknown venue", r["verdict"] == "NOT_FOUND_ANYWHERE" and r["severity"] == "ERROR", r["verdict"])
+    vr.multi_search, vr.cr_journal_registry = keep
+    # initials decide when a family name is shared by chance
+    rec = {"families": ["tong", "mehfooz", "zhang"], "authors_full": ["Tong, M.", "Mehfooz, F.", "Zhang, S."]}
+    check("311 shared family name, other initial",
+          vr._author_disjoint({"authors": "Michael Zhang; Jennifer Liu; Robert Chen"}, rec)
+          and not vr._author_disjoint({"authors": "Shu Zhang; Jennifer Liu; Robert Chen"}, rec)
+          and not vr._author_disjoint({"authors": "Zhang, S.; Liu, J.; Chen, R."}, rec)
+          and not vr._author_disjoint({"authors": "Michael Zhang"}, rec))
+    check("311 openRxiv prefix", vr.prefix_hint_conflict("bioRxiv", "10.64898/2026.02.04.1") is None
+          and vr.prefix_hint_conflict("bioRxiv", "10.1016/j.x.2020.1") is not None)
+    # single words replaced in the title, and authors left out
+    t = "Artificial intelligence in ovarian management: a systematic review and meta-analysis"
+    check("311 replaced word", vr.title_word_changes(t.replace("review", "survey"), t) == ("survey", "review"))
+    check("311 spelling variants", vr.title_word_changes("Modelling of real time colour effects in cells", "Modeling of real-time color effect in cells") is None
+          and vr.title_word_changes("A short title", "A short title: with a subtitle") is None)
+    sc = {"title": 1.0}
+    rec = {"title": t, "families": ["liu", "jiang", "wu"], "authors_full": ["Liu, H.", "Jiang, D.", "Wu, B."]}
+    d = lambda au: " ".join(vr.field_differences({"title": t, "authors": au}, rec, sc))
+    check("311 authors left out", "names 2 authors" in d("H. Liu; B. Wu") and not d("H. Liu; D. Jiang; et al.") and not d("Liu, H.; Jiang, D.; Wu, B."))
+    # printed styles that the plain-text parser misread
+    import refinput
+    g = lambda x: refinput.parse_text(x)[0]
+    e = g("Hall R.B. and Ruiz-Diaz J. (1999): Generalized elasticity. - J. Thermal Stresses, vol.22, No.4, pp.451-470.")
+    check("311 'Title. - Journal, vol.22'", (e["journal"], e["volume"], e["issue"], e["pages"]) == ("J. Thermal Stresses", "22", "4", "451-470")
+          and e["authors"] == "Hall, R.B.; Ruiz-Diaz, J.", str(e))
+    e = g("Durand, J.K. and Baldwin, A.S. (2017) Targeting kinases for therapy. Adv. Protein Chem. Struct. Biol. 107, 77-115.")
+    check("311 abbreviated journal", e["title"] == "Targeting kinases for therapy" and e["journal"] == "Adv. Protein Chem. Struct. Biol.", str(e))
+    e = g("Nakane, R. and Ezawa, H. (eds.) (2007) Collected Correspondence, Vol. III. Misuzu Shobo, Tokyo, p. 952.")
+    check("311 volume of a book", e["type"] == "other" and e["title"].endswith("Vol III"), str(e))
+    check("311 ibid", not g("Ibid (1953): New aspects of convection. Trans. Am. Soc. Eng., vol.75, pp.12-19.").get("authors"))
+
+
+def test_v312_fixes():
+    """Faults found on the first contact of version 3.1.1 with the confirmation sets."""
+    import refinput
+    g = lambda x: refinput.parse_text(x)[0]
+    au = lambda x: g(x)["authors"]
+    check("312 parentheses in a DOI", vr.DOI_FIND_RE.search("doi: https://doi.org/10.1016/S0300-9572(03)00037-6.").group(0).rstrip(".")
+          == "10.1016/S0300-9572(03)00037-6" and vr.DOI_FIND_RE.search("(see 10.1000/abc-1)").group(0) == "10.1000/abc-1")
+    e = g("Mazer SP, Bai D, et al. Reverse CPR: a pilot study. Resuscitation. 2003;57(3):279-85. doi: 10.1016/S0300-9572(03)00037-6.")
+    check("312 such a DOI in a printed entry", e["doi"] == "10.1016/s0300-9572(03)00037-6" and e["authors"] == "Mazer, SP; Bai, D", str(e))
+    check("312 full given names", au("Ortner, Sherry B. (1984). Theory in Anthropology. Society and History, 26(1), 126-166.") == "Ortner, Sherry B.")
+    check("312 first author inverted", au("Barnes, Douglas F., Kerry Krutilla y William Hyde (2004), The Urban Transition. Nueva York, Banco Mundial.")
+          == "Barnes, Douglas F.; Krutilla, Kerry; Hyde, William")
+    check("312 all authors inverted", au("Thomson, Elizabeth, McDonald, Elaine y Bumpass, Larry L. (1990). Fertility desires. Demography, 27(4), 579-588.")
+          == "Thomson, Elizabeth; McDonald, Elaine; Bumpass, Larry L")
+    check("312 initials first", au("H. J. Kharat, K. P. Kakde, and M. D. Shrisat (2007). Polymer films. Polymer, 18, 397.") == "Kharat, H. J.; Kakde, K. P.; Shrisat, M. D.")
+    check("312 hyphenated initials", au("Kwon M-J, Kim E-H. Optimizing resuscitation. Anesth Analg. 2017;124(2):520-3.") == "Kwon, M-J; Kim, E-H")
+    check("312 institutions stay whole", au("Ministry of Education (2014). People and culture. Taipei: MOE.") == "Ministry of Education"
+          and au("Smith, J., & Lee, K. (2014). A title. Journal X, 1(2), 3-4.") == "Smith, J.; Lee, K.")
+    check("312 month is no journal", not g("Milton, S. 2018. Refugees long for home. Al Jazeera. November 12.").get("journal"))
+    check("312 reprint year", g("De Certeau, M. (2006 [1975]). La escritura de la historia. Mexico: UIA.").get("year") == "2006")
+    rev = {"doi": "10.1/r", "type": "journal-article", "container": "Region y Sociedad", "containers": ["Region y Sociedad"], "families": ["vasquez"]}
+    book = {"title": "Como negocian las mujeres sus derechos en el mundo", "authors": "Petchesky, R.", "type": "other", "raw": "x"}
+    check("312 review of the book cited", vr.weak_author_evidence(book, rev) and not vr.weak_author_evidence(dict(book, type="journal", journal="J"), rev))
+    check("312 aggregator is no venue", vr.is_repository_copy({"container": "zbMATH Open"}) and not vr.is_repository_copy({"container": "Mathematics"}))
+    check("312 acronym inside a longer name", vr.journal_similarity("CHI Extended Abstracts", "Extended Abstracts of the 2023 CHI Conference on Human Factors") >= vr.JOURNAL_OK
+          and vr.journal_similarity("Journal of Chemistry", "Journal of Medicinal Chemistry") < 0.9)
+    rec = {"families": ["tong", "zhang", "initiative"], "authors_full": ["Tong, M.", "Zhang, S.", "the Neuroimaging Initiative"]}
+    check("312 initials beside a group author", vr._author_disjoint({"authors": "Michael Zhang; Jennifer Liu; Robert Chen"}, rec))
+
+
+def test_v320_fixes():
+    """Repairs made after the third set of printed references (31 false alarms in 240)."""
+    import refinput
+    import run_audit
+    import sources
+    g = lambda x: refinput.parse_text(x)[0]
+    # letters outside a-z were deleted before two titles were compared
+    uk = "Європейські стандарти забезпечення якості вищої освіти"
+    check("320 a Cyrillic title equals itself", vr.title_similarity(uk, uk) == 1.0 and len(vr.norm_text(uk)) > 40, vr.norm_text(uk))
+    check("320 two Cyrillic titles differ", vr.title_similarity(uk, "Історія української літератури двадцятого століття") < vr.TITLE_WEAK)
+    check("320 a Chinese title keeps its characters", vr.norm_text("濕地環境教育") == "濕地環境教育" and vr.text_length("濕地環境教育") == 18)
+    check("320 letters without decomposition", vr.norm_text("Yıldız Øster Łódź Straße") == "yildiz oster lodz strasse", vr.norm_text("Yıldız Øster Łódź Straße"))
+    check("320 the query keeps the original script", vr.query_text(uk).startswith("європейські") and vr.query_text("β-carotene and vision").strip() == "carotene and vision",
+          vr.query_text("β-carotene and vision"))
+    check("320 Cyrillic author list", vr.cited_families("Луговий, В.І., Регейло, І.Ю.") == ["luhovyi", "reheilo"], str(vr.cited_families("Луговий, В.І., Регейло, І.Ю.")))
+    check("320 romanizations agree", vr._loose("lokshyna") == vr._loose("lokshina"))
+    check("320 family name printed first", vr.cited_families("Thomson, Elizabeth; McDonald, Elaine") == ["thomson", "mcdonald"])
+    # languages
+    check("320 language of a title", vr.not_english(uk) and vr.not_english("La escritura de la historia") and not vr.not_english("The writing of history")
+          and not vr.not_english("Nature"))
+    check("320 title with its translation", vr.split_translation("Yevropa osvity [The Europe of education]") == ["Yevropa osvity", "The Europe of education"]
+          and vr.split_translation("A title [sic]") == ["A title [sic]"])
+    # titles
+    check("320 a fragment is no short form", vr.title_similarity("Nature and Function", "Nature and functions of autoantibodies in health") < vr.TITLE_STRONG)
+    check("320 a missing subtitle still is", vr.title_similarity("The structure of scientific revolutions", "The structure of scientific revolutions: fiftieth anniversary edition") >= vr.TITLE_STRONG)
+    check("320 leading words abbreviated", vr.journal_similarity("Transp Res Rec", "Transportation Research Record: Journal of the Transportation Research Board") >= vr.JOURNAL_OK)
+    # sources that cannot contradict a venue
+    check("320 repository by source type", vr.is_repository_copy({"container": "AVESIS", "source_type": "repository"})
+          and not vr.is_repository_copy({"container": "Ecology", "source_type": "journal"}))
+    check("320 proceedings series", vr.venue_unconfirmed({"journal": "International Conference on Applied Physics"}, {"container": "Journal of Physics: Conference Series"}))
+    # books
+    book = {"title": "Microwave molecular spectra and the structure of small molecules", "authors": "Gordy, W.; Cook, R.L.", "type": "other", "venue_is_publisher": True, "journal": "Wiley, New York"}
+    check("320 books share titles", vr.weak_author_evidence(book, {"families": ["smith"], "doi": "10.1/y", "container": "J"})
+          and not vr.weak_author_evidence(dict(book, doi="10.1/x"), {"families": ["smith"], "doi": "10.1/y", "container": "J"}))
+    # template text in the author field
+    check("320 placeholder authors", vr.placeholder_authors("Jane Doe; John Doe") and vr.placeholder_authors("Firstname Lastname and Another Author")
+          and not vr.placeholder_authors("Doe, J.; Smith, A. et al."))
+    # when silence is weak evidence, and when it is not
+    silent = {"title": "Vplyv temperatury na vlastyvosti", "journal": "Naukovi zapysky", "year": "2015"}
+    check("320 silence on an unregistered foreign journal", bool(vr.coverage_gap(silent, 0.1)) and not vr.coverage_gap(silent, 1.0))
+    check("320 silence on an English article", not vr.coverage_gap({"title": "Deep learning for wetlands", "journal": "Journal of Wetland AI", "year": "2021"}, 0.1))
+    # entries printed without a title
+    e = g("S. Kirkpatrick, C.D. Gelatt, M.P. Vecchi, Science 220, 671 (1983).")
+    check("320 physics style without title", (e["journal"], e["volume"], e["pages"], e["year"], e.get("title") or "") == ("Science", "220", "671", "1983", ""), str(e))
+    rec = {"title": "Optimization by simulated annealing", "families": ["kirkpatrick", "gelatt", "vecchi"], "container": "Science", "containers": ["Science"],
+           "volume": "220", "page": "671-680", "year": 1983, "doi": "10.1126/science.220.4598.671"}
+    keep = sources.crossref_search
+    try:
+        sources.crossref_search = lambda *a, **k: ("ok", [rec])
+        check("320 found by its coordinates", (vr.coordinate_search(e)[1] or {}).get("doi") == rec["doi"])
+        check("320 not with another first page", vr.coordinate_search(dict(e, pages="672"))[1] is None)
+        check("320 not with another first author", vr.coordinate_search(dict(e, authors="Smith, A."))[1] is None)
+    finally:
+        sources.crossref_search = keep
+    check("320 access notes are no title", "Available" not in str(g("Petrenko, O. (2012). Quality of education. Osvita, 4(2), 11-19. Available at: http://x.org/a").get("pages")))
+
+
+def test_v330_fixes():
+    """Repairs made after the second confirmation set of records (5 false alarms in 120)."""
+    import refinput
+    ref = {"title": "Spherical Message Passing for 3D Molecular Graphs", "authors": "Yi Liu; Limei Wang", "journal": "ICLR", "year": "2022"}
+    keep = vr.http_get_json
+    try:
+        vr.http_get_json = fake_http_get_json
+        st, m = vr.last_witness(ref)
+        check("330 OpenReview confirms a conference paper", st == "ok" and m and m["container"] == "ICLR 2022 Poster" and m["year"] == 2022, str(m))
+        check("330 the venue named by OpenReview is read", m["containers"] == ["ICLR"], str(m["containers"]))
+        check("330 a conference that does not exist", vr.check_reference(dict(ref, id="1", journal="Workshop on Low-Resource Language Processing"))["verdict"]
+              in ("JOURNAL_MISMATCH", "LOOKUP_INCOMPLETE"))
+        check("330 not under other authors", vr.last_witness(dict(ref, authors="Jane Smith; Bo Chen")) == ("ok", None))
+        check("330 not under another title", vr.last_witness(dict(ref, title="Spherical Convolution for Protein Graphs")) == ("ok", None))
+        check("330 no answer is no silence", vr.last_witness(dict(ref, title="A question left unanswered by the server"))[0] == "error")
+    finally:
+        vr.http_get_json = keep
+    e = refinput.parse_text("Ireland, M. J., Merand, A., ten Brummelaar, T. A., et al. 2008, in SPIE Conf. Ser., 7013, 701324")[0]
+    check("330 a container is no title", not e.get("title") and (e["journal"], e["volume"], e["pages"]) == ("SPIE Conf. Ser.", "7013", "701324"), str(e))
+    cited = {"title": "Improved ensemble performance for genomic prediction in maize", "authors": "S. Tomura; O. M. Powell; M. J. Wilkinson; J. Lefevre; M. Cooper", "year": "2026"}
+    rec = {"title": "Optimisation of weighted ensembles of genomic prediction models", "families": ["tomura", "powell", "wilkinson", "lefvre", "cooper"],
+           "year": 2026, "type": "posted-content", "container": ""}
+    g = lambda x: refinput.parse_text(x)[0]
+    e = g(r'G\"{u}ne\c{s} F, \"{O}zkaya U. Multiobjective FET modeling with swarms. Turk J Electr Eng Co 2012; 20: 353--365.')
+    check("330 LaTeX accents in a printed list", e["authors"] == "Gunes, F; Ozkaya, U" and e["pages"] == "353-365", str(e))
+    e = g("Singer M, Deutschman CS. The Third International Consensus De\ufb01 nitions for Sepsis. JAMA. 2016;315:801-10")
+    check("330 a ligature torn from its word", "Definitions" in e["title"], e["title"])
+    e = g("Roy G. Soto, Eugene S. Fu. Acute pain management for patients undergoing thoracotomy. Ann Thorac Surg. 2003 Apr;75(4):1349-57.")
+    check("330 full given names", e["authors"] == "Soto, RG; Fu, ES" and e["title"].startswith("Acute pain"), str(e))
+    e = g("Yun Xie, Song Cao, Hui Dong, Qingyun Li. Effect of immunoglobulin therapy on severe pneumonia. J Infect. 2020;81(2):318-356.")
+    check("330 names in two words", e["authors"] == "Xie, Y; Cao, S; Dong, H; Li, Q", str(e))
+    e = g(r"Stefano, S.; Filippo, M.; Piero, S. \textit{J. Org. Chem. }\textbf{1996}, \textit{61}, 3183-3186.")
+    check("330 chemistry style without title", (e["authors"], e["journal"], e["volume"], e["pages"]) == ("Stefano, S.; Filippo, M.; Piero, S.", "J. Org. Chem.", "61", "3183-3186"), str(e))
+    check("330 a long title cut short, with a misprint",
+          vr.title_similarity("Symposium: carbohydrate methodology, metabolism, and nutritional implications in dairy cattle",
+                              "SYMPOSIUM: CARBOHYDRATE METHODOLOGY, METABOLISM, AND NUTRITIONAL IMPLICATIONS IN DAIRY CAlTLE Methods for Dietary Fiber") >= vr.TITLE_STRONG)
+    f = lambda j: bool(vr.coverage_gap({"title": "Dominance pattern in free grazing zebu cattle", "journal": j, "year": "1996"}, 0.2))
+    check("330 an abbreviation the registry does not know", f("Ind J Anim Prod Manag") and f("Myrmecol News") and not f("Journal of Cattle Dominance"))
+    check("330 institutions in the plural", bool(vr.INSTITUTION_RE.search("Centers for Disease Control and Prevention (CDC)")))
+    check("330 a retitled preprint", "another title" in vr._not_comparable(cited, rec))
+    check("330 an invented title under a real preprint DOI", not vr._not_comparable(dict(cited, title="Prompt for reasoning"), rec))
+    check("330 not in a journal, not by others", not vr._not_comparable(cited, dict(rec, type="journal-article", container="Heredity", containers=["Heredity"]))
+          and not vr._not_comparable(dict(cited, authors="A. Smith; B. Jones; C. Brown; D. Green; E. White"), rec))
 
 
 def main():
@@ -767,6 +1233,11 @@ def main():
     test_v301_fixes()
     test_cross_and_outputs()
     test_v303_fixes()
+    test_v310_fixes()
+    test_v311_fixes()
+    test_v312_fixes()
+    test_v320_fixes()
+    test_v330_fixes()
     if live:
         test_live()
     total = PASS + FAIL

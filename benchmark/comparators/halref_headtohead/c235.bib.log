@@ -1,0 +1,111 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c235.bib.out
+
+  c235.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (1m28s)
+Wrote halref_headtohead/c235.bib.out/report.json
+Wrote halref_headtohead/c235.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c235.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   5 │ 0.48  │ Jeongwhan Choi,         │ Youn-Suk Choi,          │ Title: low │
+│     │       │ Seoyoung Hong, Noseong  │ Youngchun Kwon,         │ match      │
+│     │       │ Park, and Sung-Bae Cho  │ Dongseon Lee, Jin Woo   │ (63%)      │
+│     │       │ (2022)                  │ Kim, and Sun Kim (2022) │            │
+│     │       │ GREAD: Graph Neural     │ Exploring Optimal       │            │
+│     │       │ Reaction-Diffusion      │ Reaction Conditions     │            │
+│     │       │ Networks                │ Guided by Graph Neural  │            │
+│     │       │ IJCAI                   │ Networks and Bayesian   │            │
+│     │       │                         │ Optimization            │            │
+│     │       │                         │ [crossref] (sim: 63%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.22  │ S. H. Ali, D. Giurco,   │ Saleem H. Ali, Damien   │ Author     │
+│     │       │ N. Arndt, E. Nickless,  │ Giurco, Nicholas Arndt, │ count: 7   │
+│     │       │ G. Brown, A.            │ Edmund Nickless, Graham │ vs 17      │
+│     │       │ Demetriades, and I.     │ Brown, Alecos           │            │
+│     │       │ Lambert (2017)          │ Demetriades, Ray        │            │
+│     │       │ Mineral supply for      │ Durrheim, Maria Amélia  │            │
+│     │       │ sustainable development │ Enriquez, Judith        │            │
+│     │       │ requires resource       │ Kinnaird, Anna          │            │
+│     │       │ governance              │ Littleboy, Lawrence D.  │            │
+│     │       │ Nature                  │ Meinert, Roland         │            │
+│     │       │                         │ Oberhänsli, Janet       │            │
+│     │       │                         │ Salem, Richard Schodde, │            │
+│     │       │                         │ Gabi Schneider, Olivier │            │
+│     │       │                         │ Vidal, and Natalia      │            │
+│     │       │                         │ Yakovleva (2017)        │            │
+│     │       │                         │ Mineral supply for      │            │
+│     │       │                         │ sustainable development │            │
+│     │       │                         │ requires resource       │            │
+│     │       │                         │ governance              │            │
+│     │       │                         │ Nature | [crossref]     │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.10  │ A. P. Rovai and H. M.   │ Alfred P. Rovai and     │ OK         │
+│     │       │ Jordan (2004)           │ Hope Jordan (2004)      │            │
+│     │       │ Blended learning and    │ Blended Learning and    │            │
+│     │       │ sense of community: A   │ Sense of Community: A   │            │
+│     │       │ comparative analysis    │ Comparative Analysis    │            │
+│     │       │ with traditional and    │ with Traditional and    │            │
+│     │       │ fully online graduate   │ Fully Online Graduate   │            │
+│     │       │ courses                 │ Courses                 │            │
+│     │       │ The International       │ The International       │            │
+│     │       │ Review of Research in   │ Review of Research in   │            │
+│     │       │ Open and Distributed    │ Open and Distributed    │            │
+│     │       │ Learning                │ Learning | [crossref]   │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ C. Unkelbach and D.     │ Christian Unkelbach and │ OK         │
+│     │       │ Memmert (2010)          │ Daniel Memmert (2010)   │            │
+│     │       │ Crowd noise as a cue in │ Crowd Noise as a Cue in │            │
+│     │       │ referee decisions       │ Referee Decisions       │            │
+│     │       │ contributes to the home │ Contributes to the Home │            │
+│     │       │ advantage               │ Advantage               │            │
+│     │       │ Journal of Sport \&     │ Journal of Sport and    │            │
+│     │       │ Exercise Psychology     │ Exercise Psychology |   │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ Tao Yu, Rui Zhang, Alex │ Tao Yu, Rui Zhang, Alex │ OK         │
+│     │       │ Polozov, Christopher    │ Polozov, Christopher    │            │
+│     │       │ Meek, and Ahmed Hassan  │ Meek, and Ahmed Hassan  │            │
+│     │       │ Awadallah (2021)        │ Awadallah (2021)        │            │
+│     │       │ SCoRe: Pre-Training for │ SCoRe: Pre-Training for │            │
+│     │       │ Context Representation  │ Context Representation  │            │
+│     │       │ in Conversational       │ in Conversational       │            │
+│     │       │ Semantic Parsing        │ Semantic Parsing        │            │
+│     │       │ NeurIPS                 │ International           │            │
+│     │       │                         │ Conference on Learning  │            │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m28s

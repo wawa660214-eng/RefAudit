@@ -1,0 +1,31 @@
+{"id": "walters_wilder-154", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-034", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "PubMed", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-059", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-197", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-046", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-283", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-043", "status": "mismatch", "source": "arXiv", "failed_dbs": ["DBLP"], "mismatch_kind": "DOI"}
+{"id": "confirm-203", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-042", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Open Library", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-170", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Open Library", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-151", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Open Library", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-132", "status": "verified", "source": "Semantic Scholar", "failed_dbs": ["DBLP", "Open Library"], "mismatch_kind": "None"}
+{"id": "walters_wilder-273", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-113", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-037", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "CrossRef", "Open Library", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-056", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-123", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "CrossRef", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-130", "status": "verified", "source": "DOI", "failed_dbs": [], "mismatch_kind": "None"}
+{"id": "confirm-087", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-218", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-306", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Open Library", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-160", "status": "verified", "source": "DOI", "failed_dbs": ["DBLP"], "mismatch_kind": "None"}
+{"id": "confirm-178", "status": "verified", "source": "DOI", "failed_dbs": ["DBLP"], "mismatch_kind": "None"}
+{"id": "walters_wilder-159", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Open Library", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-175", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-227", "status": "verified", "source": "DOI", "failed_dbs": ["DBLP", "arXiv"], "mismatch_kind": "None"}
+{"id": "confirm-017", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "arXiv", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "walters_wilder-261", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "arXiv", "Semantic Scholar"], "mismatch_kind": "None"}
+{"id": "confirm-179", "status": "mismatch", "source": "DOI", "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "author"}
+{"id": "confirm-209", "status": "verified", "source": "DOI", "failed_dbs": ["DBLP"], "mismatch_kind": "None"}
+{"id": "walters_wilder-133", "status": "not_found", "source": null, "failed_dbs": ["DBLP", "Semantic Scholar"], "mismatch_kind": "None"}

@@ -1,0 +1,332 @@
+{
+ "n": 140,
+ "proposed": {
+  "k": 140,
+  "n": 140,
+  "p": 1.0,
+  "lo": 0.9733,
+  "hi": 1.0
+ },
+ "right_work": {
+  "k": 139,
+  "n": 140,
+  "p": 0.9929,
+  "lo": 0.9607,
+  "hi": 0.9987
+ },
+ "fully_correct": {
+  "k": 118,
+  "n": 140,
+  "p": 0.8429,
+  "lo": 0.7735,
+  "hi": 0.8939
+ },
+ "with_alternatives": 5,
+ "per_field": {
+  "doi": {
+   "k": 139,
+   "n": 140,
+   "p": 0.9929,
+   "lo": 0.9607,
+   "hi": 0.9987
+  },
+  "title": {
+   "k": 140,
+   "n": 140,
+   "p": 1.0,
+   "lo": 0.9733,
+   "hi": 1.0
+  },
+  "authors": {
+   "k": 134,
+   "n": 140,
+   "p": 0.9571,
+   "lo": 0.9097,
+   "hi": 0.9802
+  },
+  "journal": {
+   "k": 139,
+   "n": 140,
+   "p": 0.9929,
+   "lo": 0.9607,
+   "hi": 0.9987
+  },
+  "year": {
+   "k": 127,
+   "n": 140,
+   "p": 0.9071,
+   "lo": 0.8476,
+   "hi": 0.9449
+  },
+  "volume": {
+   "k": 135,
+   "n": 140,
+   "p": 0.9643,
+   "lo": 0.9191,
+   "hi": 0.9847
+  },
+  "pages": {
+   "k": 135,
+   "n": 140,
+   "p": 0.9643,
+   "lo": 0.9191,
+   "hi": 0.9847
+  }
+ },
+ "strata": {
+  "doi": {
+   "n": 20,
+   "proposed": 20,
+   "right_work": 19,
+   "repaired": 19,
+   "announced": 20,
+   "fully": 12
+  },
+  "title": {
+   "n": 20,
+   "proposed": 20,
+   "right_work": 20,
+   "repaired": 20,
+   "announced": 20,
+   "fully": 20
+  },
+  "authors": {
+   "n": 20,
+   "proposed": 20,
+   "right_work": 20,
+   "repaired": 18,
+   "announced": 20,
+   "fully": 17
+  },
+  "journal": {
+   "n": 20,
+   "proposed": 20,
+   "right_work": 20,
+   "repaired": 20,
+   "announced": 20,
+   "fully": 18
+  },
+  "year": {
+   "n": 20,
+   "proposed": 20,
+   "right_work": 20,
+   "repaired": 18,
+   "announced": 18,
+   "fully": 17
+  },
+  "volume": {
+   "n": 20,
+   "proposed": 20,
+   "right_work": 20,
+   "repaired": 19,
+   "announced": 19,
+   "fully": 16
+  },
+  "pages": {
+   "n": 20,
+   "proposed": 20,
+   "right_work": 20,
+   "repaired": 20,
+   "announced": 19,
+   "fully": 18
+  }
+ },
+ "differences": [
+  [
+   "correction-001",
+   "authors",
+   "van Winkelhoff, A. J.; Loos, B. G.; van der Reijden, W. A.; van der Velden, U.",
+   "Winkelhoff, A. J. V.; Loos, B. G.; van der Reijden, W. A.; van der Velden, U."
+  ],
+  [
+   "correction-008",
+   "year",
+   "2020",
+   "2019"
+  ],
+  [
+   "correction-019",
+   "year",
+   "2007",
+   "2006"
+  ],
+  [
+   "correction-020",
+   "year",
+   "2019",
+   "2018"
+  ],
+  [
+   "correction-027",
+   "journal",
+   "Journal of critical care medicine (Universitatea de Medicina si Farmacie din Targu-Mures)",
+   "The Journal of Critical Care Medicine"
+  ],
+  [
+   "correction-033",
+   "volume",
+   "121-124",
+   "122"
+  ],
+  [
+   "correction-033",
+   "pages",
+   "541-552",
+   "0541-0552"
+  ],
+  [
+   "correction-035",
+   "authors",
+   "Strandvik, G.; El-Menyar, A.; Asim, M.; Galwankar, S.; Al-Thani, H.",
+   "El-Menyar, A.; Strandvik, G.; Asim, M.; Galwankar, S.; Al-Thani, H."
+  ],
+  [
+   "correction-043",
+   "year",
+   "2012",
+   "2011"
+  ],
+  [
+   "correction-045",
+   "year",
+   "2018",
+   "2017"
+  ],
+  [
+   "correction-045",
+   "volume",
+   "41",
+   ""
+  ],
+  [
+   "correction-045",
+   "pages",
+   "61-68",
+   ""
+  ],
+  [
+   "correction-053",
+   "year",
+   "2021",
+   "2020"
+  ],
+  [
+   "correction-059",
+   "authors",
+   "Tolea, M. I.; Galvin, J. E.",
+   "Jonescu, E. E.; Galvin, J. E."
+  ],
+  [
+   "correction-059",
+   "volume",
+   "148",
+   ""
+  ],
+  [
+   "correction-068",
+   "year",
+   "2013",
+   "2012"
+  ],
+  [
+   "correction-071",
+   "year",
+   "2025",
+   "2024"
+  ],
+  [
+   "correction-078",
+   "year",
+   "2004",
+   "2003"
+  ],
+  [
+   "correction-078",
+   "pages",
+   "381-385",
+   ""
+  ],
+  [
+   "correction-081",
+   "year",
+   "2020",
+   "2018"
+  ],
+  [
+   "correction-087",
+   "authors",
+   "Mallol, J.; Castro-Rodriguez, J. A.; Cortez, E.; Aguirre, V.; Aguilar, P.; Barrueto, L.",
+   "Mallol, J.; Castro-Rodriguez, J. A.; Cortez, E.; Aguirre, V.; Aguilar, P.; Luis, B."
+  ],
+  [
+   "correction-087",
+   "year",
+   "2008",
+   "2007"
+  ],
+  [
+   "correction-087",
+   "volume",
+   "63",
+   ""
+  ],
+  [
+   "correction-087",
+   "pages",
+   "167-171",
+   ""
+  ],
+  [
+   "correction-098",
+   "authors",
+   "Shetty, K. D.; Basu, A. R.; Nuckols, T. K.",
+   "Shetty, K. D.; Basu, A. R.; Nuckols, T. K.; the Multi‐Society Working Group for Electrodia"
+  ],
+  [
+   "correction-099",
+   "doi",
+   "10.1016/s0016-5107(02)70194-6",
+   "10.1067/mge.2002.126061"
+  ],
+  [
+   "correction-106",
+   "year",
+   "2009",
+   "2008"
+  ],
+  [
+   "correction-111",
+   "year",
+   "2020",
+   "2019"
+  ],
+  [
+   "correction-120",
+   "authors",
+   "Elayi, C. S.; Di Biase, L.; Barrett, C.; Ching, C. K.; al Aly, M.; Lucciola, M.; Bai, R.; ",
+   "Elayi, C. S.; Di Biase, L.; Barrett, C.; Ching, C. K.; Aly, M. A.; Lucciola, M.; Bai, R.; "
+  ],
+  [
+   "correction-139",
+   "volume",
+   "42",
+   ""
+  ],
+  [
+   "correction-139",
+   "pages",
+   "3065-3072",
+   ""
+  ]
+ ],
+ "other_doi": [
+  [
+   "correction-099",
+   "doi",
+   "10.1016/s0016-5107(02)70194-6",
+   "10.1067/mge.2002.126061",
+   "Novel magnified endoscopic findings of microvascular architecture in intramucosal gastric cancer",
+   "Novel magnified endoscopic findings of microvascular architecture in intramucosal gastric cancer"
+  ]
+ ]
+}

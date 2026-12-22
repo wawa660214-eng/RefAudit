@@ -1,0 +1,105 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c095.bib.out
+
+  c095.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (3m01s)
+Wrote halref_headtohead/c095.bib.out/report.json
+Wrote halref_headtohead/c095.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c095.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   3 │ 0.81  │ Hadi Abdullah, Aditya   │ Nour Alhussien, Ahmed   │ Year: 2033 │
+│     │       │ Karlekar, Vincent       │ Aleroud, Abdullah       │ vs 2024    │
+│     │       │ Bindschaedler, and      │ Melhem, and Samer Y.    │ 1st        │
+│     │       │ Patrick Traynor (2033)  │ Khamaiseh (2024)        │ author:    │
+│     │       │ Demystifying Limited    │ Constraining            │ Hadi       │
+│     │       │ Adversarial             │ Adversarial Attacks on  │ Abdullah   │
+│     │       │ Transferability in      │ Network Intrusion       │ vs Nour    │
+│     │       │ Automatic Speech        │ Detection Systems:      │ Alhussien  │
+│     │       │ Recognition Systems     │ Transferability and     │ Title: low │
+│     │       │ ICLR                    │ Defense Analysis        │ match      │
+│     │       │                         │ IEEE Transactions on    │ (63%)      │
+│     │       │                         │ Network and Service     │            │
+│     │       │                         │ Management | [crossref] │            │
+│     │       │                         │ (sim: 63%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.42  │ P. Sellers (2009)       │ LESLIE SELLERS (1970)   │ Year: 2009 │
+│     │       │ Esteé Lauder: The Sweet │ Sweet Things            │ vs 1970    │
+│     │       │ Smell of Success        │ Cooking with Love |     │ Title: low │
+│     │       │ Fortune                 │ [crossref] (sim: 59%)   │ match      │
+│     │       │                         │                         │ (59%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.36  │ J. Zhang, X. Chen, and  │ Shiwen Zhang (2023)     │ Year: 2016 │
+│     │       │ Y. Liu (2016)           │ Gender Imbalance at     │ vs 2023    │
+│     │       │ Gender imbalance in     │ Birth in China:         │ Title:     │
+│     │       │ China: Causes and       │ Dilemma, Causes and     │ partial    │
+│     │       │ implications            │ Legal Solutions         │ (85%)      │
+│     │       │ Population and          │ Communications in       │            │
+│     │       │ Development Review      │ Humanities Research |   │            │
+│     │       │                         │ [crossref] (sim: 85%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.25  │ Amy Zhang, Shagun       │ Zhang, Amy, Shagun      │ 1st        │
+│     │       │ Sodhani, Khimya         │ Sodhani, Khimya         │ author:    │
+│     │       │ Khetarpal, and Joelle   │ Khetarpal, and Joëlle   │ Amy Zhang  │
+│     │       │ Pineau (2021)           │ Pineau (2021)           │ vs Zhang,  │
+│     │       │ Learning Robust State   │ Learning Robust State   │ Amy        │
+│     │       │ Abstractions for        │ Abstractions for        │            │
+│     │       │ Hidden-Parameter Block  │ Hidden-Parameter Block  │            │
+│     │       │ MDPs                    │ MDPs                    │            │
+│     │       │ ICLR                    │ International           │            │
+│     │       │                         │ Conference on Learning  │            │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ H. Lee, H. Kang, W.     │ Hyunjung Lee,           │ OK         │
+│     │       │ Jung, H. Cho, S. Goo,   │ Hyeon-Seok Kang,        │            │
+│     │       │ H.-y. Yun, M.-G. Kim,   │ Woo-Jin Jung, Hyojin    │            │
+│     │       │ J.-w. CHAE, S.-M. Park, │ Cho, Sungwoo Goo,       │            │
+│     │       │ S. Lee, J. H. Kim, and  │ Hwi-yeol Yun, Min-Gul   │            │
+│     │       │ S. Jung (2026)          │ Kim, J. Chae, Sang-Min  │            │
+│     │       │ Model-Driven Hybrid AI  │ Park, Soyoung Lee, Jae  │            │
+│     │       │ Framework for           │ Hyun Kim, and S. Jung   │            │
+│     │       │ End-to-End Autonomous   │ (2026)                  │            │
+│     │       │ Decision-Making in Drug │ Model-Driven Hybrid AI  │            │
+│     │       │ Development             │ Framework for           │            │
+│     │       │ biorxiv                 │ End-to-End Autonomous   │            │
+│     │       │                         │ Decision-Making in Drug │            │
+│     │       │                         │ Development             │            │
+│     │       │                         │ bioRxiv |               │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 3m01s

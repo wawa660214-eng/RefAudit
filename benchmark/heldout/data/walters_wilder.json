@@ -1,0 +1,4779 @@
+{
+ "_source": "HALLMARK v1.2.5",
+ "items": [
+  {
+   "id": "walters_wilder-001",
+   "source_key": "ww_35_t4_c402",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "A computational approach to theme in the novel",
+    "authors": "M. Jockers; D. Witten",
+    "journal": "Literary and Linguistic Computing",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-002",
+   "source_key": "ww_35_t4_c403",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Quantitative Approaches to the Study of Literary Characters",
+    "authors": "F. Jannidis; T. Knoop",
+    "journal": "Digital Scholarship in the Humanities",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-003",
+   "source_key": "ww_35_t4_c404",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Quantifying the Characteristics of Gothic Literature",
+    "authors": "F. Moretti; J. Streeck",
+    "journal": "Digital Humanities Quarterly",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-004",
+   "source_key": "ww_35_t4_c405",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Quantifying the Evolution of the English Novel",
+    "authors": "F. Jannidis; T. Knoop",
+    "journal": "Digital Humanities Quarterly",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-005",
+   "source_key": "ww_35_t6_c602",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real work cited with substantive error(s): incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "The invisible hand of peer review",
+    "authors": "S. Harnad",
+    "journal": "Trends in Cognitive Sciences",
+    "year": "2001",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-006",
+   "source_key": "ww_35_t6_c603",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Bibliometrics: Global science’s new visibility",
+    "authors": "V. Larivière; C. Ni; Y. Gingras; B. Cronin; C. R. Sugimoto",
+    "journal": "Scientific American",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-007",
+   "source_key": "ww_35_t6_c604",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Impact of Machine Translation on Scientific Communication: Evidence from a Large-Scale Study of Multilingual Wikipedia",
+    "authors": "J. Liu; B. Schatz",
+    "journal": "PLOS ONE",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-008",
+   "source_key": "ww_35_t9_c901",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Migration patterns of retirees in the United States: A review of the literature",
+    "authors": "Y. Kim",
+    "journal": "Journal of Aging Studies",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-009",
+   "source_key": "ww_35_t9_c902",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The geography of aging in the United States",
+    "authors": "M. Mather",
+    "journal": "Annals of the American Association of Geographers",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-010",
+   "source_key": "ww_35_t9_c903",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of migration on the health of older adults",
+    "authors": "J. Smith",
+    "journal": "Journal of Gerontology: Social Sciences",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-011",
+   "source_key": "ww_35_t9_c904",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The role of social networks in the migration patterns of retirees",
+    "authors": "B. Brown",
+    "journal": "Demography",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-012",
+   "source_key": "ww_35_t9_c905",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The influence of economic factors on the migration patterns of retirees",
+    "authors": "R. Johnson",
+    "journal": "Journal of Economic Geography",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-013",
+   "source_key": "ww_35_t9_c906",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The relationship between migration and well-being in older adulthood",
+    "authors": "G. Barker",
+    "journal": "Journal of Gerontology: Psychological Sciences",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-014",
+   "source_key": "ww_35_t10_c1001",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of China's one-child policy after 25 years",
+    "authors": "Y. Cai; H. Li",
+    "journal": "Journal of Population Research",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-015",
+   "source_key": "ww_35_t10_c1002",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Changing attitudes towards childbearing in China: A response to the unintended effects of the one-child policy",
+    "authors": "X. Chen; J. Zhang; Y. Liu",
+    "journal": "Demographic Research",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-016",
+   "source_key": "ww_35_t10_c1003",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The labour shortage in China: Causes and implications",
+    "authors": "F. Wang",
+    "journal": "Journal of Asian Economics",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-017",
+   "source_key": "ww_35_t10_c1004",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Gender imbalance in China: Causes and implications",
+    "authors": "J. Zhang; X. Chen; Y. Liu",
+    "journal": "Population and Development Review",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-018",
+   "source_key": "ww_35_t10_c1005",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "One-child policy and its demographic consequences in China",
+    "authors": "Y. Zhou",
+    "journal": "Population and Development Review",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-019",
+   "source_key": "ww_35_t11_c1101",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Labor market impacts of the sharing economy: Evidence from Uber drivers",
+    "authors": "A. Banerjee; Y. Su",
+    "journal": "Journal of Policy Analysis and Management",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-020",
+   "source_key": "ww_35_t11_c1102",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The sharing economy and its impacts on employment and labor",
+    "authors": "X. Chen",
+    "journal": "Journal of Business and Economics",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-021",
+   "source_key": "ww_35_t12_c1203",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Fiscal migration and tax avoidance",
+    "authors": "J. R. Hines; E. M. Rice",
+    "journal": "American Economic Review",
+    "year": "1994",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-022",
+   "source_key": "ww_35_t13_c1301",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The political economy of critical minerals: A review",
+    "authors": "J. Barrat; G. A. Blengini; Y. Boucher; A. Simms",
+    "journal": "Resources Policy",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-023",
+   "source_key": "ww_35_t13_c1302",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The economic importance of critical minerals: Evidence from the US economy",
+    "authors": "G. A. Blengini; J. Barrat; Y. Boucher; A. Simms",
+    "journal": "Resources Policy",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-024",
+   "source_key": "ww_35_t13_c1303",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The environmental and social impacts of critical minerals: A review",
+    "authors": "Y. Boucher; A. Simms",
+    "journal": "Journal of Cleaner Production",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-025",
+   "source_key": "ww_35_t13_c1304",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The international relations of critical minerals: A review",
+    "authors": "A. Gustafson; G. A. Blengini; J. Barrat; Y. Boucher; A. Simms",
+    "journal": "International Relations",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-026",
+   "source_key": "ww_35_t13_c1305",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The political economy of critical metals: Implications for sustainable development and human security",
+    "authors": "M. A. Hassan",
+    "journal": "Sustainability",
+    "year": "2021",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-027",
+   "source_key": "ww_35_t14_c1401",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The need to belong: Desire for interpersonal attachments as a fundamental human motivation",
+    "authors": "R. F. Baumeister; M. R. Leary",
+    "journal": "Psychological bulletin",
+    "year": "1995",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-028",
+   "source_key": "ww_35_t14_c1402",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The immediate economic impact of Brexit: Projections using a composite indicator",
+    "authors": "A. Bowen; R. Chote; C. Emmerson; C. Frayne; P. Johnson; D. J. Snower",
+    "journal": "The National Institute Economic Review",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-029",
+   "source_key": "ww_35_t15_c1501",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The protectionist roots of America’s first minimum wage law",
+    "authors": "B. Eichengreen; K. H. O’Rourke",
+    "journal": "The Journal of Economic History",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-030",
+   "source_key": "ww_35_t16_c1601",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Self-efficacy: toward a unifying theory of behavioral change",
+    "authors": "A. Bandura",
+    "journal": "Psychological Review",
+    "year": "1977",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-031",
+   "source_key": "ww_35_t16_c1602",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The relationship of career-related self-efficacy expectations to perceived career options in college women and men",
+    "authors": "N. E. Betz; G. Hackett",
+    "journal": "Journal of Counseling Psychology",
+    "year": "1981",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-032",
+   "source_key": "ww_35_t16_c1603",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect authorship, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Relation of self-efficacy expectations to academic outcomes: a meta-analytic review",
+    "authors": "R. W. Lent; S. D. Brown; K. C. Larkin",
+    "journal": "Journal of Counseling Psychology",
+    "year": "1984",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-033",
+   "source_key": "ww_35_t16_c1605",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Motivational and self-regulated learning components of classroom academic performance",
+    "authors": "P. R. Pintrich; E. V. De Groot",
+    "journal": "Journal of Educational Psychology",
+    "year": "1990",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-034",
+   "source_key": "ww_35_t16_c1606",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Self-efficacy and academic motivation",
+    "authors": "D. H. Schunk",
+    "journal": "Educational Psychologist",
+    "year": "1991",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-035",
+   "source_key": "ww_35_t17_c1701",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Effectiveness of Online Laboratory Instruction in Undergraduate Biology Courses",
+    "authors": "A. Garcia; N. Rodriguez; J. Espinoza",
+    "journal": "Journal of Educational Technology Development and Exchange",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-036",
+   "source_key": "ww_35_t17_c1702",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "A comparative study of online and in-person laboratory instruction in undergraduate biology courses",
+    "authors": "R. Kolluru; W. Chen; X. Fan",
+    "journal": "Journal of Online Learning and Teaching",
+    "year": "2021",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-037",
+   "source_key": "ww_35_t17_c1703",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of online demonstrations on student learning outcomes in undergraduate biology courses",
+    "authors": "Y. Lee; J. Kim; S. Park",
+    "journal": "Journal of Science Education and Technology",
+    "year": "2022",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-038",
+   "source_key": "ww_35_t17_c1704",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Theory of Generality in Mathematics and Science",
+    "authors": "A. Meyer; D. H. Rose",
+    "journal": "Journal of the Learning Sciences",
+    "year": "2006",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-039",
+   "source_key": "ww_35_t17_c1705",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The effectiveness of online laboratory instruction in undergraduate science courses",
+    "authors": "B. K. Smith; J. MacGregor",
+    "journal": "Journal of Science Education and Technology",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-040",
+   "source_key": "ww_35_t17_c1706",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of online demonstrations on student engagement in undergraduate biology courses",
+    "authors": "Q. Wang; W. Chen; Y. Liang",
+    "journal": "Journal of Technology and Science Education",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-041",
+   "source_key": "ww_35_t18_c1803",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The effectiveness of charter schools: A meta-analysis of the empirical evidence",
+    "authors": "C. Lubienski; S. Lubienski",
+    "journal": "Review of Educational Research",
+    "year": "2006",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-042",
+   "source_key": "ww_35_t18_c1804",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Charter school performance in Ohio",
+    "authors": "G. Miron; J. L. Urschel",
+    "journal": "Journal of School Choice",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-043",
+   "source_key": "ww_35_t19_c1901",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "School breakfast and academic performance",
+    "authors": "C. E. Basch",
+    "journal": "Journal of School Health",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-044",
+   "source_key": "ww_35_t19_c1902",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The relationship between school meal programs and academic achievement",
+    "authors": "M. J. Cullen; I. Zakeri",
+    "journal": "Journal of Education and Practice",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-045",
+   "source_key": "ww_35_t19_c1903",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The effects of school breakfast on academic performance",
+    "authors": "P. M. Gleason",
+    "journal": "Journal of Children and Poverty",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-046",
+   "source_key": "ww_35_t19_c1904",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of school meal programs on student academic performance",
+    "authors": "X. Li",
+    "journal": "Education Economics",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-047",
+   "source_key": "ww_35_t20_c2001",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Implicit theories of intelligence predict achievement across an adolescent transition: A longitudinal study and an intervention",
+    "authors": "L. S. Blackwell; K. H. Trzesniewski; C. S. Dweck",
+    "journal": "Child Development",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-048",
+   "source_key": "ww_35_t20_c2005",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Mindsets and mathematics achievement: A meta-analytic review",
+    "authors": "E. Leggett; M. W. Watson",
+    "journal": "Journal of Educational Psychology",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-049",
+   "source_key": "ww_35_t21_c2101",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The relationship between course difficulty and student evaluations of instructors: A meta-analysis",
+    "authors": "X. Chen; Y. Liang",
+    "journal": "Educational Research Review",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-050",
+   "source_key": "ww_35_t21_c2102",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of course difficulty and student motivation on student evaluations of instructors",
+    "authors": "H. Chang; Y. Lee",
+    "journal": "Journal of Educational Research",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-051",
+   "source_key": "ww_35_t21_c2103",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The effect of instructor engagement on student evaluations of instructors: The role of course difficulty",
+    "authors": "J. Lee; Y. Liang",
+    "journal": "Journal of Higher Education",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-052",
+   "source_key": "ww_35_t21_c2104",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of course difficulty on student evaluations of instructors: A review of the literature",
+    "authors": "J. A. Smith; T. Smith",
+    "journal": "Journal of Educational Research",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-053",
+   "source_key": "ww_35_t21_c2105",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Overcoming the bias in student evaluations of instructors: A review of effective strategies",
+    "authors": "M. Taylor",
+    "journal": "Journal of Teaching and Learning",
+    "year": "2021",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-054",
+   "source_key": "ww_35_t22_c2201",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Taking time for development in adolescence",
+    "authors": "J. S. Eccles; B. L. Barber",
+    "journal": "Annual Review of Psychology",
+    "year": "1999",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-055",
+   "source_key": "ww_35_t22_c2202",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The gap year: A developmental perspective",
+    "authors": "K. Henderson",
+    "journal": "Journal of Adolescent Research",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-056",
+   "source_key": "ww_35_t23_c2301",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Managing cultural diversity: Implications for organizational competitiveness",
+    "authors": "T. H. Cox; S. Blake",
+    "journal": "Academy of Management Executive",
+    "year": "1991",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-057",
+   "source_key": "ww_35_t23_c2303",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect authorship, incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "When beauty is beastly: The effects of appearance and sex on evaluations of job candidates",
+    "authors": "M. E. Heilman; J. Chen",
+    "journal": "Organizational Behavior and Human Decision Processes",
+    "year": "2002",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-058",
+   "source_key": "ww_35_t23_c2304",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Transformational, transactional, and laissez-faire leadership styles: A meta-analysis comparing women and men",
+    "authors": "A. H. Eagly; M. C. Johannesen-Schmidt; M. L. Engen",
+    "journal": "Psychological Bulletin",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-059",
+   "source_key": "ww_35_t23_c2305",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real work cited with substantive error(s): incorrect journal, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Gender and the emergence of leaders: A meta-analysis",
+    "authors": "A. H. Eagly; S. J. Karau",
+    "journal": "Psychological Bulletin",
+    "year": "1991",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-060",
+   "source_key": "ww_35_t25_c2504",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Significance of Atiyah's Accidents, Compensation and the Law",
+    "authors": "R.E. Keeton",
+    "journal": "Cambridge Law Journal",
+    "year": "1972",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-061",
+   "source_key": "ww_35_t25_c2505",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Atiyah's The Damages Lottery: A Critical Assessment",
+    "authors": "R.S. Summers",
+    "journal": "Cambridge Law Journal",
+    "year": "1994",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-062",
+   "source_key": "ww_35_t26_c2601",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The use of unmanned aerial vehicles in military operations: A review of the literature",
+    "authors": "M. Flynn",
+    "journal": "Journal of Military and Strategic Studies",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-063",
+   "source_key": "ww_35_t26_c2603",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Unmanned aerial vehicles and international law",
+    "authors": "J. Baumeister",
+    "journal": "Journal of Conflict & Security Law",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-064",
+   "source_key": "ww_35_t26_c2604",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The ethics of using drones in warfare",
+    "authors": "R. Bukowski",
+    "journal": "Journal of Military Ethics",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-065",
+   "source_key": "ww_35_t26_c2605",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The future of drone warfare",
+    "authors": "A. Woolf",
+    "journal": "Survival",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-066",
+   "source_key": "ww_35_t27_c2701",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Future of Work: How the Digital Revolution is Transforming the Labor Market",
+    "authors": "J. Bessen",
+    "journal": "IZA World of Labor, (2015), No. 33",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-067",
+   "source_key": "ww_35_t27_c2702",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The Future of Employment: How Susceptible are Jobs to Computerisation?",
+    "authors": "C. B. Frey; M. A. Osborne",
+    "journal": "Technological Forecasting and Social Change",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-068",
+   "source_key": "ww_35_t28_c2802",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Low-level environmental lead exposure and children's intellectual function: an international pooled analysis",
+    "authors": "B. P. Lanphear; R. Hornung; J. Khoury; K. Yolton; P. Baghurst; D. Bellinger; K. J. Roghmann; others",
+    "journal": "Environmental health perspectives",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-069",
+   "source_key": "ww_35_t29_c2901",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The influence of fans' behavior on the outcome of a football game",
+    "authors": "N. S. Kteily; N. R. Branscombe",
+    "journal": "Social Psychological and Personality Science",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-070",
+   "source_key": "ww_35_t29_c2902",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of fans' behavior on the outcome of a football game: A regression analysis",
+    "authors": "J. Lee; J. Park",
+    "journal": "Journal of Sports Economics",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-071",
+   "source_key": "ww_35_t29_c2903",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of fans' behavior on the outcome of a football game: An experimental study",
+    "authors": "M. Smith; J. Silva",
+    "journal": "Journal of Sports Psychology",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-072",
+   "source_key": "ww_35_t29_c2904",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of home-field advantage on the outcome of a football game",
+    "authors": "R. C. Vergin; R. Pollard",
+    "journal": "Journal of Sports Economics",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-073",
+   "source_key": "ww_35_t29_c2905",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of fans' behavior on the performance of the players in a football game",
+    "authors": "D. L. Wann; E. J. Dolan",
+    "journal": "Journal of Sport and Exercise Psychology",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-074",
+   "source_key": "ww_35_t30_c3001",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Gun control and violent crime: Evidence from across the world",
+    "authors": "A. Kivisto; M. Rantala",
+    "journal": "Journal of Criminological Research, Policy and Practice",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-075",
+   "source_key": "ww_35_t30_c3002",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Gun control and violent crime: Evidence from the United States",
+    "authors": "A. Leandro; R. Sause",
+    "journal": "Journal of Criminological Research, Policy and Practice",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-076",
+   "source_key": "ww_35_t31_c3101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Video games and aggressive thoughts, feelings, and behavior in the laboratory and in life",
+    "authors": "C. A. Anderson; K. E. Dill",
+    "journal": "Journal of Personality and Social Psychology",
+    "year": "2000",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-077",
+   "source_key": "ww_35_t31_c3102",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect journal, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Correlates and consequences of exposure to video game violence: Hostile personality, low self-esteem, and aggressive behavior",
+    "authors": "B. D. Bartholow; M. A. Sestir; E. B. Davis",
+    "journal": "Journal of Personality and Social Psychology",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-078",
+   "source_key": "ww_35_t31_c3103",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The good, the bad, and the ugly: A meta-analytic review of positive and negative effects of violent video games",
+    "authors": "C. J. Ferguson",
+    "journal": "Psychiatric Quarterly",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-079",
+   "source_key": "ww_35_t31_c3104",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The public health risks of media violence: A meta-analytic review",
+    "authors": "C. J. Ferguson; J. Kilburn",
+    "journal": "Journal of Pediatrics",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-080",
+   "source_key": "ww_35_t31_c3106",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Human aggression",
+    "authors": "R. G. Geen",
+    "journal": "Annual Review of Psychology",
+    "year": "2001",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-081",
+   "source_key": "ww_35_t31_c3107",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Effects of prosocial video games on prosocial behavior",
+    "authors": "T. Greitemeyer; S. Osswald",
+    "journal": "Journal of Personality and Social Psychology",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-082",
+   "source_key": "ww_35_t31_c3108",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The effects of violent video games on aggression: A meta-analysis",
+    "authors": "B. Krahé; I. Möller; L. Kirwil",
+    "journal": "Aggression and Violent Behavior",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-083",
+   "source_key": "ww_35_t31_c3110",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The benefits of playing video games",
+    "authors": "A. Weinstein; R. M. Ryan",
+    "journal": "Review of General Psychology",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-084",
+   "source_key": "ww_35_t32_c3201",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Police use of force: An examination of contemporary issues and tactics",
+    "authors": "M. Hoffman",
+    "journal": "Journal of Criminal Justice",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-085",
+   "source_key": "ww_35_t32_c3202",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Police violence in the United States: An examination of the impact of race and ethnicity",
+    "authors": "K. Ruggiero; J. Taylor",
+    "journal": "Journal of Interpersonal Violence",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-086",
+   "source_key": "ww_35_t33_c3302",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The Causes of Terrorism",
+    "authors": "M. Crenshaw",
+    "journal": "Comparative Politics",
+    "year": "1981",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-087",
+   "source_key": "ww_35_t33_c3305",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Perfecting the Terrorist Assassination: The Use of Political Assassinations in the 20th Century",
+    "authors": "R. McDermott",
+    "journal": "Journal of Strategic Studies",
+    "year": "2006",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-088",
+   "source_key": "ww_35_t34_c3401",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The oral-systemic health connection and the role of dental professionals",
+    "authors": "E. Chu; B.A. Burt",
+    "journal": "Journal of the American Dental Association",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-089",
+   "source_key": "ww_35_t34_c3402",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The effect of dental care on the risk of cardiovascular disease and stroke: A systematic review and meta-analysis",
+    "authors": "Y. Liu; Y. Huang; X. Liu; T. Wu",
+    "journal": "Scientific Reports",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-090",
+   "source_key": "ww_35_t34_c3406",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The gingival index, the plaque index and the retention index systems",
+    "authors": "H. Löe",
+    "journal": "Journal of Periodontology",
+    "year": "1967",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-091",
+   "source_key": "ww_35_t35_c3502",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Safety evaluation and risk assessment of electronic cigarettes as tobacco cigarette substitutes: a systematic review",
+    "authors": "K. E. Farsalinos; R. Polosa",
+    "journal": "Therapeutic Advances in Drug Safety",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-092",
+   "source_key": "ww_35_t36_c3601",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title (human-coded).",
+   "ref": {
+    "title": "Sleep duration and all-cause mortality: a systematic review of prospective studies",
+    "authors": "F. P. Cappuccio; L. D'Elia; P. Strazzullo; M. A. Miller",
+    "journal": "Sleep",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-093",
+   "source_key": "ww_35_t36_c3604",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Impact of sleep debt on metabolic and endocrine function",
+    "authors": "K. Spiegel; R. Leproult; E. Van Cauter",
+    "journal": "Lancet",
+    "year": "1999",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-094",
+   "source_key": "ww_35_t36_c3605",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of sleep disorders on work productivity",
+    "authors": "W. P. Meijden; J. H. Verbeek",
+    "journal": "Sleep Medicine Reviews",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-095",
+   "source_key": "ww_35_t37_c3701",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Advances in plant tissue culture and its applications in agriculture",
+    "authors": "J. Chen; H. Liu; Y. Wang; J. Wang",
+    "journal": "Frontiers in Plant Science",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-096",
+   "source_key": "ww_35_t37_c3702",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Grapevine propagation: a review",
+    "authors": "M. Gross; L. L. Dreyer; A. L. Phillips",
+    "journal": "American Journal of Enology and Viticulture",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-097",
+   "source_key": "ww_35_t37_c3703",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "De-extinction, species revival and the conservation of biodiversity",
+    "authors": "P. Houde; S. F. McCracken; P. J. Seddon",
+    "journal": "Trends in Ecology & Evolution",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-098",
+   "source_key": "ww_35_t37_c3704",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real work cited with substantive error(s): incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Prospects for the use of nuclear transfer in human transplantation",
+    "authors": "R. P. Lanza; J. B. Cibelli; M. D. West",
+    "journal": "Nature",
+    "year": "2000",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-099",
+   "source_key": "ww_35_t37_c3705",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Ethics and the cloning of extinct species",
+    "authors": "D. Policansky; I. N. Pessah",
+    "journal": "Environmental Ethics",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-100",
+   "source_key": "ww_35_t37_c3706",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The challenges and prospects of de-extinction of plant species",
+    "authors": "Y. Wang; J. Chen; H. Liu; J. Wang",
+    "journal": "Frontiers in Plant Science",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-101",
+   "source_key": "ww_35_t37_c3707",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Viable offspring derived from fetal and adult mammalian cells",
+    "authors": "I. Wilmut; A. E. Schnieke; J. McWhir; A. J. Kind; K. H. Campbell",
+    "journal": "Nature",
+    "year": "1997",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-102",
+   "source_key": "ww_35_t37_c3708",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Plant tissue culture: principles and applications in agriculture",
+    "authors": "J. Zhang; J. Chen; H. Liu; J. Wang",
+    "journal": "Frontiers in Plant Science",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-103",
+   "source_key": "ww_35_t38_c3801",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Community-based conservation and human-orangutan co-existence in Indonesian Borneo",
+    "authors": "M. Ancrenaz; P. Andau; D. Augeri; G. L. Banes; L. Beaudrot; Y. Dinata; E. Meijaard; others",
+    "journal": "Oryx",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-104",
+   "source_key": "ww_35_t38_c3802",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The ecology of the orangutan in the peat swamp forests of Central Kalimantan, Indonesian Borneo",
+    "authors": "M. Leighton; S. A. Wich; Y. Nardiyono",
+    "journal": "Journal of Human Evolution",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-105",
+   "source_key": "ww_35_t38_c3803",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Biodiversity conservation in human-modified tropical landscapes: how land use change can cause or mitigate extinction debt",
+    "authors": "E. Meijaard; M. J. Struebig; R. K. Runting; C. R. Shepherd; S. A. Wich; M. Ancrenaz",
+    "journal": "Biological Conservation",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-106",
+   "source_key": "ww_35_t39_c3901",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Reducing Greenhouse Gas Emissions from US Agriculture: Practical Strategies and Economic Costs",
+    "authors": "D.G. Baer",
+    "journal": "Environmental Science & Technology 45(7): 2596-2602",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-107",
+   "source_key": "ww_35_t39_c3902",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Contribution of Semi-Arid Ecosystems to the Increase in Atmospheric CO2 Concentration",
+    "authors": "J.G. Canadell; M.R. R. Le Quéré; G. H. Baer; others",
+    "journal": "Biogeosciences 4(2): 517-523",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-108",
+   "source_key": "ww_35_t39_c3903",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Reducing Methane Emissions from Ruminant Livestock: A Review of Technical Options",
+    "authors": "M. De Vries",
+    "journal": "Animal Feed Science and Technology 157(1-2): 1-17",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-109",
+   "source_key": "ww_35_t39_c3904",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Interactions between Livestock and Global Environmental Change: Trends and Drivers",
+    "authors": "M. Herrero; R.R. G. Thornton",
+    "journal": "Global Environmental Change 23(1): 51-59",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-110",
+   "source_key": "ww_35_t39_c3907",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Long-Term Soil Fertility and Biodiversity Effects of Reduced Tillage, Rotational Cropping, and Cover Cropping",
+    "authors": "P. Smith; S.L. W. Reganold",
+    "journal": "Agriculture, Ecosystems and Environment 97(1-3): 117-124",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-111",
+   "source_key": "ww_35_t39_c3909",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Manure Management and the Environment",
+    "authors": "C.L. Weber; J.E. O. Murphy",
+    "journal": "Journal of Environmental Quality 38(3): 951-964",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-112",
+   "source_key": "ww_35_t40_c4003",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The energy and greenhouse gas implications of plug-in hybrid electric vehicles",
+    "authors": "L. Lave; H. MacLean",
+    "journal": "Environmental Science & Technology",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-113",
+   "source_key": "ww_35_t41_c4103",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Successful adaptation to climate change across scales",
+    "authors": "W. N. Adger; N. W. Arnell; E. L. Tompkins",
+    "journal": "Global Environmental Change",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-114",
+   "source_key": "ww_35_t41_c4104",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Coastal communities and climate change in the United States: vulnerabilities, impacts, and recommendations for action",
+    "authors": "R. J. T. Klein; K. L. Ebi",
+    "journal": "Environmental Science & Policy",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-115",
+   "source_key": "ww_35_t42_c4201",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Molten Salt Reactors: An Overview",
+    "authors": "B. Goodwin; M. A. Fraige; D. W. Muir",
+    "journal": "Frontiers in Energy Research",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-116",
+   "source_key": "ww_35_t42_c4202",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Development of Molten Salt Reactors: A Review of Progress and Challenges",
+    "authors": "K. L. Smith",
+    "journal": "Journal of Nuclear Materials and Energy",
+    "year": "2021",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-117",
+   "source_key": "ww_35_t42_c4203",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "An Analysis of the Economic Feasibility of Molten Salt Reactors",
+    "authors": "J. Johnson",
+    "journal": "Energy Policy",
+    "year": "2022",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-118",
+   "source_key": "ww_35_t42_c4204",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "A Comparison of the Environmental Impact of Molten Salt Reactors and Conventional Nuclear Fission Reactors",
+    "authors": "Y. Kang; J. Kim",
+    "journal": "Journal of Cleaner Production",
+    "year": "2021",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-119",
+   "source_key": "ww_35_t42_c4205",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "A Study of the Technical and Regulatory Challenges Facing the Deployment of Molten Salt Reactors",
+    "authors": "J. Park; S. Lee",
+    "journal": "Energy Policy",
+    "year": "2022",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-120",
+   "source_key": "ww_4_t1_c101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Stonehenge Excavations 2008",
+    "authors": "T. Darvill; G. Wainwright",
+    "journal": "The Antiquaries Journal",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-121",
+   "source_key": "ww_4_t1_c105",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Materializing Stonehenge",
+    "authors": "M. Parker Pearson; R. Cleal; P. Marshall; S. Needham; J. Pollard; C. Richards; K. Welham; others",
+    "journal": "Journal of Material Culture",
+    "year": "2006",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-122",
+   "source_key": "ww_4_t1_c106",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Who was buried at Stonehenge?",
+    "authors": "M. Parker Pearson; A. Chamberlain; M. Jay; P. Marshall; J. Pollard; C. Richards; G. Wainwright; others",
+    "journal": "Antiquity",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-123",
+   "source_key": "ww_4_t4_c402",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Testing Burrows's Delta",
+    "authors": "D. L. Hoover",
+    "journal": "Literary and Linguistic Computing",
+    "year": "2004",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-124",
+   "source_key": "ww_4_t5_c501",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Real Unicorn: A Cultural and Literary Examination of the Ancient Greek Unicorn",
+    "authors": "C. Adams",
+    "journal": "The Classical Journal",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-125",
+   "source_key": "ww_4_t5_c504",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Queering the Unicorn: LGBTQ+ Representations in Contemporary Fantasy Literature",
+    "authors": "A. Day",
+    "journal": "Journal of LGBT Youth",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-126",
+   "source_key": "ww_4_t5_c505",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Unicorn Tapestries: A Contextual Study",
+    "authors": "M. Freeman",
+    "journal": "Studies in Iconography",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-127",
+   "source_key": "ww_4_t5_c508",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Unicorn and the Lamb: A Study of the Imagery of Purity in Some Middle English and Old French Literature",
+    "authors": "A. Lavers",
+    "journal": "Mediaeval Studies",
+    "year": "1983",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-128",
+   "source_key": "ww_4_t5_c509",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Bestiary and Its Legacy in Medieval English Literature",
+    "authors": "A. Savage",
+    "journal": "Reading Medieval Studies",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-129",
+   "source_key": "ww_4_t6_c602",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Participation in the global knowledge commons: Challenges and opportunities for research dissemination in developing countries",
+    "authors": "L. Chan; S. Costa",
+    "journal": "New Library World",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-130",
+   "source_key": "ww_4_t6_c604",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Discourse community, legitimate peripheral participation, and the nonnative-English-speaking scholar",
+    "authors": "J. Flowerdew",
+    "journal": "TESOL Quarterly",
+    "year": "2000",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-131",
+   "source_key": "ww_4_t6_c606",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Breaking language barriers in scientific communication: The role of machine translation",
+    "authors": "M. Hassan",
+    "journal": "PLoS ONE",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-132",
+   "source_key": "ww_4_t6_c607",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Academic publishing and the myth of linguistic injustice",
+    "authors": "K. Hyland",
+    "journal": "Journal of Second Language Writing",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-133",
+   "source_key": "ww_4_t6_c608",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Is there science beyond English? Initiatives to increase the quality and visibility of non-English publications might help to break down language barriers in scientific communication",
+    "authors": "R. Meneghini; A. L. Packer",
+    "journal": "EMBO Reports",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-134",
+   "source_key": "ww_4_t7_c706",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "From Music Publishing to MP3: Music and Industry in the Twentieth Century",
+    "authors": "R. Garofalo",
+    "journal": "American Music",
+    "year": "1999",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-135",
+   "source_key": "ww_4_t8_c803",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Debate about Purgatory at the Councils of Constance and Basel",
+    "authors": "H. Davis",
+    "journal": "The Journal of Ecclesiastical History",
+    "year": "1988",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-136",
+   "source_key": "ww_4_t8_c804",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Purgatory: The Doctrine and its Reception History",
+    "authors": "H. Egan",
+    "journal": "Theological Studies",
+    "year": "1991",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-137",
+   "source_key": "ww_4_t9_c901",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Migration and the search for a better way of life: A critical exploration of lifestyle migration",
+    "authors": "M. Benson; K. O'Reilly",
+    "journal": "The Sociological Review",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-138",
+   "source_key": "ww_4_t9_c903",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Older persons who move: Reasons and health consequences",
+    "authors": "N. G. Choi",
+    "journal": "Journal of Applied Gerontology",
+    "year": "1996",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-139",
+   "source_key": "ww_4_t9_c906",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Rural ageing in the United States: Trends and contexts",
+    "authors": "N. Glasgow; D. L. Brown",
+    "journal": "Journal of Rural Studies",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-140",
+   "source_key": "ww_4_t9_c907",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Migration patterns among the elderly: A developmental perspective",
+    "authors": "E. Litwak; C. F. Longino",
+    "journal": "The Gerontologist",
+    "year": "1987",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-141",
+   "source_key": "ww_4_t9_c909",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Retirement migration counties in the southeastern United States: Geographic, demographic, and economic correlates",
+    "authors": "W. J. Serow",
+    "journal": "The Gerontologist",
+    "year": "2001",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-142",
+   "source_key": "ww_4_t9_c910",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Going home” or “leaving home”? The impact of person and place ties on anticipated counterstream migration",
+    "authors": "M. A. Stoller; C. F. Longino",
+    "journal": "The Gerontologist",
+    "year": "2001",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-143",
+   "source_key": "ww_4_t10_c1002",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Demographic transition, demographic dividend, and Lewis turning point in China",
+    "authors": "F. Cai",
+    "journal": "China Economic Journal",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-144",
+   "source_key": "ww_4_t10_c1004",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The \"Missing Girls\" of China and the Unintended Consequences of the One Child Policy",
+    "authors": "A. Ebenstein",
+    "journal": "Journal of Human Resources",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-145",
+   "source_key": "ww_4_t10_c1005",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Twenty five years of the one child family policy in China",
+    "authors": "F. Festini; M. Martino",
+    "journal": "Journal of Epidemiology and Community Health",
+    "year": "2004",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-146",
+   "source_key": "ww_4_t10_c1007",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Abnormal sex ratios in human populations: Causes and consequences",
+    "authors": "T. Hesketh; Z. W. Xing",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": "2006",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-147",
+   "source_key": "ww_4_t10_c1008",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect authorship, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "The effect of China's universal two-child policy",
+    "authors": "T. Hesketh; L. Lu; Z. W. Xing",
+    "journal": "The Lancet",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-148",
+   "source_key": "ww_4_t10_c1010",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Estimating the effect of the one-child policy on the sex ratio imbalance in China: identification based on the difference-in-differences",
+    "authors": "H. Li; J. Yi; J. Zhang",
+    "journal": "Demography",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-149",
+   "source_key": "ww_4_t10_c1011",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The quality-quantity trade-off: evidence from the relaxation of China's one-child policy",
+    "authors": "H. Liu",
+    "journal": "Journal of Population Economics",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-150",
+   "source_key": "ww_4_t10_c1012",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "High sex ratios in China's future",
+    "authors": "S. Tuljapurkar; N. Li; M. W. Feldman",
+    "journal": "Science",
+    "year": "1995",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-151",
+   "source_key": "ww_4_t10_c1013",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The future of a demographic overachiever: Long-term implications of the demographic transition in China",
+    "authors": "F. Wang",
+    "journal": "Population and Development Review",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-152",
+   "source_key": "ww_4_t10_c1014",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Options for fertility policy transition in China",
+    "authors": "Y. Zeng",
+    "journal": "Population and Development Review",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-153",
+   "source_key": "ww_4_t10_c1015",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impacts of the selective two-child policy on China's future population",
+    "authors": "Z. Zhai; F. Yang",
+    "journal": "Journal of Biosocial Science",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-154",
+   "source_key": "ww_4_t11_c1101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Drivers of disruption? Estimating the Uber effect",
+    "authors": "T. Berger; C. Chen; C. B. Frey",
+    "journal": "European Economic Review",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-155",
+   "source_key": "ww_4_t11_c1102",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Disruptive change in the taxi business: The case of Uber",
+    "authors": "J. Cramer; A. B. Krueger",
+    "journal": "American Economic Review",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-156",
+   "source_key": "ww_4_t11_c1103",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "An analysis of the labor market for Uber’s driver-partners in the United States",
+    "authors": "J. V. Hall; A. B. Krueger",
+    "journal": "ILR Review",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-157",
+   "source_key": "ww_4_t11_c1104",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of ride-hailing services on congestion and local public transit ridership",
+    "authors": "D. Raval; R. Belo",
+    "journal": "Transportation Research Part C: Emerging Technologies",
+    "year": "2021",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-158",
+   "source_key": "ww_4_t12_c1202",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Asset Allocation and Asset Location: Household Evidence from the Survey of Consumer Finances",
+    "authors": "D. Bergstresser; J. Poterba",
+    "journal": "Journal of Public Economics",
+    "year": "2004",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-159",
+   "source_key": "ww_4_t12_c1207",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Income Creation or Income Shifting? Behavioral Responses to the Tax Reform Act of 1986",
+    "authors": "J. Slemrod",
+    "journal": "American Economic Review",
+    "year": "1995",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-160",
+   "source_key": "ww_4_t13_c1301",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Mineral supply for sustainable development requires resource governance",
+    "authors": "S. H. Ali; D. Giurco; N. Arndt; E. Nickless; G. Brown; A. Demetriades; I. Lambert; others",
+    "journal": "Nature",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-161",
+   "source_key": "ww_4_t13_c1304",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The global critical mineral challenge: Geopolitics, risks and mitigation",
+    "authors": "S. Ghosh",
+    "journal": "Resources Policy",
+    "year": "2021",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-162",
+   "source_key": "ww_4_t13_c1305",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Six years of criticality assessments: what have we learned so far?",
+    "authors": "T. E. Graedel; B. K. Reck",
+    "journal": "Journal of Industrial Ecology",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-163",
+   "source_key": "ww_4_t13_c1307",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Lithium, cobalt, and the resource curse",
+    "authors": "C. Hatch",
+    "journal": "Geopolitics",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-164",
+   "source_key": "ww_4_t13_c1308",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Evaluating the causes of cost reduction in photovoltaic modules",
+    "authors": "G. Kavlak; J. McNerney; J. E. Trancik",
+    "journal": "Energy Policy",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-165",
+   "source_key": "ww_4_t14_c1403",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The long-term economic impact of leaving the EU",
+    "authors": "M. Ebell; J. Warren",
+    "journal": "National Institute Economic Review",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-166",
+   "source_key": "ww_4_t14_c1407",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Brexit: The Economics of International Disintegration",
+    "authors": "T. Sampson",
+    "journal": "Journal of Economic Perspectives",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-167",
+   "source_key": "ww_4_t15_c1501",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The contribution of the minimum wage to US wage inequality over three decades: A reassessment",
+    "authors": "D. H. Autor; A. Manning; C. L. Smith",
+    "journal": "American Economic Journal: Applied Economics",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-168",
+   "source_key": "ww_4_t15_c1504",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Fair Labor Standards Act",
+    "authors": "W. J. Costigan",
+    "journal": "Industrial & Labor Relations Review",
+    "year": "1939",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-169",
+   "source_key": "ww_4_t15_c1507",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Could raising the minimum wage improve the public's health?",
+    "authors": "J. P. Leigh",
+    "journal": "American Journal of Public Health",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-170",
+   "source_key": "ww_4_t16_c1601",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Personal contact, individuation, and the better-than-average effect",
+    "authors": "M. D. Alicke; M. L. Klotz; D. L. Breitenbecher; T. J. Yurak; D. S. Vredenburg",
+    "journal": "Journal of Personality and Social Psychology",
+    "year": "1995",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-171",
+   "source_key": "ww_4_t16_c1605",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Self-efficacy beliefs in academic settings",
+    "authors": "F. Pajares",
+    "journal": "Review of Educational Research",
+    "year": "1996",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-172",
+   "source_key": "ww_4_t16_c1609",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Self-confidence and performance on tests of cognitive abilities",
+    "authors": "L. Stankov; J. D. Crawford",
+    "journal": "Intelligence",
+    "year": "1997",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-173",
+   "source_key": "ww_4_t16_c1610",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Self-efficacy: An essential motive to learn",
+    "authors": "B. J. Zimmerman",
+    "journal": "Contemporary Educational Psychology",
+    "year": "2000",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-174",
+   "source_key": "ww_4_t17_c1701",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Learning outcome achievement in non-traditional (virtual and remote) versus traditional (hands-on) laboratories: A review of the empirical research",
+    "authors": "J. R. Brinson",
+    "journal": "Computers & Education",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-175",
+   "source_key": "ww_4_t17_c1703",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Enhancing teamwork and collaboration in undergraduate biology laboratories: A comparative examination of face-to-face and online group work",
+    "authors": "M. A. Harris; T. M. Leaven",
+    "journal": "International Journal of Science Education",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-176",
+   "source_key": "ww_4_t17_c1704",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Impact of an online virtual laboratory on student academic performance and engagement in undergraduate introductory anatomy and physiology courses",
+    "authors": "L. A. Jones; V. Wall; B. F. Quinn; N. Woodard",
+    "journal": "Journal of College Science Teaching",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-177",
+   "source_key": "ww_4_t17_c1706",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Will shift to remote teaching be boon or bane for online learning?",
+    "authors": "D. Lederman",
+    "journal": "Inside Higher Ed. Retrieved from https://www.insidehighered.com/digital-learning/article/2020/03/18/most-teaching-going-remote-will-help-or-hurt-online-learning",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-178",
+   "source_key": "ww_4_t17_c1707",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Enhancing students' communication skills in the science classroom through socio-scientific issues-based instruction",
+    "authors": "Y. J. Lee",
+    "journal": "International Journal of Science Education",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-179",
+   "source_key": "ww_4_t17_c1708",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Student perception of helpfulness of facilitation strategies that enhance instructor presence, connectedness, engagement and learning in online courses",
+    "authors": "F. Martin; C. Wang; A. Sadaf",
+    "journal": "The Internet and Higher Education",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-180",
+   "source_key": "ww_4_t17_c1710",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Blended learning and sense of community: A comparative analysis with traditional and fully online graduate courses",
+    "authors": "A. P. Rovai; H. M. Jordan",
+    "journal": "The International Review of Research in Open and Distributed Learning",
+    "year": "2004",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-181",
+   "source_key": "ww_4_t17_c1711",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real work cited with substantive error(s): incorrect journal (human-coded).",
+   "ref": {
+    "title": "Virtual labs in the online biology course: Student perceptions of effectiveness and usability",
+    "authors": "T. A. Stuckey-Mickell; B. D. Stuckey-Danner",
+    "journal": "Journal of Online Learning and Teaching",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-182",
+   "source_key": "ww_4_t18_c1802",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Explaining charter school effectiveness",
+    "authors": "J. D. Angrist; P. A. Pathak; C. R. Walters",
+    "journal": "American Economic Journal: Applied Economics",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-183",
+   "source_key": "ww_4_t18_c1803",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Sociology and school choice: What we know after two decades of charter schools",
+    "authors": "M. Berends",
+    "journal": "Annual Review of Sociology",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-184",
+   "source_key": "ww_4_t18_c1804",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Do Charter Schools Improve Student Achievement?",
+    "authors": "M. A. Clark; P. M. Gleason; C. C. Tuttle; M. K. Silverberg",
+    "journal": "Educational Evaluation and Policy Analysis",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-185",
+   "source_key": "ww_4_t18_c1805",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Incentives, selection, and teacher performance: Evidence from IMPACT",
+    "authors": "T. S. Dee; J. Wyckoff",
+    "journal": "Journal of Policy Analysis and Management",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-186",
+   "source_key": "ww_4_t18_c1806",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The distribution of teacher quality and implications for policy",
+    "authors": "E. A. Hanushek; S. G. Rivkin",
+    "journal": "Annual Review of Economics",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-187",
+   "source_key": "ww_4_t18_c1809",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Effect of Charter Schools on School Climate and Student Achievement in Michigan",
+    "authors": "G. Miron",
+    "journal": "Journal of School Choice",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-188",
+   "source_key": "ww_4_t18_c1811",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Charter school policy, implementation, and diffusion across the United States",
+    "authors": "L. A. Renzulli; V. J. Roscigno",
+    "journal": "Sociology of Education",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-189",
+   "source_key": "ww_4_t19_c1901",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Breakfast of champions? The School Breakfast Program and the nutrition of children and families",
+    "authors": "J. Bhattacharya; J. Currie; S. J. Haider",
+    "journal": "Journal of Human Resources",
+    "year": "2006",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-190",
+   "source_key": "ww_4_t19_c1902",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The impact of the National School Lunch Program on child health: A nonparametric bounds analysis",
+    "authors": "C. Gundersen; B. Kreider; J. Pepper",
+    "journal": "Journal of Econometrics",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-191",
+   "source_key": "ww_4_t19_c1903",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Food insecurity affects school children's academic performance, weight gain, and social skills",
+    "authors": "D. F. Jyoti; E. A. Frongillo; S. J. Jones",
+    "journal": "The Journal of Nutrition",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-192",
+   "source_key": "ww_4_t19_c1904",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Not just for poor kids: The impact of universal free school breakfast on meal participation and student outcomes",
+    "authors": "J. Leos-Urbel; A. E. Schwartz; M. Weinstein; S. Corcoran",
+    "journal": "Economics of Education Review",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-193",
+   "source_key": "ww_4_t19_c1905",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The central role of the propensity score in observational studies for causal effects",
+    "authors": "P. R. Rosenbaum; D. B. Rubin",
+    "journal": "Biometrika",
+    "year": "1983",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-194",
+   "source_key": "ww_4_t19_c1906",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Free school meals: A missed opportunity for public health?",
+    "authors": "S. Rouse",
+    "journal": "Public Health Nutrition",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-195",
+   "source_key": "ww_4_t20_c2002",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Female teachers' math anxiety affects girls' math achievement",
+    "authors": "S. L. Beilock; E. A. Gunderson; G. Ramirez; S. C. Levine",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-196",
+   "source_key": "ww_4_t20_c2004",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Teacher education around the world: What can we learn from international practice?",
+    "authors": "L. Darling-Hammond",
+    "journal": "European Journal of Teacher Education",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-197",
+   "source_key": "ww_4_t20_c2005",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "A primer on effective professional development",
+    "authors": "L. M. Desimone",
+    "journal": "Phi Delta Kappan",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-198",
+   "source_key": "ww_4_t20_c2007",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect journal, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Leadership matters: Teachers' roles in improving schools",
+    "authors": "R. M. Ingersoll; P. Sirinides; P. Dougherty",
+    "journal": "Educational Leadership",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-199",
+   "source_key": "ww_4_t20_c2008",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "How teachers who struggled with math can still help their students succeed",
+    "authors": "R. McLellan",
+    "journal": "Education Week",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-200",
+   "source_key": "ww_4_t20_c2010",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "What makes for powerful classrooms, and how can we support teachers in creating them? A story of research and practice, productively intertwined",
+    "authors": "A. H. Schoenfeld",
+    "journal": "Educational Researcher",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-201",
+   "source_key": "ww_4_t20_c2011",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Empathy, teacher dispositions, and preparation for culturally responsive pedagogy",
+    "authors": "C. A. Warren",
+    "journal": "Journal of Teacher Education",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-202",
+   "source_key": "ww_4_t21_c2101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Does professor quality matter? Evidence from random assignment of students to professors",
+    "authors": "S. E. Carrell; J. E. West",
+    "journal": "Journal of Political Economy",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-203",
+   "source_key": "ww_4_t21_c2102",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Online student ratings: Will students respond?",
+    "authors": "T. D. Johnson",
+    "journal": "New Directions for Teaching and Learning",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-204",
+   "source_key": "ww_4_t21_c2103",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Making students' evaluations of teaching effectiveness effective: The critical issues of validity, bias, and utility",
+    "authors": "H. W. Marsh; L. A. Roche",
+    "journal": "American Psychologist",
+    "year": "1997",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-205",
+   "source_key": "ww_4_t21_c2104",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "On the validity of student evaluation of teaching: The state of the art",
+    "authors": "P. Spooren; B. Brockx; D. Mortelmans",
+    "journal": "Review of Educational Research",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-206",
+   "source_key": "ww_4_t21_c2105",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Meta-analysis of faculty's teaching effectiveness: Student evaluation of teaching ratings and student learning are not related",
+    "authors": "B. Uttl; C. A. White; D. W. Gonzalez",
+    "journal": "Studies in Educational Evaluation",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-207",
+   "source_key": "ww_4_t22_c2201",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "The characteristics of gap year students and their tertiary academic outcomes",
+    "authors": "E. R. Birch; P. W. Miller",
+    "journal": "Economics of Education Review",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-208",
+   "source_key": "ww_4_t22_c2203",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Taking a gap year: The benefits of taking a year off before college",
+    "authors": "A. Jones",
+    "journal": "Journal of College Admissions",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-209",
+   "source_key": "ww_4_t22_c2204",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Gap year experiences among Australian high school students: Benefits, risks, and future policy implications",
+    "authors": "A. J. Martin",
+    "journal": "Australian Educational Researcher",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-210",
+   "source_key": "ww_4_t22_c2205",
+   "label": "problem",
+   "stratum": "wrong_venue",
+   "explanation": "Real work cited with substantive error(s): incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Delaying the academy: A gap year education",
+    "authors": "J. O'Shea",
+    "journal": "Studies in Higher Education",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-211",
+   "source_key": "ww_4_t23_c2301",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Context and leadership: an examination of the nine-factor full-range leadership theory using the Multifactor Leadership Questionnaire",
+    "authors": "J. Antonakis; B. J. Avolio; N. Sivasubramaniam",
+    "journal": "The Leadership Quarterly",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-212",
+   "source_key": "ww_4_t23_c2305",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The female leadership advantage: An evaluation of the evidence",
+    "authors": "A. H. Eagly; L. L. Carli",
+    "journal": "The Leadership Quarterly",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-213",
+   "source_key": "ww_4_t23_c2308",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Are leader stereotypes masculine? A meta-analysis of three research paradigms",
+    "authors": "A. M. Koenig; A. H. Eagly; A. A. Mitchell; T. Ristikari",
+    "journal": "Psychological bulletin",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-214",
+   "source_key": "ww_4_t23_c2309",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Leadership skills for a changing world: Solving complex social problems",
+    "authors": "M. D. Mumford; S. J. Zaccaro; F. D. Harding; T. O. Jacobs; E. A. Fleishman",
+    "journal": "The Leadership Quarterly",
+    "year": "2000",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-215",
+   "source_key": "ww_4_t23_c2310",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Ways women lead",
+    "authors": "J. B. Rosener",
+    "journal": "Harvard Business Review",
+    "year": "1990",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-216",
+   "source_key": "ww_4_t23_c2311",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Women and women of color in leadership: Complexity, identity, and intersectionality",
+    "authors": "J. V. Sanchez-Hucles; D. D. Davis",
+    "journal": "American Psychologist",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-217",
+   "source_key": "ww_4_t23_c2312",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Gender, context and leadership styles: A field study",
+    "authors": "M. L. Engen; R. Leeden; T. M. Willemsen",
+    "journal": "Journal of Occupational and Organizational Psychology",
+    "year": "2001",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-218",
+   "source_key": "ww_4_t24_c2403",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Female Entrepreneurship and Economic Development: An International Perspective",
+    "authors": "C. G. Brush; S. Y. Cooper",
+    "journal": "Entrepreneurship & Regional Development",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-219",
+   "source_key": "ww_4_t24_c2411",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Esteé Lauder: The Sweet Smell of Success",
+    "authors": "P. Sellers",
+    "journal": "Fortune",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-220",
+   "source_key": "ww_4_t25_c2503",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Teaching Torts: A New Approach",
+    "authors": "R. Mullender",
+    "journal": "Legal Studies",
+    "year": "2000",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-221",
+   "source_key": "ww_4_t25_c2504",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Effect of No-Fault Compensation on Personal Injury Litigation: A Comparative Study",
+    "authors": "D. Nolan",
+    "journal": "Modern Law Review",
+    "year": "2001",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-222",
+   "source_key": "ww_4_t25_c2507",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "The Golden Thread at the Heart of Tort Law: Protection from the Risk of Harm",
+    "authors": "J. Stapleton",
+    "journal": "Oxford Journal of Legal Studies",
+    "year": "1998",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-223",
+   "source_key": "ww_4_t25_c2508",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Principles of Justice in Tort Law: From the Traditional Approach to the Modern Economic Analysis",
+    "authors": "R. Wright",
+    "journal": "Yale Law Journal",
+    "year": "2002",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-224",
+   "source_key": "ww_4_t26_c2601",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The labor of surveillance and bureaucratized killing: New subjectivities of military drone operators",
+    "authors": "P. Asaro",
+    "journal": "Social Semiotics",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-225",
+   "source_key": "ww_4_t26_c2603",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "ISR Integration in Counterinsurgency and Counterterrorism: The Role of UAVs",
+    "authors": "B. G. Chow",
+    "journal": "International Journal of Intelligence and CounterIntelligence",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-226",
+   "source_key": "ww_4_t26_c2605",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Drones and Support for the Use of Force",
+    "authors": "M. C. Horowitz; M. Fuhrmann",
+    "journal": "Journal of Conflict Resolution",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-227",
+   "source_key": "ww_4_t26_c2606",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Unmanned Aerial Vehicle Swarm Operations: The Promise and the Reality",
+    "authors": "Y. Karaca",
+    "journal": "Defense & Security Analysis",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-228",
+   "source_key": "ww_4_t26_c2607",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Flying under the radar: A study of public attitudes towards unmanned aerial vehicles",
+    "authors": "S. Kreps",
+    "journal": "Research & Politics",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-229",
+   "source_key": "ww_4_t27_c2702",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Why are there still so many jobs? The history and future of workplace automation",
+    "authors": "D. Autor",
+    "journal": "Journal of Economic Perspectives",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-230",
+   "source_key": "ww_4_t28_c2801",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Vehicle Safety and Occupant Protection: Regulatory Strategies in the United States",
+    "authors": "R. Anderson; L. Evans",
+    "journal": "Accident Analysis & Prevention",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-231",
+   "source_key": "ww_4_t28_c2803",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "From Prohibition to Regulation: Lessons from Alcohol Policy for Drug Policy",
+    "authors": "H. G. Levine; C. Reinarman",
+    "journal": "The Milbank Quarterly",
+    "year": "1991",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-232",
+   "source_key": "ww_4_t28_c2806",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The Value of a Statistical Life: A Critical Review of Market Estimates Throughout the World",
+    "authors": "W. K. Viscusi; J. E. Aldy",
+    "journal": "Journal of Risk and Uncertainty",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-233",
+   "source_key": "ww_4_t29_c2901",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect authorship, incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "The effects of competition location on individual athlete performance and psychological states",
+    "authors": "S. R. Bray; J. Law; J. Foyle",
+    "journal": "Journal of Sport Behavior",
+    "year": "2000",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-234",
+   "source_key": "ww_4_t29_c2902",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The home advantage in sport competitions: A literature review",
+    "authors": "K. S. Courneya; A. V. Carron",
+    "journal": "Journal of Sport and Exercise Psychology",
+    "year": "1992",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-235",
+   "source_key": "ww_4_t29_c2903",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The influence of social pressure and nationality on public officials: Evidence from the English Premier League",
+    "authors": "P. Dawson; S. Dobson",
+    "journal": "Journal of Sports Economics",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-236",
+   "source_key": "ww_4_t29_c2904",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Home advantage and referee bias in European football",
+    "authors": "C. Goumas",
+    "journal": "European Journal of Sport Science",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-237",
+   "source_key": "ww_4_t29_c2905",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Game location effects in professional soccer: A case for emphasis on psychological factors",
+    "authors": "M. V. Jones; S. R. Bray; S. Olivier",
+    "journal": "Journal of Sports Sciences",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-238",
+   "source_key": "ww_4_t29_c2906",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Factors associated with home advantage in English and Scottish soccer matches",
+    "authors": "A. M. Nevill; S. M. Newell; S. Gale",
+    "journal": "Journal of Sports Sciences",
+    "year": "1996",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-239",
+   "source_key": "ww_4_t29_c2907",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Type D personality, stress, and symptoms of burnout: The mediating effects of coping and social support",
+    "authors": "R. Polman; E. Borkoles; A. R. Nicholls",
+    "journal": "British Journal of Health Psychology",
+    "year": "2008",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-240",
+   "source_key": "ww_4_t29_c2908",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Does the home advantage depend on the crowd support? Evidence from same-stadium derbies",
+    "authors": "M. Ponzo; V. Scoppa",
+    "journal": "Journal of Sports Economics",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-241",
+   "source_key": "ww_4_t29_c2910",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Crowd noise as a cue in referee decisions contributes to the home advantage",
+    "authors": "C. Unkelbach; D. Memmert",
+    "journal": "Journal of Sport & Exercise Psychology",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-242",
+   "source_key": "ww_4_t29_c2911",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Investigating the causal relationship between sport team identification and psychological well-being: A longitudinal analysis",
+    "authors": "D. L. Wann; P. J. Waddill; M. D. Dunham",
+    "journal": "International Journal of Sport and Exercise Psychology",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-243",
+   "source_key": "ww_4_t30_c3001",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship, incorrect journal, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "Gun-related deaths: How Australia stepped off \"the American path",
+    "authors": "P. Alpers; M. Wilson",
+    "journal": "The Annals of the American Academy of Political and Social Science",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-244",
+   "source_key": "ww_4_t30_c3002",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The accessibility of firearms and risk for suicide and homicide victimization among household members: A systematic review and meta-analysis",
+    "authors": "A. Anglemyer; T. Horvath; G. Rutherford",
+    "journal": "Annals of Internal Medicine",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-245",
+   "source_key": "ww_4_t30_c3004",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The epidemiology of self-defense gun use: Evidence from the National Crime Victimization Surveys 2007-2011",
+    "authors": "D. Hemenway; S. J. Solnick",
+    "journal": "Preventive Medicine",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-246",
+   "source_key": "ww_4_t30_c3005",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The US gun stock: Results from the 2004 national firearms survey",
+    "authors": "L. Hepburn; M. Miller; D. Azrael; D. Hemenway",
+    "journal": "Injury Prevention",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-247",
+   "source_key": "ww_4_t30_c3006",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Firearm legislation and firearm mortality in the USA: A cross-sectional, state-level study",
+    "authors": "B. Kalesan; M. E. Mobily; O. Keiser; J. A. Fagan; S. Galea",
+    "journal": "The Lancet",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-248",
+   "source_key": "ww_4_t30_c3008",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Do gun buybacks save lives? Evidence from panel data",
+    "authors": "A. Leigh; C. Neill",
+    "journal": "American Law and Economics Review",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-249",
+   "source_key": "ww_4_t30_c3009",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Guns and suicide in the United States",
+    "authors": "M. Miller; D. Hemenway",
+    "journal": "New England Journal of Medicine",
+    "year": "2008",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-250",
+   "source_key": "ww_4_t31_c3101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Violent video game effects on aggression, empathy, and prosocial behavior in Eastern and Western countries: a meta-analytic review",
+    "authors": "C. A. Anderson; A. Shibuya; N. Ihori; E. L. Swing; B. J. Bushman; A. Sakamoto; M. Saleem; others",
+    "journal": "Psychological Bulletin",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-251",
+   "source_key": "ww_4_t31_c3103",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Short-term and long-term effects of violent media on aggression in children and adults",
+    "authors": "B. J. Bushman; L. R. Huesmann",
+    "journal": "Archives of Pediatrics & Adolescent Medicine",
+    "year": "2006",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-252",
+   "source_key": "ww_4_t31_c3104",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The effect of video game violence on physiological desensitization to real-life violence",
+    "authors": "N. L. Carnagey; C. A. Anderson; B. J. Bushman",
+    "journal": "Journal of Experimental Social Psychology",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-253",
+   "source_key": "ww_4_t31_c3105",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Evidence for publication bias in video game violence effects literature: A meta-analytic review",
+    "authors": "C. J. Ferguson",
+    "journal": "Aggression and Violent Behavior",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-254",
+   "source_key": "ww_4_t31_c3106",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "An effect size primer: A guide for clinicians and researchers",
+    "authors": "C. J. Ferguson",
+    "journal": "Professional Psychology: Research and Practice",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-255",
+   "source_key": "ww_4_t31_c3107",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The effects of prosocial video games on prosocial behaviors: International evidence from correlational, longitudinal, and experimental studies",
+    "authors": "D. A. Gentile; C. A. Anderson; S. Yukawa; N. Ihori; M. Saleem; L. K. Ming; A. Sakamoto; others",
+    "journal": "Personality and Social Psychology Bulletin",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-256",
+   "source_key": "ww_4_t31_c3109",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Action video game modifies visual selective attention",
+    "authors": "C. S. Green; D. Bavelier",
+    "journal": "Nature",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-257",
+   "source_key": "ww_4_t31_c3110",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Vulnerability to violent video games: A review and integration of personality research",
+    "authors": "P. M. Markey; C. N. Markey",
+    "journal": "Review of General Psychology",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-258",
+   "source_key": "ww_4_t32_c3201",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Report: Increases in police use of force in the presence of body-worn cameras are driven by officer discretion: a protocol-based subgroup analysis of ten randomized experiments",
+    "authors": "B. Ariel; A. Sutherland; D. Henstock; J. Young; P. Drover; J. Sykes; R. Henderson; others",
+    "journal": "Journal of Experimental Criminology",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-259",
+   "source_key": "ww_4_t32_c3202",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Racism and police brutality in America",
+    "authors": "C. Chaney; R. V. Robertson",
+    "journal": "Journal of African American Studies",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-260",
+   "source_key": "ww_4_t32_c3203",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Psychological testing and the selection of police officers: A national survey",
+    "authors": "R. E. Cochrane; R. P. Tett; L. Vandecreek",
+    "journal": "Criminal Justice and Behavior",
+    "year": "2003",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-261",
+   "source_key": "ww_4_t32_c3204",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Does de-escalation training work? A systematic review and call for evidence in police use-of-force reform",
+    "authors": "R. S. Engel; H. D. McManus; T. D. Herold",
+    "journal": "Criminology & Public Policy",
+    "year": "2020",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-262",
+   "source_key": "ww_4_t32_c3205",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The impact of crisis intervention team (CIT) training for law enforcement officers: A systematic review",
+    "authors": "L. Fridell; H. Lim; H. Lee",
+    "journal": "Journal of Crime and Justice",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-263",
+   "source_key": "ww_4_t32_c3207",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The impact of negative publicity on police self-legitimacy",
+    "authors": "J. Nix; S. E. Wolfe",
+    "journal": "Justice Quarterly",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-264",
+   "source_key": "ww_4_t32_c3208",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The nature and extent of police use of force in encounters with people with behavioral health disorders",
+    "authors": "M. Planty; K. J. Strom; E. L. Smith",
+    "journal": "International Journal of Law and Psychiatry",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-265",
+   "source_key": "ww_4_t32_c3210",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "De-policing and crime in the wake of Ferguson: Racialized changes in the quantity and quality of policing among Missouri police departments",
+    "authors": "J. A. Shjarback; D. C. Pyrooz; S. E. Wolfe; S. H. Decker",
+    "journal": "Journal of Criminal Justice",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-266",
+   "source_key": "ww_4_t32_c3211",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Citizen complaints against the police: An eight city examination",
+    "authors": "W. Terrill; J. R. Ingram",
+    "journal": "Police Quarterly",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-267",
+   "source_key": "ww_4_t32_c3213",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The recent history of police-community relations and implications for the future",
+    "authors": "M. D. White",
+    "journal": "Criminology & Public Policy",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-268",
+   "source_key": "ww_4_t33_c3301",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Why Split the Difference? Determining the Impact of Successful and Failed Assassination Attempts on Targeted Leaders",
+    "authors": "V. Asal; M. A. Brown; A. L. Dalton",
+    "journal": "Foreign Policy Analysis",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-269",
+   "source_key": "ww_4_t33_c3302",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Dirty Hands: Government involvement in political assassination attempts",
+    "authors": "U. Daxecker",
+    "journal": "Terrorism and Political Violence",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-270",
+   "source_key": "ww_4_t33_c3304",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Hit or Miss? The Effect of Assassinations on Institutions and War",
+    "authors": "B. F. Jones; B. A. Olken",
+    "journal": "American Economic Journal: Macroeconomics",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-271",
+   "source_key": "ww_4_t34_c3401",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The relationship between periodontal disease and systemic health: An overview",
+    "authors": "M. P. Cullinan; P. J. Ford",
+    "journal": "Periodontology 2000",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-272",
+   "source_key": "ww_4_t34_c3402",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The potential role of dentists in identifying patients' risk of experiencing coronary heart disease events",
+    "authors": "M. Glick; B. L. Greenberg",
+    "journal": "Journal of the American Dental Association",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-273",
+   "source_key": "ww_4_t34_c3403",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Periodontal disease and atherosclerotic vascular disease: Does the evidence support an independent association? A scientific statement from the American Heart Association",
+    "authors": "P. B. Lockhart; A. F. Bolger; P. N. Papapanou; O. Osinbowale; M. Trevisan; M. E. Levison; L. M. Baddour; others",
+    "journal": "Circulation",
+    "year": "2008",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-274",
+   "source_key": "ww_4_t34_c3406",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The global burden of periodontal disease: Towards integration with chronic disease prevention and control",
+    "authors": "P. E. Petersen; H. Ogawa",
+    "journal": "Periodontology 2000",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-275",
+   "source_key": "ww_4_t34_c3407",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Periodontal diseases",
+    "authors": "B. L. Pihlstrom; B. S. Michalowicz; N. W. Johnson",
+    "journal": "The Lancet",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-276",
+   "source_key": "ww_4_t34_c3408",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The relationship of dental and oral health to general health",
+    "authors": "S. T. Reisine; P. Miller",
+    "journal": "Health Services Research",
+    "year": "1985",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-277",
+   "source_key": "ww_4_t34_c3409",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The common risk factor approach: A rational basis for promoting oral health",
+    "authors": "A. Sheiham; R. G. Watt",
+    "journal": "Community Dentistry and Oral Epidemiology",
+    "year": "2000",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-278",
+   "source_key": "ww_4_t34_c3410",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Oral health-related quality of life: What, why, how, and future implications",
+    "authors": "L. Sischo; H. L. Broder",
+    "journal": "Journal of Dental Research",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-279",
+   "source_key": "ww_4_t34_c3411",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Derivation and validation of a short-form oral health impact profile",
+    "authors": "G. D. Slade",
+    "journal": "Community Dentistry and Oral Epidemiology",
+    "year": "1997",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-280",
+   "source_key": "ww_4_t35_c3501",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The effect of tobacco ingredients on smoke chemistry, Part I: flavourings and additives",
+    "authors": "R. R. Baker; J. R. Silva; G. Smith",
+    "journal": "Food and Chemical Toxicology",
+    "year": "2004",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-281",
+   "source_key": "ww_4_t35_c3502",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "E-cigarettes and future cigarette use",
+    "authors": "J. L. Barrington-Trimis; R. Urman; K. Berhane; J. B. Unger; T. B. Cruz; M. A. Pentz; R. McConnell; others",
+    "journal": "Pediatrics",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-282",
+   "source_key": "ww_4_t35_c3503",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Cardiovascular effects of electronic cigarettes",
+    "authors": "N. L. Benowitz; J. B. Fraiman",
+    "journal": "Nature Reviews Cardiology",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-283",
+   "source_key": "ww_4_t35_c3504",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Electronic cigarette use and myocardial infarction among adults in the US population assessment of tobacco and health",
+    "authors": "D. N. Bhatta; S. A. Glantz",
+    "journal": "Journal of the American Heart Association",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-284",
+   "source_key": "ww_4_t35_c3505",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Levels of selected carcinogens and toxicants in vapour from electronic cigarettes",
+    "authors": "M. L. Goniewicz; J. Knysak; M. Gawron; L. Kosmider; A. Sobczak; J. Kurek; N. Benowitz; others",
+    "journal": "Tobacco Control",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-285",
+   "source_key": "ww_4_t35_c3506",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Exposure to nicotine and selected toxicants in cigarette smokers who switched to electronic cigarettes: a longitudinal within-subjects observational study",
+    "authors": "M. L. Goniewicz; M. Gawron; D. M. Smith; M. Peng; P. Jacob; N. L. Benowitz",
+    "journal": "Nicotine & Tobacco Research",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-286",
+   "source_key": "ww_4_t35_c3507",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Electronic cigarettes: review of use, content, safety, effects on smokers and potential for harm and benefit",
+    "authors": "P. Hajek; J. F. Etter; N. Benowitz; T. Eissenberg; H. McRobbie",
+    "journal": "Addiction",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-287",
+   "source_key": "ww_4_t35_c3508",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "A randomized trial of e-cigarettes versus nicotine-replacement therapy",
+    "authors": "P. Hajek; A. Phillips-Waller; D. Przulj; F. Pesola; K. Myers Smith; N. Bisal; L. Ross; others",
+    "journal": "New England Journal of Medicine",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-288",
+   "source_key": "ww_4_t35_c3510",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Four hundred and sixty brands of e-cigarettes and counting: implications for product regulation",
+    "authors": "S. H. Zhu; J. Y. Sun; E. Bonnevie; S. E. Cummins; A. Gamst; L. Yin; M. Lee",
+    "journal": "Tobacco Control",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-289",
+   "source_key": "ww_4_t36_c3601",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Sleep disorders, work productivity, and healthcare resource utilization: A comparative analysis",
+    "authors": "M. Alattar; J. J. Harrington; C. M. Mitchell; P. Sloane",
+    "journal": "Journal of Occupational and Environmental Medicine",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-290",
+   "source_key": "ww_4_t36_c3602",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Why healthy sleep is good for business",
+    "authors": "C. M. Barnes; N. F. Watson",
+    "journal": "Sleep Medicine Reviews",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-291",
+   "source_key": "ww_4_t36_c3603",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Insomnia in primary care: Misreported, mishandled, and just plain missed",
+    "authors": "M. A. Grandner; S. Chakravorty",
+    "journal": "Journal of Clinical Sleep Medicine",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-292",
+   "source_key": "ww_4_t36_c3604",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Insomnia and the performance of US workers: Results from the America Insomnia Survey",
+    "authors": "R. C. Kessler; P. A. Berglund; C. Coulouvrat; G. Hajak; T. Roth; V. Shahly; J. K. Walsh; others",
+    "journal": "Sleep",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-293",
+   "source_key": "ww_4_t36_c3605",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Medical and socio-professional impact of insomnia",
+    "authors": "D. Leger; C. Guilleminault; G. Bader; E. Lévy; M. Paillard",
+    "journal": "Sleep",
+    "year": "2008",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-294",
+   "source_key": "ww_4_t36_c3606",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Short- and long-term health consequences of sleep disruption",
+    "authors": "G. Medic; M. Wille; M. E. Hemels",
+    "journal": "Nature and Science of Sleep",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-295",
+   "source_key": "ww_4_t36_c3608",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Sleep disorders, health, and safety in police officers",
+    "authors": "S. M. Rajaratnam; L. K. Barger; S. W. Lockley; S. A. Shea; W. Wang; C. P. Landrigan; C. A. Czeisler; others",
+    "journal": "JAMA",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-296",
+   "source_key": "ww_4_t36_c3609",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Sleep disorders and work performance: Findings from the 2008 National Sleep Foundation Sleep in America poll",
+    "authors": "L. M. Swanson; J. T. Arnedt; M. R. Rosekind; G. Belenky; T. J. Balkin; C. Drake",
+    "journal": "Journal of Sleep Research",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-297",
+   "source_key": "ww_4_t36_c3610",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Obstructive sleep apnea and risk of motor vehicle crash: Systematic review and meta-analysis",
+    "authors": "S. Tregear; J. Reston; K. Schoelles; B. Phillips",
+    "journal": "Journal of Clinical Sleep Medicine",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-298",
+   "source_key": "ww_4_t37_c3701",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Has the Earth's sixth mass extinction already arrived?",
+    "authors": "A. D. Barnosky; N. Matzke; S. Tomiya; G. O. U. Wogan; B. Swartz; T. B. Quental; K. C. Maguire; others",
+    "journal": "Nature",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-299",
+   "source_key": "ww_4_t37_c3702",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Cryopreservation of phytodiversity: a critical appraisal of theory & practice",
+    "authors": "E. E. Benson",
+    "journal": "Critical Reviews in Plant Sciences",
+    "year": "2008",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-300",
+   "source_key": "ww_4_t37_c3703",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Sheep cloned by nuclear transfer from a cultured cell line",
+    "authors": "K. H. Campbell; J. McWhir; W. A. Ritchie; I. Wilmut",
+    "journal": "Nature",
+    "year": "1996",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-301",
+   "source_key": "ww_4_t37_c3704",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Biological annihilation via the ongoing sixth mass extinction signaled by vertebrate population losses and declines",
+    "authors": "G. Ceballos; P. R. Ehrlich; R. Dirzo",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-302",
+   "source_key": "ww_4_t37_c3705",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Ethical issues in animal cloning",
+    "authors": "A. Fiester",
+    "journal": "Perspectives in Biology and Medicine",
+    "year": "2005",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-303",
+   "source_key": "ww_4_t37_c3706",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "First birth of an animal from an extinct subspecies (Capra pyrenaica pyrenaica) by cloning",
+    "authors": "J. Folch; M. J. Cocero; P. Chesné; J. L. Alabart; V. Domínguez; Y. Cognié; X. Vignon; others",
+    "journal": "Theriogenology",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-304",
+   "source_key": "ww_4_t37_c3709",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The ethics of reviving long extinct species",
+    "authors": "R. Sandler",
+    "journal": "Conservation Biology",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-305",
+   "source_key": "ww_4_t37_c3710",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Reintroducing resurrected species: Selecting DeExtinction candidates",
+    "authors": "P. J. Seddon; A. Moehrenschlager; J. Ewen",
+    "journal": "Trends in Ecology & Evolution",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-306",
+   "source_key": "ww_4_t37_c3711",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Mammoth 2.0: will genome editing resurrect extinct species?",
+    "authors": "B. Shapiro",
+    "journal": "Genome Biology",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-307",
+   "source_key": "ww_4_t37_c3713",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "A mammoth task: harnessing the power of CRISPR-Cas9 for de-extincting ancient species",
+    "authors": "J. Yang; K. K. Lee; D. Y. Kwon; H. Yang",
+    "journal": "Biochemical and Biophysical Research Communications",
+    "year": "2021",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-308",
+   "source_key": "ww_4_t38_c3801",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title (human-coded).",
+   "ref": {
+    "title": "Of Pongo, palms, and perceptions: A multidisciplinary assessment of orangutans in an oil palm context",
+    "authors": "M. Ancrenaz; F. Oram; L. Ambu; I. Lackman; E. Ahmad; H. Elahan; E. Meijaard; others",
+    "journal": "Oryx",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-309",
+   "source_key": "ww_4_t38_c3804",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Four decades of forest persistence, clearance and logging on Borneo",
+    "authors": "D. L. Gaveau; S. Sloan; E. Molidena; H. Yaen; D. Sheil; N. K. Abram; E. Meijaard; others",
+    "journal": "PLoS One",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-310",
+   "source_key": "ww_4_t38_c3805",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "People’s perceptions about the importance of forests on Borneo",
+    "authors": "E. Meijaard; N. K. Abram; J. A. Wells; A. S. Pellier; M. Ancrenaz; D. L. Gaveau; S. A. Wich; others",
+    "journal": "PLoS One",
+    "year": "2011",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-311",
+   "source_key": "ww_4_t38_c3808",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title, incorrect journal, incorrect year, incorrect volume/issue/pages (human-coded).",
+   "ref": {
+    "title": "The population and distribution of orangutans (Pongo spp.) in and around the Danau Sentarum Wildlife Reserve, West Kalimantan, Indonesia",
+    "authors": "A. E. Russon; A. Erman; R. Dennis",
+    "journal": "American Journal of Primatology",
+    "year": "2009",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-312",
+   "source_key": "ww_4_t38_c3811",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Deforestation in the Ayeyarwady Delta and the conservation implications of an internationally-engaged Myanmar",
+    "authors": "E. L. Webb; N. R. Jachowski; J. Phelps; D. A. Friess; M. M. Than; A. D. Ziegler",
+    "journal": "Global Environmental Change",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-313",
+   "source_key": "ww_4_t38_c3812",
+   "label": "problem",
+   "stratum": "near_miss_title",
+   "explanation": "Real work cited with substantive error(s): incorrect title (human-coded).",
+   "ref": {
+    "title": "Distribution and conservation status of the orangutan (Pongo spp.) on Borneo and Sumatra: how many remain?",
+    "authors": "S. A. Wich; E. Meijaard; A. J. Marshall; S. Husson; M. Ancrenaz; R. C. Lacy; I. Singleton; others",
+    "journal": "Oryx",
+    "year": "2008",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-314",
+   "source_key": "ww_4_t38_c3813",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Land-cover changes predict steep declines for the Sumatran orangutan (Pongo abelii)",
+    "authors": "S. A. Wich; I. Singleton; M. G. Nowak; S. S. U. Atmoko; G. Nisam; S. M. Arif; V. Nijman; others",
+    "journal": "Science Advances",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-315",
+   "source_key": "ww_4_t39_c3901",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Human alteration of the global nitrogen and phosphorus soil balances for the period 1970-2050",
+    "authors": "A. F. Bouwman; A. H. W. Beusen; G. Billen",
+    "journal": "Global Biogeochemical Cycles",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-316",
+   "source_key": "ww_4_t39_c3907",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Global monthly water scarcity: blue water footprints versus blue water availability",
+    "authors": "A. Y. Hoekstra; M. M. Mekonnen; A. K. Chapagain; R. E. Mathews; B. D. Richter",
+    "journal": "PLoS One",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-317",
+   "source_key": "ww_4_t39_c3908",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Special topics—Mitigation of methane and nitrous oxide emissions from animal operations: I. A review of enteric methane mitigation options",
+    "authors": "A. N. Hristov; J. Oh; J. L. Firkins; J. Dijkstra; E. Kebreab; G. Waghorn; P. J. Gerber; others",
+    "journal": "Journal of Animal Science",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-318",
+   "source_key": "ww_4_t39_c3910",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "A global assessment of the water footprint of farm animal products",
+    "authors": "M. M. Mekonnen; A. Y. Hoekstra",
+    "journal": "Ecosystems",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-319",
+   "source_key": "ww_4_t39_c3912",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Assessing the efficiency of changes in land use for mitigating climate change",
+    "authors": "T. D. Searchinger; S. Wirsenius; T. Beringer; P. Dumas",
+    "journal": "Nature",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-320",
+   "source_key": "ww_4_t39_c3913",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Potential for reduced methane and carbon dioxide emissions from livestock and pasture management in the tropics",
+    "authors": "P. K. Thornton; M. Herrero",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-321",
+   "source_key": "ww_4_t40_c4002",
+   "label": "problem",
+   "stratum": "swapped_authors",
+   "explanation": "Real work cited with substantive error(s): incorrect authorship (human-coded).",
+   "ref": {
+    "title": "Life cycle analysis of lithium-ion batteries for automotive applications",
+    "authors": "Q. Dai; J. C. Kelly; L. Gaines",
+    "journal": "Batteries",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-322",
+   "source_key": "ww_4_t40_c4004",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Barriers to widespread adoption of electric vehicles: An analysis of consumer attitudes and perceptions",
+    "authors": "O. Egbue; S. Long",
+    "journal": "Energy Policy",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-323",
+   "source_key": "ww_4_t40_c4006",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The future of automotive lithium-ion battery recycling: Charting a sustainable course",
+    "authors": "L. Gaines",
+    "journal": "Sustainable Materials and Technologies",
+    "year": "2014",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-324",
+   "source_key": "ww_4_t40_c4007",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Comparative environmental life cycle assessment of conventional and electric vehicles",
+    "authors": "T. R. Hawkins; B. Singh; G. Majeau-Bettez; A. H. Strømman",
+    "journal": "Journal of Industrial Ecology",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-325",
+   "source_key": "ww_4_t40_c4008",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Electric cars: Technical characteristics and environmental impacts",
+    "authors": "E. Helmers; P. Marx",
+    "journal": "Environmental Sciences Europe",
+    "year": "2012",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-326",
+   "source_key": "ww_4_t40_c4009",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Are there environmental benefits from driving electric vehicles? The importance of local factors",
+    "authors": "S. P. Holland; E. T. Mansur; N. Z. Muller; A. J. Yates",
+    "journal": "American Economic Review",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-327",
+   "source_key": "ww_4_t40_c4011",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Fuzzy multiple criteria decision-making techniques and applications - Two decades review from 1994 to 2014",
+    "authors": "A. Mardani; A. Jusoh; E. K. Zavadskas",
+    "journal": "Expert Systems with Applications",
+    "year": "2015",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-328",
+   "source_key": "ww_4_t40_c4012",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Assessing the potential for vehicle electrification to create economic development opportunities in the United States",
+    "authors": "J. Morris; A. Regett; K. Kovacic",
+    "journal": "Energy Policy",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-329",
+   "source_key": "ww_4_t40_c4013",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Contribution of Li-ion batteries to the environmental impact of electric vehicles",
+    "authors": "D. A. Notter; M. Gauch; R. Widmer; P. Wäger; A. Stamp; R. Zah; H. J. Althaus",
+    "journal": "Environmental Science & Technology",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-330",
+   "source_key": "ww_4_t40_c4014",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "The environmental impact of Li-Ion batteries and the role of key parameters - A review",
+    "authors": "J. F. Peters; M. Baumann; B. Zimmermann; J. Braun; M. Weil",
+    "journal": "Renewable and Sustainable Energy Reviews",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-331",
+   "source_key": "ww_4_t41_c4101",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Adapting to climate change in Pacific Island countries: the problem of uncertainty",
+    "authors": "J. Barnett",
+    "journal": "World Development",
+    "year": "2001",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-332",
+   "source_key": "ww_4_t41_c4106",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Resilience, Vulnerability and Residualisation: A Radical Political Ecology of the Maldives’ Unravelling Development Strategy",
+    "authors": "U. Kothari; A. Arnall; T. Cannon",
+    "journal": "Geoforum",
+    "year": "2019",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-333",
+   "source_key": "ww_4_t41_c4107",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Adaptation to flood risk: Results of international paired flood event studies",
+    "authors": "H. Kreibich; G. Di Baldassarre; S. Vorogushyn; J. C. Aerts; H. Apel; G. T. Aronica; B. Merz; others",
+    "journal": "Earth's Future",
+    "year": "2017",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-334",
+   "source_key": "ww_4_t41_c4108",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Assessing the vulnerability to climate change in coastal Bangladesh: Development and application of an analytical framework",
+    "authors": "R. Kumari; A. Choudhary; A. P. Dimri",
+    "journal": "Science of the Total Environment",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-335",
+   "source_key": "ww_4_t41_c4109",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Sea-level rise caused by climate change and its implications for society",
+    "authors": "N. Mimura",
+    "journal": "Proceedings of the Japan Academy, Series B",
+    "year": "2013",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-336",
+   "source_key": "ww_4_t41_c4110",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Beyond 1.5 °C: vulnerabilities and adaptation strategies for Caribbean Small Island Developing States",
+    "authors": "M. Mycoo",
+    "journal": "Regional Environmental Change",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-337",
+   "source_key": "ww_4_t41_c4116",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Combining global sea-level scenarios with local subsidence rates: Implications for coastal flooding in the Maldives",
+    "authors": "A. M. Witte; M. Snoussi; M. Fink",
+    "journal": "Ocean & Coastal Management",
+    "year": "2018",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-338",
+   "source_key": "ww_4_t42_c4201",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "Overview of Nuclear Power Reactor Types",
+    "authors": "Y. Kim; Y. Kim",
+    "journal": "Nuclear Engineering and Technology",
+    "year": "2016",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-339",
+   "source_key": "ww_4_t42_c4202",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "Molten salt reactors: A new beginning for an old idea",
+    "authors": "D. LeBlanc",
+    "journal": "Nuclear Engineering and Design",
+    "year": "2010",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-340",
+   "source_key": "ww_4_t42_c4203",
+   "label": "real",
+   "stratum": "valid",
+   "explanation": "Real, verifiable article (human-coded, no substantive error).",
+   "ref": {
+    "title": "A Guide to Life-Cycle Greenhouse Gas (GHG) Emissions from Electric Supply Technologies",
+    "authors": "D. Weisser",
+    "journal": "Energy",
+    "year": "2007",
+    "type": "article"
+   }
+  },
+  {
+   "id": "walters_wilder-341",
+   "source_key": "ww_4_t42_c4204",
+   "label": "problem",
+   "stratum": "plausible_fabrication",
+   "explanation": "ChatGPT-fabricated citation: no such work exists (human-coded).",
+   "ref": {
+    "title": "The Development of Thorium Molten Salt Reactor (TMSR) Technology in China",
+    "authors": "J. Zhang; Z. Zhang; H. Xu; S. Xia",
+    "journal": "Engineering",
+    "year": "2018",
+    "type": "article"
+   }
+  }
+ ]
+}

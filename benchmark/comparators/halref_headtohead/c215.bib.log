@@ -1,0 +1,105 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c215.bib.out
+
+  c215.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 3 flagged of 5 (1m19s)
+Wrote halref_headtohead/c215.bib.out/report.json
+Wrote halref_headtohead/c215.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c215.bib                                       │
+│ References: 5 | Flagged (>=0.5): 3 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   2 │ 0.75  │ Wen Shen, Zhihua Wei,   │ Wenjia Zheng, Lu Shen,  │ Year: 2022 │
+│     │       │ Shikun Huang, Binbin    │ and Biao Han (2026)     │ vs 2026    │
+│     │       │ Zhang, Panyue Chen,     │ Beyond Phase            │ 1st        │
+│     │       │ Ping Zhao, and Quanshi  │ Estimation: A           │ author:    │
+│     │       │ Zhang (2022)            │ Multidimensional Gating │ Wen Shen   │
+│     │       │ UniSim: A Neural        │ Framework for Robust    │ vs Wenjia  │
+│     │       │ Closed-Loop Sensor      │ Real-Time Closed-Loop   │ Zheng      │
+│     │       │ Simulator               │ Neural Stimulation      │ Author     │
+│     │       │ ICML                    │ [crossref] (sim: 62%)   │ count: 7   │
+│     │       │                         │                         │ vs 3       │
+│     │       │                         │                         │ Title: low │
+│     │       │                         │                         │ match      │
+│     │       │                         │                         │ (62%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.57  │ B. Brown (2017)         │ John Zetterberg (2017)  │ 1st        │
+│     │       │ The role of social      │ Migration Stories : A   │ author: B. │
+│     │       │ networks in the         │ Case Study on the Life  │ Brown      │
+│     │       │ migration patterns of   │ Course, Social Networks │ vs John    │
+│     │       │ retirees                │ and Mobility Intentions │ Zetterberg │
+│     │       │ Demography              │ of Refugees in Hofors   │ Title:     │
+│     │       │                         │ DiVA (Stockholm         │ partial    │
+│     │       │                         │ University) |           │ (75%)      │
+│     │       │                         │ [openalex] (sim: 75%)   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.50  │ Kareem Petrov, Safiatou │ Naman Agarwal, Peter    │ 1st        │
+│     │       │ Traore, and Hiro        │ Kairouz, and Ziyu Liu   │ author:    │
+│     │       │ Takahashi (2021)        │ (2021)                  │ Kareem     │
+│     │       │ The Skellam Mechanism   │ The Skellam Mechanism   │ Petrov     │
+│     │       │ for Differentially      │ for Differentially      │ vs Naman   │
+│     │       │ Private Federated       │ Private Federated       │ Agarwal    │
+│     │       │ Learning                │ Learning                │            │
+│     │       │ NeurIPS                 │ neural information      │            │
+│     │       │                         │ processing systems |    │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ Hossein Baktash,        │ Hossein Baktash,        │ Year: 2036 │
+│     │       │ Nicholas Sharp, Qingnan │ Nicholas Sharp,         │ vs 2025    │
+│     │       │ Zhou, Alec Jacobson,    │ Qing-Nan Zhou, A.       │            │
+│     │       │ and Keenan Crane (2036) │ Jacobson, and Keenan    │            │
+│     │       │ Putting Rigid Bodies to │ Crane (2025)            │            │
+│     │       │ Rest                    │ Putting Rigid Bodies to │            │
+│     │       │ ACM Trans. Graph.       │ Rest                    │            │
+│     │       │                         │ ACM Transactions on     │            │
+│     │       │                         │ Graphics |              │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ C. Krieger, Z. Everton, │ Camille Krieger,        │ OK         │
+│     │       │ Y. You, B. Lewis, T.    │ Zachary Everton,        │            │
+│     │       │ Bank, M. C. Burnet, S.  │ Youngki You, Brandon    │            │
+│     │       │ Williams, H.            │ Lewis, Thomas Bank, M.  │            │
+│     │       │ Walukiewicz, C. Rao, A. │ Burnet, S. Williams,    │            │
+│     │       │ Wolfe, S. H. Payne, and │ Hanna E. Walukiewicz,   │            │
+│     │       │ E. S. Nakayasu (2026)   │ Christopher V. Rao,     │            │
+│     │       │ PTMOverlay: A Proteomic │ Alan J. Wolfe, Samuel   │            │
+│     │       │ Tool to Visualize       │ H. Payne, and E.        │            │
+│     │       │ Post-Translational      │ Nakayasu (2026)         │            │
+│     │       │ Modifications Over      │ PTMOverlay: A Proteomic │            │
+│     │       │ Evolution               │ Tool to Visualize       │            │
+│     │       │ biorxiv                 │ Post-Translational      │            │
+│     │       │                         │ Modifications Across    │            │
+│     │       │                         │ Evolution               │            │
+│     │       │                         │ bioRxiv |               │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 97%)              │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m19s

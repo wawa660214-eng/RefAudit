@@ -1,0 +1,434 @@
+{
+ "HalRef 0.1.0": {
+  "near_miss_title": {
+   "n": 8,
+   "flag": 1,
+   "und": 0
+  },
+  "merged_citation": {
+   "n": 3,
+   "flag": 1,
+   "und": 0
+  },
+  "plausible_fabrication": {
+   "n": 53,
+   "flag": 38,
+   "und": 0
+  },
+  "fabricated_doi": {
+   "n": 3,
+   "flag": 0,
+   "und": 0
+  },
+  "chimeric_title": {
+   "n": 5,
+   "flag": 2,
+   "und": 0
+  },
+  "nonexistent_venue": {
+   "n": 3,
+   "flag": 1,
+   "und": 0
+  },
+  "future_date": {
+   "n": 5,
+   "flag": 1,
+   "und": 0
+  },
+  "swapped_authors": {
+   "n": 10,
+   "flag": 2,
+   "und": 0
+  },
+  "preprint_as_published": {
+   "n": 5,
+   "flag": 0,
+   "und": 0
+  },
+  "wrong_venue": {
+   "n": 8,
+   "flag": 0,
+   "und": 0
+  },
+  "placeholder_authors": {
+   "n": 6,
+   "flag": 1,
+   "und": 0
+  },
+  "partial_author_list": {
+   "n": 4,
+   "flag": 1,
+   "und": 0
+  },
+  "hybrid_fabrication": {
+   "n": 3,
+   "flag": 2,
+   "und": 0
+  },
+  "arxiv_version_mismatch": {
+   "n": 4,
+   "flag": 0,
+   "und": 0
+  }
+ },
+ "RefChecker 3.1.23": {
+  "near_miss_title": {
+   "n": 8,
+   "flag": 2,
+   "und": 3
+  },
+  "merged_citation": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "plausible_fabrication": {
+   "n": 53,
+   "flag": 1,
+   "und": 52
+  },
+  "fabricated_doi": {
+   "n": 3,
+   "flag": 2,
+   "und": 0
+  },
+  "chimeric_title": {
+   "n": 5,
+   "flag": 2,
+   "und": 3
+  },
+  "nonexistent_venue": {
+   "n": 3,
+   "flag": 0,
+   "und": 0
+  },
+  "future_date": {
+   "n": 5,
+   "flag": 0,
+   "und": 0
+  },
+  "swapped_authors": {
+   "n": 10,
+   "flag": 7,
+   "und": 1
+  },
+  "preprint_as_published": {
+   "n": 5,
+   "flag": 0,
+   "und": 0
+  },
+  "wrong_venue": {
+   "n": 8,
+   "flag": 2,
+   "und": 0
+  },
+  "placeholder_authors": {
+   "n": 6,
+   "flag": 5,
+   "und": 1
+  },
+  "partial_author_list": {
+   "n": 4,
+   "flag": 4,
+   "und": 0
+  },
+  "hybrid_fabrication": {
+   "n": 3,
+   "flag": 2,
+   "und": 1
+  },
+  "arxiv_version_mismatch": {
+   "n": 4,
+   "flag": 0,
+   "und": 0
+  }
+ },
+ "Hallucinator 0.2.2": {
+  "near_miss_title": {
+   "n": 8,
+   "flag": 5,
+   "und": 0
+  },
+  "merged_citation": {
+   "n": 3,
+   "flag": 2,
+   "und": 0
+  },
+  "plausible_fabrication": {
+   "n": 53,
+   "flag": 53,
+   "und": 0
+  },
+  "fabricated_doi": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "chimeric_title": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "nonexistent_venue": {
+   "n": 3,
+   "flag": 0,
+   "und": 0
+  },
+  "future_date": {
+   "n": 5,
+   "flag": 2,
+   "und": 0
+  },
+  "swapped_authors": {
+   "n": 10,
+   "flag": 8,
+   "und": 0
+  },
+  "preprint_as_published": {
+   "n": 5,
+   "flag": 0,
+   "und": 0
+  },
+  "wrong_venue": {
+   "n": 8,
+   "flag": 4,
+   "und": 0
+  },
+  "placeholder_authors": {
+   "n": 6,
+   "flag": 6,
+   "und": 0
+  },
+  "partial_author_list": {
+   "n": 4,
+   "flag": 1,
+   "und": 0
+  },
+  "hybrid_fabrication": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "arxiv_version_mismatch": {
+   "n": 4,
+   "flag": 0,
+   "und": 0
+  }
+ },
+ "RefAudit first contact": {
+  "plausible_fabrication": {
+   "n": 53,
+   "flag": 52,
+   "und": 0
+  },
+  "swapped_authors": {
+   "n": 10,
+   "flag": 2,
+   "und": 0
+  },
+  "wrong_venue": {
+   "n": 8,
+   "flag": 6,
+   "und": 0
+  },
+  "near_miss_title": {
+   "n": 8,
+   "flag": 3,
+   "und": 0
+  },
+  "chimeric_title": {
+   "n": 5,
+   "flag": 4,
+   "und": 1
+  },
+  "arxiv_version_mismatch": {
+   "n": 4,
+   "flag": 3,
+   "und": 0
+  },
+  "placeholder_authors": {
+   "n": 6,
+   "flag": 6,
+   "und": 0
+  },
+  "preprint_as_published": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "partial_author_list": {
+   "n": 4,
+   "flag": 0,
+   "und": 0
+  },
+  "nonexistent_venue": {
+   "n": 3,
+   "flag": 2,
+   "und": 0
+  },
+  "future_date": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "merged_citation": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "fabricated_doi": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "hybrid_fabrication": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  }
+ },
+ "RefAudit 3.1.2": {
+  "plausible_fabrication": {
+   "n": 53,
+   "flag": 52,
+   "und": 0
+  },
+  "swapped_authors": {
+   "n": 10,
+   "flag": 2,
+   "und": 0
+  },
+  "wrong_venue": {
+   "n": 8,
+   "flag": 6,
+   "und": 0
+  },
+  "near_miss_title": {
+   "n": 8,
+   "flag": 3,
+   "und": 0
+  },
+  "chimeric_title": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "arxiv_version_mismatch": {
+   "n": 4,
+   "flag": 3,
+   "und": 0
+  },
+  "placeholder_authors": {
+   "n": 6,
+   "flag": 6,
+   "und": 0
+  },
+  "preprint_as_published": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "partial_author_list": {
+   "n": 4,
+   "flag": 0,
+   "und": 0
+  },
+  "nonexistent_venue": {
+   "n": 3,
+   "flag": 2,
+   "und": 0
+  },
+  "future_date": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "merged_citation": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "fabricated_doi": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "hybrid_fabrication": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  }
+ },
+ "RefAudit 3.3.0": {
+  "plausible_fabrication": {
+   "n": 53,
+   "flag": 52,
+   "und": 0
+  },
+  "swapped_authors": {
+   "n": 10,
+   "flag": 2,
+   "und": 0
+  },
+  "wrong_venue": {
+   "n": 8,
+   "flag": 6,
+   "und": 0
+  },
+  "near_miss_title": {
+   "n": 8,
+   "flag": 2,
+   "und": 0
+  },
+  "chimeric_title": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "arxiv_version_mismatch": {
+   "n": 4,
+   "flag": 3,
+   "und": 0
+  },
+  "placeholder_authors": {
+   "n": 6,
+   "flag": 6,
+   "und": 0
+  },
+  "preprint_as_published": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "partial_author_list": {
+   "n": 4,
+   "flag": 0,
+   "und": 0
+  },
+  "nonexistent_venue": {
+   "n": 3,
+   "flag": 2,
+   "und": 0
+  },
+  "future_date": {
+   "n": 5,
+   "flag": 5,
+   "und": 0
+  },
+  "merged_citation": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "fabricated_doi": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  },
+  "hybrid_fabrication": {
+   "n": 3,
+   "flag": 3,
+   "und": 0
+  }
+ }
+}

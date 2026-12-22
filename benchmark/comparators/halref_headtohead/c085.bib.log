@@ -1,0 +1,99 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c085.bib.out
+
+  c085.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (2m09s)
+Wrote halref_headtohead/c085.bib.out/report.json
+Wrote halref_headtohead/c085.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c085.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   1 │ 0.25  │ V. Larivière, C. Ni, Y. │ Vincent Larivière,      │ Title: low │
+│     │       │ Gingras, B. Cronin, and │ Chaoqun Ni, Yves        │ match      │
+│     │       │ C. R. Sugimoto (2013)   │ Gingras, Blaise Cronin, │ (66%)      │
+│     │       │ Bibliometrics: Global   │ and Cassidy R. Sugimoto │            │
+│     │       │ science’s new           │ (2013)                  │            │
+│     │       │ visibility              │ Bibliometrics: Global   │            │
+│     │       │ Scientific American     │ gender disparities in   │            │
+│     │       │                         │ science                 │            │
+│     │       │                         │ Nature | [crossref]     │            │
+│     │       │                         │ (sim: 66%)              │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.23  │ Chris Lu and Feryal M.  │ Chris Xiaoxuan Lu,      │ Author     │
+│     │       │ P. Behbahani (2023)     │ Yannick Schroecker,     │ count: 2   │
+│     │       │ Structured State Space  │ Albert Gu, Emilio       │ vs 7       │
+│     │       │ Models for In-Context   │ Parisotto, J. Foerster, │            │
+│     │       │ Reinforcement Learning  │ Satinder Singh, and     │            │
+│     │       │ NeurIPS                 │ Feryal M. P. Behbahani  │            │
+│     │       │                         │ (2023)                  │            │
+│     │       │                         │ Structured State Space  │            │
+│     │       │                         │ Models for In-Context   │            │
+│     │       │                         │ Reinforcement Learning  │            │
+│     │       │                         │ Neural Information      │            │
+│     │       │                         │ Processing Systems |    │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ Ziyi Chen, Shaocong Ma, │ Ziyi Chen, Shaocong Ma, │ OK         │
+│     │       │ and Yi Zhou (2022)      │ and Yi Zhou (2022)      │            │
+│     │       │ Sample Efficient        │ Sample Efficient        │            │
+│     │       │ Stochastic Policy       │ Stochastic Policy       │            │
+│     │       │ Extragradient Algorithm │ Extragradient Algorithm │            │
+│     │       │ for Zero-Sum Markov     │ for Zero-Sum Markov     │            │
+│     │       │ Game                    │ Game                    │            │
+│     │       │ UAI                     │ International           │            │
+│     │       │                         │ Conference on Learning  │            │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ W. N. Adger, N. W.      │ W. Adger, N. Arnell,    │ OK         │
+│     │       │ Arnell, and E. L.       │ and E. Tompkins (2005)  │            │
+│     │       │ Tompkins (2005)         │ Successful adaptation   │            │
+│     │       │ Successful adaptation   │ to climate change       │            │
+│     │       │ to climate change       │ across scales           │            │
+│     │       │ across scales           │ [semantic_scholar]      │            │
+│     │       │ Global Environmental    │ (sim: 100%)             │            │
+│     │       │ Change                  │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ Mingyang Zhou, Gang     │ Mingyang Zhou, Gang     │ OK         │
+│     │       │ Liu, Kezhong Lu, Rui    │ Liu, KeZhong Lu, Rui    │            │
+│     │       │ Mao, and Hao Liao       │ Mao, and Hao Liao       │            │
+│     │       │ (2024)                  │ (2024)                  │            │
+│     │       │ Accelerating the        │ Accelerating the        │            │
+│     │       │ Decentralized Federated │ Decentralized Federated │            │
+│     │       │ Learning via            │ Learning via            │            │
+│     │       │ Manipulating Edges      │ Manipulating Edges      │            │
+│     │       │ WWW                     │ Proceedings of the ACM  │            │
+│     │       │                         │ Web Conference 2024 |   │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m10s

@@ -1,0 +1,111 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c210.bib.out
+
+  c210.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (53.6s)
+Wrote halref_headtohead/c210.bib.out/report.json
+Wrote halref_headtohead/c210.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c210.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   1 │ 0.10  │ R. Meneghini and A. L.  │ Rogerio Meneghini and   │ OK         │
+│     │       │ Packer (2007)           │ Abel L Packer (2007)    │            │
+│     │       │ Is there science beyond │ Is there science beyond │            │
+│     │       │ English? Initiatives to │ English?                │            │
+│     │       │ increase the quality    │ The EMBO Reports |      │            │
+│     │       │ and visibility of       │ [crossref] (sim: 100%)  │            │
+│     │       │ non-English             │                         │            │
+│     │       │ publications might help │                         │            │
+│     │       │ to break down language  │                         │            │
+│     │       │ barriers in scientific  │                         │            │
+│     │       │ communication           │                         │            │
+│     │       │ EMBO Reports            │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.10  │ Quang Nguyen, Truong    │ Quang Nguyen, Truong    │ OK         │
+│     │       │ Vu, Anh Tran, and Khoi  │ Vu, Anh Tran, and Khoi  │            │
+│     │       │ Nguyen (2023)           │ Nguyen (2023)           │            │
+│     │       │ Dataset Diffusion:      │ Dataset Diffusion:      │            │
+│     │       │ Diffusion-based         │ Diffusion-based         │            │
+│     │       │ Synthetic Data          │ Synthetic Data          │            │
+│     │       │ Generation for          │ Generation for          │            │
+│     │       │ Pixel-Level Semantic    │ Pixel-Level Semantic    │            │
+│     │       │ Segmentation            │ Segmentation            │            │
+│     │       │ NeurIPS                 │ Advances in Neural      │            │
+│     │       │                         │ Information Processing  │            │
+│     │       │                         │ Systems 36 | [crossref] │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ L. A. Renzulli and V.   │ Linda A. Renzulli and   │ OK         │
+│     │       │ J. Roscigno (2005)      │ Vincent J. Roscigno     │            │
+│     │       │ Charter school policy,  │ (2005)                  │            │
+│     │       │ implementation, and     │ Charter School Policy,  │            │
+│     │       │ diffusion across the    │ Implementation, and     │            │
+│     │       │ United States           │ Diffusion Across the    │            │
+│     │       │ Sociology of Education  │ United States           │            │
+│     │       │                         │ Sociology of Education  │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ Minjin Choi, Hye-young  │ Minjin Choi, Hye-young  │ OK         │
+│     │       │ Kim, Hyunsouk Cho, and  │ Kim, Hyunsouk Cho, and  │            │
+│     │       │ Jongwuk Lee (2024)      │ Jongwuk Lee (2024)      │            │
+│     │       │ Multi-intent-aware      │ Multi-intent-aware      │            │
+│     │       │ Session-based           │ Session-based           │            │
+│     │       │ Recommendation          │ Recommendation          │            │
+│     │       │ SIGIR                   │ Annual International    │            │
+│     │       │                         │ ACM SIGIR Conference on │            │
+│     │       │                         │ Research and            │            │
+│     │       │                         │ Development in          │            │
+│     │       │                         │ Information Retrieval | │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ de Marino P Marques, M  │ P. Marqués de Marino,   │ 1st        │
+│     │       │ D'Oria, A Katsargyris,  │ M. D'Oria, A.           │ author: de │
+│     │       │ S Zacà, Jiries M Abu, N │ Katsargyris, S. Zacà,   │ Marino P   │
+│     │       │ Hasemaki, D Angiletta,  │ M. Abu Jiries, N.       │ Marques    │
+│     │       │ S Lepidi, and EL        │ Hasemaki, D. Angiletta, │ vs P.      │
+│     │       │ Verhoeven (2026)        │ S. Lepidi, and E.       │ Marqués de │
+│     │       │ Mid-term Outcomes of    │ Verhoeven (2026)        │ Marino     │
+│     │       │ Four-Fenestrated        │ Mid-term Outcomes of    │            │
+│     │       │ Endovascular Aneurysm   │ Four-Fenestrated        │            │
+│     │       │ Repair Without Stenting │ Endovascular Aneurysm   │            │
+│     │       │ of Celiac Artery (The   │ Repair Without Stenting │            │
+│     │       │ UNCAP Study): Insights  │ of the Celiac Artery    │            │
+│     │       │ From a Multicentric     │ (The UNCAP Study):      │            │
+│     │       │ European Experience     │ Insights From a         │            │
+│     │       │ Journal of endovascular │ Multicentric European   │            │
+│     │       │ therapy : an official   │ Experience.             │            │
+│     │       │ journal of the          │ Journal of Endovascular │            │
+│     │       │ International Society   │ Therapy |               │            │
+│     │       │ of Endovascular         │ [semantic_scholar]      │            │
+│     │       │ Specialists             │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 53.7s

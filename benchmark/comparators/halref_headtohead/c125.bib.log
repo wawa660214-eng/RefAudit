@@ -1,0 +1,102 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c125.bib.out
+
+  c125.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (1m27s)
+Wrote halref_headtohead/c125.bib.out/report.json
+Wrote halref_headtohead/c125.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c125.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   3 │ 0.57  │ D. L. Wann and E. J.    │ Daniel L. Wann and      │ Year: 2010 │
+│     │       │ Dolan (2010)            │ Jeffrey D. James (2018) │ vs 2018    │
+│     │       │ The impact of fans'     │ The Impact of Sport     │ Title: low │
+│     │       │ behavior on the         │ Fandom on Sport         │ match      │
+│     │       │ performance of the      │ Consumption Behavior    │ (67%)      │
+│     │       │ players in a football   │ Sport Fans | [crossref] │            │
+│     │       │ game                    │ (sim: 67%)              │            │
+│     │       │ Journal of Sport and    │                         │            │
+│     │       │ Exercise Psychology     │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.13  │ S Jung, W Ahn, T Lee,   │ Soyoung Jung, Woonchan  │ Year: 2025 │
+│     │       │ and A Nam (2025)        │ Ahn, Taeho Lee, and A.  │ vs 2026    │
+│     │       │ Successful hemodialysis │ Nam (2026)              │            │
+│     │       │ treatment of suspected  │ Successful hemodialysis │            │
+│     │       │ acorn toxicosis in a    │ treatment of suspected  │            │
+│     │       │ Bedlington terrier      │ acorn toxicosis in a    │            │
+│     │       │ CVPR                    │ Bedlington terrier.     │            │
+│     │       │                         │ The Canadian veterinary │            │
+│     │       │                         │ journal = La revue      │            │
+│     │       │                         │ veterinaire canadienne  │            │
+│     │       │                         │ | [semantic_scholar]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.06  │ J. V. Hall and A. B.    │ Jonathan Hall and Alan  │ Year: 2018 │
+│     │       │ Krueger (2018)          │ Krueger (2016)          │ vs 2016    │
+│     │       │ An analysis of the      │ An Analysis of the      │            │
+│     │       │ labor market for Uber’s │ Labor Market for Uber’s │            │
+│     │       │ driver-partners in the  │ Driver-Partners in the  │            │
+│     │       │ United States           │ United States           │            │
+│     │       │ ILR Review              │ [crossref] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ W Yi, K Muhetaer, L     │ Wen Yi, Kalima          │ OK         │
+│     │       │ Chen, X Ma, Y Wei, L    │ Muhetaer, Longhai Chen, │            │
+│     │       │ Cao, Y Gao, C Qu, M     │ Xiaoli Ma, Yu Wei,      │            │
+│     │       │ Hairoula, and L Zhang   │ Leiyu Cao, Yan Gao,     │            │
+│     │       │ (2026)                  │ Chengcheng Qu,          │            │
+│     │       │ Immunotherapy combined  │ Muhetaibaier Hairoula,  │            │
+│     │       │ with chemotherapy as    │ and Li Zhang (2026)     │            │
+│     │       │ first-line treatment    │ Immunotherapy combined  │            │
+│     │       │ for HER2-negative       │ with chemotherapy as    │            │
+│     │       │ advanced gastric or     │ first-line treatment    │            │
+│     │       │ gastroesophageal        │ for HER2-negative       │            │
+│     │       │ junction cancer:        │ advanced gastric or     │            │
+│     │       │ systematic review and   │ gastroesophageal        │            │
+│     │       │ Bayesian network        │ junction cancer:        │            │
+│     │       │ meta-analysis based on  │ systematic review and   │            │
+│     │       │ specific PD-L1          │ Bayesian network        │            │
+│     │       │ expression levels       │ meta-analysis based on  │            │
+│     │       │ Conference on           │ specific PD-L1          │            │
+│     │       │ Structured Prediction   │ expression levels       │            │
+│     │       │ Methods                 │ BMC Cancer | [crossref] │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.00  │ N. Glasgow and D. L.    │ Nina Glasgow and David  │ OK         │
+│     │       │ Brown (2012)            │ L. Brown (2012)         │            │
+│     │       │ Rural ageing in the     │ Rural ageing in the     │            │
+│     │       │ United States: Trends   │ United States: Trends   │            │
+│     │       │ and contexts            │ and contexts            │            │
+│     │       │ Journal of Rural        │ Journal of Rural        │            │
+│     │       │ Studies                 │ Studies | [crossref]    │            │
+│     │       │                         │ (sim: 100%)             │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m27s

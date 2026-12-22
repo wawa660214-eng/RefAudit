@@ -1,0 +1,238 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c180.bib
+   Local File: c180.bib
+   file://refchecker_headtohead/c180.bib
+2026-12-22 00:14:18,472 - INFO - Processing BibTeX file: refchecker_headtohead/c180.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Electronic cigarettes: review of use, content, safety, effects on smokers and potential for harm and benefit
+       P. Hajek, J. F. Etter, N. Benowitz, T. Eissenberg, H. McRobbie
+       Addiction
+       2014
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/cbaed68727c2a9fd4c69fa3fed2a0789c8c9d4c5
+       DOI URL: https://doi.org/10.1111/add.12659
+[2/20] Why Split the Difference? Determining the Impact of Successful and Failed Assassination Attempts on Targeted Leaders
+       V. Asal, M. A. Brown, A. L. Dalton
+       Foreign Policy Analysis
+       2012
+
+      ❓ Could not verify: Why Split the Difference? Determining the Impact of Successful and Failed Assassination Attempts on Targeted Leaders
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[3/20] Diffusion Alignment Beyond KL: Variance Minimisation as Effective Policy Optimiser
+       Zijing Ou, Junyi Zhu, Yingzhen Li
+       2021
+       10.48550/arXiv.2602.12229
+       https://doi.org/10.48550/arxiv.2602.12229
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2602.12229
+       ArXiv URL: https://arxiv.org/abs/2602.12229
+      ⚠️  Warning: Year mismatch:
+                      cited:  2021
+                      actual: 2026
+      ❌ Error: Author count mismatch: 3 cited vs 7 correct:
+                      cited:  Zijing Ou, Junyi Zhu, Yingzhen Li
+                      actual: Zijing Ou, Jacob Si, Junyi Zhu, Ondrej Bohdal, Mete Ozay, Taha Ceritli, Yingzhen Li
+[4/20] eBPF Misbehavior Detection: Fuzzing with a Specification-Based Oracle
+       Tao Lyu, Kumar Kartikeya Dwivedi, Thomas Bourgeat, Mathias Payer, Meng Xu, Sanidhya Kashyap
+       SOSP
+       2025
+       10.1145/3731569.3764797
+       https://doi.org/10.1145/3731569.3764797
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3731569.3764797
+[5/20] Sleep disorders, work productivity, and healthcare resource utilization: A comparative analysis
+       M. Alattar, J. J. Harrington, C. M. Mitchell, P. Sloane
+       Journal of Occupational and Environmental Medicine
+       2017
+
+      ❓ Could not verify: Sleep disorders, work productivity, and healthcare resource utilization: A comparative analysis
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[6/20] Postoperative antibiotics do not reduce surgical site infections after clean thyroid and breast surgery: A randomised controlled trial from a resource-constrained setting
+       MM Imran, J Chavda, S Shekhar, SK Yadav, P Agarwal, D Sharma
+       NeurIPS
+       2026
+       10.1177/00494755261448966
+       https://doi.org/10.1177/00494755261448966
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1177/00494755261448966
+      ⚠️  Warning: Venue mismatch:
+                      cited:  NeurIPS
+                      actual: Tropical Doctor
+[7/20] Unravelling genome-wide mosaic microsatellite mutations at single-cell resolution
+       C. Wang, W. Fan, W. Wang, Y. Xia, J. Lu, X. Ma, J. Yu, Y. Zheng, Y. Luo, W. Li, Q. Yang, M. Lin, H. Liu, Y. Lan, C. Li, X. Liu, D. HE, S. Cai, X. Yu, D. Zhou, M. Kellis, X. Xiong, Q. Xie, Y. Dou
+       biorxiv
+       2026
+       10.64898/2026.02.04.703915
+       https://doi.org/10.64898/2026.02.04.703915
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.04.703915
+      ❌ Error: Author count mismatch: 24 cited vs 16 correct:
+                      cited:  C. Wang, W. Fan, W. Wang, Y. Xia, J. Lu, X. Ma, J. Yu, Y. Zheng, Y. Luo, W. Li, Q. Yang, M. Lin, H. Liu, Y. Lan, C. Li, X. Liu, D. HE, S. Cai, X. Yu, D. Zhou, M. Kellis, X. Xiong, Q. Xie, Y. Dou
+                      actual: Chunyi Wang, Wenxuan Fan, Weixiang Wang, Yonghe Xia, Jinhong Lu, Xiaoyu Ma, Jichuan Yu, Yunchao Zheng, Qing Yang, Meizhen Lin, Xiuyan Yu, Xushen Xiong, Manolis Kellis, Qi Xie, Yanmei Dou, Data Group
+[8/20] Brexit: The Economics of International Disintegration
+       T. Sampson
+       Journal of Economic Perspectives
+       2017
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/52f7d64fef2e255b0d8f2b1133d28fb77c8a5ce9
+       DOI URL: https://doi.org/10.1257/jep.31.4.163
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Journal of Economic Perspectives
+                      actual: Social Science Research Network
+[9/20] Overcoming the bias in student evaluations of instructors: A review of effective strategies
+       M. Taylor
+       Journal of Teaching and Learning
+       2021
+
+      ❓ Could not verify: Overcoming the bias in student evaluations of instructors: A review of effective strategies
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[10/20] Overview of Nuclear Power Reactor Types
+       Y. Kim, Y. Kim
+       Nuclear Engineering and Technology
+       2016
+
+      ❓ Could not verify: Overview of Nuclear Power Reactor Types
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[11/20] Taking time for development in adolescence
+       J. S. Eccles, B. L. Barber
+       Annual Review of Psychology
+       1999
+
+      ❓ Could not verify: Taking time for development in adolescence
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[12/20] The accessibility of firearms and risk for suicide and homicide victimization among household members: A systematic review and meta-analysis
+       A. Anglemyer, T. Horvath, G. Rutherford
+       Annals of Internal Medicine
+       2014
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/bac363895b0ff160affd1371436a503d60d15e29
+       DOI URL: https://doi.org/10.7326/m13-1301
+[13/20] The effects of prosocial video games on prosocial behaviors: International evidence from correlational, longitudinal, and experimental studies
+       D. A. Gentile, C. A. Anderson, S. Yukawa, N. Ihori, M. Saleem, L. K. Ming, A. Sakamoto, et al
+       Personality and Social Psychology Bulletin
+       2009
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/045ab99499211483903d69e304b7c36515570750
+       DOI URL: https://doi.org/10.1177/0146167209333045
+      ❌ Error: Author 6 mismatch:
+                      cited:  L. K. Ming (not found in author list - et al case)
+                      actual: D. Gentile, C. Anderson, S. Yukawa, Nobuko Ihori, Muniba Saleem, K. Lim, Akiko Shibuya, A. Liau, A. Khoo, B. Bushman, L. R. Huesmann, A. Sakamoto
+[14/20] Reducing Greenhouse Gas Emissions from US Agriculture: Practical Strategies and Economic Costs
+       D.G. Baer
+       Environmental Science \& Technology 45(7): 2596-2602
+       2011
+
+      ❓ Could not verify: Reducing Greenhouse Gas Emissions from US Agriculture: Practical Strategies and Economic Costs
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[15/20] Temporal Graph Networks for Dynamic Interaction Modeling
+       Wenxiao Wang, Alexander Levine, Soheil Feizi
+       ICML
+       2022
+
+      ❓ Could not verify: Temporal Graph Networks for Dynamic Interaction Modeling
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, OpenReview, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[16/20] Multimodal Propaganda Processing
+       Vincent Ng, Shengjie Li
+       AAAI
+       2023
+       10.1609/AAAI.V37I13.26792
+       https://doi.org/10.1609/aaai.v37i13.26792
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1609/aaai.v37i13.26792
+[17/20] Stability Based Generalization Bounds for Exponential Family Langevin Dynamics
+       Arindam Banerjee, Tiancong Chen, Xinyan Li, Yingxue Zhou
+       ICML
+       2022
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/7563d20c5a2c0a15afc6af4ae62f661997821f47
+       ArXiv URL: https://arxiv.org/abs/2201.03064
+       DOI URL: https://doi.org/10.48550/arxiv.2201.03064
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2201.03064
+[18/20] Data Acquisition for Improving Model Confidence
+       Yifan Li, Xiaohui Yu, Nick Koudas
+       Proc. ACM Manag. Data
+       2024
+       10.1145/3654934
+       https://doi.org/10.1145/3654934
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3654934
+[19/20] Comparative effectiveness of non-pharmacological interventions for social anxiety disorder in adults: a systematic review and meta-analysis
+       Y Xiong, H Luo
+       Frontiers in psychology
+       2026
+       10.3389/fpsyg.2026.1787151
+       https://doi.org/10.3389/fpsyg.2026.1787151
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3389/fpsyg.2026.1787151
+      ❌ Error: Author count mismatch: 2 cited vs 5 correct:
+                      cited:  Y Xiong, H Luo
+                      actual: Yiman Xiong, Ningkun Xiao, Xianming Ding, Jiaye Zhang, Haoran Luo
+[20/20] Early Fire Detection Based on Local Morphological Knowledge Enhanced
+       Thomas Anderson, Sophia Kumar, Daniel Park
+       ICDM
+       2024
+       10.1109/ICDM59182.2024.00056
+       https://doi.org/10.1109/icdm59182.2024.00056
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/icdm59182.2024.00056
+      ❌ Error: Title mismatch:
+                      cited:  Early Fire Detection Based on Local Morphological Knowledge Enhanced
+                      actual: Early Fire Detection Based on Local Morphological Knowledge Matching
+      ❌ Error: no matching authors:
+                      cited:  Thomas Anderson, Sophia Kumar, Daniel Park
+                      actual: Xinzhi Wang, Mengyue Li, Nengjun Zhu, Jiayan Qian, Zhanyi Zheng
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 6
+⚠️  Total warnings: 3
+ℹ️  Total information: 1
+❓ Total unverified: 7
+🚩 Total likely hallucinated: 1
+🏅 Citation health: Critical — likely hallucinations present

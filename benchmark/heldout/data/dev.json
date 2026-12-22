@@ -1,0 +1,1479 @@
+{
+ "_drawn_utc": "2026-12-21T20:47:46Z",
+ "_seed": 11,
+ "_filter": "has-references:true,type:journal-article,from-pub-date:2010-01-01,until-pub-date:2021-12-31",
+ "_members": [
+  [
+   "Taiwan",
+   4674
+  ],
+  [
+   "Taiwan",
+   25863
+  ],
+  [
+   "Taiwan",
+   25385
+  ],
+  [
+   "Taiwan",
+   48527
+  ],
+  [
+   "Brazil",
+   3500
+  ],
+  [
+   "Brazil",
+   24890
+  ],
+  [
+   "Brazil",
+   24854
+  ],
+  [
+   "Brazil",
+   20063
+  ],
+  [
+   "Korea",
+   6842
+  ],
+  [
+   "Korea",
+   6370
+  ],
+  [
+   "Korea",
+   8953
+  ],
+  [
+   "Korea",
+   8799
+  ],
+  [
+   "Indonesia",
+   6594
+  ],
+  [
+   "Indonesia",
+   26718
+  ],
+  [
+   "Indonesia",
+   38117
+  ],
+  [
+   "Indonesia",
+   7890
+  ],
+  [
+   "Turkey",
+   5914
+  ],
+  [
+   "Turkey",
+   10883
+  ],
+  [
+   "Turkey",
+   29389
+  ],
+  [
+   "Turkey",
+   34691
+  ],
+  [
+   "Mexico",
+   11908
+  ],
+  [
+   "Mexico",
+   6667
+  ],
+  [
+   "Mexico",
+   7762
+  ],
+  [
+   "Mexico",
+   35746
+  ],
+  [
+   "Ukraine",
+   17602
+  ],
+  [
+   "Ukraine",
+   23121
+  ],
+  [
+   "Ukraine",
+   12289
+  ],
+  [
+   "Ukraine",
+   24914
+  ],
+  [
+   "Colombia",
+   37871
+  ],
+  [
+   "Colombia",
+   6146
+  ],
+  [
+   "Colombia",
+   19275
+  ],
+  [
+   "Colombia",
+   12034
+  ],
+  [
+   "Poland",
+   23731
+  ],
+  [
+   "Poland",
+   2854
+  ],
+  [
+   "Poland",
+   37438
+  ],
+  [
+   "Poland",
+   33977
+  ],
+  [
+   "Japan",
+   1826
+  ],
+  [
+   "Japan",
+   682
+  ],
+  [
+   "Japan",
+   1524
+  ],
+  [
+   "Japan",
+   4252
+  ],
+  [
+   "Russia",
+   19798
+  ],
+  [
+   "Russia",
+   4893
+  ],
+  [
+   "Russia",
+   32249
+  ],
+  [
+   "Russia",
+   11532
+  ]
+ ],
+ "items": [
+  {
+   "id": "dev-001",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4000/rac.4061",
+   "citing_journal": "Revue d'anthropologie des connaissances",
+   "string": "Schmelz P. (2008). After Prokofiev, in Morrison S. (éd.). Sergey Prokofiev and his World (pp. 493-529). Princeton / Oxford: Princeton University Press.",
+   "ref": {
+    "id": "1",
+    "authors": "Schmelz P",
+    "year": "2008",
+    "title": "After Prokofiev, in Morrison S",
+    "type": "other",
+    "venue": "(éd.). Sergey Prokofiev and his World (pp. 493-529). Princeton / Oxford: Princeton University Press",
+    "raw_text": "Schmelz P. (2008). After Prokofiev, in Morrison S. (éd.). Sergey Prokofiev and his World (pp. 493-529). Princeton / Oxford: Princeton University Press."
+   }
+  },
+  {
+   "id": "dev-002",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4000/rac.4061",
+   "citing_journal": "Revue d'anthropologie des connaissances",
+   "string": "Boudon, R., &amp; Bourricaud, F. (1986). Dictionnaire critique de la sociologie. Paris : PUF.",
+   "ref": {
+    "id": "1",
+    "authors": "Boudon, R.; Bourricaud, F.",
+    "year": "1986",
+    "title": "Dictionnaire critique de la sociologie",
+    "type": "other",
+    "venue": "Paris : PUF",
+    "raw_text": "Boudon, R., &amp; Bourricaud, F. (1986). Dictionnaire critique de la sociologie. Paris : PUF."
+   }
+  },
+  {
+   "id": "dev-003",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.4000/rac.4061",
+   "citing_journal": "Revue d'anthropologie des connaissances",
+   "string": "Douglas, M. ([1986] 1999). Comment pensent les institutions. Paris : La Découverte.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Douglas, M. ([1986] 1999). Comment pensent les institutions. Paris : La Découverte."
+   }
+  },
+  {
+   "id": "dev-004",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s12560-014-9159-z",
+   "citing_journal": "Food and Environmental Virology",
+   "string": "Vilaginès, P., Sarrette, B., Husson, G., & Vilagine`s, R. (1993). Glass wool for virus concentration at ambient water pH level. Water Science Technology, 27, 299–306.",
+   "ref": {
+    "id": "1",
+    "authors": "Vilaginès, P.; Sarrette, B.; Husson, G.",
+    "year": "1993",
+    "title": "Glass wool for virus concentration at ambient water pH level",
+    "journal": "Water Science Technology",
+    "volume": "27",
+    "pages": "299–306",
+    "type": "journal",
+    "raw_text": "Vilaginès, P., Sarrette, B., Husson, G., & Vilagine`s, R. (1993). Glass wool for virus concentration at ambient water pH level. Water Science Technology, 27, 299–306."
+   }
+  },
+  {
+   "id": "dev-005",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s12560-014-9159-z",
+   "citing_journal": "Food and Environmental Virology",
+   "string": "Ikner, L. A., Gerba, C. P., & Bright, K. R. (2012). Concentration and recovery of viruses from water: a comprehensive review. Food and Environmental Virology, 4, 41–67.",
+   "ref": {
+    "id": "1",
+    "authors": "Ikner, L. A.; Gerba, C. P.; Bright, K. R.",
+    "year": "2012",
+    "title": "Concentration and recovery of viruses from water: a comprehensive review",
+    "journal": "Food and Environmental Virology",
+    "volume": "4",
+    "pages": "41–67",
+    "type": "journal",
+    "raw_text": "Ikner, L. A., Gerba, C. P., & Bright, K. R. (2012). Concentration and recovery of viruses from water: a comprehensive review. Food and Environmental Virology, 4, 41–67."
+   }
+  },
+  {
+   "id": "dev-006",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s12560-014-9159-z",
+   "citing_journal": "Food and Environmental Virology",
+   "string": "Van Heerden, J., Ehlers, M. M., Heim, A., & Grabow, W. O. (2005). Prevalence, quantification and typing of adenoviruses detected in river and treated drinking water in South Africa. Journal of Applied Microbiology, 99, 234–242.",
+   "ref": {
+    "id": "1",
+    "authors": "Van Heerden, J.; Ehlers, M. M.; Heim, A.; Grabow, W. O.",
+    "year": "2005",
+    "title": "Prevalence, quantification and typing of adenoviruses detected in river and treated drinking water in South Africa",
+    "journal": "Journal of Applied Microbiology",
+    "volume": "99",
+    "pages": "234–242",
+    "type": "journal",
+    "raw_text": "Van Heerden, J., Ehlers, M. M., Heim, A., & Grabow, W. O. (2005). Prevalence, quantification and typing of adenoviruses detected in river and treated drinking water in South Africa. Journal of Applied Microbiology, 99, 234–242."
+   }
+  },
+  {
+   "id": "dev-007",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1002/pbc.25753",
+   "citing_journal": "Pediatric Blood &amp; Cancer",
+   "string": "Assessment report dexrazoxane‐containing medicinal products.http://www.ema.europa.eu/docs/en_GB/document_library/Referrals_document/Dexrazoxane_31/WC500120340.pdf. Accessed May 25 2014.",
+   "ref": {
+    "id": "1",
+    "url": "http://www.ema.europa.eu/docs/en_GB/document_library/Referrals_document/Dexrazoxane_31/WC500120340.pdf",
+    "raw_text": "Assessment report dexrazoxane‐containing medicinal products.http://www.ema.europa.eu/docs/en_GB/document_library/Referrals_document/Dexrazoxane_31/WC500120340.pdf. Accessed May 25 2014."
+   }
+  },
+  {
+   "id": "dev-008",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1049/iet-gtd.2019.0078",
+   "citing_journal": "IET Generation, Transmission &amp; Distribution",
+   "string": "IEC 62067.: ‘Power cables with extruded insulation and their accessories for rated voltages above 150 kV (Um = 170 kV) up to 500 kV (Um = 550 kV) – test methods and requirements’ 2011",
+   "ref": {
+    "id": "1",
+    "raw_text": "IEC 62067.: ‘Power cables with extruded insulation and their accessories for rated voltages above 150 kV (Um = 170 kV) up to 500 kV (Um = 550 kV) – test methods and requirements’ 2011"
+   }
+  },
+  {
+   "id": "dev-009",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s12958-015-0088-y",
+   "citing_journal": "Reproductive Biology and Endocrinology",
+   "string": "Levy A, Yagil Y, Bursztyn M, Barkalifa R, Scharf S, Yagil C. ACE2 expression and activity are enhanced during pregnancy. Am J Physiol Regul Integr Comp Physiol. 2008;295(6):R1953–61. doi: 10.1152/ajpregu.90592.2008 .",
+   "ref": {
+    "id": "1",
+    "authors": "Levy, A; Yagil, Y; Bursztyn, M; Barkalifa, R; Scharf, S",
+    "year": "2008",
+    "title": "ACE2 expression and activity are enhanced during pregnancy",
+    "journal": "Am J Physiol Regul Integr Comp Physiol",
+    "volume": "295",
+    "issue": "6",
+    "pages": "R1953–61",
+    "doi": "10.1152/ajpregu.90592.2008",
+    "type": "journal",
+    "raw_text": "Levy A, Yagil Y, Bursztyn M, Barkalifa R, Scharf S, Yagil C. ACE2 expression and activity are enhanced during pregnancy. Am J Physiol Regul Integr Comp Physiol. 2008;295(6):R1953–61. doi: 10.1152/ajpregu.90592.2008 ."
+   }
+  },
+  {
+   "id": "dev-010",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s12958-015-0088-y",
+   "citing_journal": "Reproductive Biology and Endocrinology",
+   "string": "Williams PJ, Mistry HD, Innes BA, Bulmer JN, Broughton PF. Expression of AT1R, AT2R and AT4R and their roles in extravillous trophoblast invasion in the human. Placenta. 2010;31(5):448–55. doi: 10.1016/j.placenta.2010.02.014 .",
+   "ref": {
+    "id": "1",
+    "authors": "Williams, PJ; Mistry, HD; Innes, BA; Bulmer, JN",
+    "year": "2010",
+    "title": "Expression of AT1R, AT2R and AT4R and their roles in extravillous trophoblast invasion in the human",
+    "journal": "Placenta",
+    "volume": "31",
+    "issue": "5",
+    "pages": "448–55",
+    "doi": "10.1016/j.placenta.2010.02.014",
+    "type": "journal",
+    "raw_text": "Williams PJ, Mistry HD, Innes BA, Bulmer JN, Broughton PF. Expression of AT1R, AT2R and AT4R and their roles in extravillous trophoblast invasion in the human. Placenta. 2010;31(5):448–55. doi: 10.1016/j.placenta.2010.02.014 ."
+   }
+  },
+  {
+   "id": "dev-011",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1186/s12958-015-0088-y",
+   "citing_journal": "Reproductive Biology and Endocrinology",
+   "string": "de Gortari P, Vargas MA, Martinez A, Garcia-Vazquez AI, Uribe RM, Chavez-Gutierrez L, et al. Stage-specific modulation of neprilysin and aminopeptidase N in the limbic system during kindling progression. J Mol Neurosci. 2007;33(3):252–61. doi: 10.1007/s12031-007-0020-9 .",
+   "ref": {
+    "id": "1",
+    "authors": "de Gortari, P; Vargas, MA; Martinez, A; Garcia-Vazquez, AI; Uribe, RM; Chavez-Gutierrez, L",
+    "year": "2007",
+    "title": "Stage-specific modulation of neprilysin and aminopeptidase N in the limbic system during kindling progression",
+    "journal": "J Mol Neurosci",
+    "volume": "33",
+    "issue": "3",
+    "pages": "252–61",
+    "doi": "10.1007/s12031-007-0020-9",
+    "type": "journal",
+    "raw_text": "de Gortari P, Vargas MA, Martinez A, Garcia-Vazquez AI, Uribe RM, Chavez-Gutierrez L, et al. Stage-specific modulation of neprilysin and aminopeptidase N in the limbic system during kindling progression. J Mol Neurosci. 2007;33(3):252–61. doi: 10.1007/s12031-007-0020-9 ."
+   }
+  },
+  {
+   "id": "dev-012",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1021/acschemneuro.8b00488",
+   "citing_journal": "ACS Chemical Neuroscience",
+   "string": "Substance Abuse and Mental Health Services Administration (SAMHSA). . 2016National Survey on Drug Use and Health (NSDUH). Table 6.42B – Illicit Drug or Alcohol Use in Lifetime, Past Year, and Past Month among Persons Aged 12 or Older, by Demographic Characteristics: Percentages, 2015 and 2016. Available at https://www.samhsa.gov/data/sites/default/files/NSDUH-DetTabs-2016/NSDUH-DetTabs-2016.htm#tab6-42b. Accessed 12/23/2017.",
+   "ref": {
+    "id": "1",
+    "url": "https://www.samhsa.gov/data/sites/default/files/NSDUH-DetTabs-2016/NSDUH-DetTabs-2016.htm#tab6-42b",
+    "raw_text": "Substance Abuse and Mental Health Services Administration (SAMHSA). . 2016National Survey on Drug Use and Health (NSDUH). Table 6.42B – Illicit Drug or Alcohol Use in Lifetime, Past Year, and Past Month among Persons Aged 12 or Older, by Demographic Characteristics: Percentages, 2015 and 2016. Available at https://www.samhsa.gov/data/sites/default/files/NSDUH-DetTabs-2016/NSDUH-DetTabs-2016.htm#tab6-42b. Accessed 12/23/2017."
+   }
+  },
+  {
+   "id": "dev-013",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00220-011-1255-4",
+   "citing_journal": "Communications in Mathematical Physics",
+   "string": "Anosov, D.V.: Geodesic flows on closed Riemannian manifolds of negative curvature. Proc. Steklov Math. Inst. 90 (1967);",
+   "ref": {
+    "id": "1",
+    "authors": "Anosov, D.V.",
+    "year": "1967",
+    "title": ";",
+    "type": "other",
+    "raw_text": "Anosov, D.V.: Geodesic flows on closed Riemannian manifolds of negative curvature. Proc. Steklov Math. Inst. 90 (1967);"
+   }
+  },
+  {
+   "id": "dev-014",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00220-011-1255-4",
+   "citing_journal": "Communications in Mathematical Physics",
+   "string": "Barreira, L., Pesin, Y.B.: Lyapunov exponents and smooth ergodic theory. University Lecture Series, Vol. 23, Providence. RI: Amer. Math. Soc., 2001",
+   "ref": {
+    "id": "1",
+    "raw_text": "Barreira, L., Pesin, Y.B.: Lyapunov exponents and smooth ergodic theory. University Lecture Series, Vol. 23, Providence. RI: Amer. Math. Soc., 2001"
+   }
+  },
+  {
+   "id": "dev-015",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00220-011-1255-4",
+   "citing_journal": "Communications in Mathematical Physics",
+   "string": "Bowen R., Ruelle D.: The ergodic theory of Axiom A flows. Invent. Math. 29(3), 181–202 (1975)",
+   "ref": {
+    "id": "1",
+    "authors": "Bowen R., Ruelle D.: The ergodic theory of Axiom A flows. Invent. Math. 29(3), 181–202",
+    "year": "1975",
+    "type": "other",
+    "raw_text": "Bowen R., Ruelle D.: The ergodic theory of Axiom A flows. Invent. Math. 29(3), 181–202 (1975)"
+   }
+  },
+  {
+   "id": "dev-016",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1016/j.jpainsymman.2015.02.028",
+   "citing_journal": "Journal of Pain and Symptom Management",
+   "string": "Centers for Medicare & Medicaid Services. Medicare benefit policy. Department of Health and Human Services. Pub. 100–02, 2004.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Centers for Medicare & Medicaid Services. Medicare benefit policy. Department of Health and Human Services. Pub. 100–02, 2004."
+   }
+  },
+  {
+   "id": "dev-017",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1080/17487870.2013.846857",
+   "citing_journal": "Journal of Economic Policy Reform",
+   "string": "Limao, N., and A. J. Venables. 1999.Infrastructure, Geographical Disadvantage and Transport Costs, 1-48. Working Paper 2257. Washington, DC: The Development Research Group: The World Bank.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Limao, N., and A. J. Venables. 1999.Infrastructure, Geographical Disadvantage and Transport Costs, 1-48. Working Paper 2257. Washington, DC: The Development Research Group: The World Bank."
+   }
+  },
+  {
+   "id": "dev-018",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1177/0883073813498645",
+   "citing_journal": "Journal of Child Neurology",
+   "string": "UNCRPD India. Available at: http://uncrpdindia.org/. Accessed June 26, 2013.",
+   "ref": {
+    "id": "1",
+    "url": "http://uncrpdindia.org/",
+    "raw_text": "UNCRPD India. Available at: http://uncrpdindia.org/. Accessed June 26, 2013."
+   }
+  },
+  {
+   "id": "dev-019",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1177/0883073813498645",
+   "citing_journal": "Journal of Child Neurology",
+   "string": "Operational guidelines: Rastriya Bal Swaasthya Karyakaram. Available at: www.unicef.org/india/7._Rastriya_Bal_Swaasthya_karyakaram.pdf. Accessed June 26, 2013.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Operational guidelines: Rastriya Bal Swaasthya Karyakaram. Available at: www.unicef.org/india/7._Rastriya_Bal_Swaasthya_karyakaram.pdf. Accessed June 26, 2013."
+   }
+  },
+  {
+   "id": "dev-020",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1177/0883073813498645",
+   "citing_journal": "Journal of Child Neurology",
+   "string": "M-CHAT™ Information. Available at:http://www2.gsu.edu/∼psydlr/Diana_L._Robins,_Ph.D.html. Accessed June 28, 2013.",
+   "ref": {
+    "id": "1",
+    "url": "http://www2.gsu.edu/∼psydlr/Diana_L._Robins,_Ph.D.html",
+    "raw_text": "M-CHAT™ Information. Available at:http://www2.gsu.edu/∼psydlr/Diana_L._Robins,_Ph.D.html. Accessed June 28, 2013."
+   }
+  },
+  {
+   "id": "dev-021",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1124/jpet.112.195479",
+   "citing_journal": "The Journal of Pharmacology and Experimental Therapeutics",
+   "string": "Zebala JA (2007) inventor; Syntrix Biosystems, assignee. Facile process for the preparation of high-purity aminopterin. United States patent 7,235,660. 2007 June 26.",
+   "ref": {
+    "id": "1",
+    "authors": "Zebala JA",
+    "year": "2007",
+    "title": "inventor; Syntrix Biosystems, assignee",
+    "type": "other",
+    "venue": "Facile process for the preparation of high-purity aminopterin. United States patent 7,235,660. 2007 June 26",
+    "raw_text": "Zebala JA (2007) inventor; Syntrix Biosystems, assignee. Facile process for the preparation of high-purity aminopterin. United States patent 7,235,660. 2007 June 26."
+   }
+  },
+  {
+   "id": "dev-022",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.5018/economics-ejournal.ja.2015-22",
+   "citing_journal": "Economics",
+   "string": "Wagner, J. (2012). International Trade and Firm Performance: A Survey of Empirical Studies since 2006. Review of World Economics 148(2): 235–267. ideas.repec.org/a/spr/weltar/v148y2012i2p235-267.html10.1007/s10290-011-0116-8",
+   "ref": {
+    "id": "1",
+    "authors": "Wagner, J.",
+    "year": "2012",
+    "title": "International Trade and Firm Performance: A Survey of Empirical Studies since 2006",
+    "doi": "10.1007/s10290-011-0116-8",
+    "type": "other",
+    "venue": "Review of World Economics 148(2): 235–267. ideas.repec.org/a/spr/weltar/v148y2012i2p235-267.html10.1007/s10290-011-0116-8",
+    "raw_text": "Wagner, J. (2012). International Trade and Firm Performance: A Survey of Empirical Studies since 2006. Review of World Economics 148(2): 235–267. ideas.repec.org/a/spr/weltar/v148y2012i2p235-267.html10.1007/s10290-011-0116-8"
+   }
+  },
+  {
+   "id": "dev-023",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.5018/economics-ejournal.ja.2015-22",
+   "citing_journal": "Economics",
+   "string": "Abadie, A., Drukker, D., Herr, J., and G.W. Imbens (2004). Implementing Matching Estimators for Average Treatment Effects in Stata. The Stata Journal 4(3): 290–311. http://www.stata-journal.com/article.html?article=st007210.1177/1536867X0400400307",
+   "ref": {
+    "id": "1",
+    "authors": "Abadie, A.; Drukker, D.; Herr, J.",
+    "year": "2004",
+    "title": "Implementing Matching Estimators for Average Treatment Effects in Stata",
+    "journal": "The Stata Journal",
+    "volume": "4",
+    "issue": "3",
+    "pages": "290–311",
+    "doi": "10.1177/1536867x0400400307",
+    "type": "journal",
+    "raw_text": "Abadie, A., Drukker, D., Herr, J., and G.W. Imbens (2004). Implementing Matching Estimators for Average Treatment Effects in Stata. The Stata Journal 4(3): 290–311. http://www.stata-journal.com/article.html?article=st007210.1177/1536867X0400400307"
+   }
+  },
+  {
+   "id": "dev-024",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.5018/economics-ejournal.ja.2015-22",
+   "citing_journal": "Economics",
+   "string": "Damijan, J.P., and C. Kostevc (2006). Learning-by-Exporting: Continuous Productivity Improvements or Capacity Utilization Effects? Review of World Economics 142(3): 599–614. ideas.repec.org/a/spr/weltar/v142y2006i3p599-614.html",
+   "ref": {
+    "id": "1",
+    "authors": "Damijan, J.P.",
+    "year": "2006",
+    "title": "Learning-by-Exporting: Continuous Productivity Improvements or Capacity Utilization Effects?",
+    "type": "other",
+    "venue": "Review of World Economics 142(3): 599–614. ideas.repec.org/a/spr/weltar/v142y2006i3p599-614.html",
+    "raw_text": "Damijan, J.P., and C. Kostevc (2006). Learning-by-Exporting: Continuous Productivity Improvements or Capacity Utilization Effects? Review of World Economics 142(3): 599–614. ideas.repec.org/a/spr/weltar/v142y2006i3p599-614.html"
+   }
+  },
+  {
+   "id": "dev-025",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1111/j.1365-3156.2011.02748.x",
+   "citing_journal": "Tropical Medicine &amp; International Health",
+   "string": "USAID: DELIVER Project(2009) After Receiving USAID/DELIVER Project Logistics Training Access to Health Products Improces in Nepal. Newsbrief July 2009. Accessed on April 7 2010 athttp://deliver.jsi.com/dhome/resources/publications/logisticsbriefs.",
+   "ref": {
+    "id": "1",
+    "authors": "USAID: DELIVER Project",
+    "year": "2009",
+    "title": "After Receiving USAID/DELIVER Project Logistics Training Access to Health Products Improces in Nepal",
+    "url": "http://deliver.jsi.com/dhome/resources/publications/logisticsbriefs",
+    "type": "other",
+    "venue": "Newsbrief July 2009. Accessed on April 7 2010 at",
+    "raw_text": "USAID: DELIVER Project(2009) After Receiving USAID/DELIVER Project Logistics Training Access to Health Products Improces in Nepal. Newsbrief July 2009. Accessed on April 7 2010 athttp://deliver.jsi.com/dhome/resources/publications/logisticsbriefs."
+   }
+  },
+  {
+   "id": "dev-026",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1108/rr-02-2015-0032",
+   "citing_journal": "Reference Reviews",
+   "string": "Birnbaum, R. (1988), How Colleges Work: The Cybernetics of Academic Organizations and Leadership , Jossey-Bass, San Francisco, CA.",
+   "ref": {
+    "id": "1",
+    "authors": "Birnbaum, R.",
+    "year": "1988",
+    "title": ", How Colleges Work: The Cybernetics of Academic Organizations and Leadership , Jossey-Bass, San Francisco, CA",
+    "type": "other",
+    "raw_text": "Birnbaum, R. (1988), How Colleges Work: The Cybernetics of Academic Organizations and Leadership , Jossey-Bass, San Francisco, CA."
+   }
+  },
+  {
+   "id": "dev-027",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1108/rr-02-2015-0032",
+   "citing_journal": "Reference Reviews",
+   "string": "Morgan, G. (2006), Images of Organizations , Sage Publications, Thousand Oaks, CA.",
+   "ref": {
+    "id": "1",
+    "authors": "Morgan, G.",
+    "year": "2006",
+    "title": ", Images of Organizations , Sage Publications, Thousand Oaks, CA",
+    "type": "other",
+    "raw_text": "Morgan, G. (2006), Images of Organizations , Sage Publications, Thousand Oaks, CA."
+   }
+  },
+  {
+   "id": "dev-028",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1108/rr-02-2015-0032",
+   "citing_journal": "Reference Reviews",
+   "string": "Davis, E. (2008), “Colleges need to offer clear paths to leadership”, Chronicle of Higher Education, 18 July, p. A64.",
+   "ref": {
+    "id": "1",
+    "authors": "Davis, E.",
+    "year": "2008",
+    "title": ", “Colleges need to offer clear paths to leadership”, Chronicle of Higher Education, 18 July, p",
+    "type": "other",
+    "venue": "A64",
+    "raw_text": "Davis, E. (2008), “Colleges need to offer clear paths to leadership”, Chronicle of Higher Education, 18 July, p. A64."
+   }
+  },
+  {
+   "id": "dev-029",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1016/j.ifacol.2017.08.837",
+   "citing_journal": "IFAC-PapersOnLine",
+   "string": "Van Schothorst, Gert (1997). Modelling of Long-Stroke Hydraulic Servo-Systems for Flight Simulator Motion Control and System Design. Ph.D. thesis, Delft University of Technology.",
+   "ref": {
+    "id": "1",
+    "authors": "Van Schothorst, Gert",
+    "year": "1997",
+    "title": "Modelling of Long-Stroke Hydraulic Servo-Systems for Flight Simulator Motion Control and System Design",
+    "type": "other",
+    "venue": "Ph.D. thesis, Delft University of Technology",
+    "raw_text": "Van Schothorst, Gert (1997). Modelling of Long-Stroke Hydraulic Servo-Systems for Flight Simulator Motion Control and System Design. Ph.D. thesis, Delft University of Technology."
+   }
+  },
+  {
+   "id": "dev-030",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1016/j.ifacol.2017.08.837",
+   "citing_journal": "IFAC-PapersOnLine",
+   "string": "Miletović, I., Stroosma, O., Pool, D.M., van Paassen, M.M., and Chu, Q.P. (2016). Improved Stewart Platform State Estimation using Inertial and Actuator Position Measurements. Control Engineering Practice (under review).",
+   "ref": {
+    "id": "1",
+    "authors": "Miletović, I.; Stroosma, O.; Pool, D.M.; van Paassen, M.M.; Chu, Q.P.",
+    "year": "2016",
+    "title": "Improved Stewart Platform State Estimation using Inertial and Actuator Position Measurements",
+    "type": "other",
+    "venue": "Control Engineering Practice (under review)",
+    "raw_text": "Miletović, I., Stroosma, O., Pool, D.M., van Paassen, M.M., and Chu, Q.P. (2016). Improved Stewart Platform State Estimation using Inertial and Actuator Position Measurements. Control Engineering Practice (under review)."
+   }
+  },
+  {
+   "id": "dev-031",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1016/j.ifacol.2017.08.837",
+   "citing_journal": "IFAC-PapersOnLine",
+   "string": "Koekebakker, S. (2001). Model Based Control of a Flight Simulator Motion System. Ph.D. thesis, Delft University of Technology.",
+   "ref": {
+    "id": "1",
+    "authors": "Koekebakker, S.",
+    "year": "2001",
+    "title": "Model Based Control of a Flight Simulator Motion System",
+    "type": "other",
+    "venue": "Ph.D. thesis, Delft University of Technology",
+    "raw_text": "Koekebakker, S. (2001). Model Based Control of a Flight Simulator Motion System. Ph.D. thesis, Delft University of Technology."
+   }
+  },
+  {
+   "id": "dev-032",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.32835/2223-5752.2015.9.48-51",
+   "citing_journal": "Professional Pedagogics",
+   "string": "Busel V. T. (ed.) (2001) Velykyi tlumachnyi slovnyk suchasnoi ukrainskoi movy [Big explanatory dictionary of modern Ukrainian language]. Kyiv, Irpin: VTF «Perun». (in Ukrainian).",
+   "ref": {
+    "id": "1",
+    "authors": "Busel V. T. (ed.)",
+    "year": "2001",
+    "title": "Velykyi tlumachnyi slovnyk suchasnoi ukrainskoi movy [Big explanatory dictionary of modern Ukrainian language]",
+    "type": "other",
+    "venue": "Kyiv, Irpin: VTF «Perun». (in Ukrainian)",
+    "raw_text": "Busel V. T. (ed.) (2001) Velykyi tlumachnyi slovnyk suchasnoi ukrainskoi movy [Big explanatory dictionary of modern Ukrainian language]. Kyiv, Irpin: VTF «Perun». (in Ukrainian)."
+   }
+  },
+  {
+   "id": "dev-033",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.32835/2223-5752.2015.9.48-51",
+   "citing_journal": "Professional Pedagogics",
+   "string": "Rozen V. P. (ed.) (2002) Normatyvno-pravovi pytannia energozberezhennia [Regulatory issues of energy saving]. Kyiv: Natsionalnyi tekhnichnyi universytet Ukrainy \"Instytut energozberezhennia ta energomenedzhmentu\" [National Technical University of Ukraine \"Institute for Energy Saving and Energy Management\"]. (in Ukrainian).",
+   "ref": {
+    "id": "1",
+    "authors": "Rozen V. P. (ed.)",
+    "year": "2002",
+    "title": "Normatyvno-pravovi pytannia energozberezhennia [Regulatory issues of energy saving]",
+    "type": "other",
+    "venue": "Kyiv: Natsionalnyi tekhnichnyi universytet Ukrainy \"Instytut energozberezhennia ta energomenedzhmentu\" [National Technical University of Ukraine \"Institute for Energy Saving and Energy Management\"]. (in Ukrainian)",
+    "raw_text": "Rozen V. P. (ed.) (2002) Normatyvno-pravovi pytannia energozberezhennia [Regulatory issues of energy saving]. Kyiv: Natsionalnyi tekhnichnyi universytet Ukrainy \"Instytut energozberezhennia ta energomenedzhmentu\" [National Technical University of Ukraine \"Institute for Energy Saving and Energy Management\"]. (in Ukrainian)."
+   }
+  },
+  {
+   "id": "dev-034",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.32835/2223-5752.2015.9.48-51",
+   "citing_journal": "Professional Pedagogics",
+   "string": "Zakon Ukrainy \"Pro enerhozberezhennia\": Postanova VR № 75/94 – VR vіd 01. 07. 94, VVR, 1994, № 30 [The Law of Ukraine \"On Energy Saving\"]. Vidomosti Verkhovnoi Rady (VVR) (electronic source), Issue 30, p. 283. Available at: http://avante.com.ua/rus/library/zakon_pro_energozberegennja.html.",
+   "ref": {
+    "id": "1",
+    "authors": "Zakon Ukrainy \"Pro enerhozberezhennia\": Postanova VR № 75/94 – VR vіd 01. 07. 94, VVR",
+    "year": "1994",
+    "title": "№ 30 [The Law of Ukraine \"On Energy Saving\"]",
+    "url": "http://avante.com.ua/rus/library/zakon_pro_energozberegennja.html",
+    "type": "other",
+    "venue": "Vidomosti Verkhovnoi Rady (VVR) (electronic source), Issue 30, p. 283. Available at:",
+    "raw_text": "Zakon Ukrainy \"Pro enerhozberezhennia\": Postanova VR № 75/94 – VR vіd 01. 07. 94, VVR, 1994, № 30 [The Law of Ukraine \"On Energy Saving\"]. Vidomosti Verkhovnoi Rady (VVR) (electronic source), Issue 30, p. 283. Available at: http://avante.com.ua/rus/library/zakon_pro_energozberegennja.html."
+   }
+  },
+  {
+   "id": "dev-035",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1002/j.2334-5837.2014.00018.x",
+   "citing_journal": "INCOSE International Symposium",
+   "string": "EnthovenAC. andTollenLA.2005. “Competition In Health Care: It Takes Systems To Pursue Quality and Efficiency.” White paper Health Affairs. Accessed 15 January 2013.http://www.duurzaamcontracteren.nl/pdf/Enthoven_-_it_takes_systems_to_persue_quality_and_efficiency.pdf.",
+   "ref": {
+    "id": "1",
+    "url": "http://www.duurzaamcontracteren.nl/pdf/Enthoven_-_it_takes_systems_to_persue_quality_and_efficiency.pdf",
+    "raw_text": "EnthovenAC. andTollenLA.2005. “Competition In Health Care: It Takes Systems To Pursue Quality and Efficiency.” White paper Health Affairs. Accessed 15 January 2013.http://www.duurzaamcontracteren.nl/pdf/Enthoven_-_it_takes_systems_to_persue_quality_and_efficiency.pdf."
+   }
+  },
+  {
+   "id": "dev-036",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1002/j.2334-5837.2014.00018.x",
+   "citing_journal": "INCOSE International Symposium",
+   "string": "ChanM.andTouréHI.2012. “National eHealth Strategy Toolkit.” White paper World Health Organization and International Telecommunication Union 2012”. Geneva 27 Switzerland. Accessed 02 Fubruary 2013.http://www.who.int/ehealth/publications/overview.pdf.",
+   "ref": {
+    "id": "1",
+    "url": "http://www.who.int/ehealth/publications/overview.pdf",
+    "raw_text": "ChanM.andTouréHI.2012. “National eHealth Strategy Toolkit.” White paper World Health Organization and International Telecommunication Union 2012”. Geneva 27 Switzerland. Accessed 02 Fubruary 2013.http://www.who.int/ehealth/publications/overview.pdf."
+   }
+  },
+  {
+   "id": "dev-037",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1002/j.2334-5837.2014.00018.x",
+   "citing_journal": "INCOSE International Symposium",
+   "string": "Department of Health.2012. “National eHealth Strategy: South Africa 2012/13‐2016/17”. Accessed 24 November 2012.http://www.doh.gov.za/docs/stratdocs/2012/eHealth_Strategy_South_Africa_2012-2016.pdf.",
+   "ref": {
+    "id": "1",
+    "url": "http://www.doh.gov.za/docs/stratdocs/2012/eHealth_Strategy_South_Africa_2012-2016.pdf",
+    "raw_text": "Department of Health.2012. “National eHealth Strategy: South Africa 2012/13‐2016/17”. Accessed 24 November 2012.http://www.doh.gov.za/docs/stratdocs/2012/eHealth_Strategy_South_Africa_2012-2016.pdf."
+   }
+  },
+  {
+   "id": "dev-038",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00357-021-09385-6",
+   "citing_journal": "Journal of Classification",
+   "string": "McLachlan, G.J., & Peel, D. (2000). Finite mixture models. New York: Wiley.",
+   "ref": {
+    "id": "1",
+    "authors": "McLachlan, G.J.; Peel, D.",
+    "year": "2000",
+    "title": "Finite mixture models",
+    "type": "other",
+    "venue": "New York: Wiley",
+    "raw_text": "McLachlan, G.J., & Peel, D. (2000). Finite mixture models. New York: Wiley."
+   }
+  },
+  {
+   "id": "dev-039",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00357-021-09385-6",
+   "citing_journal": "Journal of Classification",
+   "string": "Akaike, H. (1974). A new look at the statistical model identification. IEEE Transactions on Automatic Control, 19, 716–723.",
+   "ref": {
+    "id": "1",
+    "authors": "Akaike, H.",
+    "year": "1974",
+    "title": "A new look at the statistical model identification",
+    "journal": "IEEE Transactions on Automatic Control",
+    "volume": "19",
+    "pages": "716–723",
+    "type": "journal",
+    "raw_text": "Akaike, H. (1974). A new look at the statistical model identification. IEEE Transactions on Automatic Control, 19, 716–723."
+   }
+  },
+  {
+   "id": "dev-040",
+   "label": "real",
+   "stratum": "general",
+   "citing_doi": "10.1007/s00357-021-09385-6",
+   "citing_journal": "Journal of Classification",
+   "string": "Pettitt, A.N. (1979). A non-parametric approach to the change point problem. Journal of the American Statistical Association, 28, 126–135.",
+   "ref": {
+    "id": "1",
+    "authors": "Pettitt, A.N.",
+    "year": "1979",
+    "title": "A non-parametric approach to the change point problem",
+    "journal": "Journal of the American Statistical Association",
+    "volume": "28",
+    "pages": "126–135",
+    "type": "journal",
+    "raw_text": "Pettitt, A.N. (1979). A non-parametric approach to the change point problem. Journal of the American Statistical Association, 28, 126–135."
+   }
+  },
+  {
+   "id": "dev-041",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v3i2.140",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Glowinska-Olszewska B, Urban M, Florys B. Selected matrix metalloproteinases (MMP-2, MMP-9) in obes children and adolescents. Endocrynol Diabetol Chor Przemainy Materii Wieku Rozw. 2006; 12: 179-83.",
+   "ref": {
+    "id": "1",
+    "authors": "Glowinska-Olszewska, B; Urban, M",
+    "year": "2006",
+    "title": "Selected matrix metalloproteinases (MMP-2, MMP-9) in obes children and adolescents",
+    "journal": "Endocrynol Diabetol Chor Przemainy Materii Wieku Rozw",
+    "volume": "12",
+    "pages": "179-83",
+    "type": "journal",
+    "raw_text": "Glowinska-Olszewska B, Urban M, Florys B. Selected matrix metalloproteinases (MMP-2, MMP-9) in obes children and adolescents. Endocrynol Diabetol Chor Przemainy Materii Wieku Rozw. 2006; 12: 179-83."
+   }
+  },
+  {
+   "id": "dev-042",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i3.124",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Wall NR, O'Connor DS, Plescia J, Pommier Y, Altieri DC. Suppression of survivin phosphorylation on Thr34 by flavopiridol enhances tumor cell apoptosis. Cancer Res. 2003; 63: 230-5. Available from: www.ncbi.nlm.nih.gov/pubmed/12517802.",
+   "ref": {
+    "id": "1",
+    "authors": "Wall, NR; O'Connor, DS; Plescia, J; Pommier, Y",
+    "year": "2003",
+    "title": "Suppression of survivin phosphorylation on Thr34 by flavopiridol enhances tumor cell apoptosis",
+    "journal": "Cancer Res",
+    "volume": "63",
+    "pages": "230-5",
+    "type": "journal",
+    "raw_text": "Wall NR, O'Connor DS, Plescia J, Pommier Y, Altieri DC. Suppression of survivin phosphorylation on Thr34 by flavopiridol enhances tumor cell apoptosis. Cancer Res. 2003; 63: 230-5. Available from: www.ncbi.nlm.nih.gov/pubmed/12517802."
+   }
+  },
+  {
+   "id": "dev-043",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v3i3.152",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Goycheva P, Gadjeva V, Popov B. Oxidative stress and its complication in diabetes mellitus. Trakia Journal of Science. 2006; 4: 1-8.",
+   "ref": {
+    "id": "1",
+    "authors": "Goycheva, P; Gadjeva, V",
+    "year": "2006",
+    "title": "Oxidative stress and its complication in diabetes mellitus",
+    "journal": "Trakia Journal of Science",
+    "volume": "4",
+    "pages": "1-8",
+    "type": "journal",
+    "raw_text": "Goycheva P, Gadjeva V, Popov B. Oxidative stress and its complication in diabetes mellitus. Trakia Journal of Science. 2006; 4: 1-8."
+   }
+  },
+  {
+   "id": "dev-044",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v3i3.152",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Ramamoorthy L, Kemp MC, Tizard IR. Acemannan, a beta-(1,4)-acetylated mannan,induces nitric oxide production in macrophage cell line RAW 264.7. Mol Pharmacol. 1996; 50: 878-84.",
+   "ref": {
+    "id": "1",
+    "authors": "Ramamoorthy, L; Kemp, MC",
+    "year": "1996",
+    "title": "Acemannan, a beta-(1,4)-acetylated mannan,induces nitric oxide production in macrophage cell line RAW 264.7",
+    "journal": "Mol Pharmacol",
+    "volume": "50",
+    "pages": "878-84",
+    "type": "journal",
+    "raw_text": "Ramamoorthy L, Kemp MC, Tizard IR. Acemannan, a beta-(1,4)-acetylated mannan,induces nitric oxide production in macrophage cell line RAW 264.7. Mol Pharmacol. 1996; 50: 878-84."
+   }
+  },
+  {
+   "id": "dev-045",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v3i3.152",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Padmadisastra Y, Sidik SA. Formulasi sediaan cair gel lidah buaya (aloe vera linn.) sebagai minuman kesehatan. Bandung: Universitas Padjajaran; 2003.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Padmadisastra Y, Sidik SA. Formulasi sediaan cair gel lidah buaya (aloe vera linn.) sebagai minuman kesehatan. Bandung: Universitas Padjajaran; 2003."
+   }
+  },
+  {
+   "id": "dev-046",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v5i1.45",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Torriani M, Grinspoon S. Racial differences in fat distribution: the importance of intermuscular fat. Am J Clin Nutr. 2005; 81: 731-2.",
+   "ref": {
+    "id": "1",
+    "authors": "Torriani, M",
+    "year": "2005",
+    "title": "Racial differences in fat distribution: the importance of intermuscular fat",
+    "journal": "Am J Clin Nutr",
+    "volume": "81",
+    "pages": "731-2",
+    "type": "journal",
+    "raw_text": "Torriani M, Grinspoon S. Racial differences in fat distribution: the importance of intermuscular fat. Am J Clin Nutr. 2005; 81: 731-2."
+   }
+  },
+  {
+   "id": "dev-047",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v5i1.45",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Bays H, Blonde L, Rosenson R. Adiposopathy: how do diet, exercise and weight loss drug therapies improve metabolic disease in overweight patients? Expert Rev Cardiovasc Ther. 2006; 4: 871-95.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Bays H, Blonde L, Rosenson R. Adiposopathy: how do diet, exercise and weight loss drug therapies improve metabolic disease in overweight patients? Expert Rev Cardiovasc Ther. 2006; 4: 871-95."
+   }
+  },
+  {
+   "id": "dev-048",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v5i1.45",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Reaven G. The metabolic syndrome or the insulin resistance syndrome? Different names, different concepts, and different goals. Endocrinol Metab Clin North Am. 2004; 33: 283-303.",
+   "ref": {
+    "id": "1",
+    "authors": "Reaven G",
+    "year": "2004",
+    "title": "The metabolic syndrome or the insulin resistance syndrome? Different names, different concepts, and different goals",
+    "journal": "Endocrinol Metab Clin North Am",
+    "volume": "33",
+    "pages": "283-303",
+    "type": "journal",
+    "raw_text": "Reaven G. The metabolic syndrome or the insulin resistance syndrome? Different names, different concepts, and different goals. Endocrinol Metab Clin North Am. 2004; 33: 283-303."
+   }
+  },
+  {
+   "id": "dev-049",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.107",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Bretillon L, Lütjohann D, Ståhle L, Widhe T, Bindl L, Eggertsen G, et al. Plasma levels of 24Shydroxycholesterol reflect the balance between cerebral production and hepatic metabolism and are inversely related to body surface. J Lipid Res. 2000; 41: 840-5.",
+   "ref": {
+    "id": "1",
+    "authors": "Bretillon, L; Lütjohann, D; Ståhle, L; Widhe, T; Bindl, L; Eggertsen, G",
+    "year": "2000",
+    "title": "Plasma levels of 24Shydroxycholesterol reflect the balance between cerebral production and hepatic metabolism and are inversely related to body surface",
+    "journal": "J Lipid Res",
+    "volume": "41",
+    "pages": "840-5",
+    "type": "journal",
+    "raw_text": "Bretillon L, Lütjohann D, Ståhle L, Widhe T, Bindl L, Eggertsen G, et al. Plasma levels of 24Shydroxycholesterol reflect the balance between cerebral production and hepatic metabolism and are inversely related to body surface. J Lipid Res. 2000; 41: 840-5."
+   }
+  },
+  {
+   "id": "dev-050",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.107",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "LaDu MJ, Falduto MT, Manelli AM, Reardon CA, Getz GS, Frail DE. Isoform-specific binding of apolipoprotein E to β-amyloid. J Biol Chem. 1994; 269: 23403-6.",
+   "ref": {
+    "id": "1",
+    "authors": "LaDu, MJ; Falduto, MT; Manelli, AM; Reardon, CA; Getz, GS",
+    "year": "1994",
+    "title": "Isoform-specific binding of apolipoprotein E to β-amyloid",
+    "journal": "J Biol Chem",
+    "volume": "269",
+    "pages": "23403-6",
+    "type": "journal",
+    "raw_text": "LaDu MJ, Falduto MT, Manelli AM, Reardon CA, Getz GS, Frail DE. Isoform-specific binding of apolipoprotein E to β-amyloid. J Biol Chem. 1994; 269: 23403-6."
+   }
+  },
+  {
+   "id": "dev-051",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.107",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Chapman PF, White GL, Jones MW, Cooper-Blacketer D, Marshall VJ, Irizarry M, et al. Impaired synaptic plasticity and learning in aged amyloid precursor protein transgenic mice. Nature Neurosci. 1999; 2: 271-6.",
+   "ref": {
+    "id": "1",
+    "authors": "Chapman, PF; White, GL; Jones, MW; Cooper-Blacketer, D; Marshall, VJ; Irizarry, M",
+    "year": "1999",
+    "title": "Impaired synaptic plasticity and learning in aged amyloid precursor protein transgenic mice",
+    "journal": "Nature Neurosci",
+    "volume": "2",
+    "pages": "271-6",
+    "type": "journal",
+    "raw_text": "Chapman PF, White GL, Jones MW, Cooper-Blacketer D, Marshall VJ, Irizarry M, et al. Impaired synaptic plasticity and learning in aged amyloid precursor protein transgenic mice. Nature Neurosci. 1999; 2: 271-6."
+   }
+  },
+  {
+   "id": "dev-052",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v3i3.151",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Hendrawati T. Peran asimetrik dimetilarginin (ADMA) dalam patogenesis disfungsi vaskular yang dipicu oleh homosistein. Forum Diagnosticum. 2008; 2: [n.p].",
+   "ref": {
+    "id": "1",
+    "raw_text": "Hendrawati T. Peran asimetrik dimetilarginin (ADMA) dalam patogenesis disfungsi vaskular yang dipicu oleh homosistein. Forum Diagnosticum. 2008; 2: [n.p]."
+   }
+  },
+  {
+   "id": "dev-053",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v3i3.151",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Van Haelst PL, Cohen TJW, Gans ROB. Leukocyte activation and inflammation in cardiovascular disease [Thesis]. [n.p]: [n.p]; 2003.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Van Haelst PL, Cohen TJW, Gans ROB. Leukocyte activation and inflammation in cardiovascular disease [Thesis]. [n.p]: [n.p]; 2003."
+   }
+  },
+  {
+   "id": "dev-054",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v6i3.27",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Koul O. Myelin and autism. In: Bauman M, Kemper TL, editors. The neurobiology of autism. Johns Hopkins University Press; 2005. p.150-63.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Koul O. Myelin and autism. In: Bauman M, Kemper TL, editors. The neurobiology of autism. Johns Hopkins University Press; 2005. p.150-63."
+   }
+  },
+  {
+   "id": "dev-055",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v6i3.27",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Bauman ML, Kemper TL. Neuro-anatomic observations of the brain in autism. In: Bauman ML, Kemper TL, editors. The Neurobiology of Autism. Baltimore: Johns Hopkins University Press; 1994. p.119-45.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Bauman ML, Kemper TL. Neuro-anatomic observations of the brain in autism. In: Bauman ML, Kemper TL, editors. The Neurobiology of Autism. Baltimore: Johns Hopkins University Press; 1994. p.119-45."
+   }
+  },
+  {
+   "id": "dev-056",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v6i3.27",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Ye P, Li L, Richards RG, DiAugustine RP, D’Ercole AJ. Myelination is altered in insulin-like growth factor-I null mutant mice. J Neurosci. 2002; 22: 6041-51.",
+   "ref": {
+    "id": "1",
+    "authors": "Ye, P; Li, L; Richards, RG; DiAugustine, RP",
+    "year": "2002",
+    "title": "Myelination is altered in insulin-like growth factor-I null mutant mice",
+    "journal": "J Neurosci",
+    "volume": "22",
+    "pages": "6041-51",
+    "type": "journal",
+    "raw_text": "Ye P, Li L, Richards RG, DiAugustine RP, D’Ercole AJ. Myelination is altered in insulin-like growth factor-I null mutant mice. J Neurosci. 2002; 22: 6041-51."
+   }
+  },
+  {
+   "id": "dev-057",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v4i2.166",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Hollis BW. Circulating 25-hydroxyvitamin D levels indicative of vitamin D sufficiency: Implications for establishing a new effective dietary intake recommendation for vitamin D1. J Nutr. 2005; 135: 317-22.",
+   "ref": {
+    "id": "1",
+    "authors": "Hollis BW",
+    "year": "2005",
+    "title": "Circulating 25-hydroxyvitamin D levels indicative of vitamin D sufficiency: Implications for establishing a new effective dietary intake recommendation for vitamin D1",
+    "journal": "J Nutr",
+    "volume": "135",
+    "pages": "317-22",
+    "type": "journal",
+    "raw_text": "Hollis BW. Circulating 25-hydroxyvitamin D levels indicative of vitamin D sufficiency: Implications for establishing a new effective dietary intake recommendation for vitamin D1. J Nutr. 2005; 135: 317-22."
+   }
+  },
+  {
+   "id": "dev-058",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v4i2.166",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Brannon PM, Yetley EA, Bailey RL, Picciano MF. Overview of the conference \"Vitamin D and Health in the 21st Century: an Update\". Am J Clin Nutr. 2008; 88: 483-90.",
+   "ref": {
+    "id": "1",
+    "authors": "Brannon, PM; Yetley, EA; Bailey, RL",
+    "year": "2008",
+    "title": "Overview of the conference \"Vitamin D and Health in the 21st Century: an Update\"",
+    "journal": "Am J Clin Nutr",
+    "volume": "88",
+    "pages": "483-90",
+    "type": "journal",
+    "raw_text": "Brannon PM, Yetley EA, Bailey RL, Picciano MF. Overview of the conference \"Vitamin D and Health in the 21st Century: an Update\". Am J Clin Nutr. 2008; 88: 483-90."
+   }
+  },
+  {
+   "id": "dev-059",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v5i2.61",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Lyall F, Bellfort M. Pre-eclampsia: Etiology and Clinical Practice. New York: Cambridge University Press; 2007.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Lyall F, Bellfort M. Pre-eclampsia: Etiology and Clinical Practice. New York: Cambridge University Press; 2007."
+   }
+  },
+  {
+   "id": "dev-060",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v5i2.61",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Zagorska A, Dulak J. HIF-1: The known and unknown of hypoxia sensing. Acta Biochim Pol. 2004; 51: 563-78.",
+   "ref": {
+    "id": "1",
+    "authors": "Zagorska, A",
+    "year": "2004",
+    "title": "HIF-1: The known and unknown of hypoxia sensing",
+    "journal": "Acta Biochim Pol",
+    "volume": "51",
+    "pages": "563-78",
+    "type": "journal",
+    "raw_text": "Zagorska A, Dulak J. HIF-1: The known and unknown of hypoxia sensing. Acta Biochim Pol. 2004; 51: 563-78."
+   }
+  },
+  {
+   "id": "dev-061",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v5i2.61",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Jasovic-Siveska E, Jasovic V, Stoilova S. Previous pregnancy history, parity, maternal age and risk of pregnancy induced hypertension. Bratisl Lek Listy. 2011; 112: 188-91.",
+   "ref": {
+    "id": "1",
+    "authors": "Jasovic-Siveska, E; Jasovic, V",
+    "year": "2011",
+    "title": "Previous pregnancy history, parity, maternal age and risk of pregnancy induced hypertension",
+    "journal": "Bratisl Lek Listy",
+    "volume": "112",
+    "pages": "188-91",
+    "type": "journal",
+    "raw_text": "Jasovic-Siveska E, Jasovic V, Stoilova S. Previous pregnancy history, parity, maternal age and risk of pregnancy induced hypertension. Bratisl Lek Listy. 2011; 112: 188-91."
+   }
+  },
+  {
+   "id": "dev-062",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.113",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Krauss RM, Blanche PJ, Rawlings RS, Fernstrom HS, Williams PT. Separate effects of reduced carbohydrate intake and weight loss on atherogenic dyslipidemia. J Clin Nutr. 2006; 83 : 1025-31.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Krauss RM, Blanche PJ, Rawlings RS, Fernstrom HS, Williams PT. Separate effects of reduced carbohydrate intake and weight loss on atherogenic dyslipidemia. J Clin Nutr. 2006; 83 : 1025-31."
+   }
+  },
+  {
+   "id": "dev-063",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.113",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Cnop M, Havel PJ, Utzschneider KM, Carr DB, Sinha MK, Boyko EJ,et al. Relationship of adiponectin to body fat distribution, insulin sensitivity and plasma lipoproteins: evidence for independent roles of age and sex. Diabetologia. 2003; 46: 459-69.",
+   "ref": {
+    "id": "1",
+    "authors": "Cnop, M; Havel, PJ; Utzschneider, KM; Carr, DB; Sinha, MK; Boyko, EJ",
+    "year": "2003",
+    "title": "Relationship of adiponectin to body fat distribution, insulin sensitivity and plasma lipoproteins: evidence for independent roles of age and sex",
+    "journal": "Diabetologia",
+    "volume": "46",
+    "pages": "459-69",
+    "type": "journal",
+    "raw_text": "Cnop M, Havel PJ, Utzschneider KM, Carr DB, Sinha MK, Boyko EJ,et al. Relationship of adiponectin to body fat distribution, insulin sensitivity and plasma lipoproteins: evidence for independent roles of age and sex. Diabetologia. 2003; 46: 459-69."
+   }
+  },
+  {
+   "id": "dev-064",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.113",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Grundy SM, Abate N. Obesity. In: Secondary Heart Disease: Systemic Disease and The Heart. 2nd ed. [n.p]: [n.p]; 2002. p.1463-68.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Grundy SM, Abate N. Obesity. In: Secondary Heart Disease: Systemic Disease and The Heart. 2nd ed. [n.p]: [n.p]; 2002. p.1463-68."
+   }
+  },
+  {
+   "id": "dev-065",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v6i2.33",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Sethi JK. Obesity: adipogenesis and insulin resistance. IDrugs. 2000; 3: 884-6.",
+   "ref": {
+    "id": "1",
+    "authors": "Sethi JK",
+    "year": "2000",
+    "title": "Obesity: adipogenesis and insulin resistance",
+    "journal": "IDrugs",
+    "volume": "3",
+    "pages": "884-6",
+    "type": "journal",
+    "raw_text": "Sethi JK. Obesity: adipogenesis and insulin resistance. IDrugs. 2000; 3: 884-6."
+   }
+  },
+  {
+   "id": "dev-066",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v6i2.33",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Després JP, Lemieux S, Lamarche B, Prud'homme D, Moorjani S, Brun LD, et al. The insulin resistance dyslipidemic syndrome: contribution of visceral obesity and therapeutic implications. Int J Obes Relat Metab Disord. 1995; 19 Suppl 1: S76-86.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Després JP, Lemieux S, Lamarche B, Prud'homme D, Moorjani S, Brun LD, et al. The insulin resistance dyslipidemic syndrome: contribution of visceral obesity and therapeutic implications. Int J Obes Relat Metab Disord. 1995; 19 Suppl 1: S76-86."
+   }
+  },
+  {
+   "id": "dev-067",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v6i2.33",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Rodbell M. Metabolism of isolated fat cells. I. Effects of hormones on glucose metabolism and lipolysis. J Biol Chem. 1964; 239: 375-80.",
+   "ref": {
+    "id": "1",
+    "authors": "Rodbell M",
+    "year": "1964",
+    "title": "Metabolism of isolated fat cells",
+    "journal": "I. Effects of hormones on glucose metabolism and lipolysis. J Biol Chem",
+    "volume": "239",
+    "pages": "375-80",
+    "type": "journal",
+    "raw_text": "Rodbell M. Metabolism of isolated fat cells. I. Effects of hormones on glucose metabolism and lipolysis. J Biol Chem. 1964; 239: 375-80."
+   }
+  },
+  {
+   "id": "dev-068",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i2.120",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "International Diabetes Federation. Consensus on the Metabolic Syndrome: Definition and Treatment. Berlin: IDF; 2005.",
+   "ref": {
+    "id": "1",
+    "raw_text": "International Diabetes Federation. Consensus on the Metabolic Syndrome: Definition and Treatment. Berlin: IDF; 2005."
+   }
+  },
+  {
+   "id": "dev-069",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i2.120",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Grundy SM, Abate N. Secondary heart disease: systemic diseases and the heart obesity. Obesity. 2003; 8: 1463-8.",
+   "ref": {
+    "id": "1",
+    "authors": "Grundy, SM",
+    "year": "2003",
+    "title": "Secondary heart disease: systemic diseases and the heart obesity",
+    "journal": "Obesity",
+    "volume": "8",
+    "pages": "1463-8",
+    "type": "journal",
+    "raw_text": "Grundy SM, Abate N. Secondary heart disease: systemic diseases and the heart obesity. Obesity. 2003; 8: 1463-8."
+   }
+  },
+  {
+   "id": "dev-070",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i2.120",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Stocker R, Keaney JF. Role of oxidative modifications in atherosclerosis. Physiol Rev. 2004; 84: 1381-478.",
+   "ref": {
+    "id": "1",
+    "authors": "Stocker, R",
+    "year": "2004",
+    "title": "Role of oxidative modifications in atherosclerosis",
+    "journal": "Physiol Rev",
+    "volume": "84",
+    "pages": "1381-478",
+    "type": "journal",
+    "raw_text": "Stocker R, Keaney JF. Role of oxidative modifications in atherosclerosis. Physiol Rev. 2004; 84: 1381-478."
+   }
+  },
+  {
+   "id": "dev-071",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.108",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Imai S, Kitano H. Heterochromatin islands and their dynamic reorganization: a hypothesis for three distinctive features of cellular aging. Exp Gerontol.1998; 33: 555-70.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Imai S, Kitano H. Heterochromatin islands and their dynamic reorganization: a hypothesis for three distinctive features of cellular aging. Exp Gerontol.1998; 33: 555-70."
+   }
+  },
+  {
+   "id": "dev-072",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.108",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Gage FH. Stem cells of the central nervous system. Curr Opin Neurobiol. 1998; 8: 671-6.",
+   "ref": {
+    "id": "1",
+    "authors": "Gage FH",
+    "year": "1998",
+    "title": "Stem cells of the central nervous system",
+    "journal": "Curr Opin Neurobiol",
+    "volume": "8",
+    "pages": "671-6",
+    "type": "journal",
+    "raw_text": "Gage FH. Stem cells of the central nervous system. Curr Opin Neurobiol. 1998; 8: 671-6."
+   }
+  },
+  {
+   "id": "dev-073",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.108",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Halliwell B, Gutteridge JMC. Free Radicals in Biology and Medicine. 3rd ed. Oxford: Oxford University Press; 1998.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Halliwell B, Gutteridge JMC. Free Radicals in Biology and Medicine. 3rd ed. Oxford: Oxford University Press; 1998."
+   }
+  },
+  {
+   "id": "dev-074",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i2.115",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Heaton JM. The distribution of brown adipose tissue in the human. J Anat. 1972; 112: 35-9.",
+   "ref": {
+    "id": "1",
+    "authors": "Heaton JM",
+    "year": "1972",
+    "title": "The distribution of brown adipose tissue in the human",
+    "journal": "J Anat",
+    "volume": "112",
+    "pages": "35-9",
+    "type": "journal",
+    "raw_text": "Heaton JM. The distribution of brown adipose tissue in the human. J Anat. 1972; 112: 35-9."
+   }
+  },
+  {
+   "id": "dev-075",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i2.115",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Cornelis MC, El-Sohemy A, Campos H. Genetic polymorphism of the adenosine A2A receptor is associated with habitual caffeine consumption. Am J Clin Nutr. 2007; 86: 240-4.",
+   "ref": {
+    "id": "1",
+    "authors": "Cornelis, MC; El-Sohemy, A",
+    "year": "2007",
+    "title": "Genetic polymorphism of the adenosine A2A receptor is associated with habitual caffeine consumption",
+    "journal": "Am J Clin Nutr",
+    "volume": "86",
+    "pages": "240-4",
+    "type": "journal",
+    "raw_text": "Cornelis MC, El-Sohemy A, Campos H. Genetic polymorphism of the adenosine A2A receptor is associated with habitual caffeine consumption. Am J Clin Nutr. 2007; 86: 240-4."
+   }
+  },
+  {
+   "id": "dev-076",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i2.115",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Mochizuki N, Shimizu S, Nagasawa T, Tanaka H, Taniwaki M, Yokota J, et al. A novel gene, MEL1, mapped to 1p36.3 is highly homologous to the MDS1/EVI1 gene and is transcriptionally activated in t(1;3)(p36;q21)-positive leukemia cells. Blood. 2000; 96: 3209-14.",
+   "ref": {
+    "id": "1",
+    "authors": "Mochizuki, N; Shimizu, S; Nagasawa, T; Tanaka, H; Taniwaki, M; Yokota, J",
+    "year": "2000",
+    "title": "A novel gene, MEL1, mapped to 1p36.3 is highly homologous to the MDS1/EVI1 gene and is transcriptionally activated in t(1;3)(p36;q21)-positive leukemia cells",
+    "journal": "Blood",
+    "volume": "96",
+    "pages": "3209-14",
+    "type": "journal",
+    "raw_text": "Mochizuki N, Shimizu S, Nagasawa T, Tanaka H, Taniwaki M, Yokota J, et al. A novel gene, MEL1, mapped to 1p36.3 is highly homologous to the MDS1/EVI1 gene and is transcriptionally activated in t(1;3)(p36;q21)-positive leukemia cells. Blood. 2000; 96: 3209-14."
+   }
+  },
+  {
+   "id": "dev-077",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.109",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Richard ED, Robert MK, Hal BJ. Defect in metabolic of lipids. In: Nelson Textbook of Pediatrics. 17th ed. Philadelphia: Saunders; 2004. p.448.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Richard ED, Robert MK, Hal BJ. Defect in metabolic of lipids. In: Nelson Textbook of Pediatrics. 17th ed. Philadelphia: Saunders; 2004. p.448."
+   }
+  },
+  {
+   "id": "dev-078",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.109",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Tjokroprawiro A. The metabolic syndrome (LRD stage-3): preclinical stage of the CVDs (LRD stage 0-4, GULOH-CISAR, drug intervention, \"time bomb disease\"). Surakarta: Simposium Sumpah Dokter FK UNS Periode-161. Holistic Approach of the Metabolic Syndrome; 2007.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Tjokroprawiro A. The metabolic syndrome (LRD stage-3): preclinical stage of the CVDs (LRD stage 0-4, GULOH-CISAR, drug intervention, \"time bomb disease\"). Surakarta: Simposium Sumpah Dokter FK UNS Periode-161. Holistic Approach of the Metabolic Syndrome; 2007."
+   }
+  },
+  {
+   "id": "dev-079",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.109",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Brunzell JD, Failor RA. Diagnosis and treatment of dyslipidemia. ACP Medicine. 2006 Jan 27.",
+   "ref": {
+    "id": "1",
+    "raw_text": "Brunzell JD, Failor RA. Diagnosis and treatment of dyslipidemia. ACP Medicine. 2006 Jan 27."
+   }
+  },
+  {
+   "id": "dev-080",
+   "label": "real",
+   "stratum": "regional",
+   "citing_doi": "10.18585/inabj.v2i1.111",
+   "citing_journal": "The Indonesian Biomedical Journal",
+   "string": "Sun G, Bishop J, Khalili S, Vasdev S, Gill V, Pace D,et al. Serum visfatin concentrations are positively correlated with serum triacylglycerols and down-regulated by overfeeding in healthy young men. Am J Clin Nutr. 2007; 85: 399-404.",
+   "ref": {
+    "id": "1",
+    "authors": "Sun, G; Bishop, J; Khalili, S; Vasdev, S; Gill, V; Pace, D",
+    "year": "2007",
+    "title": "Serum visfatin concentrations are positively correlated with serum triacylglycerols and down-regulated by overfeeding in healthy young men",
+    "journal": "Am J Clin Nutr",
+    "volume": "85",
+    "pages": "399-404",
+    "type": "journal",
+    "raw_text": "Sun G, Bishop J, Khalili S, Vasdev S, Gill V, Pace D,et al. Serum visfatin concentrations are positively correlated with serum triacylglycerols and down-regulated by overfeeding in healthy young men. Am J Clin Nutr. 2007; 85: 399-404."
+   }
+  }
+ ]
+}

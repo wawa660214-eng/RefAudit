@@ -1,0 +1,219 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c120.bib
+   Local File: c120.bib
+   file://refchecker_headtohead/c120.bib
+2026-12-22 00:06:15,922 - INFO - Processing BibTeX file: refchecker_headtohead/c120.bib
+   Bibliography extraction: .bib bibliography
+2026-12-22 00:06:43,493 - WARNING - OpenReview browser verification prevented metadata lookup for https://openreview.net/forum?id=ou9OcRR-Azc
+2026-12-22 00:06:45,343 - WARNING - OpenReview browser verification prevented metadata lookup for https://openreview.net/forum?id=TpHIugGkfsou
+[1/20] Byzantine-Resilient Non-Convex Stochastic Gradient Descent
+       Zeyuan Allen-Zhu, Faeze Ebrahimianghazani, Jerry Li, Dan Alistarh
+       ICLR
+       2021
+
+      ❓ Could not verify: Byzantine-Resilient Non-Convex Stochastic Gradient Descent
+         Subreason: Paper not found on OpenReview
+[2/20] Video games and aggressive thoughts, feelings, and behavior in the laboratory and in life
+       C. A. Anderson, K. E. Dill
+       Journal of Personality and Social Psychology
+       2000
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1037/0022-3514.78.4.772
+[3/20] Enforcing Hard Constraints with Soft Barriers: Safe Reinforcement Learning in Unknown Stochastic Environments
+       Amir Sokolov, Ina Diallo, Saki Sato
+       ICML
+       2023
+
+      ❓ Could not verify: Enforcing Hard Constraints with Soft Barriers: Safe Reinforcement Learning in Unknown Stochastic Environments
+         Subreason: Paper not found on OpenReview
+[4/20] Enhanced independent discriminative performance of elevated lipoprotein(a) for cardiovascular outcomes in patients with diabetes: a comparative analysis of optimal cutoff values
+       S Wen, Y He, X Li, Z Xu, D Liu, J Li, L Zhou
+       Frontiers in endocrinology
+       2026
+       10.3389/fendo.2026.1795181
+       https://doi.org/10.3389/fendo.2026.1795181
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3389/fendo.2026.1795181
+[5/20] Lookahead Diffusion Probabilistic Models for Refining Mean Estimation
+       Guoqiang Zhang, Kenta Niwa, W. Bastiaan Kleijn
+       ECCV
+       2023
+       10.1109/CVPR52729.2023.00143
+       https://doi.org/10.1109/cvpr52729.2023.00143
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/cvpr52729.2023.00143
+      ⚠️  Warning: Venue mismatch:
+                      cited:  ECCV
+                      actual: Conference on Computer Vision and Pattern Recognition
+[6/20] Rural ageing in the United States: Trends and contexts
+       N. Glasgow, D. L. Brown
+       Journal of Rural Studies
+       2012
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1016/j.jrurstud.2012.01.002
+[7/20] Immunotherapy combined with chemotherapy as first-line treatment for HER2-negative advanced gastric or gastroesophageal junction cancer: systematic review and Bayesian network meta-analysis based on specific PD-L1 expression levels
+       W Yi, K Muhetaer, L Chen, X Ma, Y Wei, L Cao, Y Gao, C Qu, M Hairoula, L Zhang
+       Conference on Structured Prediction Methods
+       2026
+       10.1186/s12885-026-16084-1
+       https://doi.org/10.1186/s12885-026-16084-1
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1186/s12885-026-16084-1
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Conference on Structured Prediction Methods
+                      actual: BMC Cancer
+2026-12-22 00:07:34,517 - WARNING - OpenReview browser verification prevented metadata lookup for https://openreview.net/forum?id=Ew4hVmrrqJE
+[8/20] The impact of fans' behavior on the performance of the players in a football game
+       D. L. Wann, E. J. Dolan
+       Journal of Sport and Exercise Psychology
+       2010
+
+      ❓ Could not verify: The impact of fans' behavior on the performance of the players in a football game
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[9/20] Successful hemodialysis treatment of suspected acorn toxicosis in a Bedlington terrier
+       S Jung, W Ahn, T Lee, A Nam
+       CVPR
+       2025
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/ac5fe8ee3cec576f4e3a13649f3afe36ceb82eaa
+      ⚠️  Warning: Year mismatch:
+                      cited:  2025
+                      actual: 2026
+      ⚠️  Warning: Venue mismatch:
+                      cited:  CVPR
+                      actual: Canadian veterinary journal = La revue veterinaire canadienne
+[10/20] An analysis of the labor market for Uber’s driver-partners in the United States
+       J. V. Hall, A. B. Krueger
+       ILR Review
+       2018
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/a644c03a5b52ba414cda89e27b9566b04ebe7a2a
+       DOI URL: https://doi.org/10.1177/0019793917717222
+[11/20] RUMs from Head-to-Head Contests
+       Matteo Almanza, Flavio Chierichetti, Ravi Kumar, Alessandro Panconesi, Andrew Tomkins
+       ICML
+       2022
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/90ec85c815b97194c1ff10b38cd1db1621b7e21d
+[12/20] Learning MLPs on Graphs: A Unified View of Effectiveness, Robustness, and Efficiency
+       Yijun Tian, Chuxu Zhang, Zhichun Guo, Xiangliang Zhang, Nitesh V. Chawla
+       ICLR
+       2023
+       10.82004/593a22sis3
+       https://doi.org/10.82004/593a22sis3
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/889ea8c9210f49ff6e1690f5c06e626bbb1d17b0
+[13/20] The ethics of reviving long extinct species
+       R. Sandler
+       Conservation Biology
+       2014
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/af03aeae3563a0458b328a89f9834f14ddddb27f
+       DOI URL: https://doi.org/10.1111/cobi.12198
+[14/20] Project Silica: Towards Sustainable Cloud Archival Storage in Glass
+       Patrick Anderson, Erika Blancada Aranas, Youssef Assaf, Raphael Behrendt, Richard Black, Marco Caballero, Pashmina Cameron, Burcu Canakci, Thales De Carvalho, Andromachi Chatzieleftheriou, Rebekah Storan Clarke, James Clegg, Daniel Cletheroe, Bridgette Cooper, Tim Deegan, Austin Donnelly, Rokas Drevinskas, Alexander L. Gaunt, Christos Gkantsidis, Ariel Gomez Diaz, István Haller, Freddie Hong, Teodora Ilieva, Shashidhar Joshi, Russell Joyce, Mint Kunkel, David Lara, Sergey Legtchenko, Fanglin Linda Liu, Bruno Magalhães, Alana Marzoev, Marvin McNett, Jayashree Mohan, Michael Myrah, Truong Nguyen, Sebastian Nowozin, Aaron Ogus, Hiske Overweg, Antony I. T. Rowstron, Maneesh Sah, Masaaki Sakakura, Peter Scholtz, Nina Schreiner, Omer Sella, Adam Smith, Ioan A. Stefanovici, David Sweeney, Benn Thomsen, Govert Verkes, Phil Wainman, Jonathan Westcott, Luke Weston, Charles Whittaker, Pablo Wilke Berenguer, Hugh Williams, Thomas Winkler, Stefan Winzeck
+       SOSP
+       2023
+       10.1145/3600006.3613208
+       https://doi.org/10.1145/3600006.3613208
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3600006.3613208
+[15/20] Sample and Communication-Efficient Decentralized Actor-Critic Algorithms with Finite-Time Analysis
+       Ziyi Chen, Yi Zhou, Rong-Rong Chen, Shaofeng Zou
+       ICML
+       2022
+
+      ❓ Could not verify: Sample and Communication-Efficient Decentralized Actor-Critic Algorithms with Finite-Time Analysis
+         Subreason: Paper not found on OpenReview
+[16/20] Quantifying the Characteristics of Gothic Literature
+       F. Moretti, J. Streeck
+       Digital Humanities Quarterly
+       2017
+
+      ❓ Could not verify: Quantifying the Characteristics of Gothic Literature
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[17/20] The relationship of dental and oral health to general health
+       S. T. Reisine, P. Miller
+       Health Services Research
+       1985
+
+      ❓ Could not verify: The relationship of dental and oral health to general health
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[18/20] The female leadership advantage: An evaluation of the evidence
+       A. H. Eagly, L. L. Carli
+       The Leadership Quarterly
+       2003
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1016/j.leaqua.2003.09.004
+[19/20] When All We Need is a Piece of the Pie: A Generic Framework for Optimizing Two-way Partial AUC
+       Zhiyong Yang, Qianqian Xu, Shilong Bao, Yuan He, Xiaochun Cao, Qingming Huang
+       ICML
+       2021
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/876605c7aae1110d4502f8d417265157b4973eeb
+[20/20] Verification of Neural-Network Control Systems by Integrating Taylor Models and Zonotopes
+       Christian Schilling, Marcelo Forets, Sebastián Guadalupe
+       NeurIPS
+       2023
+       10.1609/AAAI.V36I7.20790
+       https://doi.org/10.1609/aaai.v36i7.20790
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1609/aaai.v36i7.20790
+      ⚠️  Warning: Venue mismatch:
+                      cited:  NeurIPS
+                      actual: Conference on Artificial Intelligence
+      ⚠️  Warning: Year mismatch:
+                      cited:  2023
+                      actual: 2022
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+⚠️  Total warnings: 6
+❓ Total unverified: 6
+🏅 Citation health: Fair — minor warnings / unverified

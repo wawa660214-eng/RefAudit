@@ -1,0 +1,90 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c110.bib.out
+
+  c110.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 3 flagged of 5 (2m33s)
+Wrote halref_headtohead/c110.bib.out/report.json
+Wrote halref_headtohead/c110.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c110.bib                                       │
+│ References: 5 | Flagged (>=0.5): 3 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   3 │ 0.72  │ A. Lavers (1983)        │ N. B. Dearle, B.        │ Year: 1983 │
+│     │       │ The Unicorn and the     │ Seebohm Rowntree, and   │ vs 1952    │
+│     │       │ Lamb: A Study of the    │ G. R. Lavers (1952)     │ 1st        │
+│     │       │ Imagery of Purity in    │ English Life and        │ author: A. │
+│     │       │ Some Middle English and │ Leisure: A Social       │ Lavers     │
+│     │       │ Old French Literature   │ Study.                  │ vs N. B.   │
+│     │       │ Mediaeval Studies       │ The Economic Journal |  │ Dearle     │
+│     │       │                         │ [crossref] (sim: 66%)   │ Title: low │
+│     │       │                         │                         │ match      │
+│     │       │                         │                         │ (66%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.59  │ Lisa Johnson, Ahmed     │ Tristan Trim and        │ Year: 2026 │
+│     │       │ Khan Hiroshi Tanaka     │ Triston Grayston (2024) │ vs 2024    │
+│     │       │ (2026)                  │ Mechanistic             │ 1st        │
+│     │       │ Towards Mechanistic     │ Interpretability of     │ author:    │
+│     │       │ Interpretability in     │ Reinforcement Learning  │ Lisa       │
+│     │       │ Reinforcement Learning  │ Agents                  │ Johnson,   │
+│     │       │ Systems                 │ arXiv.org |             │ Ahmed Khan │
+│     │       │ ICLR                    │ [semantic_scholar]      │ Hiroshi    │
+│     │       │                         │ (sim: 91%)              │ Tanaka     │
+│     │       │                         │                         │ vs Tristan │
+│     │       │                         │                         │ Trim       │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.50  │ M. Hoffman (2017)       │ L. Song Richardson      │ 1st        │
+│     │       │ Police use of force: An │ (2017)                  │ author: M. │
+│     │       │ examination of          │ Police Use of Force     │ Hoffman    │
+│     │       │ contemporary issues and │ eScholarship            │ vs L. Song │
+│     │       │ tactics                 │ (California Digital     │ Richardson │
+│     │       │ Journal of Criminal     │ Library) | [openalex]   │            │
+│     │       │ Justice                 │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ D. L. Hoover (2004)     │ D. L. Hoover (2004)     │ OK         │
+│     │       │ Testing Burrows's Delta │ Testing Burrows's Delta │            │
+│     │       │ Literary and Linguistic │ Literary and Linguistic │            │
+│     │       │ Computing               │ Computing | [crossref]  │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.10  │ C. B. Frey and M. A.    │ C. Frey and Michael A.  │ OK         │
+│     │       │ Osborne (2017)          │ Osborne (2017)          │            │
+│     │       │ The Future of           │ The future of           │            │
+│     │       │ Employment: How         │ employment: How         │            │
+│     │       │ Susceptible are Jobs to │ susceptible are jobs to │            │
+│     │       │ Computerisation?        │ computerisation?        │            │
+│     │       │ Technological           │ [semantic_scholar]      │            │
+│     │       │ Forecasting and Social  │ (sim: 100%)             │            │
+│     │       │ Change                  │                         │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 2m33s

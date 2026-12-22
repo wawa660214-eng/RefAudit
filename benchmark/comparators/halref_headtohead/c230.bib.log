@@ -1,0 +1,122 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c230.bib.out
+
+  c230.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 1 flagged of 5 (1m46s)
+Wrote halref_headtohead/c230.bib.out/report.json
+Wrote halref_headtohead/c230.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c230.bib                                       │
+│ References: 5 | Flagged (>=0.5): 1 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   4 │ 0.66  │ J. Johnson (2022)       │ J.G. Chen, Ao Zhang,    │ 1st        │
+│     │       │ An Analysis of the      │ Chunyan Zou, and Jingen │ author: J. │
+│     │       │ Economic Feasibility of │ Chen (2022)             │ Johnson    │
+│     │       │ Molten Salt Reactors    │ Impacts of power        │ vs J.G.    │
+│     │       │ Energy Policy           │ density on the breeding │ Chen       │
+│     │       │                         │ performance of molten   │ Author     │
+│     │       │                         │ salt reactors           │ count: 1   │
+│     │       │                         │ International Journal   │ vs 4       │
+│     │       │                         │ of Energy Research |    │ Title: low │
+│     │       │                         │ [openalex] (sim: 63%)   │ match      │
+│     │       │                         │                         │ (63%)      │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.40  │ Zhen Qin, Le Yan,       │ Hao Qin and Chen Hong   │ Year: 2021 │
+│     │       │ Honglei Zhuang, Yi Tay, │ (2026)                  │ vs 2026    │
+│     │       │ Rama Kumar Pasumarthi,  │ Improving value         │ Author     │
+│     │       │ Xuanhui Wang, Michael   │ function decomposition  │ count: 8   │
+│     │       │ Bendersky, and Marc     │ in cooperative          │ vs 2       │
+│     │       │ Najork (2021)           │ multi-agent             │            │
+│     │       │ Multi-Agent             │ reinforcement learning  │            │
+│     │       │ Reinforcement Learning  │ Neurocomputing |        │            │
+│     │       │ in Cooperative Settings │ [crossref] (sim: 92%)   │            │
+│     │       │ ICLR                    │                         │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   1 │ 0.05  │ C. Yao, J. Jiang, C.    │ Bartosz Migda, Natalia  │ 1st        │
+│     │       │ Gu, J. Shuai, and D.    │ Madetko‐Alster, Anna    │ author: C. │
+│     │       │ Yang (2026)             │ Marta Migda, Michał     │ Yao        │
+│     │       │ Magnetic resonance      │ Kutyłowski, and Piotr   │ vs Bartosz │
+│     │       │ imaging volumetry in    │ Alster (2026)           │ Migda      │
+│     │       │ atypical parkinsonism:  │ Magnetic resonance      │            │
+│     │       │ current evidence and    │ imaging volumetry in    │            │
+│     │       │ neuroradiological       │ atypical parkinsonism:  │            │
+│     │       │ perspectives            │ current evidence and    │            │
+│     │       │ biorxiv                 │ neuroradiological       │            │
+│     │       │                         │ perspectives            │            │
+│     │       │                         │ Frontiers in Aging      │            │
+│     │       │                         │ Neuroscience |          │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.05  │ F Ahmed, A Zulfiqar, R  │ Faizan Ahmed, Ayesha    │ OK         │
+│     │       │ Ali, HAA Raja, O        │ Zulfiqar, Ramsha Ali,   │            │
+│     │       │ Ayatullah, O Kamel, A   │ Hafsa Arshad Azam Raja, │            │
+│     │       │ Ahmed, HB Tahir, F      │ Omama Ayatullah, Omar   │            │
+│     │       │ Haider, MF Akram, MA    │ Kamel, Arsalan Ahmed,   │            │
+│     │       │ Malik, R Ali, S Altaf,  │ Haris Bin Tahir, Faseeh │            │
+│     │       │ HH Shah, M Shafqat, D   │ Haider, Muhammad Faiq   │            │
+│     │       │ Aziz, F Alenezi, and ES │ Akram, Maryam Abbas     │            │
+│     │       │ Zacks (2026)            │ Malik, Rubiya Ali, Sana │            │
+│     │       │ Clinical and electrical │ Altaf, Haider Hussain   │            │
+│     │       │ outcomes of conduction  │ Shah, Madeeha Shafqat,  │            │
+│     │       │ system pacing versus    │ Daniel Aziz, Fawaz      │            │
+│     │       │ right ventricular       │ Alenezi, and Eran S.    │            │
+│     │       │ pacing in               │ Zacks (2026)            │            │
+│     │       │ atrioventricular block: │ Clinical and electrical │            │
+│     │       │ a systematic review and │ outcomes of conduction  │            │
+│     │       │ meta-analysis           │ system pacing versus    │            │
+│     │       │ BMC cardiovascular      │ right ventricular       │            │
+│     │       │ disorders               │ pacing in               │            │
+│     │       │                         │ atrioventricular block: │            │
+│     │       │                         │ a systematic review and │            │
+│     │       │                         │ meta-analysis           │            │
+│     │       │                         │ BMC Cardiovascular      │            │
+│     │       │                         │ Disorders | [crossref]  │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.03  │ M. Tong, F. Mehfooz, S. │ Mingzhao Tong, Fahad    │ OK         │
+│     │       │ Zhang, Y. Wang, S.      │ Mehfooz, Shu Zhang,     │            │
+│     │       │ Fang, A. J. Saykin, X.  │ Yipei Wang, Shiaofen    │            │
+│     │       │ Wang, J. Yan, and       │ Fang, Andrew J. Saykin, │            │
+│     │       │ Alzheimer's Disease     │ Xiaoqian Wang, and      │            │
+│     │       │ Neuroimaging Initiative │ Jingwen Yan (2026)      │            │
+│     │       │ (2026)                  │ Learning a continuous   │            │
+│     │       │ Learning a Continuous   │ progression trajectory  │            │
+│     │       │ Progression Trajectory  │ of amyloid in           │            │
+│     │       │ of Amyloid in           │ Alzheimer's disease     │            │
+│     │       │ Alzheimer's disease     │ Alzheimer's &amp;       │            │
+│     │       │ biorxiv                 │ Dementia: Diagnosis,    │            │
+│     │       │                         │ Assessment &amp;        │            │
+│     │       │                         │ Disease Monitoring |    │            │
+│     │       │                         │ [crossref] (sim: 100%)  │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 1m46s

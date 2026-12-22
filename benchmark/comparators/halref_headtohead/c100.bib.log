@@ -1,0 +1,102 @@
+halref check-bib — 1 .bib file(s)
+Output: halref_headtohead/c100.bib.out
+
+  c100.bib: 5 references
+
+Loaded 5 references from 1 file(s)
+
+
+API key recommendations:
+  Semantic Scholar: No API key set (running at reduced rate).
+  Get a free key at: https://www.semanticscholar.org/product/api#api-key
+  Set via: SEMANTIC_SCHOLAR_API_KEY env var or apis.semantic_scholar.api_key in 
+config
+  CrossRef: No mailto set (using shared rate pool).
+  Set your email for the polite pool (faster rates, no signup needed).
+  Set via: CROSSREF_MAILTO env var or apis.crossref.mailto in config
+  OpenAlex: No API key set (required since Feb 2026).
+  Get a free key at: https://openalex.org/settings/api-key
+  Set via: OPENALEX_API_KEY env var or apis.openalex.api_key in config
+
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+semantic_scholar: all 3 attempts failed for https://api.semanticscholar.org/graph/v1/paper/search
+Verification complete — 0 flagged of 5 (57.0s)
+Wrote halref_headtohead/c100.bib.out/report.json
+Wrote halref_headtohead/c100.bib.out/report_annotated.bib
+
+
+╭──────────────────────────── Verification Report ─────────────────────────────╮
+│ halref_headtohead/c100.bib                                       │
+│ References: 5 | Flagged (>=0.5): 0 | APIs: semantic_scholar, crossref, dblp, │
+│ openalex                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃   # ┃ Score ┃ Extracted Reference     ┃ Best API Match          ┃ Differenc… ┃
+┡━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│   1 │ 0.40  │ Nanyang Ye, Kaican Li,  │ Weiran Huang, Mingyang  │ 1st        │
+│     │       │ Haoyue Bai, Runpeng Yu, │ Yi, Xuyang Zhao, and    │ author:    │
+│     │       │ Lanqing Hong, Fengwei   │ Jiang, Zihao (2023)     │ Nanyang Ye │
+│     │       │ Zhou, Zhenguo Li, and   │ Towards the             │ vs Weiran  │
+│     │       │ Jun Zhu (2023)          │ Generalization of       │ Huang      │
+│     │       │ Towards the             │ Contrastive             │ Author     │
+│     │       │ Generalization of       │ Self-Supervised         │ count: 8   │
+│     │       │ Contrastive             │ Learning                │ vs 4       │
+│     │       │ Self-Supervised         │ International           │            │
+│     │       │ Learning                │ Conference on Learning  │            │
+│     │       │ ICLR                    │ Representations |       │            │
+│     │       │                         │ [openalex] (sim: 100%)  │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   3 │ 0.16  │ Weiran Huang, Mingyang  │ Weiran Huang, Ming-Yang │ Year: 2023 │
+│     │       │ Yi, Xuyang Zhao, and    │ Yi, Xu-Yang Zhao, and   │ vs 2021    │
+│     │       │ Zihao Jiang (2023)      │ Zi-Hao Jiang (2021)     │            │
+│     │       │ Towards the             │ Towards the             │            │
+│     │       │ Generalization of       │ Generalization of       │            │
+│     │       │ Contrastive             │ Contrastive             │            │
+│     │       │ Self-Supervised         │ Self-Supervised         │            │
+│     │       │ Learning                │ Learning                │            │
+│     │       │ ICLR                    │ International           │            │
+│     │       │                         │ Conference on Learning  │            │
+│     │       │                         │ Representations |       │            │
+│     │       │                         │ [semantic_scholar]      │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   4 │ 0.10  │ T. H. Cox and S. Blake  │ T. Cox and Stacy Blake  │ OK         │
+│     │       │ (1991)                  │ (1991)                  │            │
+│     │       │ Managing cultural       │ Managing cultural       │            │
+│     │       │ diversity: Implications │ diversity: implications │            │
+│     │       │ for organizational      │ for organizational      │            │
+│     │       │ competitiveness         │ competitiveness         │            │
+│     │       │ Academy of Management   │ [semantic_scholar]      │            │
+│     │       │ Executive               │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   2 │ 0.05  │ Tianyu Pang, Xiao Yang, │ Tianyu Pang, Min Lin,   │ OK         │
+│     │       │ Yinpeng Dong, Hang Su,  │ Xiao Yang, Jun Jie Zhu, │            │
+│     │       │ and Jun Zhu (2022)      │ and Shuicheng Yan       │            │
+│     │       │ Robustness and Accuracy │ (2022)                  │            │
+│     │       │ Could Be Reconcilable   │ Robustness and Accuracy │            │
+│     │       │ by (Proper) Definition  │ Could Be Reconcilable   │            │
+│     │       │ ICML                    │ by (Proper) Definition  │            │
+│     │       │                         │ International           │            │
+│     │       │                         │ Conference on Machine   │            │
+│     │       │                         │ Learning | [openalex]   │            │
+│     │       │                         │ (sim: 100%)             │            │
+├─────┼───────┼─────────────────────────┼─────────────────────────┼────────────┤
+│   5 │ 0.05  │ S Zhang, S Yu, K Zhang, │ Shu Zhang, Shuxia Yu,   │ OK         │
+│     │       │ and H Lin (2026)        │ Kai Zhang, and Honghang │            │
+│     │       │ Intermittent versus     │ Lin (2026)              │            │
+│     │       │ continuous enteral      │ Intermittent versus     │            │
+│     │       │ nutrition in critically │ continuous enteral      │            │
+│     │       │ ill patients: an        │ nutrition in critically │            │
+│     │       │ updated systematic      │ ill patients: an        │            │
+│     │       │ review and              │ updated systematic      │            │
+│     │       │ meta-analysis of        │ review and              │            │
+│     │       │ randomized controlled   │ meta-analysis of        │            │
+│     │       │ trials                  │ randomized controlled   │            │
+│     │       │ J. Mach. Learn. Res.    │ trials                  │            │
+│     │       │                         │ Frontiers in Nutrition  │            │
+│     │       │                         │ | [crossref] (sim:      │            │
+│     │       │                         │ 100%)                   │            │
+└─────┴───────┴─────────────────────────┴─────────────────────────┴────────────┘
+
+Done in 57.0s

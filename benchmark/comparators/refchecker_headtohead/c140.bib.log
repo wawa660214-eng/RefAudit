@@ -1,0 +1,227 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c140.bib
+   Local File: c140.bib
+   file://refchecker_headtohead/c140.bib
+2026-12-22 00:08:32,083 - INFO - Processing BibTeX file: refchecker_headtohead/c140.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Migration and the search for a better way of life: A critical exploration of lifestyle migration
+       M. Benson, K. O'Reilly
+       The Sociological Review
+       2009
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/88f9025a6d56df64ec8d8589a6a707a095dbf85f
+       DOI URL: https://doi.org/10.1111/j.1467-954x.2009.01864.x
+[2/20] Female Entrepreneurship and Economic Development: An International Perspective
+       C. G. Brush, S. Y. Cooper
+       Entrepreneurship \& Regional Development
+       2012
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1080/08985626.2012.637340
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Entrepreneurship \& Regional Development
+                      actual: Entrepreneurship &amp; Regional Development
+[3/20] De-extinction, species revival and the conservation of biodiversity
+       P. Houde, S. F. McCracken, P. J. Seddon
+       Trends in Ecology \& Evolution
+       2003
+
+      ❓ Could not verify: De-extinction, species revival and the conservation of biodiversity
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[4/20] The characteristics of gap year students and their tertiary academic outcomes
+       E. R. Birch, P. W. Miller
+       Economics of Education Review
+       2017
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/a08b48b926e627cd5fd186e4dd140c12de2ef6ab
+       DOI URL: https://doi.org/10.1111/j.1475-4932.2007.00418.x
+      ⚠️  Warning: Year mismatch:
+                      cited:  2017
+                      actual: 2007
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Economics of Education Review
+                      actual: Economic Record
+[5/20] Mammoth 2.0: will genome editing resurrect extinct species?
+       B. Shapiro
+       Genome Biology
+       2015
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/ca613b814f0809e9fa208b9f888c713664b38f10
+       DOI URL: https://doi.org/10.1186/s13059-015-0800-4
+      ❌ Error: Title mismatch:
+                      cited:  Mammoth 2.0: will genome editing resurrect extinct species?
+                      actual: Mammoth 2.0: will genome engineering resurrect extinct species?
+[6/20] CHI2023 Course on How to Peer Review for CHI (and Beyond)
+       Max L. Wilson
+       CHI Extended Abstracts
+       2023
+       10.1145/3544549.3574183
+       https://doi.org/10.1145/3544549.3574183
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3544549.3574183
+[7/20] RdRpCATCH: A unified resource for RNA virus discovery using viral RNA-dependent RNA polymerase profile Hidden Markov models
+       D. Karapliafis, U. Neri, I. Olendraite, J. Charon, S. Sakaguchi, X. Hou, D. de Ridder, M. P. Zwart, A. Kupczok
+       biorxiv
+       2026
+       10.64898/2026.02.05.703936
+       https://doi.org/10.64898/2026.02.05.703936
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.05.703936
+[8/20] Impact of an online virtual laboratory on student academic performance and engagement in undergraduate introductory anatomy and physiology courses
+       L. A. Jones, V. Wall, B. F. Quinn, N. Woodard
+       Journal of College Science Teaching
+       2018
+
+      ❓ Could not verify: Impact of an online virtual laboratory on student academic performance and engagement in undergraduate introductory anatomy and physiology courses
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[9/20] From Music Publishing to MP3: Music and Industry in the Twentieth Century
+       R. Garofalo
+       American Music
+       1999
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.2307/3052666
+[10/20] The environmental and social impacts of critical minerals: A review
+       Y. Boucher, A. Simms
+       Journal of Cleaner Production
+       2020
+
+      ❓ Could not verify: The environmental and social impacts of critical minerals: A review
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[11/20] Beyond Discrete Selection: Continuous Embedding Space Optimization for Generative Feature Selection
+       Meng Xiao, Yanjie Fu
+       ICDM
+       2023
+       10.1109/ICDM58522.2023.00078
+       https://doi.org/10.1109/icdm58522.2023.00078
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1109/icdm58522.2023.00078
+      ❌ Error: Author count mismatch: 2 cited vs 6 correct:
+                      cited:  Meng Xiao, Yanjie Fu
+                      actual: Meng Xiao, Dongjie Wang, Min Wu, Pengfei Wang, Yuanchun Zhou, Yanjie Fu
+[12/20] Machine learning screening of risk factors for diabetic microvascular complications and construction of a gradient boosting decision tree predictive model
+       M Xiao, Y Fu, Y Li, Q Liu, X Qiao, H Zhang, X Zhu, J Wang
+       Frontiers in endocrinology
+       2026
+       10.3389/fendo.2026.1784699
+       https://doi.org/10.3389/fendo.2026.1784699
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3389/fendo.2026.1784699
+[13/20] StatEcoNet: Statistical Ecology Neural Networks for Species Distribution Modeling
+       Eugene Seo, Rebecca A. Hutchinson, Xiao Fu, Chelsea Li, Tyler A. Hallman, John Kilbride, W. Douglas Robinson
+       AAAI
+       2021
+       10.1609/AAAI.V35I1.16129
+       https://doi.org/10.1609/aaai.v35i1.16129
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1609/aaai.v35i1.16129
+[14/20] Global monthly water scarcity: blue water footprints versus blue water availability
+       A. Y. Hoekstra, M. M. Mekonnen, A. K. Chapagain, R. E. Mathews, B. D. Richter
+       PLoS One
+       2012
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/2481e9cfbc1211c831d0c18751753142ccddc35f
+       DOI URL: https://doi.org/10.1371/journal.pone.0032688
+[15/20] The impact of online demonstrations on student engagement in undergraduate biology courses
+       Q. Wang, W. Chen, Y. Liang
+       Journal of Technology and Science Education
+       2020
+
+      ❓ Could not verify: The impact of online demonstrations on student engagement in undergraduate biology courses
+         Subreason: Paper not found by any checker; no match in Semantic Scholar, CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: DBLP API request failed
+[16/20] Seizure recruitment properties are dependent upon dynamotype: A modeling study
+       D. M. Karosas, M. Saggio, W. C. Stacey
+       biorxiv
+       2026
+       10.64898/2026.02.04.703690
+       https://doi.org/10.64898/2026.02.04.703690
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.04.703690
+[17/20] Self-efficacy: toward a unifying theory of behavioral change
+       A. Bandura
+       Psychological Review
+       1977
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/953070a862df2824b46e7b1057e97badfb31b8c2
+       DOI URL: https://doi.org/10.1037//0033-295x.84.2.191
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Psychological Review
+                      actual: Psychology Review
+[18/20] Reducing Energy Bloat in Large Model Training
+       Jae-Won Chung, Yile Gu, Insu Jang, Luoxi Meng, Nikhil Bansal, Mosharaf Chowdhury
+       EMNLP
+       2024
+       10.1145/3694715.3695970
+       https://doi.org/10.1145/3694715.3695970
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3694715.3695970
+      ⚠️  Warning: Venue mismatch:
+                      cited:  EMNLP
+                      actual: Symposium on Operating Systems Principles
+[19/20] Quantifying the Evolution of the English Novel
+       F. Jannidis, T. Knoop
+       Digital Humanities Quarterly
+       2018
+
+      ❓ Could not verify: Quantifying the Evolution of the English Novel
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[20/20] Putting Rigid Bodies to Rest
+       Hossein Baktash, Nicholas Sharp, Qingnan Zhou, Alec Jacobson, Keenan Crane
+       ACM Trans. Graph.
+       2025
+       10.1145/3731203
+       https://doi.org/10.1145/3731203
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3731203
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 2
+⚠️  Total warnings: 5
+❓ Total unverified: 5
+🏅 Citation health: Poor — errors need correction

@@ -1,0 +1,240 @@
+  █████  ██████ ██████  █████ ██  ██ ██████  █████ ██  ██ ██████ █████ 
+  ██  ██ ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██  ██
+  █████  █████  █████  ██     ██████ █████  ██     ████   █████  █████ 
+  ██ ██  ██     ██     ██     ██  ██ ██     ██     ██ ██  ██     ██ ██ 
+  ██  ██ ██████ ██      █████ ██  ██ ██████  █████ ██  ██ ██████ ██  ██
+
+  academic reference verification  +  AI-text detection   v3.1.23
+
+  academic-refchecker <input> [options]   ·   add --help for the full list
+
+  Check
+    --paper       one paper — ArXiv ID, URL, PDF, .tex, .bib, or text
+    --paper-list  many papers from a newline-delimited file
+    --openreview  fetch + scan an entire OpenReview venue
+
+  AI-text detection  · opt-in, advisory — never proof of misconduct
+    local         ○ desklib DeBERTa — offline & calibrated (download in Settings)
+    llm-judge     reuse your configured LLM provider (uncalibrated)
+    external      Pangram / GPTZero / AssetFeed — key + explicit consent
+
+  Output
+    --report-file structured report — json · jsonl · csv · text
+    --output-file human-readable error list
+
+  Environment
+    python 3.13.18  ·  Linux 6.18.44-fc-v3140 (x86_64)
+    runtime  ○ torch/onnx   ○ transformers   ○ llm sdks
+    sources  Semantic Scholar · OpenAlex · Crossref · DBLP · ACL Anthology · arXiv · OpenReview
+
+  ────────────────────────────────────────────────────────────────────────
+
+📄 Processing: Local Document c080.bib
+   Local File: c080.bib
+   file://refchecker_headtohead/c080.bib
+2026-12-22 00:00:37,450 - INFO - Processing BibTeX file: refchecker_headtohead/c080.bib
+   Bibliography extraction: .bib bibliography
+[1/20] Investigating the causal relationship between sport team identification and psychological well-being: A longitudinal analysis
+       D. L. Wann, P. J. Waddill, M. D. Dunham
+       International Journal of Sport and Exercise Psychology
+       2011
+
+      ❓ Could not verify: Investigating the causal relationship between sport team identification and psychological well-being: A longitudinal analysis
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[2/20] The prognostic value of left atrial low-voltage areas in atrial fibrillation recurrence after pulmonary vein isolation: a systematic review and meta-analysis
+       Tariq Garcia, Coumba Toure, Ren Kobayashi
+       BMC cardiovascular disorders
+       2026
+       10.1186/s12872-026-05937-z
+       https://doi.org/10.1186/s12872-026-05937-z
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1186/s12872-026-05937-z
+      ❌ Error: no matching authors:
+                      cited:  Tariq Garcia, Coumba Toure, Ren Kobayashi
+                      actual: Yihui Cao, Nanqing Xiong, Wen Gao, Wentao Gu, Maocheng Gu, Jiesong Pan, Xinping Luo, Yikai Zhao, Jian Li
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[3/20] Finding Safe Zones of Markov Decision Processes Policies
+       Lee Cohen, Yishay Mansour, Michal Moshkovitz
+       NeurIPS
+       2023
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.52202/075280-3098
+[4/20] Periodontal disease and atherosclerotic vascular disease: Does the evidence support an independent association? A scientific statement from the American Heart Association
+       P. B. Lockhart, A. F. Bolger, P. N. Papapanou, O. Osinbowale, M. Trevisan, M. E. Levison, L. M. Baddour, et al
+       Circulation
+       2008
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/12804ea5bf259ec97e4ab27022992f41b4705e86
+       DOI URL: https://doi.org/10.1161/cir.0b013e31825719f3
+      ⚠️  Warning: Year mismatch:
+                      cited:  2008
+                      actual: 2012
+[5/20] RdRpCATCH: A unified resource for RNA virus discovery using viral RNA-dependent RNA polymerase profile Hidden Markov models
+       Z. Zhang, Z. Xu, T. Fu, W. Zheng, Z. Sha, C. Yang, F. Yang, J. Li, J. Ding, Z. Yang
+       biorxiv
+       2026
+       10.64898/2026.02.05.703936
+       https://doi.org/10.64898/2026.02.05.703936
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.05.703936
+      ❌ Error: no matching authors:
+                      cited:  Z. Zhang, Z. Xu, T. Fu, W. Zheng, Z. Sha, C. Yang, F. Yang, J. Li, J. Ding, Z. Yang
+                      actual: Dimitris Karapliafis, Uri Neri, Ingrida Olendraite, Justine Charon, Shoichi Sakaguchi, Xin Hou, Dick de Ridder, Mark P. Zwart, Anne Kupczok
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[6/20] Bibliometrics: Global science’s new visibility
+       V. Larivière, C. Ni, Y. Gingras, B. Cronin, C. R. Sugimoto
+       Scientific American
+       2013
+
+      ❓ Could not verify: Bibliometrics: Global science’s new visibility
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[7/20] Successful adaptation to climate change across scales
+       W. N. Adger, N. W. Arnell, E. L. Tompkins
+       Global Environmental Change
+       2005
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/9d23c71126cdc5c54cb5f3d170fc68e06bdd3c7c
+       DOI URL: https://doi.org/10.1016/j.gloenvcha.2004.12.005
+[8/20] Structured State Space Models for In-Context Reinforcement Learning
+       Chris Lu, Feryal M. P. Behbahani
+       NeurIPS
+       2023
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2303.03982
+       ArXiv URL: https://arxiv.org/abs/2303.03982
+      ❌ Error: Author count mismatch: 2 cited vs 7 correct:
+                      cited:  Chris Lu, Feryal M. P. Behbahani
+                      actual: Chris Lu, Yannick Schroecker, Albert Gu, Emilio Parisotto, Jakob Foerster, Satinder Singh, Feryal Behbahani
+[9/20] Sample Efficient Stochastic Policy Extragradient Algorithm for Zero-Sum Markov Game
+       Ziyi Chen, Shaocong Ma, Yi Zhou
+       UAI
+       2022
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/056ac5a492788ff7d93fe4f7edd7971c4c658af9
+      ⚠️  Warning: Venue mismatch:
+                      cited:  UAI
+                      actual: International Conference on Learning Representations
+[10/20] Accelerating the Decentralized Federated Learning via Manipulating Edges
+       Mingyang Zhou, Gang Liu, Kezhong Lu, Rui Mao, Hao Liao
+       WWW
+       2024
+       10.1145/3589334.3645509
+       https://doi.org/10.1145/3589334.3645509
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3589334.3645509
+      ⚠️  Warning: Venue mismatch:
+                      cited:  WWW
+                      actual: Web Conference
+[11/20] Retrieval-Augmented for Reasoning
+       Paolo Palmieri, Shivam Bhasin
+       CCS
+       2025
+       10.1145/3719027.3767667
+       https://doi.org/10.1145/3719027.3767667
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3719027.3767667
+      ⚠️  Warning: Venue mismatch:
+                      cited:  CCS
+                      actual: SIGSAC Conference on Computer and Communications Security
+      ❌ Error: Title mismatch:
+                      cited:  Retrieval-Augmented for Reasoning
+                      actual: CCSW '25: Cloud Computing Security Workshop
+[12/20] Fuzzy multiple criteria decision-making techniques and applications - Two decades review from 1994 to
+       A. Mardani, A. Jusoh, E. K. Zavadskas
+       Expert Systems with Applications
+       2015
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1016/j.eswa.2015.01.003
+[13/20] Evidence map for randomized controlled trials of treatment of acupuncture and moxibustion for dry eye disease
+       Farah Santos, Ndiaga Kone, Sota Nakano
+       Frontiers in medicine
+       2026
+       10.3389/fmed.2026.1829981
+       https://doi.org/10.3389/fmed.2026.1829981
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.3389/fmed.2026.1829981
+      ❌ Error: no matching authors:
+                      cited:  Farah Santos, Ndiaga Kone, Sota Nakano
+                      actual: Qidi Liu, Xiaobing Yang, Yanyan Hong, Tingting Wang, Sixuan Han
+      🚩 Likely hallucinated: None of the cited authors match the actual authors — the reference likely cites a different or fabricated paper.
+[14/20] κHGCN: Tree-likeness Modeling via Continuous and Discrete Curvature Training
+       Menglin Yang, Min Zhou, Lujia Pan, Irwin King
+       KDD
+       2023
+       10.1145/3580305.3599532
+       https://doi.org/10.1145/3580305.3599532
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.1145/3580305.3599532
+      ⚠️  Warning: Venue mismatch:
+                      cited:  KDD
+                      actual: SIGKDD Conference on Knowledge Discovery and Data Mining
+[15/20] An effect size primer: A guide for clinicians and researchers
+       C. J. Ferguson
+       Professional Psychology: Research and Practice
+       2009
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/de96cb8ebe6119b28bb041bb3c57ccadc32a3997
+       DOI URL: https://doi.org/10.1037/a0015808
+[16/20] Model-Driven Hybrid AI Framework for End-to-End Autonomous Decision-Making in Drug Development
+       H. Lee, H. Kang, W. Jung, H. Cho, S. Goo, H.-y. Yun, M.-G. Kim, J.-w. CHAE, S.-M. Park, S. Lee, J. H. Kim, S. Jung
+       biorxiv
+       2026
+       10.64898/2026.02.03.703154
+       https://doi.org/10.64898/2026.02.03.703154
+
+       Matched Database: CrossRef
+       Verified URL: https://doi.org/10.64898/2026.02.03.703154
+[17/20] Learning Robust State Abstractions for Hidden-Parameter Block MDPs
+       Amy Zhang, Shagun Sodhani, Khimya Khetarpal, Joelle Pineau
+       ICLR
+       2021
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/9835d0d85faa36d2c27bea806487b988935e92a2
+[18/20] Demystifying Limited Adversarial Transferability in Automatic Speech Recognition Systems
+       Hadi Abdullah, Aditya Karlekar, Vincent Bindschaedler, Patrick Traynor
+       ICLR
+       2033
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/d4a548aefe19fe788fa89641c5eeea026c3a8078
+      ⚠️  Warning: Year mismatch:
+                      cited:  2033
+                      actual: 2022
+[19/20] Esteé Lauder: The Sweet Smell of Success
+       P. Sellers
+       Fortune
+       2009
+
+      ❓ Could not verify: Esteé Lauder: The Sweet Smell of Success
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+[20/20] Gender imbalance in China: Causes and implications
+       J. Zhang, X. Chen, Y. Liu
+       Population and Development Review
+       2016
+
+      ❓ Could not verify: Gender imbalance in China: Causes and implications
+         Subreason: Paper not found by any checker; no match in CrossRef, OpenAlex, ACL Anthology, official proceedings, institutional reports, datacite; checker failures: Semantic Scholar API failed: rate_limited_or_timeout; DBLP API request failed
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 20
+❌ Total errors: 5
+⚠️  Total warnings: 6
+❓ Total unverified: 4
+🚩 Total likely hallucinated: 3
+🏅 Citation health: Critical — likely hallucinations present
