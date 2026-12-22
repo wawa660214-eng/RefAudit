@@ -4,7 +4,8 @@ Each version was committed and tagged before the sets named beside it were submi
 set was drawn or opened for the first time by that version. What a set revealed was repaired in the
 next version, which then met new references. Results on first contact are in `results/SET.jsonl`;
 `results/SET.v330.jsonl` holds the replay of the final version, which is a regression check and not
-independent evidence. The frozen sources are in `src_vX.Y.Z/`.
+independent evidence. The frozen sources are in `src_vX.Y.Z/`; the commits named below are in the branch
+`frozen-history`.
 
 | version | commit, time | first contact with |
 |---|---|---|
