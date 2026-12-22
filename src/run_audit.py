@@ -394,12 +394,20 @@ _UNTITLED = re.compile(r"^(?P<au>(?:[A-Z]\.[\s\-]?){1,4}[^\d]{2,400}?),\s+(?P<jo
                        r"(?P<pg>[A-Za-z]?\d[\w\-–]*)\s*\((?P<yr>" + YEARPAT + r")\)\s*\.?$")
 
 
+# "Stefano, S.; Filippo, M. J. Org. Chem. 1996, 61, 3183-3186."  (American Chemical Society) (v3.3.0)
+_UNTITLED_ACS = re.compile(r"^(?P<au>(?:[^\d;,.]{2,40},\s*(?:[A-Z]\.[\s\-]?)+(?:;|,\s(?=[A-Z][^\d;,.]+,\s*[A-Z]\.))?\s*)+(?:et al\.;?\s*)?)(?P<jour>[A-Z][A-Za-z.]*(?:\s+[A-Za-z&.]+){0,6}?),?\s+"
+                           r"(?P<yr>" + YEARPAT + r"),\s*(?P<vol>\d{1,4}[a-z]?),\s*(?:(?P<iss>\d{1,3}),\s*)?(?P<pg>[A-Za-z]?\d[\w\-–]*)(?:,\s*[\d\-–]+)?\s*\.?$")
+
+
 def parse_untitled(s):
-    m = _UNTITLED.match(s)
+    m = _UNTITLED.match(s) or _UNTITLED_ACS.match(s)
     if not m or re.search(r"[“”\"]|[a-z]{4,}\s+[a-z]{4,}\s+[a-z]{4,}", m.group("au")):
         return None
-    au = re.sub(r"\((?:[^)]*)\)", "", m.group("au"))
-    return {"au": au, "journal": m.group("jour").strip(), "volume": m.group("vol"), "issue": m.group("iss") or "",
+    au, jour = re.sub(r"\((?:[^)]*)\)", "", m.group("au")), m.group("jour").strip()
+    k = re.search(r"(?<=[A-Z]\.)\s+([JZ]\.)\s*$", au)
+    if k:                                  # "Piero, S. J. Org. Chem.": the J. belongs to the journal
+        au, jour = au[:k.start()], k.group(1) + " " + jour
+    return {"au": au, "journal": jour, "volume": m.group("vol"), "issue": m.group("iss") or "",
             "pages": m.group("pg"), "year": m.group("yr")[:4], "type": "journal"}
 
 

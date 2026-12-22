@@ -19,7 +19,9 @@ verify_references.load_references produces.
 
 import json
 import os
+import html
 import re
+import unicodedata
 import tempfile
 
 
@@ -188,19 +190,57 @@ def _parsed_to_dict(r):
         d["venue"] = r["publisher"]
     if r.get("raw"):
         d["raw_text"] = r["raw"]
+    return _no_title(d)
+
+
+_IN_VENUE = re.compile(r"\bin\s+(?P<jour>[A-Z][^,]*),\s*(?P<vol>\d+),\s*(?P<pg>[A-Z]?\d[\w\-–]*)\s*\.?\s*$")
+
+
+def _no_title(d):
+    """'Ireland, M. J., et al. 2008, in SPIE Conf. Ser., 7013, 701324' prints no title (v3.3.0)."""
+    if not re.match(r"in\s+[A-Z]", d.get("title") or ""):
+        return d
+    d = {k: v for k, v in d.items() if k not in ("title", "journal", "volume", "issue", "pages")}
+    m = _IN_VENUE.search(d.get("raw_text") or "")
+    if m:
+        d.update(journal=m.group("jour"), volume=m.group("vol"), pages=m.group("pg"), type="conference")
+    else:
+        d["type"] = "other"
     return d
+
+
+_LATEX = re.compile(r"\\(?:['`^\"~=.uvHtcdbk]\s*\{?\\?[A-Za-z]\}?|text\w*\s*\{|emph\{)")
+_FULL_NAMES = re.compile(r"^(?P<au>[A-Z][a-z]+(?:\s[A-Z]\.)+\s[A-Z][\w'’\-]+(?:,\s(?:and\s)?[A-Z][a-z]+(?:\s[A-Z]\.)*\s[A-Z][\w'’\-]+)*)\.\s+(?=[A-Z])")
+
+
+_TWO_WORD_NAMES = re.compile(r"^(?P<au>[A-Z][a-z]+\s[A-Z][a-z]+(?:,\s(?:and\s)?[A-Z][a-z]+\s[A-Z][a-z]+){3,})\.\s+(?=[A-Z])")
+
+
+def _clean_entry(e):
+    """Traces of typesetting in a printed entry (v3.3.0): LaTeX accents and fonts, ligatures torn from
+    their word ('Deﬁ nitions'), and authors with full given names ('Roy G. Soto, Eugene S. Fu.')."""
+    if _LATEX.search(e):
+        e = _bib_clean(_bib_clean(e)).replace("--", "-")
+    e = re.sub(r"^\s*(?:\((\d{1,3})\)|(\d{1,3})\))\s+", lambda m: "%s. " % (m.group(1) or m.group(2)), html.unescape(e))
+    e = re.sub(r"([\ufb00-\ufb06])\s(?=[a-z])", r"\1", e)
+    e = re.sub(r"[\ufb00-\ufb06]", lambda m: unicodedata.normalize("NFKC", m.group(0)), e)
+    m = _FULL_NAMES.match(e) or _TWO_WORD_NAMES.match(e)
+    if m:
+        names = [n.split() for n in re.sub(r"\band\s", "", m.group("au")).split(", ")]
+        e = ", ".join("%s %s" % (n[-1], "".join(w[0] for w in n[:-1])) for n in names) + ". " + e[m.end():]
+    return e
 
 
 def parse_text(text):
     import run_audit as ra
-    return [_parsed_to_dict(ra.parse_entry(e, k)) for k, e in enumerate(split_text_entries(text), 1)]
+    return [_parsed_to_dict(ra.parse_entry(_clean_entry(e), k)) for k, e in enumerate(split_text_entries(text), 1)]
 
 
 def parse_docx(path):
     import run_audit as ra
     _, blocks = ra.read_docx(path)
     _, ref_idx, _ = ra.split_sections(blocks)
-    return [_parsed_to_dict(ra.parse_entry(blocks[i]["itext"], k + 1)) for k, i in enumerate(ref_idx)]
+    return [_parsed_to_dict(ra.parse_entry(_clean_entry(blocks[i]["itext"]), k + 1)) for k, i in enumerate(ref_idx)]
 
 
 # --------------------------------------------------------------------------

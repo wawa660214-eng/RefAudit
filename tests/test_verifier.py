@@ -301,6 +301,14 @@ def fake_http_get_json(url, timeout=None, retries=3):
     if "esummary.fcgi" in u and "12345678" in u:
         return 200, {"result": {"uids": ["12345678"], "12345678": PM_REC}}
 
+    if "openreview.net/notes/search" in u:
+        if "unanswered" in u:
+            return -1, None
+        if "spherical" in u and "api.openreview" in u:
+            return 200, {"notes": [{"id": "x1", "forum": "x1", "content": {
+                "title": "Spherical Message Passing for 3D Molecular Graphs", "authors": ["Yi Liu", "Limei Wang"], "venue": "ICLR 2022 Poster"}}]}
+        return 200, {"notes": []}
+
     raise AssertionError("test fixture missing for URL: " + url)
 
 
@@ -1166,6 +1174,51 @@ def test_v320_fixes():
     check("320 access notes are no title", "Available" not in str(g("Petrenko, O. (2012). Quality of education. Osvita, 4(2), 11-19. Available at: http://x.org/a").get("pages")))
 
 
+def test_v330_fixes():
+    """Repairs made after the second confirmation set of records (5 false alarms in 120)."""
+    import refinput
+    ref = {"title": "Spherical Message Passing for 3D Molecular Graphs", "authors": "Yi Liu; Limei Wang", "journal": "ICLR", "year": "2022"}
+    keep = vr.http_get_json
+    try:
+        vr.http_get_json = fake_http_get_json
+        st, m = vr.last_witness(ref)
+        check("330 OpenReview confirms a conference paper", st == "ok" and m and m["container"] == "ICLR 2022 Poster" and m["year"] == 2022, str(m))
+        check("330 the venue named by OpenReview is read", m["containers"] == ["ICLR"], str(m["containers"]))
+        check("330 a conference that does not exist", vr.check_reference(dict(ref, id="1", journal="Workshop on Low-Resource Language Processing"))["verdict"]
+              in ("JOURNAL_MISMATCH", "LOOKUP_INCOMPLETE"))
+        check("330 not under other authors", vr.last_witness(dict(ref, authors="Jane Smith; Bo Chen")) == ("ok", None))
+        check("330 not under another title", vr.last_witness(dict(ref, title="Spherical Convolution for Protein Graphs")) == ("ok", None))
+        check("330 no answer is no silence", vr.last_witness(dict(ref, title="A question left unanswered by the server"))[0] == "error")
+    finally:
+        vr.http_get_json = keep
+    e = refinput.parse_text("Ireland, M. J., Merand, A., ten Brummelaar, T. A., et al. 2008, in SPIE Conf. Ser., 7013, 701324")[0]
+    check("330 a container is no title", not e.get("title") and (e["journal"], e["volume"], e["pages"]) == ("SPIE Conf. Ser.", "7013", "701324"), str(e))
+    cited = {"title": "Improved ensemble performance for genomic prediction in maize", "authors": "S. Tomura; O. M. Powell; M. J. Wilkinson; J. Lefevre; M. Cooper", "year": "2026"}
+    rec = {"title": "Optimisation of weighted ensembles of genomic prediction models", "families": ["tomura", "powell", "wilkinson", "lefvre", "cooper"],
+           "year": 2026, "type": "posted-content", "container": ""}
+    g = lambda x: refinput.parse_text(x)[0]
+    e = g(r'G\"{u}ne\c{s} F, \"{O}zkaya U. Multiobjective FET modeling with swarms. Turk J Electr Eng Co 2012; 20: 353--365.')
+    check("330 LaTeX accents in a printed list", e["authors"] == "Gunes, F; Ozkaya, U" and e["pages"] == "353-365", str(e))
+    e = g("Singer M, Deutschman CS. The Third International Consensus De\ufb01 nitions for Sepsis. JAMA. 2016;315:801-10")
+    check("330 a ligature torn from its word", "Definitions" in e["title"], e["title"])
+    e = g("Roy G. Soto, Eugene S. Fu. Acute pain management for patients undergoing thoracotomy. Ann Thorac Surg. 2003 Apr;75(4):1349-57.")
+    check("330 full given names", e["authors"] == "Soto, RG; Fu, ES" and e["title"].startswith("Acute pain"), str(e))
+    e = g("Yun Xie, Song Cao, Hui Dong, Qingyun Li. Effect of immunoglobulin therapy on severe pneumonia. J Infect. 2020;81(2):318-356.")
+    check("330 names in two words", e["authors"] == "Xie, Y; Cao, S; Dong, H; Li, Q", str(e))
+    e = g(r"Stefano, S.; Filippo, M.; Piero, S. \textit{J. Org. Chem. }\textbf{1996}, \textit{61}, 3183-3186.")
+    check("330 chemistry style without title", (e["authors"], e["journal"], e["volume"], e["pages"]) == ("Stefano, S.; Filippo, M.; Piero, S.", "J. Org. Chem.", "61", "3183-3186"), str(e))
+    check("330 a long title cut short, with a misprint",
+          vr.title_similarity("Symposium: carbohydrate methodology, metabolism, and nutritional implications in dairy cattle",
+                              "SYMPOSIUM: CARBOHYDRATE METHODOLOGY, METABOLISM, AND NUTRITIONAL IMPLICATIONS IN DAIRY CAlTLE Methods for Dietary Fiber") >= vr.TITLE_STRONG)
+    f = lambda j: bool(vr.coverage_gap({"title": "Dominance pattern in free grazing zebu cattle", "journal": j, "year": "1996"}, 0.2))
+    check("330 an abbreviation the registry does not know", f("Ind J Anim Prod Manag") and f("Myrmecol News") and not f("Journal of Cattle Dominance"))
+    check("330 institutions in the plural", bool(vr.INSTITUTION_RE.search("Centers for Disease Control and Prevention (CDC)")))
+    check("330 a retitled preprint", "another title" in vr._not_comparable(cited, rec))
+    check("330 an invented title under a real preprint DOI", not vr._not_comparable(dict(cited, title="Prompt for reasoning"), rec))
+    check("330 not in a journal, not by others", not vr._not_comparable(cited, dict(rec, type="journal-article", container="Heredity", containers=["Heredity"]))
+          and not vr._not_comparable(dict(cited, authors="A. Smith; B. Jones; C. Brown; D. Green; E. White"), rec))
+
+
 def main():
     args = vr.fix_argv(sys.argv[1:])
     live = "--live" in args
@@ -1184,6 +1237,7 @@ def main():
     test_v311_fixes()
     test_v312_fixes()
     test_v320_fixes()
+    test_v330_fixes()
     if live:
         test_live()
     total = PASS + FAIL

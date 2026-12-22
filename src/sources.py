@@ -312,6 +312,44 @@ def crossref_search(title, first_author=None, rows=5):
     return "ok", items
 
 
+# --------------------------------------------------------------------------
+# OpenReview: asked only before an accusation (v3.3.0)
+# --------------------------------------------------------------------------
+# ICLR, ICML, NeurIPS and similar meetings give many papers no DOI, so neither Crossref nor OpenAlex
+# holds all of them.  OpenReview carries their submissions and a mirror of DBLP.  Like PubMed it can
+# confirm a work; its silence proves nothing beyond what the general indexes have said.
+OPENREVIEW = ("https://api.openreview.net", "https://api2.openreview.net")      # papers up to 2023; since 2023
+
+
+def openreview_extract(note):
+    vr = _vr()
+    c = {k: (v.get("value") if isinstance(v, dict) else v) for k, v in (note.get("content") or {}).items()}
+    names = [str(a.get("fullname") or "") if isinstance(a, dict) else str(a) for a in c.get("authors") or [] if a]
+    names = [n for n in names if n and n.lower() != "anonymous"]
+    ms = note.get("pdate") or note.get("cdate") or note.get("tcdate")
+    year = vr.extract_year(str(c.get("venue") or "")) or (1970 + int(ms / 31556952000) if isinstance(ms, (int, float)) else None)
+    # 'ICLR 2022 Poster' names a venue; 'CoRR 2021' and 'Submitted to ICLR 2022' say nothing about publication
+    venue = str(c.get("venue") or "")
+    named = [] if re.search(r"corr\b|arxiv|submitted|submission|withdrawn|reject|under review", venue, re.I) else \
+        [re.sub(r"\s*\b((19|20)\d\d|poster|oral|spotlight|notable.*|conference paper|accept\w*|regular|main|track|datasets and benchmarks.*)\b\W*", " ", venue, flags=re.I).strip()]
+    return {"title": str(c.get("title") or ""), "container": venue, "containers": [n for n in named if n],
+            "short_container": [], "year": year, "families": [f for f in map(_family_from_display, names) if f], "doi": "",
+            "type": "proceedings-article", "issn": "", "volume": None, "issue": None, "page": "", "publisher": "",
+            "authors_full": [_apa_from_display(n) for n in names], "source": "openreview",
+            "url": "https://openreview.net/forum?id=" + str(note.get("forum") or note.get("id") or "")}
+
+
+def openreview_search(title, rows=5):
+    vr = _vr()
+    out = []
+    for base in OPENREVIEW:
+        st, data = _get("%s/notes/search?term=%s&content=all&group=all&source=forum&limit=%d" % (base, _q(vr.query_text(title)[:200]), rows))
+        if st != 200 or data is None:
+            return "error", out
+        out += [openreview_extract(n) for n in data.get("notes") or []]
+    return "ok", out
+
+
 SEARCHERS = {
     "crossref": crossref_search,
     "openalex": openalex_search,
